@@ -1,1 +1,48 @@
-PHJlc291cmNlcz4NCiAgICA8IS0tIEJhc2ljIEFwcCBJbmZvcm1hdGlvbiAtLT4NCg0KICAgIDxzdHJpbmcgbmFtZT0iYWN0aW9uX2NvbmZpcm0iPkNvbmZpcm08L3N0cmluZz4NCiAgICA8c3RyaW5nIG5hbWU9ImFjdGlvbl9jYW5jZWwiPkNhbmNlbDwvc3RyaW5nPg0KICAgIDxzdHJpbmcgbmFtZT0ibGFiZWxfbm9uZSI+Tm9uZTwvc3RyaW5nPg0KICAgIDxzdHJpbmcgbmFtZT0idGV4dF9ub19jb3Vyc2VzX3RvZGF5Ij5ObyBjb3Vyc2VzIHRvZGF5PC9zdHJpbmc+DQogICAgPHN0cmluZyBuYW1lPSJ0aXRsZV92YWNhdGlvbl91bnRpbF9zdGFydCI+VmFjYXRpb24gKCUxJHMgZGF5cyBsZWZ0KTwvc3RyaW5nPg0KICAgIDxzdHJpbmcgbmFtZT0iY291cnNlX3Bvc2l0aW9uX3ByZWZpeCI+TG9jYXRpb246ICUxJHM8L3N0cmluZz4NCiAgICA8c3RyaW5nIG5hbWU9ImNvdXJzZV90ZWFjaGVyX3ByZWZpeCI+SW5zdHJ1Y3RvcjogJTEkczwvc3RyaW5nPg0KICAgIDxzdHJpbmcgbmFtZT0idGl0bGVfY3VycmVudF93ZWVrIj5XZWVrICUxJHM8L3N0cmluZz4NCiAgICA8c3RyaW5nIG5hbWU9InRpdGxlX3ZhY2F0aW9uIj5PbiB2YWNhdGlvbjwvc3RyaW5nPg0KICAgIDxzdHJpbmcgbmFtZT0ic3RhdHVzX3NlbWVzdGVyX2VuZGVkIj5TZW1lc3RlciBlbmRlZCAlZCBkYXlzIGFnbzwvc3RyaW5nPg0KICAgIDxzdHJpbmctYXJyYXkgbmFtZT0id2Vla19kYXlzX25hbWVzIj4NCiAgICAgICAgPGl0ZW0+TU9OPC9pdGVtPg0KICAgICAgICA8aXRlbT5UVUU8L2l0ZW0+DQogICAgICAgIDxpdGVtPldFRDwvaXRlbT4NCiAgICAgICAgPGl0ZW0+VEhVPC9pdGVtPg0KICAgICAgICA8aXRlbT5GUkk8L2l0ZW0+DQogICAgICAgIDxpdGVtPlNBVDwvaXRlbT4NCiAgICAgICAgPGl0ZW0+U1VOPC9pdGVtPg0KICAgIDwvc3RyaW5nLWFycmF5Pg0KICAgIDxzdHJpbmcgbmFtZT0ibm90aWZpY2F0aW9uX3RpdGxlX2NvdXJzZV9hbGVydCI+Q2xhc3MgcmVtaW5kZXI8L3N0cmluZz4NCiAgICA8c3RyaW5nIG5hbWU9Im5vdGlmaWNhdGlvbl9saXZlX3N0YXR1c19wcmVwYXJpbmciPlByZS1jbGFzczwvc3RyaW5nPg0KICAgIDxzdHJpbmcgbmFtZT0ibm90aWZpY2F0aW9uX3Vua25vd25fY291cnNlIj5Vbmtub3duIENvdXJzZTwvc3RyaW5nPg0KICAgIDxzdHJpbmcgbmFtZT0ibm90aWZpY2F0aW9uX3Vua25vd25fcG9zaXRpb24iPlVua25vd24gTG9jYXRpb248L3N0cmluZz4NCiAgICA8c3RyaW5nIG5hbWU9IndpZGdldF9uYW1lX3RpbnkiPlRpbnkgMngxPC9zdHJpbmc+DQogICAgPHN0cmluZyBuYW1lPSJ3aWRnZXRfbmFtZV9jb21wYWN0Ij5Db21wYWN0IDJ4Mjwvc3RyaW5nPg0KICAgIDxzdHJpbmcgbmFtZT0id2lkZ2V0X25hbWVfZG91YmxlX2RheXMiPlJlY2VudCBEYXlzIDR4Mjwvc3RyaW5nPg0KICAgIDxzdHJpbmcgbmFtZT0id2lkZ2V0X25hbWVfbGlzdF92ZXJ0aWNhbCI+VmVydGljYWwgQ291cnNlIExpc3QgNHhOPC9zdHJpbmc+DQogICAgPHN0cmluZyBuYW1lPSJ3aWRnZXRfdG9tb3Jyb3dfY291cnNlX3ByZXZpZXciPk5leHQgRGF5PC9zdHJpbmc+DQogICAgPHN0cmluZyBuYW1lPSJ3aWRnZXRfbm9fY291cnNlc190b21vcnJvdyI+Tm8gY291cnNlcyB0b21vcnJvdzwvc3RyaW5nPg0KICAgIDxzdHJpbmcgbmFtZT0id2lkZ2V0X3RvZGF5X2NvdXJzZXNfZmluaXNoZWQiPlRvZGF5XCdzIGNsYXNzZXMgZW5kZWQuPC9zdHJpbmc+DQogICAgPHN0cmluZyBuYW1lPSJ3aWRnZXRfdmFjYXRpb25fZXhwZWN0aW5nIj5Mb29raW5nIGZvcndhcmQgdG8gbmV3IHNlbWVzdGVyPC9zdHJpbmc+DQogICAgPHN0cmluZyBuYW1lPSJ3aWRnZXRfZGF5c191bnRpbF90ZXJtX3N0YXJ0Ij4lMSRkIGRheXMgdW50aWwgc2Nob29sIHN0YXJ0czwvc3RyaW5nPg0KICAgIDxzdHJpbmcgbmFtZT0id2lkZ2V0X3JlbWFpbmluZ19jb3Vyc2VzX2Zvcm1hdF90b2RheSI+JTEkZCBjb3Vyc2VzIGxlZnQgdG9kYXk8L3N0cmluZz4NCiAgICA8c3RyaW5nIG5hbWU9IndpZGdldF9yZW1haW5pbmdfY291cnNlc19mb3JtYXRfdG9tb3Jyb3ciPiUxJGQgY291cnNlcyB0b21vcnJvdzwvc3RyaW5nPg0KICAgIDxzdHJpbmcgbmFtZT0id2lkZ2V0X3RpdGxlX3RvZGF5Ij5Ub2RheTwvc3RyaW5nPg0KICAgIDxzdHJpbmcgbmFtZT0id2lkZ2V0X3RpdGxlX3RvbW9ycm93Ij5Ub21vcnJvdzwvc3RyaW5nPg0KICAgIDxzdHJpbmcgbmFtZT0id2lkZ2V0X2NvdXJzZV90b3RhbF9jb3VudCI+JTEkZCB0b3RhbDwvc3RyaW5nPg0KICAgIDxzdHJpbmcgbmFtZT0iaXRlbV9jb3Vyc2VfcmVtaW5kZXIiPkNvdXJzZSByZW1pbmRlcnM8L3N0cmluZz4NCiAgICA8c3RyaW5nIG5hbWU9ImFjdGlvbl9jbG9zZSI+Q2xvc2U8L3N0cmluZz4NCiAgICA8c3RyaW5nIG5hbWU9InN0YXR1c19jdXJyZW50X3dlZWtfZm9ybWF0Ij5XZWVrICUxJGQ8L3N0cmluZz4NCiAgICA8c3RyaW5nIG5hbWU9InRleHRfbm9fY291cnNlIj5ObyBjb3Vyc2VzPC9zdHJpbmc+DQogICAgPHN0cmluZyBuYW1lPSJ3aWRnZXRfY291cnNlX3JlbWFpbmluZ19jb3VudCI+JTEkZCBsZWZ0PC9zdHJpbmc+DQogICAgPHN0cmluZyBuYW1lPSJpbnRlbnRfaW1wb3J0X2NvdXJzZV90YWJsZSI+SW1wb3J0IFNjaGVkdWxlPC9zdHJpbmc+DQogICAgPHN0cmluZyBuYW1lPSJhY3Rpb25fYWNrbm93bGVkZ2VfY291cnNlX3JlbWluZGVyIj5BY2tub3dsZWRnZWQ8L3N0cmluZz4NCjwvcmVzb3VyY2VzPg0K
+<resources>
+    <!-- Basic App Information -->
+
+    <string name="action_confirm">Confirm</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="label_none">None</string>
+    <string name="text_no_courses_today">No courses today</string>
+    <string name="title_vacation_until_start">Vacation (%1$s days left)</string>
+    <string name="course_position_prefix">Location: %1$s</string>
+    <string name="course_teacher_prefix">Instructor: %1$s</string>
+    <string name="title_current_week">Week %1$s</string>
+    <string name="title_vacation">On vacation</string>
+    <string name="status_semester_ended">Semester ended %d days ago</string>
+    <string-array name="week_days_names">
+        <item>MON</item>
+        <item>TUE</item>
+        <item>WED</item>
+        <item>THU</item>
+        <item>FRI</item>
+        <item>SAT</item>
+        <item>SUN</item>
+    </string-array>
+    <string name="notification_title_course_alert">Class reminder</string>
+    <string name="notification_live_status_preparing">Pre-class</string>
+    <string name="notification_unknown_course">Unknown Course</string>
+    <string name="notification_unknown_position">Unknown Location</string>
+    <string name="widget_name_tiny">Tiny 2x1</string>
+    <string name="widget_name_compact">Compact 2x2</string>
+    <string name="widget_name_double_days">Recent Days 4x2</string>
+    <string name="widget_name_list_vertical">Vertical Course List 4xN</string>
+    <string name="widget_tomorrow_course_preview">Next Day</string>
+    <string name="widget_no_courses_tomorrow">No courses tomorrow</string>
+    <string name="widget_today_courses_finished">Today\'s classes ended.</string>
+    <string name="widget_vacation_expecting">Looking forward to new semester</string>
+    <string name="widget_days_until_term_start">%1$d days until school starts</string>
+    <string name="widget_remaining_courses_format_today">%1$d courses left today</string>
+    <string name="widget_remaining_courses_format_tomorrow">%1$d courses tomorrow</string>
+    <string name="widget_title_today">Today</string>
+    <string name="widget_title_tomorrow">Tomorrow</string>
+    <string name="widget_course_total_count">%1$d total</string>
+    <string name="item_course_reminder">Course reminders</string>
+    <string name="action_close">Close</string>
+    <string name="status_current_week_format">Week %1$d</string>
+    <string name="text_no_course">No courses</string>
+    <string name="widget_course_remaining_count">%1$d left</string>
+    <string name="intent_import_course_table">Import Schedule</string>
+    <string name="action_acknowledge_course_reminder">Acknowledged</string>
+</resources>

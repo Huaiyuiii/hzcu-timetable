@@ -1,1 +1,12 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLmNhbXB1cy5waWNrdXANCg0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5Db21wb3NhYmxlDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5Nb2RpZmllcg0KDQovKioNCiAqIOW/q+mAkuWPluS7tuWNoeeJh++8muWPluS7tueggeebtOaOpeaYvuekuuWcqCBBcHAg5YaF77yM6Lqr5Lu956CB5Y+v5Lul5LiA6ZSu6Lez5Y675a+55pa5IEFwcOOAgg0KICoNCiAqIOWFt+S9k+WunueOsOaMieW5s+WPsOaPkOS+m++8iOWuieWNk+ivu+WPlumAmuefpeS4juWJqui0tOadv++8jOWFtuS7luW5s+WPsOWNoOS9je+8ieOAgg0KICovDQpAQ29tcG9zYWJsZQ0KaW50ZXJuYWwgZXhwZWN0IGZ1biBQaWNrdXBJZGVudGl0eUNhcmQobW9kaWZpZXI6IE1vZGlmaWVyID0gTW9kaWZpZXIpDQo=
+package com.xingheyuzhuan.shiguangschedule.ui.campus.pickup
+
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Modifier
+
+/**
+ * 快递取件卡片：取件码直接显示在 App 内，身份码可以一键跳去对方 App。
+ *
+ * 具体实现按平台提供（安卓读取通知与剪贴板，其他平台占位）。
+ */
+@Composable
+internal expect fun PickupIdentityCard(modifier: Modifier = Modifier)

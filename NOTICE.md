@@ -1,1 +1,40 @@
-IyDlvIDmupDmnaXmupDkuI7kuozmrKHlvIDlj5HmoIfms6jvvIhOT1RJQ0XvvIkKCiMjIDEuIOacrOmhueebruaAp+i0qAoK5pys6aG555uu5pivKirmtZnlpKfln47luILlrabpmaLkuJPlsZ7or77ooaggQXBw44CM5Z+O6Zmi6K++6KGo44CNKirvvIzlsZ7kuo7lnKjkuIvliJflvIDmupDpobnnm67ln7rnoYDkuIrnmoQqKuS6jOasoeW8gOWPkSAvIOihjeeUn+S9nOWTge+8iERlcml2YXRpdmUgV29ya++8iSoq77yM5bm26Z2e5a6M5YWo5Y6f5Yib44CCCgojIyAyLiDkuIrmuLjlvIDmupDpobnnm67nvbLlkI0KCnwg5bGC57qnIHwg6aG555uuIHwg5L2c6ICFIC8g54mI5p2DIHwg5LuT5bqTIHwg6K645Y+v6K+BIHwKfC0tLXwtLS18LS0tfC0tLXwtLS18Cnwg55u05o6l5LiK5ri477yI5oqW6Z+z5Y2a5Li75byA5rqQ6aG555uu77yJIHwgQnJhdmUg6K++6KGoIMK3IOWFqOWbvemrmOagoemAmueUqOWumuWItueJiCBgYnJhdmUtdGltZXRhYmxlLXVuaXZlcnNhbGAgfCBjcmgyMDA3NTMw77yI6aG555uu5YaF5aOw5piOIENvcHlyaWdodCAoQykgMjAyNSBYaW5nSGVZdVpodWFu77yJIHwgPGh0dHBzOi8vZ2l0aHViLmNvbS9jcmgyMDA3NTMwL2JyYXZlLXRpbWV0YWJsZS11bml2ZXJzYWw+IHwgQXBhY2hlIExpY2Vuc2UgMi4wIHwKfCDkuIrmuLjln7rnoYDmoYbmnrYgfCDmi77lhYnor77nqIvooaggYFNoaWd1YW5nU2NoZWR1bGVgIHwgWGluZ0hlWXVaaHVhbiB8IDxodHRwczovL2dpdGh1Yi5jb20vU2hpR3VhbmdTY2hlZHVsZS9zaGlndWFuZ3NjaGVkdWxlPiB8IEFwYWNoZSBMaWNlbnNlIDIuMCB8Cnwg5pWZ5Yqh6YCC6YWN5pWw5o2uIHwgYHNoaWd1YW5nX3dhcmVob3VzZWAgfCBTaGlHdWFuZ1NjaGVkdWxlIHwgPGh0dHBzOi8vZ2l0aHViLmNvbS9TaGlHdWFuZ1NjaGVkdWxlL3NoaWd1YW5nX3dhcmVob3VzZT4gfCBNSVQgfAoK5a6M5pW0IEFwYWNoZSBMaWNlbnNlIDIuMCDmlofmnKzop4HmoLnnm67lvZUgYExJQ0VOU0Vg77yb5YW25L2Z56ys5LiJ5pa557uE5Lu25LiO6K645Y+v6KeBIGBDUkVESVRTLm1kYOOAgWBUSElSRF9QQVJUWV9OT1RJQ0VTLm1kYOOAggoK5pys6aG555uu6YG15b6qIEFwYWNoZS0yLjAg56ysIDQg5p2h77ya5L+d55WZ5Y6f6K645Y+v6K+B5LiO54mI5p2DL+e9suWQjeWjsOaYju+8jOagh+azqOS/ruaUueaWh+S7tu+8jOW5tumZhOW4puacrCBOT1RJQ0Ug5paH5Lu244CCCgojIyAzLiDkuozmrKHlvIDlj5HlhoXlrrnvvIjmnKzkurrotKHnjK7vvIkKCiMjIyAzLjEg5pys5qCh6YWN572u5LiO5ZOB54mM5a6a5Yi2Ci0gYHNjaG9vbC5qc29uYO+8mumFjee9rua1meWkp+WfjuW4guWtpumZou+8iGBoemN1YO+8ieOAgeW6lOeUqOWQjeOAjOWfjumZouivvuihqOOAjeOAgeaVmeWKoeWFpeWPoyBgaHR0cHM6Ly9pancuaHpjdS5lZHUuY24vYOOAgeS/oeaBr+mXqOaItyBgaHR0cDovL215Lmh6Y3UuZWR1LmNuL2DjgIHlm77kuabppoYgYGh0dHBzOi8vbGliLmh6Y3UuZWR1LmNuL2DvvJvnp7vpmaTkuI3lv4XopoHlv6vmjbflhaXlj6PvvJsKLSBgaHpjdS1idW5kbGUuanNvbmDvvJrovpPlh7rlj6/kvpvlkIzlrablhY3nvJbor5Hlr7zlhaXnmoTmnKzmoKHphY3nva7ljIXvvJsKLSDkvb/nlKjmnKzlnLDlt6Xlhbfpk77vvIhKREsgMjEgKyBBbmRyb2lkIFNESyArIEdyYWRsZe+8iee8luivkeWHuiBhcm02NCAvIGFybXY3IC8geDg2XzY0IOS4ieS4quaetuaehOeahCBBUEvjgIIKCiMjIyAzLjIg5pys5qCh5pWZ5Yqh6YCC6YWN5LiO5Yqf6IO95aKe5by677yI55u45a+55LiK5ri455qE5Luj56CB5L+u5pS577yJCjEuICoq6K++6KGo5oqT5Y+W5aKe5by6KirvvIhgVW5pdmVyc2FsQ291cnNlSW1wb3J0Lmt0YO+8ie+8muaUr+aMgemakOiXj+ihqOagvOOAgWRpdiDnvZHmoLzjgIFpZnJhbWUg6YCS5b2S44CB5pW06aG15paH5pys5YWc5bqV77yb5L+u5aSN5aSa5q615ZGo5qyh77yI5aaCIGAxLTPlkagsNS055ZGoLDExLTE35ZGoYO+8ieWPquino+aekOesrOS4gOauteeahOmXrumimO+8m+WinuWKoOivvueoi+WQjeeymOi/nuS4sua4hea0l++8iOaLhuWIhuivvueoi+WQjeOAgeaVmeW4iOOAgeWcsOeCue+8ie+8mwoyLiAqKumAieagoemhteeyvueugCoq77yIYFNjaG9vbFJlcG9zaXRvcnkua3Rg44CBYFNjaG9vbFNlbGVjdGlvbkxpc3RTY3JlZW4ua3Rg77yJ77ya6ZqQ6JePIDUwMCsg5YaF572u6auY5qCh77yM5Y+q5L+d55WZ44CM5rWZ5aSn5Z+O5biC5a2m6Zmi44CN77yM54K55Ye76L+b5YWl5pys5qCh5pWZ5Yqh5oqT5Y+W6aG177ybCjMuICoq6ICD6K+V5oqT5Y+W5LiO5bGV56S6KirvvIhgRXhhbVBhZ2VTY3JpcHQua3Rg44CBYE15RXhhbXNTY3JlZW4ua3Rg44CBYFNjaG9vbEV4YW1SZXBvc2l0b3J5Lmt0YOOAgWBFeGFtVGFibGVQYXJzZXIua3Rg44CBYEV4YW1UYWJsZVBpY2tlci5rdGDvvInvvJrpgILphY3mnKzmoKHmraPmlrkgYC9rd2dsL2Ag6ICD6K+V6aG155qE5peg5YiG6ZqU56ym5ou85o6l6KGM77yM5paw5aKe5oyJ56eR55uu5Z2XL+aLvOaOpeihjOino+aekOWHuuiAg+ivleaXtumXtOOAgeiAg+WcuuOAgeW6p+WPt++8m+iAg+ivleWNoeeJh+S4u+WMuuWxleekuuWFs+mUruS/oeaBr+OAgeasoeimgeS/oeaBr+aKmOWPoO+8m+aWsOWinuOAjOa4heepuuW9k+WJjeiAg+ivleS/oeaBr+OAjeS4juOAjOWvvOWFpeiAg+ivleihqOagvO+8iEV4Y2VsL0NTVu+8ieOAjeWKn+iDve+8mwo0LiAqKuWGhee9ruacrOagoeS9nOaBryoq77yIYENvdXJzZVRhYmxlUmVwb3NpdG9yeS5rdGDvvInvvJrmjInmoKHljobkv67mraPnrKwgNuKAkzEyIOiKguS4iuivvuaXtumXtO+8iOesrCA2IOiKgiAxMzozMOKAkzE0OjE1IOetie+8ie+8mwo1LiAqKuS7iuaXpeivvuihqOWkqeawlCoq77yIYFdlYXRoZXJBcGkua3Rg44CBYFdlYXRoZXJIZXJvQ2FyZC5rdGDvvInvvJrlsIblpKnmsJTlnZDmoIfnlLHpu5jorqTopb/lronmlLnkuLrmna3lt57luILmi7HlooXljLogYDMwLjMxOTUsIDEyMC4xNDI1YO+8jOW5tuaYvuekuuWfjuW4guagh+etvu+8mwo2LiAqKuivvueoi+WNoeeJh+aOkueJiCoq77yIYENvdXJzZUJsb2NrLmt0YO+8ie+8muWtl+WPt+iwg+Wwj+OAgeaUvuW8gOivvueoi+WQjeaKmOihjOihjOaVsOOAgeiLseaWh+WNleivjeaVtOS9k+aNouihjO+8jOeqhOWIl+S4reWujOaVtOaYvuekuuivvueoi+S/oeaBr++8mwo3LiAqKuS7iuaXpemhteS4juWkqeawlOeJueaViOS6pOS6kuS/ruWkjSoq77yIYFRvZGF5U2NoZWR1bGVTY3JlZW4ua3Rg44CBYFdlYXRoZXJFZmZlY3Qua3Rg77yJ77ya5L+u5aSN5LiL6Zuo54m55pWI6KaG55uW5bGC5oum5oiq6Kem5pG45a+86Ie054K55Ye75aSx5pWI55qE6Zeu6aKY77ybCjguICoq5rWL6K+V6KGl5YWFKirvvIhgVW5pdmVyc2FsQ291cnNlSW1wb3J0VGVzdC5rdGDjgIFgU2Nob29sRXhhbVJlcG9zaXRvcnlUZXN0Lmt0YOOAgWBFeGFtVGFibGVQYXJzZXJUZXN0Lmt0YOOAgWBXZWF0aGVyQXBpVGVzdC5rdGDvvInvvJrkuLrlkajmrKHlpJrmrrXop6PmnpDjgIHor77nqIvlkI3muIXmtJfjgIHogIPor5Xop6PmnpDjgIFFeGNlbCDlr7zlhaXkuI7lpKnmsJTlnZDmoIfooaXlhYXljZXlhYPmtYvor5XjgIIKCuS4iui/sOS/ruaUueaWh+S7tuWdh+W3suWcqOaWh+S7tuWktOmDqOWKoOS4iuS/ruaUueivtOaYjuazqOmHiu+8jOS+v+S6juWvueeFp+S4iua4uOadpea6kOOAggoKIyMgNC4g5YWN6LSj5aOw5piOCgrmnKzkvZzlk4Hku4XnlKjkuo7or77nqIvlrabkuaDkuI7moKHlm63oh6rnlKjvvIzmnKrnlKjkuo7llYbkuJrnlKjpgJTjgILor77ooajkuI7ogIPor5XmlbDmja7lnYflnKjmnKzlnLDop6PmnpDvvIzkuI3kuIrkvKDnrKzkuInmlrnmnI3liqHlmajjgILkuIrmuLjlvIDmupDpobnnm67nmoTljp/mnInniYjmnYPkuI7nvbLlkI3lvZLljp/kvZzogIXmiYDmnInjgIIK
+# 开源来源与二次开发标注（NOTICE）
+
+## 1. 本项目性质
+
+本项目是**浙大城市学院专属课表 App「城院课表」**，属于在下列开源项目基础上的**二次开发 / 衍生作品（Derivative Work）**，并非完全原创。
+
+## 2. 上游开源项目署名
+
+| 层级 | 项目 | 作者 / 版权 | 仓库 | 许可证 |
+|---|---|---|---|---|
+| 直接上游（抖音博主开源项目） | Brave 课表 · 全国高校通用定制版 `brave-timetable-universal` | crh2007530（项目内声明 Copyright (C) 2025 XingHeYuZhuan） | <https://github.com/crh2007530/brave-timetable-universal> | Apache License 2.0 |
+| 上游基础框架 | 拾光课程表 `ShiguangSchedule` | XingHeYuZhuan | <https://github.com/ShiGuangSchedule/shiguangschedule> | Apache License 2.0 |
+| 教务适配数据 | `shiguang_warehouse` | ShiGuangSchedule | <https://github.com/ShiGuangSchedule/shiguang_warehouse> | MIT |
+
+完整 Apache License 2.0 文本见根目录 `LICENSE`；其余第三方组件与许可见 `CREDITS.md`、`THIRD_PARTY_NOTICES.md`。
+
+本项目遵循 Apache-2.0 第 4 条：保留原许可证与版权/署名声明，标注修改文件，并附带本 NOTICE 文件。
+
+## 3. 二次开发内容（本人贡献）
+
+### 3.1 本校配置与品牌定制
+- `school.json`：配置浙大城市学院（`hzcu`）、应用名「城院课表」、教务入口 `https://ijw.hzcu.edu.cn/`、信息门户 `http://my.hzcu.edu.cn/`、图书馆 `https://lib.hzcu.edu.cn/`；移除不必要快捷入口；
+- `hzcu-bundle.json`：输出可供同学免编译导入的本校配置包；
+- 使用本地工具链（JDK 21 + Android SDK + Gradle）编译出 arm64 / armv7 / x86_64 三个架构的 APK。
+
+### 3.2 本校教务适配与功能增强（相对上游的代码修改）
+1. **课表抓取增强**（`UniversalCourseImport.kt`）：支持隐藏表格、div 网格、iframe 递归、整页文本兜底；修复多段周次（如 `1-3周,5-9周,11-17周`）只解析第一段的问题；增加课程名粘连串清洗（拆分课程名、教师、地点）；
+2. **选校页精简**（`SchoolRepository.kt`、`SchoolSelectionListScreen.kt`）：隐藏 500+ 内置高校，只保留「浙大城市学院」，点击进入本校教务抓取页；
+3. **考试抓取与展示**（`ExamPageScript.kt`、`MyExamsScreen.kt`、`SchoolExamRepository.kt`、`ExamTableParser.kt`、`ExamTablePicker.kt`）：适配本校正方 `/kwgl/` 考试页的无分隔符拼接行，新增按科目块/拼接行解析出考试时间、考场、座号；考试卡片主区展示关键信息、次要信息折叠；新增「清空当前考试信息」与「导入考试表格（Excel/CSV）」功能；
+4. **内置本校作息**（`CourseTableRepository.kt`）：按校历修正第 6–12 节上课时间（第 6 节 13:30–14:15 等）；
+5. **今日课表天气**（`WeatherApi.kt`、`WeatherHeroCard.kt`）：将天气坐标由默认西安改为杭州市拱墅区 `30.3195, 120.1425`，并显示城市标签；
+6. **课程卡片排版**（`CourseBlock.kt`）：字号调小、放开课程名折行行数、英文单词整体换行，窄列中完整显示课程信息；
+7. **今日页与天气特效交互修复**（`TodayScheduleScreen.kt`、`WeatherEffect.kt`）：修复下雨特效覆盖层拦截触摸导致点击失效的问题；
+8. **测试补充**（`UniversalCourseImportTest.kt`、`SchoolExamRepositoryTest.kt`、`ExamTableParserTest.kt`、`WeatherApiTest.kt`）：为周次多段解析、课程名清洗、考试解析、Excel 导入与天气坐标补充单元测试。
+
+上述修改文件均已在文件头部加上修改说明注释，便于对照上游来源。
+
+## 4. 免责声明
+
+本作品仅用于课程学习与校园自用，未用于商业用途。课表与考试数据均在本地解析，不上传第三方服务器。上游开源项目的原有版权与署名归原作者所有。

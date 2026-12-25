@@ -1,1 +1,15 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEuZGIud2lkZ2V0DQoNCmltcG9ydCBhbmRyb2lkeC5yb29tMy5FbnRpdHkNCmltcG9ydCBhbmRyb2lkeC5yb29tMy5QcmltYXJ5S2V5DQppbXBvcnQga290bGlueC5kYXRldGltZS5EYXlPZldlZWsNCmltcG9ydCBrb3RsaW54LmRhdGV0aW1lLmlzb0RheU51bWJlcg0KDQpARW50aXR5KHRhYmxlTmFtZSA9ICJ3aWRnZXRfc2VtZXN0ZXJfc3RhcnRfZGF0ZSIpDQpkYXRhIGNsYXNzIFdpZGdldEFwcFNldHRpbmdzKA0KICAgIEBQcmltYXJ5S2V5DQogICAgdmFsIGlkOiBJbnQgPSAxLA0KICAgIHZhbCBzZW1lc3RlclN0YXJ0RGF0ZTogU3RyaW5nPyA9IG51bGwsICAvL+esrOS4gOWRqOeahOaXtumXtA0KICAgIHZhbCBzZW1lc3RlclRvdGFsV2Vla3M6IEludCA9IDIwLCAvLyDmnIDlpKflkajmlbANCiAgICB2YWwgZmlyc3REYXlPZldlZWs6IEludCA9IERheU9mV2Vlay5NT05EQVkuaXNvRGF5TnVtYmVyIC8vIOS4gOWRqOeahOi1t+Wni+aXpe+8jDE95ZGo5LiA77yMNz3lkajml6UNCik=
+package com.xingheyuzhuan.shiguangschedule.data.db.widget
+
+import androidx.room3.Entity
+import androidx.room3.PrimaryKey
+import kotlinx.datetime.DayOfWeek
+import kotlinx.datetime.isoDayNumber
+
+@Entity(tableName = "widget_semester_start_date")
+data class WidgetAppSettings(
+    @PrimaryKey
+    val id: Int = 1,
+    val semesterStartDate: String? = null,  //第一周的时间
+    val semesterTotalWeeks: Int = 20, // 最大周数
+    val firstDayOfWeek: Int = DayOfWeek.MONDAY.isoDayNumber // 一周的起始日，1=周一，7=周日
+)

@@ -1,1 +1,126 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLnNjaG9vbHNlbGVjdGlvbi5saXN0DQoNCmltcG9ydCBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLkRlc3RpbmF0aW9uDQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS51aS5jYW1wdXMuZnJlZXJvb20uQ2FtcHVzU2Nob29sUHJvZmlsZQ0KaW1wb3J0IGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUudWkuY2FtcHVzLmZyZWVyb29tLlByZXNldFNjaG9vbHMNCmltcG9ydCBzY2hvb2xfaW5kZXguQWRhcHRlcg0KaW1wb3J0IHNjaG9vbF9pbmRleC5BZGFwdGVyQ2F0ZWdvcnkNCmltcG9ydCBzY2hvb2xfaW5kZXguU2Nob29sDQoNCmludGVybmFsIGRhdGEgY2xhc3MgU2Nob29sSW1wb3J0TWF0Y2godmFsIHNjaG9vbE5hbWU6IFN0cmluZywgdmFsIGFkYXB0ZXI6IEFkYXB0ZXIsIHZhbCBkZXN0aW5hdGlvbjogRGVzdGluYXRpb24uV2ViVmlldykNCg0KaW50ZXJuYWwgZnVuIHNjaG9vbEltcG9ydERlc3RpbmF0aW9uKGFkYXB0ZXI6IEFkYXB0ZXIsIHJlc291cmNlRm9sZGVyOiBTdHJpbmcpOiBEZXN0aW5hdGlvbi5XZWJWaWV3IHsNCiAgICB2YWwgZmlsZSA9IGFkYXB0ZXIuYXNzZXRfanNfcGF0aC5pZkJsYW5rIHsgIiR7YWRhcHRlci5hZGFwdGVyX2lkfS5qcyIgfQ0KICAgIHZhbCBhc3NldFBhdGggPSAiJHJlc291cmNlRm9sZGVyLyRmaWxlIg0KICAgIHZhbCB1cmwgPSBhZGFwdGVyLmltcG9ydF91cmwub3JFbXB0eSgpLmlmQmxhbmsgeyAiYWJvdXQ6YmxhbmsiIH0NCiAgICByZXR1cm4gRGVzdGluYXRpb24uV2ViVmlldyhpbml0aWFsVXJsID0gdXJsLCBhc3NldEpzUGF0aCA9IGFzc2V0UGF0aCkNCn0NCg0KaW50ZXJuYWwgZGF0YSBjbGFzcyBTY2hvb2xJbXBvcnRVcmwodmFsIGhvc3Q6IFN0cmluZywgdmFsIHBhdGg6IFN0cmluZywgdmFsIGZ1bGxVcmw6IFN0cmluZyA9ICJodHRwczovLyRob3N0JHBhdGgiKSB7DQogICAgY29tcGFuaW9uIG9iamVjdCB7DQogICAgICAgIHByaXZhdGUgdmFsIHVybFBhdHRlcm4gPSBSZWdleCgNCiAgICAgICAgICAgICIiIl5odHRwcz86Ly8oW2EtejAtOV0oPzpbYS16MC05Li1dKlthLXowLTldKT8pKD86OihcZHsxLDV9KSk/KC9bXj8jXHNcXF0qKT8oPzpcP1teI1xzXFxdKik/KD86I1teXHNcXF0qKT8kIiIiLA0KICAgICAgICAgICAgUmVnZXhPcHRpb24uSUdOT1JFX0NBU0UNCiAgICAgICAgKQ0KDQogICAgICAgIGZ1biBwYXJzZShpbnB1dDogU3RyaW5nKTogU2Nob29sSW1wb3J0VXJsPyB7DQogICAgICAgICAgICB2YWwgcmF3ID0gaW5wdXQudHJpbSgpDQogICAgICAgICAgICB2YWwgdXJsID0gd2hlbiB7DQogICAgICAgICAgICAgICAgcmF3LnN0YXJ0c1dpdGgoIi8vIikgLT4gImh0dHBzOiRyYXciDQogICAgICAgICAgICAgICAgcmF3LnN0YXJ0c1dpdGgoImh0dHA6Ly8iLCBpZ25vcmVDYXNlID0gdHJ1ZSkgfHwNCiAgICAgICAgICAgICAgICAgICAgcmF3LnN0YXJ0c1dpdGgoImh0dHBzOi8vIiwgaWdub3JlQ2FzZSA9IHRydWUpIC0+DQogICAgICAgICAgICAgICAgICAgIHJhdy5zdWJzdHJpbmdCZWZvcmUoIjovLyIpLmxvd2VyY2FzZSgpICsgIjovLyIgKyByYXcuc3Vic3RyaW5nQWZ0ZXIoIjovLyIpDQogICAgICAgICAgICAgICAgZWxzZSAtPiAiaHR0cHM6Ly8kcmF3Ig0KICAgICAgICAgICAgfQ0KICAgICAgICAgICAgdmFsIG1hdGNoID0gdXJsUGF0dGVybi5tYXRjaEVudGlyZSh1cmwpID86IHJldHVybiBudWxsDQogICAgICAgICAgICB2YWwgaG9zdCA9IG1hdGNoLmdyb3VwVmFsdWVzWzFdLmxvd2VyY2FzZSgpDQogICAgICAgICAgICBpZiAoaG9zdC5sZW5ndGggPiAyNTMgfHwgIWhvc3QuY29udGFpbnMoJy4nKSB8fA0KICAgICAgICAgICAgICAgIGhvc3Quc3BsaXQoJy4nKS5hbnkgeyBpdC5pc0VtcHR5KCkgfHwgaXQubGVuZ3RoID4gNjMgfHwgaXQuZmlyc3QoKSA9PSAnLScgfHwgaXQubGFzdCgpID09ICctJyB9DQogICAgICAgICAgICApIHJldHVybiBudWxsDQogICAgICAgICAgICB2YWwgcG9ydCA9IG1hdGNoLmdyb3VwVmFsdWVzWzJdDQogICAgICAgICAgICBpZiAocG9ydC5pc05vdEVtcHR5KCkgJiYgcG9ydC50b0ludCgpICFpbiAxLi42NTUzNSkgcmV0dXJuIG51bGwNCiAgICAgICAgICAgIHZhbCBwYXRoID0gbWF0Y2guZ3JvdXBWYWx1ZXNbM10udHJpbUVuZCgnLycpLmxvd2VyY2FzZSgpDQogICAgICAgICAgICByZXR1cm4gU2Nob29sSW1wb3J0VXJsKGhvc3QsIHBhdGgsIHVybCkNCiAgICAgICAgfQ0KICAgIH0NCn0NCg0KaW50ZXJuYWwgZnVuIFNjaG9vbEltcG9ydFVybC5hc0NhbXB1c1Byb2ZpbGUoDQogICAgY3VycmVudDogQ2FtcHVzU2Nob29sUHJvZmlsZSwNCiAgICBtYXRjaGVkU2Nob29sTmFtZTogU3RyaW5nPyA9IG51bGwsDQopOiBDYW1wdXNTY2hvb2xQcm9maWxlIHsNCiAgICB2YWwgZXhhY3QgPSAobGlzdE9mKGN1cnJlbnQpICsgUHJlc2V0U2Nob29scy5BTEwpLmZpcnN0T3JOdWxsIHsNCiAgICAgICAgU2Nob29sSW1wb3J0VXJsLnBhcnNlKGl0Lmp3eHRVcmwpPy5mdWxsVXJsPy50cmltRW5kKCcvJykgPT0gZnVsbFVybC50cmltRW5kKCcvJykNCiAgICB9DQogICAgaWYgKGV4YWN0ICE9IG51bGwpIHJldHVybiBleGFjdA0KICAgIHZhbCByZWxhdGVkID0gKGxpc3RPZihjdXJyZW50KSArIFByZXNldFNjaG9vbHMuQUxMKS5maXJzdE9yTnVsbCB7DQogICAgICAgIFNjaG9vbEltcG9ydFVybC5wYXJzZShpdC5qd3h0VXJsKT8uaG9zdCA9PSBob3N0ICYmDQogICAgICAgICAgICAobWF0Y2hlZFNjaG9vbE5hbWUgPT0gbnVsbCB8fCBpdC5uYW1lID09IG1hdGNoZWRTY2hvb2xOYW1lKQ0KICAgIH0NCiAgICByZXR1cm4gaWYgKHJlbGF0ZWQgIT0gbnVsbCkgew0KICAgICAgICByZWxhdGVkLmNvcHkoand4dFVybCA9IGZ1bGxVcmwsIGlzQ3VzdG9tID0gdHJ1ZSkNCiAgICB9IGVsc2Ugew0KICAgICAgICBDYW1wdXNTY2hvb2xQcm9maWxlKA0KICAgICAgICAgICAgaWQgPSAiY3VzdG9tIiwNCiAgICAgICAgICAgIG5hbWUgPSBtYXRjaGVkU2Nob29sTmFtZSA/OiBob3N0LA0KICAgICAgICAgICAgand4dFVybCA9IGZ1bGxVcmwsDQogICAgICAgICAgICBpc0N1c3RvbSA9IHRydWUsDQogICAgICAgICkNCiAgICB9DQp9DQoNCmludGVybmFsIGZ1biBmaW5kU2Nob29sSW1wb3J0cyhpbnB1dDogU2Nob29sSW1wb3J0VXJsLCBzY2hvb2xzOiBMaXN0PFNjaG9vbD4pOiBMaXN0PFNjaG9vbEltcG9ydE1hdGNoPiB7DQogICAgdmFsIGNhbmRpZGF0ZXMgPSBzY2hvb2xzLmZsYXRNYXAgeyBzY2hvb2wgLT4NCiAgICAgICAgc2Nob29sLmFkYXB0ZXJzLmZpbHRlciB7IGFkYXB0ZXIgLT4NCiAgICAgICAgICAgIGFkYXB0ZXIuY2F0ZWdvcnkgPT0gQWRhcHRlckNhdGVnb3J5LkJBQ0hFTE9SX0FORF9BU1NPQ0lBVEUgfHwNCiAgICAgICAgICAgICAgICBhZGFwdGVyLmNhdGVnb3J5ID09IEFkYXB0ZXJDYXRlZ29yeS5QT1NUR1JBRFVBVEUNCiAgICAgICAgfS5tYXBOb3ROdWxsIHsgYWRhcHRlciAtPg0KICAgICAgICAgICAgdmFsIGRlc3RpbmF0aW9uID0gc2Nob29sSW1wb3J0RGVzdGluYXRpb24oYWRhcHRlciwgc2Nob29sLnJlc291cmNlX2ZvbGRlcikNCiAgICAgICAgICAgIHZhbCB1cmxzID0gbGlzdE9mTm90TnVsbChhZGFwdGVyLmltcG9ydF91cmwsIGRlc3RpbmF0aW9uLmluaXRpYWxVcmwpDQogICAgICAgICAgICB2YWwgbWF0Y2hlcyA9IHVybHMubWFwTm90TnVsbChTY2hvb2xJbXBvcnRVcmw6OnBhcnNlKS5maWx0ZXIgeyBpdC5ob3N0ID09IGlucHV0Lmhvc3QgfQ0KICAgICAgICAgICAgaWYgKG1hdGNoZXMuaXNFbXB0eSgpKSByZXR1cm5AbWFwTm90TnVsbCBudWxsDQogICAgICAgICAgICB2YWwgc2NvcmUgPSBtYXRjaGVzLm1heE9mIHsgY2FuZGlkYXRlIC0+DQogICAgICAgICAgICAgICAgd2hlbiB7DQogICAgICAgICAgICAgICAgICAgIGNhbmRpZGF0ZS5wYXRoLmlzRW1wdHkoKSAtPiAwDQogICAgICAgICAgICAgICAgICAgIGlucHV0LnBhdGggPT0gY2FuZGlkYXRlLnBhdGggLT4gY2FuZGlkYXRlLnBhdGgubGVuZ3RoICsgMQ0KICAgICAgICAgICAgICAgICAgICBpbnB1dC5wYXRoLnN0YXJ0c1dpdGgoY2FuZGlkYXRlLnBhdGggKyAiLyIpIC0+IGNhbmRpZGF0ZS5wYXRoLmxlbmd0aA0KICAgICAgICAgICAgICAgICAgICBlbHNlIC0+IDANCiAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICB9DQogICAgICAgICAgICBzY29yZSB0byBTY2hvb2xJbXBvcnRNYXRjaChzY2hvb2wubmFtZSwgYWRhcHRlciwgZGVzdGluYXRpb24pDQogICAgICAgIH0NCiAgICB9DQogICAgdmFsIGJlc3RTY29yZSA9IGNhbmRpZGF0ZXMubWF4T2ZPck51bGwgeyBpdC5maXJzdCB9DQogICAgaWYgKGJlc3RTY29yZSAhPSBudWxsKSB7DQogICAgICAgIHJldHVybiBjYW5kaWRhdGVzLmZpbHRlciB7IGl0LmZpcnN0ID09IGJlc3RTY29yZSB9Lm1hcCB7IGl0LnNlY29uZCB9DQogICAgfQ0KDQogICAgLy8g6YCa55So5pWZ5Yqh5byV5pOO5YWc5bqV77ya5Y2z5L2/5a2m5qCh5pyq5Y2V54us5pS25b2V77yI5L6L5aaC5rGf6KW/5Lit5Yy76I2v5aSn5a2mIC9qd2dseHTvvInvvIzkuZ/oh6rliqjljLnphY3lr7nlupTpgJrnlKjpgILphY3lmagNCiAgICB2YWwgZmFsbGJhY2tGb2xkZXIgPSB3aGVuIHsNCiAgICAgICAgIi9qd2dseHQiIGluIGlucHV0LnBhdGggfHwgImp3Z2x4dCIgaW4gaW5wdXQuaG9zdCAtPiAiemhlbmdmYW5nX2ppYW93dSINCiAgICAgICAgImNoYW94aW5nIiBpbiBpbnB1dC5ob3N0IHx8ICIvanN4c2QiIGluIGlucHV0LnBhdGggLT4gImNoYW94aW5nX2ppYW93dSINCiAgICAgICAgInFpbmdndW8iIGluIGlucHV0Lmhvc3QgfHwgIi9qd3dlYiIgaW4gaW5wdXQucGF0aCAtPiAicWluZ2d1b19qaWFvd3UiDQogICAgICAgICIvdXJwIiBpbiBpbnB1dC5wYXRoIHx8ICJ1cnAiIGluIGlucHV0Lmhvc3QgLT4gInVycF9qaWFvd3UiDQogICAgICAgIGVsc2UgLT4gbnVsbA0KICAgIH0NCiAgICB2YWwgZ2VuZXJhbFNjaG9vbHMgPSBzY2hvb2xzLmZpbHRlciB7IHNjaG9vbCAtPg0KICAgICAgICBzY2hvb2wuYWRhcHRlcnMuYW55IHsgaXQuY2F0ZWdvcnkgPT0gQWRhcHRlckNhdGVnb3J5LkdFTkVSQUxfVE9PTCB9DQogICAgfQ0KICAgIHZhbCBwcmVmZXJyZWQgPSBpZiAoZmFsbGJhY2tGb2xkZXIgIT0gbnVsbCkgew0KICAgICAgICBnZW5lcmFsU2Nob29scy5maWx0ZXIgeyBpdC5yZXNvdXJjZV9mb2xkZXIuZXF1YWxzKGZhbGxiYWNrRm9sZGVyLCBpZ25vcmVDYXNlID0gdHJ1ZSkgfQ0KICAgICAgICAgICAgLmlmRW1wdHkgeyBnZW5lcmFsU2Nob29scyB9DQogICAgfSBlbHNlIHsNCiAgICAgICAgZ2VuZXJhbFNjaG9vbHMNCiAgICB9DQogICAgcmV0dXJuIHByZWZlcnJlZC5mbGF0TWFwIHsgc2Nob29sIC0+DQogICAgICAgIHNjaG9vbC5hZGFwdGVycy5maWx0ZXIgeyBpdC5jYXRlZ29yeSA9PSBBZGFwdGVyQ2F0ZWdvcnkuR0VORVJBTF9UT09MIH0ubWFwIHsgYWRhcHRlciAtPg0KICAgICAgICAgICAgdmFsIGZpbGUgPSBhZGFwdGVyLmFzc2V0X2pzX3BhdGguaWZCbGFuayB7ICIke2FkYXB0ZXIuYWRhcHRlcl9pZH0uanMiIH0NCiAgICAgICAgICAgIHZhbCBhc3NldFBhdGggPSAiJHtzY2hvb2wucmVzb3VyY2VfZm9sZGVyfS8kZmlsZSINCiAgICAgICAgICAgIFNjaG9vbEltcG9ydE1hdGNoKA0KICAgICAgICAgICAgICAgIHNjaG9vbE5hbWUgPSAiJHtzY2hvb2wubmFtZX3vvIjpgJrnlKjpgILphY3vvIkiLA0KICAgICAgICAgICAgICAgIGFkYXB0ZXIgPSBhZGFwdGVyLA0KICAgICAgICAgICAgICAgIGRlc3RpbmF0aW9uID0gRGVzdGluYXRpb24uV2ViVmlldyhpbml0aWFsVXJsID0gaW5wdXQuZnVsbFVybCwgYXNzZXRKc1BhdGggPSBhc3NldFBhdGgpLA0KICAgICAgICAgICAgKQ0KICAgICAgICB9DQogICAgfQ0KfQ0K
+package com.xingheyuzhuan.shiguangschedule.ui.schoolselection.list
+
+import com.xingheyuzhuan.shiguangschedule.Destination
+import com.xingheyuzhuan.shiguangschedule.ui.campus.freeroom.CampusSchoolProfile
+import com.xingheyuzhuan.shiguangschedule.ui.campus.freeroom.PresetSchools
+import school_index.Adapter
+import school_index.AdapterCategory
+import school_index.School
+
+internal data class SchoolImportMatch(val schoolName: String, val adapter: Adapter, val destination: Destination.WebView)
+
+internal fun schoolImportDestination(adapter: Adapter, resourceFolder: String): Destination.WebView {
+    val file = adapter.asset_js_path.ifBlank { "${adapter.adapter_id}.js" }
+    val assetPath = "$resourceFolder/$file"
+    val url = adapter.import_url.orEmpty().ifBlank { "about:blank" }
+    return Destination.WebView(initialUrl = url, assetJsPath = assetPath)
+}
+
+internal data class SchoolImportUrl(val host: String, val path: String, val fullUrl: String = "https://$host$path") {
+    companion object {
+        private val urlPattern = Regex(
+            """^https?://([a-z0-9](?:[a-z0-9.-]*[a-z0-9])?)(?::(\d{1,5}))?(/[^?#\s\\]*)?(?:\?[^#\s\\]*)?(?:#[^\s\\]*)?$""",
+            RegexOption.IGNORE_CASE
+        )
+
+        fun parse(input: String): SchoolImportUrl? {
+            val raw = input.trim()
+            val url = when {
+                raw.startsWith("//") -> "https:$raw"
+                raw.startsWith("http://", ignoreCase = true) ||
+                    raw.startsWith("https://", ignoreCase = true) ->
+                    raw.substringBefore("://").lowercase() + "://" + raw.substringAfter("://")
+                else -> "https://$raw"
+            }
+            val match = urlPattern.matchEntire(url) ?: return null
+            val host = match.groupValues[1].lowercase()
+            if (host.length > 253 || !host.contains('.') ||
+                host.split('.').any { it.isEmpty() || it.length > 63 || it.first() == '-' || it.last() == '-' }
+            ) return null
+            val port = match.groupValues[2]
+            if (port.isNotEmpty() && port.toInt() !in 1..65535) return null
+            val path = match.groupValues[3].trimEnd('/').lowercase()
+            return SchoolImportUrl(host, path, url)
+        }
+    }
+}
+
+internal fun SchoolImportUrl.asCampusProfile(
+    current: CampusSchoolProfile,
+    matchedSchoolName: String? = null,
+): CampusSchoolProfile {
+    val exact = (listOf(current) + PresetSchools.ALL).firstOrNull {
+        SchoolImportUrl.parse(it.jwxtUrl)?.fullUrl?.trimEnd('/') == fullUrl.trimEnd('/')
+    }
+    if (exact != null) return exact
+    val related = (listOf(current) + PresetSchools.ALL).firstOrNull {
+        SchoolImportUrl.parse(it.jwxtUrl)?.host == host &&
+            (matchedSchoolName == null || it.name == matchedSchoolName)
+    }
+    return if (related != null) {
+        related.copy(jwxtUrl = fullUrl, isCustom = true)
+    } else {
+        CampusSchoolProfile(
+            id = "custom",
+            name = matchedSchoolName ?: host,
+            jwxtUrl = fullUrl,
+            isCustom = true,
+        )
+    }
+}
+
+internal fun findSchoolImports(input: SchoolImportUrl, schools: List<School>): List<SchoolImportMatch> {
+    val candidates = schools.flatMap { school ->
+        school.adapters.filter { adapter ->
+            adapter.category == AdapterCategory.BACHELOR_AND_ASSOCIATE ||
+                adapter.category == AdapterCategory.POSTGRADUATE
+        }.mapNotNull { adapter ->
+            val destination = schoolImportDestination(adapter, school.resource_folder)
+            val urls = listOfNotNull(adapter.import_url, destination.initialUrl)
+            val matches = urls.mapNotNull(SchoolImportUrl::parse).filter { it.host == input.host }
+            if (matches.isEmpty()) return@mapNotNull null
+            val score = matches.maxOf { candidate ->
+                when {
+                    candidate.path.isEmpty() -> 0
+                    input.path == candidate.path -> candidate.path.length + 1
+                    input.path.startsWith(candidate.path + "/") -> candidate.path.length
+                    else -> 0
+                }
+            }
+            score to SchoolImportMatch(school.name, adapter, destination)
+        }
+    }
+    val bestScore = candidates.maxOfOrNull { it.first }
+    if (bestScore != null) {
+        return candidates.filter { it.first == bestScore }.map { it.second }
+    }
+
+    // 通用教务引擎兜底：即使学校未单独收录（例如江西中医药大学 /jwglxt），也自动匹配对应通用适配器
+    val fallbackFolder = when {
+        "/jwglxt" in input.path || "jwglxt" in input.host -> "zhengfang_jiaowu"
+        "chaoxing" in input.host || "/jsxsd" in input.path -> "chaoxing_jiaowu"
+        "qingguo" in input.host || "/jwweb" in input.path -> "qingguo_jiaowu"
+        "/urp" in input.path || "urp" in input.host -> "urp_jiaowu"
+        else -> null
+    }
+    val generalSchools = schools.filter { school ->
+        school.adapters.any { it.category == AdapterCategory.GENERAL_TOOL }
+    }
+    val preferred = if (fallbackFolder != null) {
+        generalSchools.filter { it.resource_folder.equals(fallbackFolder, ignoreCase = true) }
+            .ifEmpty { generalSchools }
+    } else {
+        generalSchools
+    }
+    return preferred.flatMap { school ->
+        school.adapters.filter { it.category == AdapterCategory.GENERAL_TOOL }.map { adapter ->
+            val file = adapter.asset_js_path.ifBlank { "${adapter.adapter_id}.js" }
+            val assetPath = "${school.resource_folder}/$file"
+            SchoolImportMatch(
+                schoolName = "${school.name}（通用适配）",
+                adapter = adapter,
+                destination = Destination.WebView(initialUrl = input.fullUrl, assetJsPath = assetPath),
+            )
+        }
+    }
+}

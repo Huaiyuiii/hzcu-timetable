@@ -1,1 +1,53 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEuZGkNCg0KaW1wb3J0IGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUuZGF0YS5kYi5tYWluLioNCmltcG9ydCBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEuZGIud2lkZ2V0LioNCmltcG9ydCBvcmcua29pbi5jb3JlLmFubm90YXRpb24uRmFjdG9yeQ0KaW1wb3J0IG9yZy5rb2luLmNvcmUuYW5ub3RhdGlvbi5Nb2R1bGUNCmltcG9ydCBvcmcua29pbi5jb3JlLmFubm90YXRpb24uU2luZ2xlDQoNCkBNb2R1bGUNCkBTdXBwcmVzcygidW51c2VkIikNCmNsYXNzIERhdGFiYXNlTW9kdWxlIHsNCg0KICAgIEBTaW5nbGUNCiAgICBmdW4gcHJvdmlkZU1haW5EYXRhYmFzZShhcHBTdG9yYWdlOiBBcHBTdG9yYWdlKTogTWFpbkFwcERhdGFiYXNlIHsNCiAgICAgICAgcmV0dXJuIE1haW5BcHBEYXRhYmFzZS5nZXREYXRhYmFzZShhcHBTdG9yYWdlKQ0KICAgIH0NCg0KICAgIEBTaW5nbGUNCiAgICBmdW4gcHJvdmlkZVdpZGdldERhdGFiYXNlKGFwcFN0b3JhZ2U6IEFwcFN0b3JhZ2UpOiBXaWRnZXREYXRhYmFzZSB7DQogICAgICAgIHJldHVybiBXaWRnZXREYXRhYmFzZS5nZXREYXRhYmFzZShhcHBTdG9yYWdlKQ0KICAgIH0NCg0KICAgIEBGYWN0b3J5DQogICAgZnVuIHByb3ZpZGVDb3Vyc2VUYWJsZUNvbmZpZ0RhbyhkYjogTWFpbkFwcERhdGFiYXNlKTogQ291cnNlVGFibGVDb25maWdEYW8gPSBkYi5jb3Vyc2VUYWJsZUNvbmZpZ0RhbygpDQoNCiAgICBARmFjdG9yeQ0KICAgIGZ1biBwcm92aWRlVGltZVNsb3REYW8oZGI6IE1haW5BcHBEYXRhYmFzZSk6IFRpbWVTbG90RGFvID0gZGIudGltZVNsb3REYW8oKQ0KDQogICAgQEZhY3RvcnkNCiAgICBmdW4gcHJvdmlkZUNvdXJzZURhbyhkYjogTWFpbkFwcERhdGFiYXNlKTogQ291cnNlRGFvID0gZGIuY291cnNlRGFvKCkNCg0KICAgIEBGYWN0b3J5DQogICAgZnVuIHByb3ZpZGVDb3Vyc2VUYWJsZURhbyhkYjogTWFpbkFwcERhdGFiYXNlKTogQ291cnNlVGFibGVEYW8gPSBkYi5jb3Vyc2VUYWJsZURhbygpDQoNCiAgICBARmFjdG9yeQ0KICAgIGZ1biBwcm92aWRlQ291cnNlV2Vla0RhbyhkYjogTWFpbkFwcERhdGFiYXNlKTogQ291cnNlV2Vla0RhbyA9IGRiLmNvdXJzZVdlZWtEYW8oKQ0KDQogICAgQEZhY3RvcnkNCiAgICBmdW4gcHJvdmlkZVRpbWVUYWJsZURhbyhkYjogTWFpbkFwcERhdGFiYXNlKTogVGltZVRhYmxlRGFvID0gZGIudGltZVRhYmxlRGFvKCkNCg0KICAgIEBGYWN0b3J5DQogICAgZnVuIHByb3ZpZGVDb3Vyc2VUaW1lQmluZGluZ0RhbyhkYjogTWFpbkFwcERhdGFiYXNlKTogQ291cnNlVGltZUJpbmRpbmdEYW8gPSBkYi5jb3Vyc2VUaW1lQmluZGluZ0RhbygpDQoNCiAgICBARmFjdG9yeQ0KICAgIGZ1biBwcm92aWRlVGltZVRhYmxlQ29tYm9EYW8oZGI6IE1haW5BcHBEYXRhYmFzZSk6IFRpbWVUYWJsZUNvbWJvRGFvID0gZGIudGltZVRhYmxlQ29tYm9EYW8oKQ0KDQogICAgLy8gV2lkZ2V0IOaVsOaNruW6kyBEQU8NCiAgICBARmFjdG9yeQ0KICAgIGZ1biBwcm92aWRlV2lkZ2V0Q291cnNlRGFvKGRiOiBXaWRnZXREYXRhYmFzZSk6IFdpZGdldENvdXJzZURhbyA9IGRiLndpZGdldENvdXJzZURhbygpDQoNCiAgICBARmFjdG9yeQ0KICAgIGZ1biBwcm92aWRlV2lkZ2V0QXBwU2V0dGluZ3NEYW8oZGI6IFdpZGdldERhdGFiYXNlKTogV2lkZ2V0QXBwU2V0dGluZ3NEYW8gPSBkYi53aWRnZXRBcHBTZXR0aW5nc0RhbygpDQp9
+package com.xingheyuzhuan.shiguangschedule.data.di
+
+import com.xingheyuzhuan.shiguangschedule.data.db.main.*
+import com.xingheyuzhuan.shiguangschedule.data.db.widget.*
+import org.koin.core.annotation.Factory
+import org.koin.core.annotation.Module
+import org.koin.core.annotation.Single
+
+@Module
+@Suppress("unused")
+class DatabaseModule {
+
+    @Single
+    fun provideMainDatabase(appStorage: AppStorage): MainAppDatabase {
+        return MainAppDatabase.getDatabase(appStorage)
+    }
+
+    @Single
+    fun provideWidgetDatabase(appStorage: AppStorage): WidgetDatabase {
+        return WidgetDatabase.getDatabase(appStorage)
+    }
+
+    @Factory
+    fun provideCourseTableConfigDao(db: MainAppDatabase): CourseTableConfigDao = db.courseTableConfigDao()
+
+    @Factory
+    fun provideTimeSlotDao(db: MainAppDatabase): TimeSlotDao = db.timeSlotDao()
+
+    @Factory
+    fun provideCourseDao(db: MainAppDatabase): CourseDao = db.courseDao()
+
+    @Factory
+    fun provideCourseTableDao(db: MainAppDatabase): CourseTableDao = db.courseTableDao()
+
+    @Factory
+    fun provideCourseWeekDao(db: MainAppDatabase): CourseWeekDao = db.courseWeekDao()
+
+    @Factory
+    fun provideTimeTableDao(db: MainAppDatabase): TimeTableDao = db.timeTableDao()
+
+    @Factory
+    fun provideCourseTimeBindingDao(db: MainAppDatabase): CourseTimeBindingDao = db.courseTimeBindingDao()
+
+    @Factory
+    fun provideTimeTableComboDao(db: MainAppDatabase): TimeTableComboDao = db.timeTableComboDao()
+
+    // Widget 数据库 DAO
+    @Factory
+    fun provideWidgetCourseDao(db: WidgetDatabase): WidgetCourseDao = db.widgetCourseDao()
+
+    @Factory
+    fun provideWidgetAppSettingsDao(db: WidgetDatabase): WidgetAppSettingsDao = db.widgetAppSettingsDao()
+}

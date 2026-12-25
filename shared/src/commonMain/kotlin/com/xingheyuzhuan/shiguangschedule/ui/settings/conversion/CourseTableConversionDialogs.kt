@@ -1,1 +1,161 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLnNldHRpbmdzLmNvbnZlcnNpb24NCg0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuKg0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLioNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuKg0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuQWxpZ25tZW50DQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5Nb2RpZmllcg0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5EcA0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5kcA0KaW1wb3J0IG9yZy5qZXRicmFpbnMuY29tcG9zZS5yZXNvdXJjZXMuc3RyaW5nUmVzb3VyY2UNCmltcG9ydCBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLmNvbXBvbmVudHMuQ291cnNlVGFibGVQaWNrZXJEaWFsb2cNCmltcG9ydCBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLmNvbXBvbmVudHMuTmF0aXZlTnVtYmVyUGlja2VyDQppbXBvcnQgc2hpZ3VhbmdzY2hlZHVsZS5zaGFyZWQuZ2VuZXJhdGVkLnJlc291cmNlcy5SZXMNCmltcG9ydCBzaGlndWFuZ3NjaGVkdWxlLnNoYXJlZC5nZW5lcmF0ZWQucmVzb3VyY2VzLmFjdGlvbl9jYW5jZWwNCmltcG9ydCBzaGlndWFuZ3NjaGVkdWxlLnNoYXJlZC5nZW5lcmF0ZWQucmVzb3VyY2VzLmFjdGlvbl9uZXh0X3N0ZXANCmltcG9ydCBzaGlndWFuZ3NjaGVkdWxlLnNoYXJlZC5nZW5lcmF0ZWQucmVzb3VyY2VzLmFsYXJtX29wdGlvbl9ub25lDQppbXBvcnQgc2hpZ3VhbmdzY2hlZHVsZS5zaGFyZWQuZ2VuZXJhdGVkLnJlc291cmNlcy5hbGFybV9vcHRpb25fb25fdGltZQ0KaW1wb3J0IHNoaWd1YW5nc2NoZWR1bGUuc2hhcmVkLmdlbmVyYXRlZC5yZXNvdXJjZXMuZGlhbG9nX3RpdGxlX2ljc19leHBvcnRfc2V0dGluZ3MNCmltcG9ydCBzaGlndWFuZ3NjaGVkdWxlLnNoYXJlZC5nZW5lcmF0ZWQucmVzb3VyY2VzLmRpYWxvZ190aXRsZV9zZWxlY3RfZXhwb3J0X3RhYmxlDQppbXBvcnQgc2hpZ3VhbmdzY2hlZHVsZS5zaGFyZWQuZ2VuZXJhdGVkLnJlc291cmNlcy5kaWFsb2dfdGl0bGVfc2VsZWN0X2ltcG9ydF90YWJsZQ0KaW1wb3J0IHNoaWd1YW5nc2NoZWR1bGUuc2hhcmVkLmdlbmVyYXRlZC5yZXNvdXJjZXMubGFiZWxfc2VsZWN0X2FsYXJtX3RpbWUNCg0KLyoqDQogKiDpl7npk4Pmj5DphpLml7bpl7TpgInpobnnmoTmnKzlnLDljJblhoXpg6jlsIHoo4XmqKHlnovjgIINCiAqLw0KcHJpdmF0ZSBkYXRhIGNsYXNzIExvY2FsaXplZEFsYXJtT3B0aW9uKA0KICAgIHZhbCB2YWx1ZTogSW50PywNCiAgICBwcml2YXRlIHZhbCBkaXNwbGF5U3RyaW5nOiBTdHJpbmcNCikgew0KICAgIG92ZXJyaWRlIGZ1biB0b1N0cmluZygpOiBTdHJpbmcgPSBkaXNwbGF5U3RyaW5nDQp9DQoNCi8qKg0KICog6Ze56ZOD5o+Q5YmN5YiG6ZKf5pWw6YCJ5oup5Zmo57uE5Lu244CCDQogKiDmlK/mjIHigJzml6DigJ3jgIHigJzlh4bml7bigJ3ku6Xlj4ogMSDliLAgNjAg5YiG6ZKf55qE6YCJ5oup44CCDQogKi8NCkBDb21wb3NhYmxlDQpmdW4gQWxhcm1NaW51dGVzUGlja2VyKA0KICAgIG1vZGlmaWVyOiBNb2RpZmllciA9IE1vZGlmaWVyLA0KICAgIGluaXRpYWxWYWx1ZTogSW50PyA9IDE1LA0KICAgIG9uVmFsdWVTZWxlY3RlZDogKEludD8pIC0+IFVuaXQsDQogICAgaXRlbUhlaWdodDogRHANCikgew0KICAgIHZhbCBhbGFybU9wdGlvbk5vbmUgPSBzdHJpbmdSZXNvdXJjZShSZXMuc3RyaW5nLmFsYXJtX29wdGlvbl9ub25lKQ0KICAgIHZhbCBhbGFybU9wdGlvbk9uVGltZSA9IHN0cmluZ1Jlc291cmNlKFJlcy5zdHJpbmcuYWxhcm1fb3B0aW9uX29uX3RpbWUpDQoNCiAgICB2YWwgbG9jYWxpemVkT3B0aW9ucyA9IHJlbWVtYmVyKGFsYXJtT3B0aW9uTm9uZSwgYWxhcm1PcHRpb25PblRpbWUpIHsNCiAgICAgICAgYnVpbGRMaXN0IHsNCiAgICAgICAgICAgIGFkZChMb2NhbGl6ZWRBbGFybU9wdGlvbihudWxsLCBhbGFybU9wdGlvbk5vbmUpKQ0KICAgICAgICAgICAgYWRkKExvY2FsaXplZEFsYXJtT3B0aW9uKDAsIGFsYXJtT3B0aW9uT25UaW1lKSkNCiAgICAgICAgICAgIGZvciAoaSBpbiAxLi42MCkgew0KICAgICAgICAgICAgICAgIGFkZChMb2NhbGl6ZWRBbGFybU9wdGlvbihpLCBpLnRvU3RyaW5nKCkpKQ0KICAgICAgICAgICAgfQ0KICAgICAgICB9DQogICAgfQ0KDQogICAgdmFsIGluaXRpYWxPcHRpb24gPSByZW1lbWJlcihpbml0aWFsVmFsdWUsIGxvY2FsaXplZE9wdGlvbnMpIHsNCiAgICAgICAgbG9jYWxpemVkT3B0aW9ucy5maW5kIHsgaXQudmFsdWUgPT0gaW5pdGlhbFZhbHVlIH0gPzogbG9jYWxpemVkT3B0aW9ucy5maW5kIHsgaXQudmFsdWUgPT0gMTUgfSEhDQogICAgfQ0KDQogICAgTmF0aXZlTnVtYmVyUGlja2VyKA0KICAgICAgICB2YWx1ZXMgPSBsb2NhbGl6ZWRPcHRpb25zLA0KICAgICAgICBzZWxlY3RlZFZhbHVlID0gaW5pdGlhbE9wdGlvbiwNCiAgICAgICAgb25WYWx1ZUNoYW5nZSA9IHsgb25WYWx1ZVNlbGVjdGVkKGl0LnZhbHVlKSB9LA0KICAgICAgICBtb2RpZmllciA9IG1vZGlmaWVyLA0KICAgICAgICBpdGVtSGVpZ2h0ID0gaXRlbUhlaWdodA0KICAgICkNCn0NCg0KLyoqDQogKiBJQ1Mg5pel5Y6G5a+85Ye66YWN572u5by556qX44CCDQogKiDljIXlkKvpl7npk4Pmj5DliY3ml7bpl7TphY3nva7mraXpqqTvvIznoa7orqTlkI7lvJXlr7znlKjmiLfpgInmi6nlhbfkvZPopoHlr7zlh7rnmoTor77ooajjgIINCiAqLw0KQENvbXBvc2FibGUNCmZ1biBJY3NFeHBvcnREaWFsb2coDQogICAgb25EaXNtaXNzUmVxdWVzdDogKCkgLT4gVW5pdCwNCiAgICBvbkNvbmZpcm06IChTdHJpbmcsIEludD8pIC0+IFVuaXQNCikgew0KICAgIHZhciBhbGFybU1pbnV0ZXMgYnkgcmVtZW1iZXIgeyBtdXRhYmxlU3RhdGVPZjxJbnQ/PigxNSkgfQ0KICAgIHZhciBzaG93VGFibGVQaWNrZXIgYnkgcmVtZW1iZXIgeyBtdXRhYmxlU3RhdGVPZihmYWxzZSkgfQ0KDQogICAgaWYgKCFzaG93VGFibGVQaWNrZXIpIHsNCiAgICAgICAgQWxlcnREaWFsb2coDQogICAgICAgICAgICBvbkRpc21pc3NSZXF1ZXN0ID0gb25EaXNtaXNzUmVxdWVzdCwNCiAgICAgICAgICAgIHRpdGxlID0geyBUZXh0KHN0cmluZ1Jlc291cmNlKFJlcy5zdHJpbmcuZGlhbG9nX3RpdGxlX2ljc19leHBvcnRfc2V0dGluZ3MpKSB9LA0KICAgICAgICAgICAgdGV4dCA9IHsNCiAgICAgICAgICAgICAgICBDb2x1bW4oDQogICAgICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIuZmlsbE1heFdpZHRoKCksDQogICAgICAgICAgICAgICAgICAgIGhvcml6b250YWxBbGlnbm1lbnQgPSBBbGlnbm1lbnQuQ2VudGVySG9yaXpvbnRhbGx5DQogICAgICAgICAgICAgICAgKSB7DQogICAgICAgICAgICAgICAgICAgIFRleHQoc3RyaW5nUmVzb3VyY2UoUmVzLnN0cmluZy5sYWJlbF9zZWxlY3RfYWxhcm1fdGltZSkpDQogICAgICAgICAgICAgICAgICAgIFNwYWNlcihtb2RpZmllciA9IE1vZGlmaWVyLmhlaWdodCgxNi5kcCkpDQogICAgICAgICAgICAgICAgICAgIEFsYXJtTWludXRlc1BpY2tlcigNCiAgICAgICAgICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIud2lkdGgoMTUwLmRwKSwNCiAgICAgICAgICAgICAgICAgICAgICAgIG9uVmFsdWVTZWxlY3RlZCA9IHsgYWxhcm1NaW51dGVzID0gaXQgfSwNCiAgICAgICAgICAgICAgICAgICAgICAgIGl0ZW1IZWlnaHQgPSA0OC5kcA0KICAgICAgICAgICAgICAgICAgICApDQogICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgfSwNCiAgICAgICAgICAgIGNvbmZpcm1CdXR0b24gPSB7DQogICAgICAgICAgICAgICAgQnV0dG9uKG9uQ2xpY2sgPSB7IHNob3dUYWJsZVBpY2tlciA9IHRydWUgfSkgew0KICAgICAgICAgICAgICAgICAgICBUZXh0KHN0cmluZ1Jlc291cmNlKFJlcy5zdHJpbmcuYWN0aW9uX25leHRfc3RlcCkpDQogICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgfSwNCiAgICAgICAgICAgIGRpc21pc3NCdXR0b24gPSB7DQogICAgICAgICAgICAgICAgVGV4dEJ1dHRvbihvbkNsaWNrID0gb25EaXNtaXNzUmVxdWVzdCkgew0KICAgICAgICAgICAgICAgICAgICBUZXh0KHN0cmluZ1Jlc291cmNlKFJlcy5zdHJpbmcuYWN0aW9uX2NhbmNlbCkpDQogICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgfQ0KICAgICAgICApDQogICAgfSBlbHNlIHsNCiAgICAgICAgQ291cnNlVGFibGVQaWNrZXJEaWFsb2coDQogICAgICAgICAgICB0aXRsZSA9IHN0cmluZ1Jlc291cmNlKFJlcy5zdHJpbmcuZGlhbG9nX3RpdGxlX3NlbGVjdF9leHBvcnRfdGFibGUpLA0KICAgICAgICAgICAgb25EaXNtaXNzUmVxdWVzdCA9IG9uRGlzbWlzc1JlcXVlc3QsDQogICAgICAgICAgICBvblRhYmxlU2VsZWN0ZWQgPSB7IHNlbGVjdGVkVGFibGUgLT4NCiAgICAgICAgICAgICAgICBvbkNvbmZpcm0oc2VsZWN0ZWRUYWJsZS5pZCwgYWxhcm1NaW51dGVzKQ0KICAgICAgICAgICAgfQ0KICAgICAgICApDQogICAgfQ0KfQ0KDQovKioNCiAqIOivvuihqOi9rOaNouebuOWFs+W8ueeql+eahOe7n+S4gOeuoeeQhuS4reW/g+e7hOS7tuOAgg0KICog5qC55o2u5b2T5YmN55qEIFVJIOeKtuaAge+8iENvbnZlcnNpb25VaVN0YXRl77yJ5Yqo5oCB5YiG5Y+R5riy5p+T5a+85YWl5oiW5a+85Ye65ZCE57G75qC85byP55qE5a+55bqU5by556qX44CCDQogKi8NCkBDb21wb3NhYmxlDQpmdW4gQ29udmVyc2lvbkRpYWxvZ092ZXJsYXkoDQogICAgdWlTdGF0ZTogQ29udmVyc2lvblVpU3RhdGUsDQogICAgb25EaXNtaXNzOiAoKSAtPiBVbml0LA0KICAgIG9uQ29uZmlybUltcG9ydDogKFN0cmluZykgLT4gVW5pdCwNCiAgICBvbkNvbmZpcm1FeHBvcnQ6IChTdHJpbmcsIEludD8pIC0+IFVuaXQNCikgew0KICAgIGlmICh1aVN0YXRlLnNob3dJbXBvcnRUYWJsZURpYWxvZykgew0KICAgICAgICBDb3Vyc2VUYWJsZVBpY2tlckRpYWxvZygNCiAgICAgICAgICAgIHRpdGxlID0gc3RyaW5nUmVzb3VyY2UoUmVzLnN0cmluZy5kaWFsb2dfdGl0bGVfc2VsZWN0X2ltcG9ydF90YWJsZSksDQogICAgICAgICAgICBvbkRpc21pc3NSZXF1ZXN0ID0gb25EaXNtaXNzLA0KICAgICAgICAgICAgb25UYWJsZVNlbGVjdGVkID0geyBvbkNvbmZpcm1JbXBvcnQoaXQuaWQpIH0NCiAgICAgICAgKQ0KICAgIH0NCg0KICAgIGlmICh1aVN0YXRlLnNob3dFeHBvcnRUYWJsZURpYWxvZykgew0KICAgICAgICB3aGVuICh1aVN0YXRlLmV4cG9ydFR5cGUpIHsNCiAgICAgICAgICAgIEV4cG9ydFR5cGUuSlNPTiAtPiB7DQogICAgICAgICAgICAgICAgQ291cnNlVGFibGVQaWNrZXJEaWFsb2coDQogICAgICAgICAgICAgICAgICAgIHRpdGxlID0gc3RyaW5nUmVzb3VyY2UoUmVzLnN0cmluZy5kaWFsb2dfdGl0bGVfc2VsZWN0X2V4cG9ydF90YWJsZSksDQogICAgICAgICAgICAgICAgICAgIG9uRGlzbWlzc1JlcXVlc3QgPSBvbkRpc21pc3MsDQogICAgICAgICAgICAgICAgICAgIG9uVGFibGVTZWxlY3RlZCA9IHsgb25Db25maXJtRXhwb3J0KGl0LmlkLCBudWxsKSB9DQogICAgICAgICAgICAgICAgKQ0KICAgICAgICAgICAgfQ0KICAgICAgICAgICAgRXhwb3J0VHlwZS5JQ1MgLT4gew0KICAgICAgICAgICAgICAgIEljc0V4cG9ydERpYWxvZygNCiAgICAgICAgICAgICAgICAgICAgb25EaXNtaXNzUmVxdWVzdCA9IG9uRGlzbWlzcywNCiAgICAgICAgICAgICAgICAgICAgb25Db25maXJtID0geyB0YWJsZUlkLCBhbGFybU1pbnV0ZXMgLT4NCiAgICAgICAgICAgICAgICAgICAgICAgIG9uQ29uZmlybUV4cG9ydCh0YWJsZUlkLCBhbGFybU1pbnV0ZXMpDQogICAgICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICApDQogICAgICAgICAgICB9DQogICAgICAgICAgICBlbHNlIC0+IHt9DQogICAgICAgIH0NCiAgICB9DQp9
+package com.xingheyuzhuan.shiguangschedule.ui.settings.conversion
+
+import androidx.compose.foundation.layout.*
+import androidx.compose.material3.*
+import androidx.compose.runtime.*
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.unit.Dp
+import androidx.compose.ui.unit.dp
+import org.jetbrains.compose.resources.stringResource
+import com.xingheyuzhuan.shiguangschedule.ui.components.CourseTablePickerDialog
+import com.xingheyuzhuan.shiguangschedule.ui.components.NativeNumberPicker
+import shiguangschedule.shared.generated.resources.Res
+import shiguangschedule.shared.generated.resources.action_cancel
+import shiguangschedule.shared.generated.resources.action_next_step
+import shiguangschedule.shared.generated.resources.alarm_option_none
+import shiguangschedule.shared.generated.resources.alarm_option_on_time
+import shiguangschedule.shared.generated.resources.dialog_title_ics_export_settings
+import shiguangschedule.shared.generated.resources.dialog_title_select_export_table
+import shiguangschedule.shared.generated.resources.dialog_title_select_import_table
+import shiguangschedule.shared.generated.resources.label_select_alarm_time
+
+/**
+ * 闹铃提醒时间选项的本地化内部封装模型。
+ */
+private data class LocalizedAlarmOption(
+    val value: Int?,
+    private val displayString: String
+) {
+    override fun toString(): String = displayString
+}
+
+/**
+ * 闹铃提前分钟数选择器组件。
+ * 支持“无”、“准时”以及 1 到 60 分钟的选择。
+ */
+@Composable
+fun AlarmMinutesPicker(
+    modifier: Modifier = Modifier,
+    initialValue: Int? = 15,
+    onValueSelected: (Int?) -> Unit,
+    itemHeight: Dp
+) {
+    val alarmOptionNone = stringResource(Res.string.alarm_option_none)
+    val alarmOptionOnTime = stringResource(Res.string.alarm_option_on_time)
+
+    val localizedOptions = remember(alarmOptionNone, alarmOptionOnTime) {
+        buildList {
+            add(LocalizedAlarmOption(null, alarmOptionNone))
+            add(LocalizedAlarmOption(0, alarmOptionOnTime))
+            for (i in 1..60) {
+                add(LocalizedAlarmOption(i, i.toString()))
+            }
+        }
+    }
+
+    val initialOption = remember(initialValue, localizedOptions) {
+        localizedOptions.find { it.value == initialValue } ?: localizedOptions.find { it.value == 15 }!!
+    }
+
+    NativeNumberPicker(
+        values = localizedOptions,
+        selectedValue = initialOption,
+        onValueChange = { onValueSelected(it.value) },
+        modifier = modifier,
+        itemHeight = itemHeight
+    )
+}
+
+/**
+ * ICS 日历导出配置弹窗。
+ * 包含闹铃提前时间配置步骤，确认后引导用户选择具体要导出的课表。
+ */
+@Composable
+fun IcsExportDialog(
+    onDismissRequest: () -> Unit,
+    onConfirm: (String, Int?) -> Unit
+) {
+    var alarmMinutes by remember { mutableStateOf<Int?>(15) }
+    var showTablePicker by remember { mutableStateOf(false) }
+
+    if (!showTablePicker) {
+        AlertDialog(
+            onDismissRequest = onDismissRequest,
+            title = { Text(stringResource(Res.string.dialog_title_ics_export_settings)) },
+            text = {
+                Column(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalAlignment = Alignment.CenterHorizontally
+                ) {
+                    Text(stringResource(Res.string.label_select_alarm_time))
+                    Spacer(modifier = Modifier.height(16.dp))
+                    AlarmMinutesPicker(
+                        modifier = Modifier.width(150.dp),
+                        onValueSelected = { alarmMinutes = it },
+                        itemHeight = 48.dp
+                    )
+                }
+            },
+            confirmButton = {
+                Button(onClick = { showTablePicker = true }) {
+                    Text(stringResource(Res.string.action_next_step))
+                }
+            },
+            dismissButton = {
+                TextButton(onClick = onDismissRequest) {
+                    Text(stringResource(Res.string.action_cancel))
+                }
+            }
+        )
+    } else {
+        CourseTablePickerDialog(
+            title = stringResource(Res.string.dialog_title_select_export_table),
+            onDismissRequest = onDismissRequest,
+            onTableSelected = { selectedTable ->
+                onConfirm(selectedTable.id, alarmMinutes)
+            }
+        )
+    }
+}
+
+/**
+ * 课表转换相关弹窗的统一管理中心组件。
+ * 根据当前的 UI 状态（ConversionUiState）动态分发渲染导入或导出各类格式的对应弹窗。
+ */
+@Composable
+fun ConversionDialogOverlay(
+    uiState: ConversionUiState,
+    onDismiss: () -> Unit,
+    onConfirmImport: (String) -> Unit,
+    onConfirmExport: (String, Int?) -> Unit
+) {
+    if (uiState.showImportTableDialog) {
+        CourseTablePickerDialog(
+            title = stringResource(Res.string.dialog_title_select_import_table),
+            onDismissRequest = onDismiss,
+            onTableSelected = { onConfirmImport(it.id) }
+        )
+    }
+
+    if (uiState.showExportTableDialog) {
+        when (uiState.exportType) {
+            ExportType.JSON -> {
+                CourseTablePickerDialog(
+                    title = stringResource(Res.string.dialog_title_select_export_table),
+                    onDismissRequest = onDismiss,
+                    onTableSelected = { onConfirmExport(it.id, null) }
+                )
+            }
+            ExportType.ICS -> {
+                IcsExportDialog(
+                    onDismissRequest = onDismiss,
+                    onConfirm = { tableId, alarmMinutes ->
+                        onConfirmExport(tableId, alarmMinutes)
+                    }
+                )
+            }
+            else -> {}
+        }
+    }
+}

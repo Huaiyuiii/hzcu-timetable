@@ -1,1 +1,26 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEuYXBpLndlYmRhdg0KDQovKioNCiAqIFdlYkRBViDln7rnoYDorqTor4Hlj4rot6/lvoTphY3nva4NCiAqIEBwYXJhbSBiYXNlVXJsIOacjeWKoeWZqOWfuuWHhuWcsOWdgA0KICogQHBhcmFtIHVzZXJuYW1lIOi0puWPtw0KICogQHBhcmFtIHBhc3N3b3JkIOW6lOeUqOeLrOeri+WvhueggQ0KICogQHBhcmFtIHJvb3RQYXRoIOWkh+S7veeahOaguei3r+W+hOiuvue9rg0KICovDQpkYXRhIGNsYXNzIFdlYkRhdkNvbmZpZygNCiAgICB2YWwgYmFzZVVybDogU3RyaW5nLA0KICAgIHZhbCB1c2VybmFtZTogU3RyaW5nLA0KICAgIHZhbCBwYXNzd29yZDogU2VuZGVyUGFzc3dvcmQsDQogICAgdmFsIHJvb3RQYXRoOiBTdHJpbmcgPSAiU2hpZ3VhbmdTY2hlZHVsZSINCikgew0KICAgIC8qKg0KICAgICAqIOiHquWKqOWMluWkhOeQhuaguei3r+W+hOeahOaWnOadoO+8jOehruS/nei/lOWbnueahOW9ouW8jw0KICAgICAqIOmBv+WFjeS4muWKoeWxguaLvOaOpeaXtuWHuueOsCAiLy8iIOaIlua8j+aOiSAiLyIg5a+86Ie0IFVSTCDop6PmnpDlpLHotKUNCiAgICAgKi8NCiAgICBmdW4gZ2V0Q2xlYW5Sb290UGF0aCgpOiBTdHJpbmcgew0KICAgICAgICB2YWwgdHJpbW1lZCA9IHJvb3RQYXRoLnRyaW0oKS50cmltKCcvJykNCiAgICAgICAgcmV0dXJuIGlmICh0cmltbWVkLmlzRW1wdHkoKSkgIiIgZWxzZSAiJHRyaW1tZWQvIg0KICAgIH0NCn0NCg0KdHlwZWFsaWFzIFNlbmRlclBhc3N3b3JkID0gU3RyaW5n
+package com.xingheyuzhuan.shiguangschedule.data.api.webdav
+
+/**
+ * WebDAV 基础认证及路径配置
+ * @param baseUrl 服务器基准地址
+ * @param username 账号
+ * @param password 应用独立密码
+ * @param rootPath 备份的根路径设置
+ */
+data class WebDavConfig(
+    val baseUrl: String,
+    val username: String,
+    val password: SenderPassword,
+    val rootPath: String = "ShiguangSchedule"
+) {
+    /**
+     * 自动化处理根路径的斜杠，确保返回的形式
+     * 避免业务层拼接时出现 "//" 或漏掉 "/" 导致 URL 解析失败
+     */
+    fun getCleanRootPath(): String {
+        val trimmed = rootPath.trim().trim('/')
+        return if (trimmed.isEmpty()) "" else "$trimmed/"
+    }
+}
+
+typealias SenderPassword = String

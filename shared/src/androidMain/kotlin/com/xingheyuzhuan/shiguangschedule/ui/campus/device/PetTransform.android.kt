@@ -1,1 +1,22 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLmNhbXB1cy5kZXZpY2UNCg0KcHJpdmF0ZSBjb25zdCB2YWwgUFJFRlMgPSAiY2FtcHVzX3BldCINCnByaXZhdGUgY29uc3QgdmFsIEtFWV9TQ0FMRSA9ICJzY2FsZSINCnByaXZhdGUgY29uc3QgdmFsIEtFWV9PRkZTRVQgPSAib2Zmc2V0WSINCg0KaW50ZXJuYWwgYWN0dWFsIGZ1biBsb2FkUGV0VHJhbnNmb3JtKCk6IFBldFRyYW5zZm9ybSB7DQogICAgdmFsIHByZWZzID0gQXBwQ29udGV4dEhvbGRlci5jb250ZXh0Py5nZXRTaGFyZWRQcmVmZXJlbmNlcyhQUkVGUywgMCkgPzogcmV0dXJuIFBldFRyYW5zZm9ybSgpDQogICAgcmV0dXJuIFBldFRyYW5zZm9ybSgNCiAgICAgICAgc2NhbGUgPSBwcmVmcy5nZXRGbG9hdChLRVlfU0NBTEUsIDFmKSwNCiAgICAgICAgb2Zmc2V0WSA9IHByZWZzLmdldEZsb2F0KEtFWV9PRkZTRVQsIDBmKSwNCiAgICApDQp9DQoNCmludGVybmFsIGFjdHVhbCBmdW4gc2F2ZVBldFRyYW5zZm9ybSh0cmFuc2Zvcm06IFBldFRyYW5zZm9ybSkgew0KICAgIEFwcENvbnRleHRIb2xkZXIuY29udGV4dA0KICAgICAgICA/LmdldFNoYXJlZFByZWZlcmVuY2VzKFBSRUZTLCAwKQ0KICAgICAgICA/LmVkaXQoKQ0KICAgICAgICA/LnB1dEZsb2F0KEtFWV9TQ0FMRSwgdHJhbnNmb3JtLnNjYWxlKQ0KICAgICAgICA/LnB1dEZsb2F0KEtFWV9PRkZTRVQsIHRyYW5zZm9ybS5vZmZzZXRZKQ0KICAgICAgICA/LmFwcGx5KCkNCn0=
+package com.xingheyuzhuan.shiguangschedule.ui.campus.device
+
+private const val PREFS = "campus_pet"
+private const val KEY_SCALE = "scale"
+private const val KEY_OFFSET = "offsetY"
+
+internal actual fun loadPetTransform(): PetTransform {
+    val prefs = AppContextHolder.context?.getSharedPreferences(PREFS, 0) ?: return PetTransform()
+    return PetTransform(
+        scale = prefs.getFloat(KEY_SCALE, 1f),
+        offsetY = prefs.getFloat(KEY_OFFSET, 0f),
+    )
+}
+
+internal actual fun savePetTransform(transform: PetTransform) {
+    AppContextHolder.context
+        ?.getSharedPreferences(PREFS, 0)
+        ?.edit()
+        ?.putFloat(KEY_SCALE, transform.scale)
+        ?.putFloat(KEY_OFFSET, transform.offsetY)
+        ?.apply()
+}

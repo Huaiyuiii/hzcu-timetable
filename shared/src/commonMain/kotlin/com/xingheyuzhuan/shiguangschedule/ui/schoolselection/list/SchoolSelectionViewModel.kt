@@ -1,1 +1,116 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLnNjaG9vbHNlbGVjdGlvbi5saXN0DQoNCmltcG9ydCBhbmRyb2lkeC5saWZlY3ljbGUuVmlld01vZGVsDQppbXBvcnQgYW5kcm9pZHgubGlmZWN5Y2xlLnZpZXdNb2RlbFNjb3BlDQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS5kYXRhLm1vZGVsLlNjaG9vbEhpc3RvcnlNb2RlbA0KaW1wb3J0IGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUuZGF0YS5yZXBvc2l0b3J5LlNjaG9vbEhpc3RvcnlSZXBvc2l0b3J5DQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS5kYXRhLnJlcG9zaXRvcnkuU2Nob29sUmVwb3NpdG9yeQ0KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LioNCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMubGF1bmNoDQppbXBvcnQgc2Nob29sX2luZGV4LkFkYXB0ZXJDYXRlZ29yeQ0KaW1wb3J0IHNjaG9vbF9pbmRleC5TY2hvb2wNCmltcG9ydCBvcmcua29pbi5jb3JlLmFubm90YXRpb24uS29pblZpZXdNb2RlbA0KDQovKioNCiAqIOi0n+i0o+S4gOe6p+WtpuagoemAieaLqemhtemdoueahOaVsOaNrueuoeeQhuOAgeeKtuaAgee7tOaKpOWSjOi/h+a7pOmAu+i+keOAgg0KICog5L2/55SoIEtvaW4g5rOo6Kej5rOo5YWl5omA6ZyA55qEIFJlcG9zaXRvcnkg5a6e5L6L44CCDQogKi8NCkBLb2luVmlld01vZGVsDQpjbGFzcyBTY2hvb2xTZWxlY3Rpb25WaWV3TW9kZWwoDQogICAgcHJpdmF0ZSB2YWwgc2Nob29sUmVwb3NpdG9yeTogU2Nob29sUmVwb3NpdG9yeSwNCiAgICBwcml2YXRlIHZhbCBoaXN0b3J5UmVwb3NpdG9yeTogU2Nob29sSGlzdG9yeVJlcG9zaXRvcnkNCikgOiBWaWV3TW9kZWwoKSB7DQoNCiAgICBwcml2YXRlIHZhbCBfc2VhcmNoUXVlcnkgPSBNdXRhYmxlU3RhdGVGbG93KCIiKQ0KICAgIHZhbCBzZWFyY2hRdWVyeTogU3RhdGVGbG93PFN0cmluZz4gPSBfc2VhcmNoUXVlcnkNCg0KICAgIHByaXZhdGUgdmFsIF9zZWxlY3RlZENhdGVnb3J5ID0gTXV0YWJsZVN0YXRlRmxvdyhBZGFwdGVyQ2F0ZWdvcnkuQkFDSEVMT1JfQU5EX0FTU09DSUFURSkNCiAgICB2YWwgc2VsZWN0ZWRDYXRlZ29yeTogU3RhdGVGbG93PEFkYXB0ZXJDYXRlZ29yeT4gPSBfc2VsZWN0ZWRDYXRlZ29yeQ0KDQogICAgcHJpdmF0ZSB2YWwgX2FsbFNjaG9vbHM6IFN0YXRlRmxvdzxMaXN0PFNjaG9vbD4+ID0gc2Nob29sUmVwb3NpdG9yeS5nZXRTY2hvb2xzRmxvdygpDQogICAgICAgIC5zdGF0ZUluKA0KICAgICAgICAgICAgc2NvcGUgPSB2aWV3TW9kZWxTY29wZSwNCiAgICAgICAgICAgIHN0YXJ0ZWQgPSBTaGFyaW5nU3RhcnRlZC5XaGlsZVN1YnNjcmliZWQoNTAwMCksDQogICAgICAgICAgICBpbml0aWFsVmFsdWUgPSBlbXB0eUxpc3QoKQ0KICAgICAgICApDQoNCiAgICB2YWwgaXNMb2FkaW5nOiBTdGF0ZUZsb3c8Qm9vbGVhbj4gPSBfYWxsU2Nob29scw0KICAgICAgICAubWFwIHsgaXQuaXNFbXB0eSgpIH0NCiAgICAgICAgLnN0YXRlSW4oDQogICAgICAgICAgICBzY29wZSA9IHZpZXdNb2RlbFNjb3BlLA0KICAgICAgICAgICAgc3RhcnRlZCA9IFNoYXJpbmdTdGFydGVkLldoaWxlU3Vic2NyaWJlZCg1MDAwKSwNCiAgICAgICAgICAgIGluaXRpYWxWYWx1ZSA9IHRydWUNCiAgICAgICAgKQ0KDQogICAgLy8g6KeC5a+f5Y6G5Y+y6K6w5b2VDQogICAgdmFsIHNjaG9vbEhpc3Rvcnk6IFN0YXRlRmxvdzxTY2hvb2xIaXN0b3J5TW9kZWw+ID0gaGlzdG9yeVJlcG9zaXRvcnkuaGlzdG9yeUZsb3cNCiAgICAgICAgLnN0YXRlSW4oDQogICAgICAgICAgICBzY29wZSA9IHZpZXdNb2RlbFNjb3BlLA0KICAgICAgICAgICAgc3RhcnRlZCA9IFNoYXJpbmdTdGFydGVkLldoaWxlU3Vic2NyaWJlZCg1MDAwKSwNCiAgICAgICAgICAgIGluaXRpYWxWYWx1ZSA9IFNjaG9vbEhpc3RvcnlNb2RlbCgpDQogICAgICAgICkNCg0KICAgIHZhbCBkaXNwbGF5Q2F0ZWdvcmllczogTGlzdDxBZGFwdGVyQ2F0ZWdvcnk+ID0gbGlzdE9mKA0KICAgICAgICBBZGFwdGVyQ2F0ZWdvcnkuQkFDSEVMT1JfQU5EX0FTU09DSUFURSwNCiAgICAgICAgQWRhcHRlckNhdGVnb3J5LlBPU1RHUkFEVUFURSwNCiAgICAgICAgQWRhcHRlckNhdGVnb3J5LkdFTkVSQUxfVE9PTA0KICAgICkNCg0KICAgIC8vIOi/h+a7pOmAu+i+kQ0KICAgIHZhbCBmaWx0ZXJlZFNjaG9vbHM6IFN0YXRlRmxvdzxMaXN0PFNjaG9vbD4+ID0gY29tYmluZSgNCiAgICAgICAgX2FsbFNjaG9vbHMsDQogICAgICAgIF9zZWFyY2hRdWVyeSwNCiAgICAgICAgX3NlbGVjdGVkQ2F0ZWdvcnkNCiAgICApIHsgYWxsU2Nob29scywgcXVlcnksIGNhdGVnb3J5IC0+DQogICAgICAgIHZhbCBjYXRlZ29yeUZpbHRlcmVkID0gYWxsU2Nob29scy5maWx0ZXIgeyBzY2hvb2wgLT4NCiAgICAgICAgICAgIHNjaG9vbC5hZGFwdGVycy5hbnkgeyBhZGFwdGVyIC0+IGFkYXB0ZXIuY2F0ZWdvcnkgPT0gY2F0ZWdvcnkgfQ0KICAgICAgICB9DQoNCiAgICAgICAgaWYgKHF1ZXJ5LmlzQmxhbmsoKSkgew0KICAgICAgICAgICAgY2F0ZWdvcnlGaWx0ZXJlZA0KICAgICAgICB9IGVsc2Ugew0KICAgICAgICAgICAgY2F0ZWdvcnlGaWx0ZXJlZC5maWx0ZXIgeyBzY2hvb2wgLT4NCiAgICAgICAgICAgICAgICBzY2hvb2wubmFtZS5jb250YWlucyhxdWVyeSwgaWdub3JlQ2FzZSA9IHRydWUpIHx8DQogICAgICAgICAgICAgICAgICAgICAgICBzY2hvb2wuaW5pdGlhbC5jb250YWlucyhxdWVyeSwgaWdub3JlQ2FzZSA9IHRydWUpDQogICAgICAgICAgICB9DQogICAgICAgIH0NCiAgICB9LnN0YXRlSW4oDQogICAgICAgIHNjb3BlID0gdmlld01vZGVsU2NvcGUsDQogICAgICAgIHN0YXJ0ZWQgPSBTaGFyaW5nU3RhcnRlZC5XaGlsZVN1YnNjcmliZWQoNTAwMCksDQogICAgICAgIGluaXRpYWxWYWx1ZSA9IGVtcHR5TGlzdCgpDQogICAgKQ0KDQogICAgZnVuIHVwZGF0ZVNlYXJjaFF1ZXJ5KHF1ZXJ5OiBTdHJpbmcpIHsNCiAgICAgICAgX3NlYXJjaFF1ZXJ5LnZhbHVlID0gcXVlcnkNCiAgICB9DQoNCiAgICBpbnRlcm5hbCBzdXNwZW5kIGZ1biBmaW5kU2Nob29sSW1wb3J0cyhpbnB1dDogU2Nob29sSW1wb3J0VXJsKTogTGlzdDxTY2hvb2xJbXBvcnRNYXRjaD4gPQ0KICAgICAgICBmaW5kU2Nob29sSW1wb3J0cyhpbnB1dCwgc2Nob29sUmVwb3NpdG9yeS5nZXRTY2hvb2xzKCkpDQoNCiAgICBmdW4gdXBkYXRlU2VsZWN0ZWRDYXRlZ29yeShjYXRlZ29yeTogQWRhcHRlckNhdGVnb3J5KSB7DQogICAgICAgIF9zZWxlY3RlZENhdGVnb3J5LnZhbHVlID0gY2F0ZWdvcnkNCiAgICB9DQoNCiAgICBmdW4gc2F2ZUxhc3RTY2hvb2woc2Nob29sOiBTY2hvb2wpIHsNCiAgICAgICAgdmlld01vZGVsU2NvcGUubGF1bmNoIHsNCiAgICAgICAgICAgIGhpc3RvcnlSZXBvc2l0b3J5LnNhdmVMYXN0U2Nob29sKF9zZWxlY3RlZENhdGVnb3J5LnZhbHVlLCBzY2hvb2wpDQogICAgICAgIH0NCiAgICB9DQoNCiAgICBmdW4gY2xlYXJIaXN0b3J5KGNhdGVnb3J5OiBBZGFwdGVyQ2F0ZWdvcnkpIHsNCiAgICAgICAgdmlld01vZGVsU2NvcGUubGF1bmNoIHsNCiAgICAgICAgICAgIGhpc3RvcnlSZXBvc2l0b3J5LmNsZWFySGlzdG9yeShjYXRlZ29yeSkNCiAgICAgICAgfQ0KICAgIH0NCg0KICAgIC8qKg0KICAgICAqIOiOt+WPluW9k+WJjemAieS4reeahOmAgumFjeWZqOWIl+ihqA0KICAgICAqLw0KICAgIHN1c3BlbmQgZnVuIGdldEFkYXB0ZXJzRm9yU2Nob29sQW5kQ2F0ZWdvcnkoc2Nob29sSWQ6IFN0cmluZyk6IExpc3Q8c2Nob29sX2luZGV4LkFkYXB0ZXI+IHsNCiAgICAgICAgdmFsIGFsbEFkYXB0ZXJzID0gc2Nob29sUmVwb3NpdG9yeS5nZXRBZGFwdGVyc0ZvclNjaG9vbChzY2hvb2xJZCkNCiAgICAgICAgdmFsIGN1cnJlbnRDYXRlZ29yeSA9IF9zZWxlY3RlZENhdGVnb3J5LnZhbHVlDQogICAgICAgIHJldHVybiBhbGxBZGFwdGVycy5maWx0ZXIgeyBhZGFwdGVyIC0+DQogICAgICAgICAgICBhZGFwdGVyLmNhdGVnb3J5ID09IGN1cnJlbnRDYXRlZ29yeQ0KICAgICAgICB9DQogICAgfQ0KfQ0K
+package com.xingheyuzhuan.shiguangschedule.ui.schoolselection.list
+
+import androidx.lifecycle.ViewModel
+import androidx.lifecycle.viewModelScope
+import com.xingheyuzhuan.shiguangschedule.data.model.SchoolHistoryModel
+import com.xingheyuzhuan.shiguangschedule.data.repository.SchoolHistoryRepository
+import com.xingheyuzhuan.shiguangschedule.data.repository.SchoolRepository
+import kotlinx.coroutines.flow.*
+import kotlinx.coroutines.launch
+import school_index.AdapterCategory
+import school_index.School
+import org.koin.core.annotation.KoinViewModel
+
+/**
+ * 负责一级学校选择页面的数据管理、状态维护和过滤逻辑。
+ * 使用 Koin 注解注入所需的 Repository 实例。
+ */
+@KoinViewModel
+class SchoolSelectionViewModel(
+    private val schoolRepository: SchoolRepository,
+    private val historyRepository: SchoolHistoryRepository
+) : ViewModel() {
+
+    private val _searchQuery = MutableStateFlow("")
+    val searchQuery: StateFlow<String> = _searchQuery
+
+    private val _selectedCategory = MutableStateFlow(AdapterCategory.BACHELOR_AND_ASSOCIATE)
+    val selectedCategory: StateFlow<AdapterCategory> = _selectedCategory
+
+    private val _allSchools: StateFlow<List<School>> = schoolRepository.getSchoolsFlow()
+        .stateIn(
+            scope = viewModelScope,
+            started = SharingStarted.WhileSubscribed(5000),
+            initialValue = emptyList()
+        )
+
+    val isLoading: StateFlow<Boolean> = _allSchools
+        .map { it.isEmpty() }
+        .stateIn(
+            scope = viewModelScope,
+            started = SharingStarted.WhileSubscribed(5000),
+            initialValue = true
+        )
+
+    // 观察历史记录
+    val schoolHistory: StateFlow<SchoolHistoryModel> = historyRepository.historyFlow
+        .stateIn(
+            scope = viewModelScope,
+            started = SharingStarted.WhileSubscribed(5000),
+            initialValue = SchoolHistoryModel()
+        )
+
+    val displayCategories: List<AdapterCategory> = listOf(
+        AdapterCategory.BACHELOR_AND_ASSOCIATE,
+        AdapterCategory.POSTGRADUATE,
+        AdapterCategory.GENERAL_TOOL
+    )
+
+    // 过滤逻辑
+    val filteredSchools: StateFlow<List<School>> = combine(
+        _allSchools,
+        _searchQuery,
+        _selectedCategory
+    ) { allSchools, query, category ->
+        val categoryFiltered = allSchools.filter { school ->
+            school.adapters.any { adapter -> adapter.category == category }
+        }
+
+        if (query.isBlank()) {
+            categoryFiltered
+        } else {
+            categoryFiltered.filter { school ->
+                school.name.contains(query, ignoreCase = true) ||
+                        school.initial.contains(query, ignoreCase = true)
+            }
+        }
+    }.stateIn(
+        scope = viewModelScope,
+        started = SharingStarted.WhileSubscribed(5000),
+        initialValue = emptyList()
+    )
+
+    fun updateSearchQuery(query: String) {
+        _searchQuery.value = query
+    }
+
+    internal suspend fun findSchoolImports(input: SchoolImportUrl): List<SchoolImportMatch> =
+        findSchoolImports(input, schoolRepository.getSchools())
+
+    fun updateSelectedCategory(category: AdapterCategory) {
+        _selectedCategory.value = category
+    }
+
+    fun saveLastSchool(school: School) {
+        viewModelScope.launch {
+            historyRepository.saveLastSchool(_selectedCategory.value, school)
+        }
+    }
+
+    fun clearHistory(category: AdapterCategory) {
+        viewModelScope.launch {
+            historyRepository.clearHistory(category)
+        }
+    }
+
+    /**
+     * 获取当前选中的适配器列表
+     */
+    suspend fun getAdaptersForSchoolAndCategory(schoolId: String): List<school_index.Adapter> {
+        val allAdapters = schoolRepository.getAdaptersForSchool(schoolId)
+        val currentCategory = _selectedCategory.value
+        return allAdapters.filter { adapter ->
+            adapter.category == currentCategory
+        }
+    }
+}

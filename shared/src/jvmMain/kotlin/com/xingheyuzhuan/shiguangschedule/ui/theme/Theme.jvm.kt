@@ -1,1 +1,39 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLnRoZW1lDQoNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5Db2xvclNjaGVtZQ0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5Db21wb3NhYmxlDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5ncmFwaGljcy5Db2xvcg0KaW1wb3J0IGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUuZGF0YS5tb2RlbC5BcHBUaGVtZU1vZGUNCmltcG9ydCBkZXYubnVjbGV1c2ZyYW1ld29yay5kYXJrbW9kZWRldGVjdG9yLmlzU3lzdGVtSW5EYXJrTW9kZQ0KDQpAQ29tcG9zYWJsZQ0KYWN0dWFsIGZ1biByZW1lbWJlclN5c3RlbURhcmsoKTogQm9vbGVhbiB7DQogICAgcmV0dXJuIGlzU3lzdGVtSW5EYXJrTW9kZSgpDQp9DQoNCkBDb21wb3NhYmxlDQphY3R1YWwgZnVuIHJlbWVtYmVyQ29sb3JTY2hlbWUoDQogICAgZGFya1RoZW1lOiBCb29sZWFuLA0KICAgIGR5bmFtaWNDb2xvcjogQm9vbGVhbiwNCiAgICBjdXN0b21MaWdodFByaW1hcnk6IENvbG9yLA0KICAgIGN1c3RvbURhcmtQcmltYXJ5OiBDb2xvcg0KKTogQ29sb3JTY2hlbWUgew0KICAgIHZhbCBzZWVkQ29sb3IgPSBpZiAoZGFya1RoZW1lKSBjdXN0b21EYXJrUHJpbWFyeSBlbHNlIGN1c3RvbUxpZ2h0UHJpbWFyeQ0KDQogICAgcmV0dXJuIHJlbWVtYmVyTWF0ZXJpYWxLb2xvclNjaGVtZSgNCiAgICAgICAgZGFya1RoZW1lID0gZGFya1RoZW1lLA0KICAgICAgICBzZWVkQ29sb3IgPSBzZWVkQ29sb3INCiAgICApDQp9DQoNCkBDb21wb3NhYmxlDQphY3R1YWwgZnVuIFNldHVwUGxhdGZvcm1UaGVtZUVmZmVjdHMoDQogICAgY29sb3JTY2hlbWU6IENvbG9yU2NoZW1lLA0KICAgIGRhcmtUaGVtZTogQm9vbGVhbiwNCiAgICB0aGVtZU1vZGU6IEFwcFRoZW1lTW9kZQ0KKSB7DQogICAgLy8gRGVza3RvcCDnq6/nqpflj6PlpJbop4LkuqTnlLEgQ29tcG9zZSBEZXNrdG9wIOeahCBXaW5kb3cg5bGe5oCn5o6n5Yi277yM5q2k5aSE5peg6ZyA6aKd5aSW5aSE55CGDQogICAgLy8g5aaC6KaB5a6e546w6Ieq57uY6L655qGG6ZyA6KaB6KGl5YWF5a6e546wDQp9DQoNCmFjdHVhbCB2YWwgc3VwcG9ydHNEeW5hbWljQ29sb3I6IEJvb2xlYW4gPSBmYWxzZQ==
+package com.xingheyuzhuan.shiguangschedule.ui.theme
+
+import androidx.compose.material3.ColorScheme
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.graphics.Color
+import com.xingheyuzhuan.shiguangschedule.data.model.AppThemeMode
+import dev.nucleusframework.darkmodedetector.isSystemInDarkMode
+
+@Composable
+actual fun rememberSystemDark(): Boolean {
+    return isSystemInDarkMode()
+}
+
+@Composable
+actual fun rememberColorScheme(
+    darkTheme: Boolean,
+    dynamicColor: Boolean,
+    customLightPrimary: Color,
+    customDarkPrimary: Color
+): ColorScheme {
+    val seedColor = if (darkTheme) customDarkPrimary else customLightPrimary
+
+    return rememberMaterialKolorScheme(
+        darkTheme = darkTheme,
+        seedColor = seedColor
+    )
+}
+
+@Composable
+actual fun SetupPlatformThemeEffects(
+    colorScheme: ColorScheme,
+    darkTheme: Boolean,
+    themeMode: AppThemeMode
+) {
+    // Desktop 端窗口外观交由 Compose Desktop 的 Window 属性控制，此处无需额外处理
+    // 如要实现自绘边框需要补充实现
+}
+
+actual val supportsDynamicColor: Boolean = false

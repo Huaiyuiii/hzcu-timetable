@@ -1,1 +1,34 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLndpZGdldC5kb3VibGVfZGF5cw0KDQppbXBvcnQgYW5kcm9pZC5hcHB3aWRnZXQuQXBwV2lkZ2V0TWFuYWdlcg0KaW1wb3J0IGFuZHJvaWQuYXBwd2lkZ2V0LkFwcFdpZGdldFByb3ZpZGVyDQppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQNCmltcG9ydCBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLndpZGdldC5Xb3JrTWFuYWdlckhlbHBlcg0KaW1wb3J0IGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUud2lkZ2V0LnVwZGF0ZUFsbFdpZGdldHMNCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuTWFpblNjb3BlDQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmxhdW5jaA0KDQpjbGFzcyBEb3VibGVEYXlzTmF0aXZlUHJvdmlkZXIgOiBBcHBXaWRnZXRQcm92aWRlcigpIHsNCiAgICAvLyDkvb/nlKggTWFpblNjb3BlIOWkhOeQhuW8guatpeS7u+WKoQ0KICAgIHByaXZhdGUgdmFsIHNjb3BlID0gTWFpblNjb3BlKCkNCg0KICAgIG92ZXJyaWRlIGZ1biBvblVwZGF0ZShjb250ZXh0OiBDb250ZXh0LCBhcHBXaWRnZXRNYW5hZ2VyOiBBcHBXaWRnZXRNYW5hZ2VyLCBhcHBXaWRnZXRJZHM6IEludEFycmF5KSB7DQogICAgICAgIHNjb3BlLmxhdW5jaCB7DQogICAgICAgICAgICAvLyDlvZPns7vnu5/or7fmsYLmm7TmlrDvvIjmiJbmlbDmja7lj5jljJbmiYvliqjop6blj5HvvInml7bmuLLmn5MgVUkNCiAgICAgICAgICAgIHVwZGF0ZUFsbFdpZGdldHMoY29udGV4dCkNCiAgICAgICAgfQ0KICAgIH0NCg0KICAgIG92ZXJyaWRlIGZ1biBvbkVuYWJsZWQoY29udGV4dDogQ29udGV4dCkgew0KICAgICAgICBzdXBlci5vbkVuYWJsZWQoY29udGV4dCkNCiAgICAgICAgLy8g5ZCv55So5pu05paw6K6h5YiS5Lu75Yqh6KGoDQogICAgICAgIFdvcmtNYW5hZ2VySGVscGVyLnNjaGVkdWxlUGVyaW9kaWNXb3JrKGNvbnRleHQpDQoNCiAgICB9DQoNCiAgICAvLyDnp7vpmaTmnIDlkI7kuIDkuKrlsI/nu4Tku7bml7bmuIXpmaTku7vliqHooagNCiAgICBvdmVycmlkZSBmdW4gb25EaXNhYmxlZChjb250ZXh0OiBDb250ZXh0KSB7DQogICAgICAgIHN1cGVyLm9uRGlzYWJsZWQoY29udGV4dCkNCiAgICAgICAgV29ya01hbmFnZXJIZWxwZXIuY2FuY2VsQWxsV29yayhjb250ZXh0KQ0KICAgIH0NCn0=
+package com.xingheyuzhuan.shiguangschedule.widget.double_days
+
+import android.appwidget.AppWidgetManager
+import android.appwidget.AppWidgetProvider
+import android.content.Context
+import com.xingheyuzhuan.shiguangschedule.widget.WorkManagerHelper
+import com.xingheyuzhuan.shiguangschedule.widget.updateAllWidgets
+import kotlinx.coroutines.MainScope
+import kotlinx.coroutines.launch
+
+class DoubleDaysNativeProvider : AppWidgetProvider() {
+    // 使用 MainScope 处理异步任务
+    private val scope = MainScope()
+
+    override fun onUpdate(context: Context, appWidgetManager: AppWidgetManager, appWidgetIds: IntArray) {
+        scope.launch {
+            // 当系统请求更新（或数据变化手动触发）时渲染 UI
+            updateAllWidgets(context)
+        }
+    }
+
+    override fun onEnabled(context: Context) {
+        super.onEnabled(context)
+        // 启用更新计划任务表
+        WorkManagerHelper.schedulePeriodicWork(context)
+
+    }
+
+    // 移除最后一个小组件时清除任务表
+    override fun onDisabled(context: Context) {
+        super.onDisabled(context)
+        WorkManagerHelper.cancelAllWork(context)
+    }
+}

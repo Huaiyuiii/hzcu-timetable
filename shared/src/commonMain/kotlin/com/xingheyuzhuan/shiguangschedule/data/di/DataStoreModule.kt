@@ -1,1 +1,72 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEuZGkNCg0KaW1wb3J0IGFuZHJvaWR4LmRhdGFzdG9yZS5jb3JlLkRhdGFTdG9yZQ0KaW1wb3J0IGFuZHJvaWR4LmRhdGFzdG9yZS5jb3JlLkRhdGFTdG9yZUZhY3RvcnkNCmltcG9ydCBhbmRyb2lkeC5kYXRhc3RvcmUuY29yZS5va2lvLk9raW9TdG9yYWdlDQppbXBvcnQgYW5kcm9pZHguZGF0YXN0b3JlLnByZWZlcmVuY2VzLmNvcmUuUHJlZmVyZW5jZURhdGFTdG9yZUZhY3RvcnkNCmltcG9ydCBhbmRyb2lkeC5kYXRhc3RvcmUucHJlZmVyZW5jZXMuY29yZS5QcmVmZXJlbmNlcw0KaW1wb3J0IGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUuZGF0YS5tb2RlbC5zY2hlZHVsZV9zdHlsZS5TY2hlZHVsZUdyaWRTdHlsZVByb3RvDQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS5kYXRhLnJlcG9zaXRvcnkuU0NIRURVTEVfU1RZTEVfREFUQVNUT1JFX0ZJTEVfTkFNRQ0KaW1wb3J0IGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUuZGF0YS5yZXBvc2l0b3J5LlNjaGVkdWxlU3R5bGVTZXJpYWxpemVyDQppbXBvcnQgb2tpby5GaWxlU3lzdGVtDQppbXBvcnQgb2tpby5QYXRoDQppbXBvcnQgb3JnLmtvaW4uY29yZS5hbm5vdGF0aW9uLk1vZHVsZQ0KaW1wb3J0IG9yZy5rb2luLmNvcmUuYW5ub3RhdGlvbi5OYW1lZA0KaW1wb3J0IG9yZy5rb2luLmNvcmUuYW5ub3RhdGlvbi5TaW5nbGUNCg0KQE1vZHVsZQ0KQFN1cHByZXNzKCJ1bnVzZWQiKQ0KY2xhc3MgRGF0YVN0b3JlTW9kdWxlIHsNCg0KICAgIEBTaW5nbGUNCiAgICBmdW4gcHJvdmlkZVNjaGVkdWxlU3R5bGVEYXRhU3RvcmUoDQogICAgICAgIGZpbGVTeXN0ZW06IEZpbGVTeXN0ZW0sDQogICAgICAgIEBOYW1lZCgiRmlsZXNEaXIiKSBmaWxlc0RpcjogUGF0aA0KICAgICk6IERhdGFTdG9yZTxTY2hlZHVsZUdyaWRTdHlsZVByb3RvPiB7DQogICAgICAgIHJldHVybiBEYXRhU3RvcmVGYWN0b3J5LmNyZWF0ZSgNCiAgICAgICAgICAgIHN0b3JhZ2UgPSBPa2lvU3RvcmFnZSgNCiAgICAgICAgICAgICAgICBmaWxlU3lzdGVtID0gZmlsZVN5c3RlbSwNCiAgICAgICAgICAgICAgICBzZXJpYWxpemVyID0gU2NoZWR1bGVTdHlsZVNlcmlhbGl6ZXIsDQogICAgICAgICAgICAgICAgcHJvZHVjZVBhdGggPSB7IGZpbGVzRGlyIC8gU0NIRURVTEVfU1RZTEVfREFUQVNUT1JFX0ZJTEVfTkFNRSB9DQogICAgICAgICAgICApDQogICAgICAgICkNCiAgICB9DQoNCiAgICBAU2luZ2xlDQogICAgQE5hbWVkKCJTY2hvb2xIaXN0b3J5IikNCiAgICBmdW4gcHJvdmlkZVNjaG9vbEhpc3RvcnlEYXRhU3RvcmUoDQogICAgICAgIEBOYW1lZCgiRmlsZXNEaXIiKSBmaWxlc0RpcjogUGF0aA0KICAgICk6IERhdGFTdG9yZTxQcmVmZXJlbmNlcz4gew0KICAgICAgICByZXR1cm4gUHJlZmVyZW5jZURhdGFTdG9yZUZhY3RvcnkuY3JlYXRlV2l0aFBhdGgoDQogICAgICAgICAgICBwcm9kdWNlRmlsZSA9IHsgZmlsZXNEaXIgLyAiZGF0YXN0b3JlIiAvICJzY2hvb2xfaGlzdG9yeS5wcmVmZXJlbmNlc19wYiIgfQ0KICAgICAgICApDQogICAgfQ0KDQogICAgQFNpbmdsZQ0KICAgIEBOYW1lZCgiQXBwU2V0dGluZ3MiKQ0KICAgIGZ1biBwcm92aWRlQXBwU2V0dGluZ3NEYXRhU3RvcmUoDQogICAgICAgIEBOYW1lZCgiRmlsZXNEaXIiKSBmaWxlc0RpcjogUGF0aA0KICAgICk6IERhdGFTdG9yZTxQcmVmZXJlbmNlcz4gew0KICAgICAgICByZXR1cm4gUHJlZmVyZW5jZURhdGFTdG9yZUZhY3RvcnkuY3JlYXRlV2l0aFBhdGgoDQogICAgICAgICAgICBwcm9kdWNlRmlsZSA9IHsgZmlsZXNEaXIgLyAiZGF0YXN0b3JlIiAvICJhcHBfc2V0dGluZ3MucHJlZmVyZW5jZXNfcGIiIH0NCiAgICAgICAgKQ0KICAgIH0NCg0KICAgIEBTaW5nbGUNCiAgICBATmFtZWQoIlNjaG9vbEV4YW1DYWNoZSIpDQogICAgZnVuIHByb3ZpZGVTY2hvb2xFeGFtQ2FjaGUoQE5hbWVkKCJGaWxlc0RpciIpIGZpbGVzRGlyOiBQYXRoKTogRGF0YVN0b3JlPFByZWZlcmVuY2VzPiB7DQogICAgICAgIHJldHVybiBQcmVmZXJlbmNlRGF0YVN0b3JlRmFjdG9yeS5jcmVhdGVXaXRoUGF0aCgNCiAgICAgICAgICAgIHByb2R1Y2VGaWxlID0geyBmaWxlc0RpciAvICJkYXRhc3RvcmUiIC8gImJyYXZlX2dyYWRlcy5wcmVmZXJlbmNlc19wYiIgfQ0KICAgICAgICApDQogICAgfQ0KDQogICAgQFNpbmdsZQ0KICAgIEBOYW1lZCgiQXBpQ29uZmlnIikNCiAgICBmdW4gcHJvdmlkZUFwaUNvbmZpZ0RhdGFTdG9yZSgNCiAgICAgICAgQE5hbWVkKCJGaWxlc0RpciIpIGZpbGVzRGlyOiBQYXRoDQogICAgKTogRGF0YVN0b3JlPFByZWZlcmVuY2VzPiB7DQogICAgICAgIHJldHVybiBQcmVmZXJlbmNlRGF0YVN0b3JlRmFjdG9yeS5jcmVhdGVXaXRoUGF0aCgNCiAgICAgICAgICAgIHByb2R1Y2VGaWxlID0geyBmaWxlc0RpciAvICJkYXRhc3RvcmUiIC8gImFwaV9jb25maWcucHJlZmVyZW5jZXNfcGIiIH0NCiAgICAgICAgKQ0KICAgIH0NCn0NCg==
+package com.xingheyuzhuan.shiguangschedule.data.di
+
+import androidx.datastore.core.DataStore
+import androidx.datastore.core.DataStoreFactory
+import androidx.datastore.core.okio.OkioStorage
+import androidx.datastore.preferences.core.PreferenceDataStoreFactory
+import androidx.datastore.preferences.core.Preferences
+import com.xingheyuzhuan.shiguangschedule.data.model.schedule_style.ScheduleGridStyleProto
+import com.xingheyuzhuan.shiguangschedule.data.repository.SCHEDULE_STYLE_DATASTORE_FILE_NAME
+import com.xingheyuzhuan.shiguangschedule.data.repository.ScheduleStyleSerializer
+import okio.FileSystem
+import okio.Path
+import org.koin.core.annotation.Module
+import org.koin.core.annotation.Named
+import org.koin.core.annotation.Single
+
+@Module
+@Suppress("unused")
+class DataStoreModule {
+
+    @Single
+    fun provideScheduleStyleDataStore(
+        fileSystem: FileSystem,
+        @Named("FilesDir") filesDir: Path
+    ): DataStore<ScheduleGridStyleProto> {
+        return DataStoreFactory.create(
+            storage = OkioStorage(
+                fileSystem = fileSystem,
+                serializer = ScheduleStyleSerializer,
+                producePath = { filesDir / SCHEDULE_STYLE_DATASTORE_FILE_NAME }
+            )
+        )
+    }
+
+    @Single
+    @Named("SchoolHistory")
+    fun provideSchoolHistoryDataStore(
+        @Named("FilesDir") filesDir: Path
+    ): DataStore<Preferences> {
+        return PreferenceDataStoreFactory.createWithPath(
+            produceFile = { filesDir / "datastore" / "school_history.preferences_pb" }
+        )
+    }
+
+    @Single
+    @Named("AppSettings")
+    fun provideAppSettingsDataStore(
+        @Named("FilesDir") filesDir: Path
+    ): DataStore<Preferences> {
+        return PreferenceDataStoreFactory.createWithPath(
+            produceFile = { filesDir / "datastore" / "app_settings.preferences_pb" }
+        )
+    }
+
+    @Single
+    @Named("SchoolExamCache")
+    fun provideSchoolExamCache(@Named("FilesDir") filesDir: Path): DataStore<Preferences> {
+        return PreferenceDataStoreFactory.createWithPath(
+            produceFile = { filesDir / "datastore" / "brave_grades.preferences_pb" }
+        )
+    }
+
+    @Single
+    @Named("ApiConfig")
+    fun provideApiConfigDataStore(
+        @Named("FilesDir") filesDir: Path
+    ): DataStore<Preferences> {
+        return PreferenceDataStoreFactory.createWithPath(
+            produceFile = { filesDir / "datastore" / "api_config.preferences_pb" }
+        )
+    }
+}

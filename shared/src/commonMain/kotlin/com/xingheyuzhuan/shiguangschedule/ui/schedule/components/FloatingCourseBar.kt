@@ -1,1 +1,100 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLnNjaGVkdWxlLmNvbXBvbmVudHMNCg0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuYW5pbWF0aW9uLkFuaW1hdGVkVmlzaWJpbGl0eQ0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuYW5pbWF0aW9uLmZhZGVJbg0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuYW5pbWF0aW9uLmZhZGVPdXQNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmFuaW1hdGlvbi5zY2FsZUluDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5hbmltYXRpb24uc2NhbGVPdXQNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24uYmFja2dyb3VuZA0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuQ29sdW1uDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Sb3cNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LlNwYWNlcg0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQucGFkZGluZw0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuc2l6ZQ0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQud2lkdGgNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LndpZHRoSW4NCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24uc2hhcGUuQ2lyY2xlU2hhcGUNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5JY29uDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuSWNvbkJ1dHRvbg0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLk1hdGVyaWFsVGhlbWUNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5UZXh0DQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLkFsaWdubWVudA0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuTW9kaWZpZXINCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnRleHQuZm9udC5Gb250V2VpZ2h0DQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS50ZXh0LnN0eWxlLlRleHRPdmVyZmxvdw0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5kcA0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuekluZGV4DQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS5kYXRhLmRiLm1haW4uQ291cnNlV2l0aFdlZWtzDQppbXBvcnQgb3JnLmpldGJyYWlucy5jb21wb3NlLnJlc291cmNlcy5zdHJpbmdSZXNvdXJjZQ0KaW1wb3J0IG9yZy5qZXRicmFpbnMuY29tcG9zZS5yZXNvdXJjZXMudmVjdG9yUmVzb3VyY2UNCmltcG9ydCBzaGlndWFuZ3NjaGVkdWxlLnNoYXJlZC5nZW5lcmF0ZWQucmVzb3VyY2VzLlJlcw0KaW1wb3J0IHNoaWd1YW5nc2NoZWR1bGUuc2hhcmVkLmdlbmVyYXRlZC5yZXNvdXJjZXMuYWN0aW9uX2NhbmNlbA0KaW1wb3J0IHNoaWd1YW5nc2NoZWR1bGUuc2hhcmVkLmdlbmVyYXRlZC5yZXNvdXJjZXMuYXJjaGl2ZV8yNHB4DQppbXBvcnQgc2hpZ3VhbmdzY2hlZHVsZS5zaGFyZWQuZ2VuZXJhdGVkLnJlc291cmNlcy5jbG9zZV8yNHB4DQppbXBvcnQgc2hpZ3VhbmdzY2hlZHVsZS5zaGFyZWQuZ2VuZXJhdGVkLnJlc291cmNlcy5mbG9hdGluZ19jb3Vyc2VfaGludA0KDQpAQ29tcG9zYWJsZQ0KZnVuIEZsb2F0aW5nQ291cnNlQmFyKA0KICAgIGZsb2F0aW5nQ291cnNlOiBDb3Vyc2VXaXRoV2Vla3M/LA0KICAgIG9uQ2FuY2VsQ2xpY2s6ICgpIC0+IFVuaXQsDQogICAgbW9kaWZpZXI6IE1vZGlmaWVyID0gTW9kaWZpZXINCikgew0KICAgIEFuaW1hdGVkVmlzaWJpbGl0eSgNCiAgICAgICAgdmlzaWJsZSA9IGZsb2F0aW5nQ291cnNlICE9IG51bGwsDQogICAgICAgIGVudGVyID0gZmFkZUluKCkgKyBzY2FsZUluKGluaXRpYWxTY2FsZSA9IDAuOGYpLA0KICAgICAgICBleGl0ID0gZmFkZU91dCgpICsgc2NhbGVPdXQodGFyZ2V0U2NhbGUgPSAwLjhmKSwNCiAgICAgICAgbW9kaWZpZXIgPSBtb2RpZmllci56SW5kZXgoMTBmKQ0KICAgICkgew0KICAgICAgICBmbG9hdGluZ0NvdXJzZT8ubGV0IHsgY3cgLT4NCiAgICAgICAgICAgIFJvdygNCiAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyDQogICAgICAgICAgICAgICAgICAgIC5iYWNrZ3JvdW5kKA0KICAgICAgICAgICAgICAgICAgICAgICAgY29sb3IgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLnByaW1hcnlDb250YWluZXIsDQogICAgICAgICAgICAgICAgICAgICAgICBzaGFwZSA9IENpcmNsZVNoYXBlDQogICAgICAgICAgICAgICAgICAgICkNCiAgICAgICAgICAgICAgICAgICAgLnBhZGRpbmcoc3RhcnQgPSAxNi5kcCwgdG9wID0gOC5kcCwgYm90dG9tID0gOC5kcCwgZW5kID0gOC5kcCksDQogICAgICAgICAgICAgICAgdmVydGljYWxBbGlnbm1lbnQgPSBBbGlnbm1lbnQuQ2VudGVyVmVydGljYWxseQ0KICAgICAgICAgICAgKSB7DQogICAgICAgICAgICAgICAgSWNvbigNCiAgICAgICAgICAgICAgICAgICAgaW1hZ2VWZWN0b3IgPSB2ZWN0b3JSZXNvdXJjZShSZXMuZHJhd2FibGUuYXJjaGl2ZV8yNHB4KSwNCiAgICAgICAgICAgICAgICAgICAgY29udGVudERlc2NyaXB0aW9uID0gbnVsbCwNCiAgICAgICAgICAgICAgICAgICAgdGludCA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUub25QcmltYXJ5Q29udGFpbmVyLA0KICAgICAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLnNpemUoMjAuZHApDQogICAgICAgICAgICAgICAgKQ0KICAgICAgICAgICAgICAgIFNwYWNlcihtb2RpZmllciA9IE1vZGlmaWVyLndpZHRoKDEyLmRwKSkNCiAgICAgICAgICAgICAgICBDb2x1bW4obW9kaWZpZXIgPSBNb2RpZmllci53aWR0aEluKG1heCA9IDE4MC5kcCkpIHsNCiAgICAgICAgICAgICAgICAgICAgVGV4dCgNCiAgICAgICAgICAgICAgICAgICAgICAgIHRleHQgPSBjdy5jb3Vyc2UubmFtZSwNCiAgICAgICAgICAgICAgICAgICAgICAgIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LmJvZHlNZWRpdW0uY29weShmb250V2VpZ2h0ID0gRm9udFdlaWdodC5Cb2xkKSwNCiAgICAgICAgICAgICAgICAgICAgICAgIGNvbG9yID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5vblByaW1hcnlDb250YWluZXIsDQogICAgICAgICAgICAgICAgICAgICAgICBtYXhMaW5lcyA9IDEsDQogICAgICAgICAgICAgICAgICAgICAgICBvdmVyZmxvdyA9IFRleHRPdmVyZmxvdy5FbGxpcHNpcw0KICAgICAgICAgICAgICAgICAgICApDQogICAgICAgICAgICAgICAgICAgIFRleHQoDQogICAgICAgICAgICAgICAgICAgICAgICB0ZXh0ID0gc3RyaW5nUmVzb3VyY2UoUmVzLnN0cmluZy5mbG9hdGluZ19jb3Vyc2VfaGludCksDQogICAgICAgICAgICAgICAgICAgICAgICBzdHlsZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS5sYWJlbFNtYWxsLA0KICAgICAgICAgICAgICAgICAgICAgICAgY29sb3IgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLm9uUHJpbWFyeUNvbnRhaW5lci5jb3B5KGFscGhhID0gMC44ZikNCiAgICAgICAgICAgICAgICAgICAgKQ0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICBTcGFjZXIobW9kaWZpZXIgPSBNb2RpZmllci53aWR0aCg4LmRwKSkNCiAgICAgICAgICAgICAgICBJY29uQnV0dG9uKA0KICAgICAgICAgICAgICAgICAgICBvbkNsaWNrID0gb25DYW5jZWxDbGljaywNCiAgICAgICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllcg0KICAgICAgICAgICAgICAgICAgICAgICAgLnNpemUoMzYuZHApDQogICAgICAgICAgICAgICAgICAgICAgICAuYmFja2dyb3VuZCgNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBjb2xvciA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUub25QcmltYXJ5Q29udGFpbmVyLmNvcHkoYWxwaGEgPSAwLjFmKSwNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBzaGFwZSA9IENpcmNsZVNoYXBlDQogICAgICAgICAgICAgICAgICAgICAgICApDQogICAgICAgICAgICAgICAgKSB7DQogICAgICAgICAgICAgICAgICAgIEljb24oDQogICAgICAgICAgICAgICAgICAgICAgICBpbWFnZVZlY3RvciA9IHZlY3RvclJlc291cmNlKFJlcy5kcmF3YWJsZS5jbG9zZV8yNHB4KSwNCiAgICAgICAgICAgICAgICAgICAgICAgIGNvbnRlbnREZXNjcmlwdGlvbiA9IHN0cmluZ1Jlc291cmNlKFJlcy5zdHJpbmcuYWN0aW9uX2NhbmNlbCksDQogICAgICAgICAgICAgICAgICAgICAgICB0aW50ID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5vblByaW1hcnlDb250YWluZXIsDQogICAgICAgICAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLnNpemUoMTYuZHApDQogICAgICAgICAgICAgICAgICAgICkNCiAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICB9DQogICAgICAgIH0NCiAgICB9DQp9
+package com.xingheyuzhuan.shiguangschedule.ui.schedule.components
+
+import androidx.compose.animation.AnimatedVisibility
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
+import androidx.compose.animation.scaleIn
+import androidx.compose.animation.scaleOut
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.layout.widthIn
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.zIndex
+import com.xingheyuzhuan.shiguangschedule.data.db.main.CourseWithWeeks
+import org.jetbrains.compose.resources.stringResource
+import org.jetbrains.compose.resources.vectorResource
+import shiguangschedule.shared.generated.resources.Res
+import shiguangschedule.shared.generated.resources.action_cancel
+import shiguangschedule.shared.generated.resources.archive_24px
+import shiguangschedule.shared.generated.resources.close_24px
+import shiguangschedule.shared.generated.resources.floating_course_hint
+
+@Composable
+fun FloatingCourseBar(
+    floatingCourse: CourseWithWeeks?,
+    onCancelClick: () -> Unit,
+    modifier: Modifier = Modifier
+) {
+    AnimatedVisibility(
+        visible = floatingCourse != null,
+        enter = fadeIn() + scaleIn(initialScale = 0.8f),
+        exit = fadeOut() + scaleOut(targetScale = 0.8f),
+        modifier = modifier.zIndex(10f)
+    ) {
+        floatingCourse?.let { cw ->
+            Row(
+                modifier = Modifier
+                    .background(
+                        color = MaterialTheme.colorScheme.primaryContainer,
+                        shape = CircleShape
+                    )
+                    .padding(start = 16.dp, top = 8.dp, bottom = 8.dp, end = 8.dp),
+                verticalAlignment = Alignment.CenterVertically
+            ) {
+                Icon(
+                    imageVector = vectorResource(Res.drawable.archive_24px),
+                    contentDescription = null,
+                    tint = MaterialTheme.colorScheme.onPrimaryContainer,
+                    modifier = Modifier.size(20.dp)
+                )
+                Spacer(modifier = Modifier.width(12.dp))
+                Column(modifier = Modifier.widthIn(max = 180.dp)) {
+                    Text(
+                        text = cw.course.name,
+                        style = MaterialTheme.typography.bodyMedium.copy(fontWeight = FontWeight.Bold),
+                        color = MaterialTheme.colorScheme.onPrimaryContainer,
+                        maxLines = 1,
+                        overflow = TextOverflow.Ellipsis
+                    )
+                    Text(
+                        text = stringResource(Res.string.floating_course_hint),
+                        style = MaterialTheme.typography.labelSmall,
+                        color = MaterialTheme.colorScheme.onPrimaryContainer.copy(alpha = 0.8f)
+                    )
+                }
+                Spacer(modifier = Modifier.width(8.dp))
+                IconButton(
+                    onClick = onCancelClick,
+                    modifier = Modifier
+                        .size(36.dp)
+                        .background(
+                            color = MaterialTheme.colorScheme.onPrimaryContainer.copy(alpha = 0.1f),
+                            shape = CircleShape
+                        )
+                ) {
+                    Icon(
+                        imageVector = vectorResource(Res.drawable.close_24px),
+                        contentDescription = stringResource(Res.string.action_cancel),
+                        tint = MaterialTheme.colorScheme.onPrimaryContainer,
+                        modifier = Modifier.size(16.dp)
+                    )
+                }
+            }
+        }
+    }
+}

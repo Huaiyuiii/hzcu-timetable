@@ -1,1 +1,292 @@
-aW1wb3J0IGdyb292eS5qc29uLkpzb25PdXRwdXQNCmltcG9ydCBncm9vdnkuanNvbi5Kc29uU2x1cnBlcg0KaW1wb3J0IG9yZy5qZXRicmFpbnMua290bGluLmdyYWRsZS5kc2wuSnZtVGFyZ2V0DQoNCnBsdWdpbnMgew0KICAgIGFsaWFzKGxpYnMucGx1Z2lucy5rb3RsaW4ubXVsdGlwbGF0Zm9ybSkNCiAgICBhbGlhcyhsaWJzLnBsdWdpbnMuYW5kcm9pZC5tdWx0aXBsYXRmb3JtLmxpYnJhcnkpDQogICAgYWxpYXMobGlicy5wbHVnaW5zLmNvbXBvc2UubXVsdGlwbGF0Zm9ybSkNCiAgICBhbGlhcyhsaWJzLnBsdWdpbnMua290bGluLmNvbXBvc2UpDQogICAgYWxpYXMobGlicy5wbHVnaW5zLmtzcCkNCiAgICBhbGlhcyhsaWJzLnBsdWdpbnMua290bGluLnNlcmlhbGl6YXRpb24pDQogICAgYWxpYXMobGlicy5wbHVnaW5zLmtvaW4uY29tcGlsZXIpDQogICAgYWxpYXMobGlicy5wbHVnaW5zLmFuZHJvaWR4LnJvb20zKQ0KICAgIGFsaWFzKGxpYnMucGx1Z2lucy53aXJlKQ0KICAgIGFsaWFzKGxpYnMucGx1Z2lucy5hYm91dExpYnJhcmllcykNCn0NCg0KYWJzdHJhY3QgY2xhc3MgR2VuZXJhdGVTY2hvb2xDb25maWdUYXNrIDogRGVmYXVsdFRhc2soKSB7DQogICAgQGdldDpJbnB1dEZpbGUNCiAgICBAZ2V0Ok9wdGlvbmFsDQogICAgYWJzdHJhY3QgdmFsIHNjaG9vbEpzb25GaWxlOiBSZWd1bGFyRmlsZVByb3BlcnR5DQoNCiAgICBAZ2V0Ok91dHB1dERpcmVjdG9yeQ0KICAgIGFic3RyYWN0IHZhbCBvdXRwdXREaXI6IERpcmVjdG9yeVByb3BlcnR5DQoNCiAgICBwcml2YXRlIGZ1biBlc2NhcGVLdChyYXc6IFN0cmluZyk6IFN0cmluZyA9DQogICAgICAgIHJhdy5yZXBsYWNlKCJcXCIsICJcXFxcIikucmVwbGFjZSgiXCIiLCAiXFxcIiIpLnJlcGxhY2UoIiQiLCAiXFwkIikucmVwbGFjZSgiXG4iLCAiIikucmVwbGFjZSgiXHIiLCAiIikNCg0KICAgIEBUYXNrQWN0aW9uDQogICAgZnVuIGdlbmVyYXRlKCkgew0KICAgICAgICB2YWwgZmlsZSA9IHNjaG9vbEpzb25GaWxlLm9yTnVsbD8uYXNGaWxlDQogICAgICAgIEBTdXBwcmVzcygiVU5DSEVDS0VEX0NBU1QiKQ0KICAgICAgICB2YWwgbWFwOiBNYXA8U3RyaW5nLCBBbnk/PiA9IHRyeSB7DQogICAgICAgICAgICBpZiAoZmlsZSAhPSBudWxsICYmIGZpbGUuZXhpc3RzKCkpIHsNCiAgICAgICAgICAgICAgICBKc29uU2x1cnBlcigpLnBhcnNlVGV4dChmaWxlLnJlYWRUZXh0KENoYXJzZXRzLlVURl84KSkgYXM/IE1hcDxTdHJpbmcsIEFueT8+ID86IGVtcHR5TWFwKCkNCiAgICAgICAgICAgIH0gZWxzZSB7DQogICAgICAgICAgICAgICAgZW1wdHlNYXAoKQ0KICAgICAgICAgICAgfQ0KICAgICAgICB9IGNhdGNoIChfOiBFeGNlcHRpb24pIHsNCiAgICAgICAgICAgIGVtcHR5TWFwKCkNCiAgICAgICAgfQ0KICAgICAgICB2YWwgaWQgPSAobWFwWyJpZCJdIGFzPyBTdHJpbmcpLm9yRW1wdHkoKS50cmltKCkubG93ZXJjYXNlKCkNCiAgICAgICAgICAgIC5yZXBsYWNlKFJlZ2V4KCJbXmEtejAtOV0iKSwgIiIpLmlmRW1wdHkgeyAidW5pdmVyc2FsIiB9DQogICAgICAgIHZhbCBhcHBOYW1lID0gKG1hcFsiYXBwTmFtZSJdIGFzPyBTdHJpbmcpLm9yRW1wdHkoKS50cmltKCkuaWZFbXB0eSB7ICJicmF2ZeivvuihqOmAmueUqOeJiCIgfQ0KICAgICAgICB2YWwgc2Nob29sTmFtZSA9IChtYXBbInNjaG9vbE5hbWUiXSBhcz8gU3RyaW5nKS5vckVtcHR5KCkudHJpbSgpDQogICAgICAgIHZhbCBqd3h0VXJsID0gKG1hcFsiand4dFVybCJdIGFzPyBTdHJpbmcpLm9yRW1wdHkoKS50cmltKCkNCiAgICAgICAgdmFsIGZyZWVSb29tVXJsID0gKG1hcFsiZnJlZVJvb21VcmwiXSBhcz8gU3RyaW5nKS5vckVtcHR5KCkudHJpbSgpDQogICAgICAgIHZhbCBwb3J0YWxVcmwgPSAobWFwWyJwb3J0YWxVcmwiXSBhcz8gU3RyaW5nKS5vckVtcHR5KCkudHJpbSgpDQogICAgICAgIHZhbCBsaWJyYXJ5VXJsID0gKG1hcFsibGlicmFyeVVybCJdIGFzPyBTdHJpbmcpLm9yRW1wdHkoKS50cmltKCkNCiAgICAgICAgdmFsIGVuZ2luZSA9IChtYXBbImVuZ2luZSJdIGFzPyBTdHJpbmcpLm9yRW1wdHkoKS50cmltKCkubG93ZXJjYXNlKCkuaWZFbXB0eSB7ICJhdXRvIiB9DQogICAgICAgIHZhbCB1cGRhdGVVcmwgPSAobWFwWyJ1cGRhdGVVcmwiXSBhcz8gU3RyaW5nKS5vckVtcHR5KCkudHJpbSgpDQogICAgICAgIHZhbCBmZWVkYmFja1VybCA9IChtYXBbImZlZWRiYWNrVXJsIl0gYXM/IFN0cmluZykub3JFbXB0eSgpLnRyaW0oKQ0KICAgICAgICB2YWwgc2VydmljZXNKc29uID0gKG1hcFsic2VydmljZXMiXSBhcz8gTGlzdDwqPikNCiAgICAgICAgICAgID8udGFrZUlmIHsgaXQuaXNOb3RFbXB0eSgpIH0NCiAgICAgICAgICAgID8ubGV0IHsgSnNvbk91dHB1dC50b0pzb24oaXQpIH0NCiAgICAgICAgICAgIC5vckVtcHR5KCkNCiAgICAgICAgdmFsIGhpZGRlblNlcnZpY2VzID0gKG1hcFsiaGlkZGVuU2VydmljZUlkcyJdIGFzPyBMaXN0PCo+KQ0KICAgICAgICAgICAgPy5tYXBOb3ROdWxsIHsgKGl0IGFzPyBTdHJpbmcpPy50cmltKCk/Lmxvd2VyY2FzZSgpPy50YWtlSWYgeyBzIC0+IHMuaXNOb3RFbXB0eSgpIH0gfQ0KICAgICAgICAgICAgPy5qb2luVG9TdHJpbmcoIiwiKQ0KICAgICAgICAgICAgLm9yRW1wdHkoKQ0KDQogICAgICAgIHZhbCB0YXJnZXQgPSBvdXRwdXREaXIuZ2V0KCkuZmlsZSgiY29tL3hpbmdoZXl1emh1YW4vc2hpZ3VhbmdzY2hlZHVsZS91aS9jYW1wdXMvZnJlZXJvb20vQnVpbGRTY2hvb2xDb25maWcua3QiKS5hc0ZpbGUNCiAgICAgICAgdGFyZ2V0LnBhcmVudEZpbGUubWtkaXJzKCkNCiAgICAgICAgdGFyZ2V0LndyaXRlVGV4dCgNCiAgICAgICAgICAgICIiIg0KICAgICAgICAgICAgcGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLmNhbXB1cy5mcmVlcm9vbQ0KDQogICAgICAgICAgICAvKiog55Sx5qC555uu5b2VIHNjaG9vbC5qc29uIOiHquWKqOeUn+aIkO+8jOaXoOmcgOaJi+WKqOe8lui+keOAgiAqLw0KICAgICAgICAgICAgaW50ZXJuYWwgb2JqZWN0IEJ1aWxkU2Nob29sQ29uZmlnIHsNCiAgICAgICAgICAgICAgICBjb25zdCB2YWwgSUQ6IFN0cmluZyA9ICIke2VzY2FwZUt0KGlkKX0iDQogICAgICAgICAgICAgICAgY29uc3QgdmFsIEFQUF9OQU1FOiBTdHJpbmcgPSAiJHtlc2NhcGVLdChhcHBOYW1lKX0iDQogICAgICAgICAgICAgICAgY29uc3QgdmFsIFNDSE9PTF9OQU1FOiBTdHJpbmcgPSAiJHtlc2NhcGVLdChzY2hvb2xOYW1lKX0iDQogICAgICAgICAgICAgICAgY29uc3QgdmFsIEpXWFRfVVJMOiBTdHJpbmcgPSAiJHtlc2NhcGVLdChqd3h0VXJsKX0iDQogICAgICAgICAgICAgICAgY29uc3QgdmFsIEZSRUVfUk9PTV9VUkw6IFN0cmluZyA9ICIke2VzY2FwZUt0KGZyZWVSb29tVXJsKX0iDQogICAgICAgICAgICAgICAgY29uc3QgdmFsIFBPUlRBTF9VUkw6IFN0cmluZyA9ICIke2VzY2FwZUt0KHBvcnRhbFVybCl9Ig0KICAgICAgICAgICAgICAgIGNvbnN0IHZhbCBMSUJSQVJZX1VSTDogU3RyaW5nID0gIiR7ZXNjYXBlS3QobGlicmFyeVVybCl9Ig0KICAgICAgICAgICAgICAgIGNvbnN0IHZhbCBFTkdJTkU6IFN0cmluZyA9ICIke2VzY2FwZUt0KGVuZ2luZSl9Ig0KICAgICAgICAgICAgICAgIGNvbnN0IHZhbCBVUERBVEVfVVJMOiBTdHJpbmcgPSAiJHtlc2NhcGVLdCh1cGRhdGVVcmwpfSINCiAgICAgICAgICAgICAgICBjb25zdCB2YWwgRkVFREJBQ0tfVVJMOiBTdHJpbmcgPSAiJHtlc2NhcGVLdChmZWVkYmFja1VybCl9Ig0KICAgICAgICAgICAgICAgIGNvbnN0IHZhbCBTRVJWSUNFU19KU09OOiBTdHJpbmcgPSAiJHtlc2NhcGVLdChzZXJ2aWNlc0pzb24pfSINCiAgICAgICAgICAgICAgICBjb25zdCB2YWwgSElEREVOX1NFUlZJQ0VTOiBTdHJpbmcgPSAiJHtlc2NhcGVLdChoaWRkZW5TZXJ2aWNlcyl9Ig0KICAgICAgICAgICAgfQ0KICAgICAgICAgICAgIiIiLnRyaW1JbmRlbnQoKSArICJcbiIsDQogICAgICAgICAgICBDaGFyc2V0cy5VVEZfOCwNCiAgICAgICAgKQ0KICAgIH0NCn0NCg0KdmFsIGdlbmVyYXRlU2Nob29sQ29uZmlnID0gdGFza3MucmVnaXN0ZXI8R2VuZXJhdGVTY2hvb2xDb25maWdUYXNrPigiZ2VuZXJhdGVTY2hvb2xDb25maWciKSB7DQogICAgZ3JvdXAgPSAiYnVpbGQiDQogICAgZGVzY3JpcHRpb24gPSAi5LuO5qC555uu5b2VIHNjaG9vbC5qc29uIOeUn+aIkOacrOagoem7mOiupOmFjee9ruexuyBCdWlsZFNjaG9vbENvbmZpZy5rdOOAgiINCiAgICB2YWwgY2ZnRmlsZSA9IHJvb3RQcm9qZWN0LmxheW91dC5wcm9qZWN0RGlyZWN0b3J5LmZpbGUoInNjaG9vbC5qc29uIikNCiAgICBpZiAoY2ZnRmlsZS5hc0ZpbGUuZXhpc3RzKCkpIHsNCiAgICAgICAgc2Nob29sSnNvbkZpbGUuc2V0KGNmZ0ZpbGUpDQogICAgfQ0KICAgIG91dHB1dERpci5zZXQobGF5b3V0LmJ1aWxkRGlyZWN0b3J5LmRpcigiZ2VuZXJhdGVkL3NjaG9vbENvbmZpZyIpKQ0KfQ0KDQprb3RsaW4gew0KICAgIGNvbXBpbGVyT3B0aW9ucyB7DQogICAgICAgIGZyZWVDb21waWxlckFyZ3MuYWRkKCItWGV4cGVjdC1hY3R1YWwtY2xhc3NlcyIpDQogICAgfQ0KDQogICAgbGlzdE9mKA0KICAgICAgICBpb3NBcm02NCgpLA0KICAgICAgICBpb3NTaW11bGF0b3JBcm02NCgpDQogICAgKS5mb3JFYWNoIHsgaW9zVGFyZ2V0IC0+DQogICAgICAgIGlvc1RhcmdldC5iaW5hcmllcy5mcmFtZXdvcmsgew0KICAgICAgICAgICAgYmFzZU5hbWUgPSAiU2hhcmVkIg0KICAgICAgICAgICAgaXNTdGF0aWMgPSB0cnVlDQogICAgICAgIH0NCiAgICB9DQoNCiAgICBqdm0oKQ0KDQogICAgYW5kcm9pZCB7DQogICAgICAgIG5hbWVzcGFjZSA9ICJjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnNoYXJlZCINCiAgICAgICAgY29tcGlsZVNkayA9IGxpYnMudmVyc2lvbnMuYW5kcm9pZC5jb21waWxlU2RrLmdldCgpLnRvSW50KCkNCiAgICAgICAgbWluU2RrID0gbGlicy52ZXJzaW9ucy5hbmRyb2lkLm1pblNkay5nZXQoKS50b0ludCgpDQoNCiAgICAgICAgY29tcGlsZXJPcHRpb25zIHsNCiAgICAgICAgICAgIGp2bVRhcmdldCA9IEp2bVRhcmdldC5KVk1fMjENCiAgICAgICAgfQ0KICAgICAgICBhbmRyb2lkUmVzb3VyY2VzIHsNCiAgICAgICAgICAgIGVuYWJsZSA9IHRydWUNCiAgICAgICAgfQ0KICAgICAgICB3aXRoSG9zdFRlc3Qgew0KICAgICAgICAgICAgaXNJbmNsdWRlQW5kcm9pZFJlc291cmNlcyA9IHRydWUNCiAgICAgICAgfQ0KICAgIH0NCg0KICAgIHNvdXJjZVNldHMgew0KICAgICAgICBjb21tb25NYWluIHsNCiAgICAgICAgICAgIGtvdGxpbi5zcmNEaXIoZ2VuZXJhdGVTY2hvb2xDb25maWcubWFwIHsgaXQub3V0cHV0RGlyIH0pDQogICAgICAgICAgICBkZXBlbmRlbmNpZXMgew0KICAgICAgICAgICAgICAgIC8vIENvbXBvc2UgTXVsdGlwbGF0Zm9ybSDmoLjlv4MgVUkg5bqTDQogICAgICAgICAgICAgICAgaW1wbGVtZW50YXRpb24obGlicy5jb21wb3NlLnJ1bnRpbWUpDQogICAgICAgICAgICAgICAgaW1wbGVtZW50YXRpb24obGlicy5jb21wb3NlLmZvdW5kYXRpb24pDQogICAgICAgICAgICAgICAgaW1wbGVtZW50YXRpb24obGlicy5jb21wb3NlLm1hdGVyaWFsMykNCiAgICAgICAgICAgICAgICBpbXBsZW1lbnRhdGlvbihsaWJzLmNvbXBvc2UubWF0ZXJpYWwzLmFkYXB0aXZlKQ0KICAgICAgICAgICAgICAgIGltcGxlbWVudGF0aW9uKGxpYnMuY29tcG9zZS5tYXRlcmlhbDMuYWRhcHRpdmUubmF2aWdhdGlvbi5zdWl0ZSkNCiAgICAgICAgICAgICAgICBpbXBsZW1lbnRhdGlvbihsaWJzLmNvbXBvc2UudWkpDQogICAgICAgICAgICAgICAgaW1wbGVtZW50YXRpb24obGlicy5jb21wb3NlLmFuaW1hdGlvbikNCiAgICAgICAgICAgICAgICBpbXBsZW1lbnRhdGlvbihsaWJzLmNvbXBvc2UuY29tcG9uZW50cy5yZXNvdXJjZXMpDQogICAgICAgICAgICAgICAgaW1wbGVtZW50YXRpb24obGlicy5jb21wb3NlLnVpLnRvb2xpbmcucHJldmlldykNCg0KICAgICAgICAgICAgICAgIC8vIG1hdGVyaWFs6aKc6Imy5bqTDQogICAgICAgICAgICAgICAgaW1wbGVtZW50YXRpb24obGlicy5tYXRlcmlhbC5rb2xvci5tYXRlcmlhbDMpDQoNCiAgICAgICAgICAgICAgICAvLyBMaWZlY3ljbGUgJiBOYXZpZ2F0aW9uMyDlr7zoiKrkvZPns7sNCiAgICAgICAgICAgICAgICBpbXBsZW1lbnRhdGlvbihsaWJzLmFuZHJvaWR4LmxpZmVjeWNsZS52aWV3bW9kZWwuY29tcG9zZSkNCiAgICAgICAgICAgICAgICBpbXBsZW1lbnRhdGlvbihsaWJzLmFuZHJvaWR4LmxpZmVjeWNsZS5ydW50aW1lLmNvbXBvc2UpDQogICAgICAgICAgICAgICAgaW1wbGVtZW50YXRpb24obGlicy5hbmRyb2lkeC5uYXZpZ2F0aW9uMy51aSkNCiAgICAgICAgICAgICAgICBpbXBsZW1lbnRhdGlvbihsaWJzLmFuZHJvaWR4LmxpZmVjeWNsZS52aWV3bW9kZWwubmF2aWdhdGlvbjMpDQoNCiAgICAgICAgICAgICAgICAvLyBVSSDooaXlhYXlupMgKENvaWwgJiDlvIDmupDorrjlj68pDQogICAgICAgICAgICAgICAgaW1wbGVtZW50YXRpb24obGlicy5jb2lsLmNvbXBvc2UpDQogICAgICAgICAgICAgICAgaW1wbGVtZW50YXRpb24obGlicy5hYm91dGxpYnJhcmllcy5jb21wb3NlLm0zKQ0KDQogICAgICAgICAgICAgICAgLy8gS29pbiDkvp3otZbms6jlhaUNCiAgICAgICAgICAgICAgICBpbXBsZW1lbnRhdGlvbihwcm9qZWN0LmRlcGVuZGVuY2llcy5wbGF0Zm9ybShsaWJzLmtvaW4uYm9tKSkNCiAgICAgICAgICAgICAgICBpbXBsZW1lbnRhdGlvbihsaWJzLmtvaW4uY29yZSkNCiAgICAgICAgICAgICAgICBpbXBsZW1lbnRhdGlvbihsaWJzLmtvaW4uY29tcG9zZSkNCiAgICAgICAgICAgICAgICBpbXBsZW1lbnRhdGlvbihsaWJzLmtvaW4uY29tcG9zZS52aWV3bW9kZWwpDQoNCiAgICAgICAgICAgICAgICAvLyBTZXJpYWxpemF0aW9uICYg5bel5YW35bqTDQogICAgICAgICAgICAgICAgaW1wbGVtZW50YXRpb24obGlicy5rb3RsaW54LnNlcmlhbGl6YXRpb24uanNvbikNCiAgICAgICAgICAgICAgICBpbXBsZW1lbnRhdGlvbihsaWJzLmtvdGxpbnguc2VyaWFsaXphdGlvbi5jYm9yKQ0KICAgICAgICAgICAgICAgIGltcGxlbWVudGF0aW9uKGxpYnMua290bGlueC5kYXRldGltZSkNCiAgICAgICAgICAgICAgICBpbXBsZW1lbnRhdGlvbihsaWJzLmtnaXQpDQogICAgICAgICAgICAgICAgaW1wbGVtZW50YXRpb24obGlicy5va2lvKQ0KDQogICAgICAgICAgICAgICAgLy8gS3RvciDmoLjlv4PnvZHnu5zlupMNCiAgICAgICAgICAgICAgICBpbXBsZW1lbnRhdGlvbihsaWJzLmt0b3IuY2xpZW50LmNvcmUpDQogICAgICAgICAgICAgICAgaW1wbGVtZW50YXRpb24obGlicy5rdG9yLmNsaWVudC5sb2dnaW5nKQ0KICAgICAgICAgICAgICAgIGltcGxlbWVudGF0aW9uKGxpYnMua3Rvci5jbGllbnQuY29udGVudC5uZWdvdGlhdGlvbikNCiAgICAgICAgICAgICAgICBpbXBsZW1lbnRhdGlvbihsaWJzLmt0b3Iuc2VyaWFsaXphdGlvbi5rb3RsaW54Lmpzb24pDQogICAgICAgICAgICAgICAgaW1wbGVtZW50YXRpb24obGlicy5rdG9yLmNsaWVudC5hdXRoKQ0KICAgICAgICAgICAgICAgIGltcGxlbWVudGF0aW9uKGxpYnMua29pbi5hbm5vdGF0aW9ucykNCg0KICAgICAgICAgICAgICAgIC8vIFJvb20gMy4wICYgRGF0YVN0b3JlIOWtmOWCqA0KICAgICAgICAgICAgICAgIGltcGxlbWVudGF0aW9uKGxpYnMuYW5kcm9pZHgucm9vbTMucnVudGltZSkNCiAgICAgICAgICAgICAgICBpbXBsZW1lbnRhdGlvbihsaWJzLmFuZHJvaWR4LmRhdGFzdG9yZS5wcmVmZXJlbmNlcykNCiAgICAgICAgICAgICAgICBpbXBsZW1lbnRhdGlvbihsaWJzLmFuZHJvaWR4LmRhdGFzdG9yZS5jb3JlKQ0KDQogICAgICAgICAgICAgICAgLy8gV2lyZSBQcm90b2J1ZiDov5DooYzml7YNCiAgICAgICAgICAgICAgICBpbXBsZW1lbnRhdGlvbihsaWJzLndpcmUucnVudGltZSkNCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KDQogICAgICAgIGFuZHJvaWRNYWluLmRlcGVuZGVuY2llcyB7DQogICAgICAgICAgICBpbXBsZW1lbnRhdGlvbigiY29tLmdvb2dsZS56eGluZzpjb3JlOjMuNS4zIikNCiAgICAgICAgICAgIGltcGxlbWVudGF0aW9uKCJjb20uZ29vZ2xlLm1sa2l0OnRleHQtcmVjb2duaXRpb24tY2hpbmVzZToxNi4wLjEiKQ0KICAgICAgICAgICAgaW1wbGVtZW50YXRpb24oImNvbS5nb29nbGUubWxraXQ6YmFyY29kZS1zY2FubmluZzoxNy4zLjAiKQ0KICAgICAgICAgICAgaW1wbGVtZW50YXRpb24oImFuZHJvaWR4LmNhbWVyYTpjYW1lcmEtY29yZToxLjQuMCIpDQogICAgICAgICAgICBpbXBsZW1lbnRhdGlvbigiYW5kcm9pZHguY2FtZXJhOmNhbWVyYS1jYW1lcmEyOjEuNC4wIikNCiAgICAgICAgICAgIGltcGxlbWVudGF0aW9uKCJhbmRyb2lkeC5jYW1lcmE6Y2FtZXJhLWxpZmVjeWNsZToxLjQuMCIpDQogICAgICAgICAgICBpbXBsZW1lbnRhdGlvbigiYW5kcm9pZHguY2FtZXJhOmNhbWVyYS12aWV3OjEuNC4wIikNCiAgICAgICAgICAgIGltcGxlbWVudGF0aW9uKGxpYnMuYW5kcm9pZHguc3FsaXRlLmZyYW1ld29yaykNCiAgICAgICAgICAgIGltcGxlbWVudGF0aW9uKGxpYnMua3Rvci5jbGllbnQub2todHRwKQ0KICAgICAgICAgICAgaW1wbGVtZW50YXRpb24obGlicy5hbmRyb2lkeC53ZWJraXQpDQogICAgICAgICAgICBpbXBsZW1lbnRhdGlvbigiYW5kcm9pZHguY29yZTpjb3JlLWt0eDoxLjEzLjEiKQ0KICAgICAgICB9DQoNCiAgICAgICAganZtTWFpbi5kZXBlbmRlbmNpZXMgew0KICAgICAgICAgICAgaW1wbGVtZW50YXRpb24obGlicy5hbmRyb2lkeC5zcWxpdGUuYnVuZGxlZCkNCiAgICAgICAgICAgIGltcGxlbWVudGF0aW9uKGxpYnMua3Rvci5jbGllbnQub2todHRwKQ0KICAgICAgICAgICAgaW1wbGVtZW50YXRpb24obGlicy5udWNsZXVzLmNvcmUucnVudGltZSkNCiAgICAgICAgICAgIGltcGxlbWVudGF0aW9uKGxpYnMubnVjbGV1cy5kYXJrbW9kZS5kZXRlY3RvcikNCiAgICAgICAgICAgIGltcGxlbWVudGF0aW9uKGxpYnMuY29tbW9ucy5sYW5nMykNCiAgICAgICAgICAgIGltcGxlbWVudGF0aW9uKGxpYnMuZmlsZWtpdC5kaWFsb2dzLmNvbXBvc2UpDQogICAgICAgIH0NCg0KICAgICAgICBpb3NNYWluLmRlcGVuZGVuY2llcyB7DQogICAgICAgICAgICBpbXBsZW1lbnRhdGlvbihsaWJzLmFuZHJvaWR4LnNxbGl0ZS5mcmFtZXdvcmspDQogICAgICAgICAgICBpbXBsZW1lbnRhdGlvbihsaWJzLmt0b3IuY2xpZW50LmRhcndpbikNCiAgICAgICAgfQ0KDQogICAgICAgIGNvbW1vblRlc3QuZGVwZW5kZW5jaWVzIHsNCiAgICAgICAgICAgIGltcGxlbWVudGF0aW9uKGxpYnMua290bGluLnRlc3QpDQogICAgICAgICAgICBpbXBsZW1lbnRhdGlvbihsaWJzLmt0b3IuY2xpZW50Lm1vY2spDQogICAgICAgIH0NCg0KICAgICAgICBqdm1UZXN0LmRlcGVuZGVuY2llcyB7DQogICAgICAgICAgICBpbXBsZW1lbnRhdGlvbigib3JnLmpldGJyYWlucy5jb21wb3NlLnVpOnVpLXRlc3Q6MS4xMi4yIikNCiAgICAgICAgICAgIGltcGxlbWVudGF0aW9uKGNvbXBvc2UuZGVza3RvcC5jdXJyZW50T3MpDQogICAgICAgIH0NCiAgICB9DQp9DQoNCmNvbXBvc2UucmVzb3VyY2VzIHsNCiAgICBwdWJsaWNSZXNDbGFzcyA9IHRydWUNCn0NCg0KZGVwZW5kZW5jaWVzIHsNCiAgICBhbmRyb2lkUnVudGltZUNsYXNzcGF0aChsaWJzLmNvbXBvc2UudWkudG9vbGluZykNCiAgICBhZGQoImtzcEFuZHJvaWQiLCBsaWJzLmFuZHJvaWR4LnJvb20zLmNvbXBpbGVyKQ0KICAgIGFkZCgia3NwSnZtIiwgbGlicy5hbmRyb2lkeC5yb29tMy5jb21waWxlcikNCiAgICBhZGQoImtzcElvc0FybTY0IiwgbGlicy5hbmRyb2lkeC5yb29tMy5jb21waWxlcikNCiAgICBhZGQoImtzcElvc1NpbXVsYXRvckFybTY0IiwgbGlicy5hbmRyb2lkeC5yb29tMy5jb21waWxlcikNCn0NCg0KLy8g5a+85Ye656ys5LiJ5pa55L6d6LWW6K645Y+v5L+h5oGvDQphYm91dExpYnJhcmllcyB7DQogICAgZXhwb3J0IHsNCiAgICAgICAgb3V0cHV0UGF0aCA9IGZpbGUoInNyYy9jb21tb25NYWluL2NvbXBvc2VSZXNvdXJjZXMvZmlsZXMvYWJvdXRsaWJyYXJpZXMuanNvbiIpDQogICAgICAgIHByZXR0eVByaW50ID0gdHJ1ZQ0KICAgIH0NCiAgICBsaWJyYXJ5IHsNCiAgICAgICAgZHVwbGljYXRpb25Nb2RlID0gY29tLm1pa2VwZW56LmFib3V0bGlicmFyaWVzLnBsdWdpbi5EdXBsaWNhdGVNb2RlLk1FUkdFDQogICAgfQ0KfQ0KDQovLyBSb29tIDMuMCDmj5Lku7bphY3nva4gc2NoZW1hIOWvvOWHuui3r+W+hA0Kcm9vbTMgew0KICAgIHNjaGVtYURpcmVjdG9yeSgiJHByb2plY3REaXIvc2NoZW1hcyIpDQp9DQoNCi8vIFdpcmUg57yW6K+R6YWN572uDQp3aXJlIHsNCiAgICBzb3VyY2VQYXRoIHsNCiAgICAgICAgc3JjRGlyKCJzcmMvY29tbW9uTWFpbi9wcm90byIpDQogICAgfQ0KDQogICAga290bGluIHsNCiAgICAgICAgZXNjYXBlS290bGluS2V5d29yZHMgPSB0cnVlDQogICAgICAgIGVudW1Nb2RlID0gImVudW1fY2xhc3MiDQogICAgICAgIHJwY1JvbGUgPSAibm9uZSINCiAgICB9DQp9DQoNCi8vIOaJk+WMheemu+e6v+i1hOa6kCBUYXNrDQp2YWwgcGFja1NjaG9vbHNaaXAgPSB0YXNrcy5yZWdpc3RlcjxaaXA+KCJwYWNrU2Nob29sc1ppcCIpIHsNCiAgICBncm91cCA9ICJidWlsZCINCiAgICBkZXNjcmlwdGlvbiA9ICLlsIbnprvnur/pgILphY3otYTmupDmiZPljIXkuLogY29tcG9zZVJlc291cmNlcyBaSVAg6LWE5rqQ5paH5Lu244CCIg0KDQogICAgZnJvbShsYXlvdXQucHJvamVjdERpcmVjdG9yeS5kaXIoImFzc2V0cy9vZmZsaW5lX3JlcG8iKSkNCiAgICBkZXN0aW5hdGlvbkRpcmVjdG9yeS5zZXQobGF5b3V0LnByb2plY3REaXJlY3RvcnkuZGlyKCJzcmMvY29tbW9uTWFpbi9jb21wb3NlUmVzb3VyY2VzL2ZpbGVzIikpDQogICAgYXJjaGl2ZUZpbGVOYW1lLnNldCgib2ZmbGluZV9zY2hvb2xzLnppcCIpDQp9DQoNCi8vIOe7keWumueUn+aIkCBUYXNrIOiHsyBDb21wb3NlIFJlc291cmNlcyDnvJbor5HnlJ/lkb3lkajmnJ8NCnZhbCBleHBvcnRMaWJyYXJ5RGVmaW5pdGlvbnMgPSB0YXNrcy5uYW1lZCgiZXhwb3J0TGlicmFyeURlZmluaXRpb25zIikNCg0KdGFza3MubWF0Y2hpbmcgew0KICAgIGl0Lm5hbWUuc3RhcnRzV2l0aCgiZ2VuZXJhdGVDb21wb3NlUmVzQ2xhc3MiKSB8fA0KICAgICAgICAgICAgaXQubmFtZS5zdGFydHNXaXRoKCJjb3B5Tm9uWG1sVmFsdWVSZXNvdXJjZXMiKSB8fA0KICAgICAgICAgICAgaXQubmFtZS5zdGFydHNXaXRoKCJwcmVwYXJlQ29tcG9zZVJlc291cmNlcyIpDQp9LmNvbmZpZ3VyZUVhY2ggew0KICAgIGRlcGVuZHNPbihwYWNrU2Nob29sc1ppcCkNCiAgICBkZXBlbmRzT24oZXhwb3J0TGlicmFyeURlZmluaXRpb25zKQ0KfQ0K
+import groovy.json.JsonOutput
+import groovy.json.JsonSlurper
+import org.jetbrains.kotlin.gradle.dsl.JvmTarget
+
+plugins {
+    alias(libs.plugins.kotlin.multiplatform)
+    alias(libs.plugins.android.multiplatform.library)
+    alias(libs.plugins.compose.multiplatform)
+    alias(libs.plugins.kotlin.compose)
+    alias(libs.plugins.ksp)
+    alias(libs.plugins.kotlin.serialization)
+    alias(libs.plugins.koin.compiler)
+    alias(libs.plugins.androidx.room3)
+    alias(libs.plugins.wire)
+    alias(libs.plugins.aboutLibraries)
+}
+
+abstract class GenerateSchoolConfigTask : DefaultTask() {
+    @get:InputFile
+    @get:Optional
+    abstract val schoolJsonFile: RegularFileProperty
+
+    @get:OutputDirectory
+    abstract val outputDir: DirectoryProperty
+
+    private fun escapeKt(raw: String): String =
+        raw.replace("\\", "\\\\").replace("\"", "\\\"").replace("$", "\\$").replace("\n", "").replace("\r", "")
+
+    @TaskAction
+    fun generate() {
+        val file = schoolJsonFile.orNull?.asFile
+        @Suppress("UNCHECKED_CAST")
+        val map: Map<String, Any?> = try {
+            if (file != null && file.exists()) {
+                JsonSlurper().parseText(file.readText(Charsets.UTF_8)) as? Map<String, Any?> ?: emptyMap()
+            } else {
+                emptyMap()
+            }
+        } catch (_: Exception) {
+            emptyMap()
+        }
+        val id = (map["id"] as? String).orEmpty().trim().lowercase()
+            .replace(Regex("[^a-z0-9]"), "").ifEmpty { "universal" }
+        val appName = (map["appName"] as? String).orEmpty().trim().ifEmpty { "brave课表通用版" }
+        val schoolName = (map["schoolName"] as? String).orEmpty().trim()
+        val jwxtUrl = (map["jwxtUrl"] as? String).orEmpty().trim()
+        val freeRoomUrl = (map["freeRoomUrl"] as? String).orEmpty().trim()
+        val portalUrl = (map["portalUrl"] as? String).orEmpty().trim()
+        val libraryUrl = (map["libraryUrl"] as? String).orEmpty().trim()
+        val engine = (map["engine"] as? String).orEmpty().trim().lowercase().ifEmpty { "auto" }
+        val updateUrl = (map["updateUrl"] as? String).orEmpty().trim()
+        val feedbackUrl = (map["feedbackUrl"] as? String).orEmpty().trim()
+        val servicesJson = (map["services"] as? List<*>)
+            ?.takeIf { it.isNotEmpty() }
+            ?.let { JsonOutput.toJson(it) }
+            .orEmpty()
+        val hiddenServices = (map["hiddenServiceIds"] as? List<*>)
+            ?.mapNotNull { (it as? String)?.trim()?.lowercase()?.takeIf { s -> s.isNotEmpty() } }
+            ?.joinToString(",")
+            .orEmpty()
+
+        val target = outputDir.get().file("com/xingheyuzhuan/shiguangschedule/ui/campus/freeroom/BuildSchoolConfig.kt").asFile
+        target.parentFile.mkdirs()
+        target.writeText(
+            """
+            package com.xingheyuzhuan.shiguangschedule.ui.campus.freeroom
+
+            /** 由根目录 school.json 自动生成，无需手动编辑。 */
+            internal object BuildSchoolConfig {
+                const val ID: String = "${escapeKt(id)}"
+                const val APP_NAME: String = "${escapeKt(appName)}"
+                const val SCHOOL_NAME: String = "${escapeKt(schoolName)}"
+                const val JWXT_URL: String = "${escapeKt(jwxtUrl)}"
+                const val FREE_ROOM_URL: String = "${escapeKt(freeRoomUrl)}"
+                const val PORTAL_URL: String = "${escapeKt(portalUrl)}"
+                const val LIBRARY_URL: String = "${escapeKt(libraryUrl)}"
+                const val ENGINE: String = "${escapeKt(engine)}"
+                const val UPDATE_URL: String = "${escapeKt(updateUrl)}"
+                const val FEEDBACK_URL: String = "${escapeKt(feedbackUrl)}"
+                const val SERVICES_JSON: String = "${escapeKt(servicesJson)}"
+                const val HIDDEN_SERVICES: String = "${escapeKt(hiddenServices)}"
+            }
+            """.trimIndent() + "\n",
+            Charsets.UTF_8,
+        )
+    }
+}
+
+val generateSchoolConfig = tasks.register<GenerateSchoolConfigTask>("generateSchoolConfig") {
+    group = "build"
+    description = "从根目录 school.json 生成本校默认配置类 BuildSchoolConfig.kt。"
+    val cfgFile = rootProject.layout.projectDirectory.file("school.json")
+    if (cfgFile.asFile.exists()) {
+        schoolJsonFile.set(cfgFile)
+    }
+    outputDir.set(layout.buildDirectory.dir("generated/schoolConfig"))
+}
+
+kotlin {
+    compilerOptions {
+        freeCompilerArgs.add("-Xexpect-actual-classes")
+    }
+
+    listOf(
+        iosArm64(),
+        iosSimulatorArm64()
+    ).forEach { iosTarget ->
+        iosTarget.binaries.framework {
+            baseName = "Shared"
+            isStatic = true
+        }
+    }
+
+    jvm()
+
+    android {
+        namespace = "com.xingheyuzhuan.shiguangschedule.shared"
+        compileSdk = libs.versions.android.compileSdk.get().toInt()
+        minSdk = libs.versions.android.minSdk.get().toInt()
+
+        compilerOptions {
+            jvmTarget = JvmTarget.JVM_21
+        }
+        androidResources {
+            enable = true
+        }
+        withHostTest {
+            isIncludeAndroidResources = true
+        }
+    }
+
+    sourceSets {
+        commonMain {
+            kotlin.srcDir(generateSchoolConfig.map { it.outputDir })
+            dependencies {
+                // Compose Multiplatform 核心 UI 库
+                implementation(libs.compose.runtime)
+                implementation(libs.compose.foundation)
+                implementation(libs.compose.material3)
+                implementation(libs.compose.material3.adaptive)
+                implementation(libs.compose.material3.adaptive.navigation.suite)
+                implementation(libs.compose.ui)
+                implementation(libs.compose.animation)
+                implementation(libs.compose.components.resources)
+                implementation(libs.compose.ui.tooling.preview)
+
+                // material颜色库
+                implementation(libs.material.kolor.material3)
+
+                // Lifecycle & Navigation3 导航体系
+                implementation(libs.androidx.lifecycle.viewmodel.compose)
+                implementation(libs.androidx.lifecycle.runtime.compose)
+                implementation(libs.androidx.navigation3.ui)
+                implementation(libs.androidx.lifecycle.viewmodel.navigation3)
+
+                // UI 补充库 (Coil & 开源许可)
+                implementation(libs.coil.compose)
+                implementation(libs.aboutlibraries.compose.m3)
+
+                // Koin 依赖注入
+                implementation(project.dependencies.platform(libs.koin.bom))
+                implementation(libs.koin.core)
+                implementation(libs.koin.compose)
+                implementation(libs.koin.compose.viewmodel)
+
+                // Serialization & 工具库
+                implementation(libs.kotlinx.serialization.json)
+                implementation(libs.kotlinx.serialization.cbor)
+                implementation(libs.kotlinx.datetime)
+                implementation(libs.kgit)
+                implementation(libs.okio)
+
+                // Ktor 核心网络库
+                implementation(libs.ktor.client.core)
+                implementation(libs.ktor.client.logging)
+                implementation(libs.ktor.client.content.negotiation)
+                implementation(libs.ktor.serialization.kotlinx.json)
+                implementation(libs.ktor.client.auth)
+                implementation(libs.koin.annotations)
+
+                // Room 3.0 & DataStore 存储
+                implementation(libs.androidx.room3.runtime)
+                implementation(libs.androidx.datastore.preferences)
+                implementation(libs.androidx.datastore.core)
+
+                // Wire Protobuf 运行时
+                implementation(libs.wire.runtime)
+            }
+        }
+
+        androidMain.dependencies {
+            implementation("com.google.zxing:core:3.5.3")
+            implementation("com.google.mlkit:text-recognition-chinese:16.0.1")
+            implementation("com.google.mlkit:barcode-scanning:17.3.0")
+            implementation("androidx.camera:camera-core:1.4.0")
+            implementation("androidx.camera:camera-camera2:1.4.0")
+            implementation("androidx.camera:camera-lifecycle:1.4.0")
+            implementation("androidx.camera:camera-view:1.4.0")
+            implementation(libs.androidx.sqlite.framework)
+            implementation(libs.ktor.client.okhttp)
+            implementation(libs.androidx.webkit)
+            implementation("androidx.core:core-ktx:1.13.1")
+        }
+
+        jvmMain.dependencies {
+            implementation(libs.androidx.sqlite.bundled)
+            implementation(libs.ktor.client.okhttp)
+            implementation(libs.nucleus.core.runtime)
+            implementation(libs.nucleus.darkmode.detector)
+            implementation(libs.commons.lang3)
+            implementation(libs.filekit.dialogs.compose)
+        }
+
+        iosMain.dependencies {
+            implementation(libs.androidx.sqlite.framework)
+            implementation(libs.ktor.client.darwin)
+        }
+
+        commonTest.dependencies {
+            implementation(libs.kotlin.test)
+            implementation(libs.ktor.client.mock)
+        }
+
+        jvmTest.dependencies {
+            implementation("org.jetbrains.compose.ui:ui-test:1.12.2")
+            implementation(compose.desktop.currentOs)
+        }
+    }
+}
+
+compose.resources {
+    publicResClass = true
+}
+
+dependencies {
+    androidRuntimeClasspath(libs.compose.ui.tooling)
+    add("kspAndroid", libs.androidx.room3.compiler)
+    add("kspJvm", libs.androidx.room3.compiler)
+    add("kspIosArm64", libs.androidx.room3.compiler)
+    add("kspIosSimulatorArm64", libs.androidx.room3.compiler)
+}
+
+// 导出第三方依赖许可信息
+aboutLibraries {
+    export {
+        outputPath = file("src/commonMain/composeResources/files/aboutlibraries.json")
+        prettyPrint = true
+    }
+    library {
+        duplicationMode = com.mikepenz.aboutlibraries.plugin.DuplicateMode.MERGE
+    }
+}
+
+// Room 3.0 插件配置 schema 导出路径
+room3 {
+    schemaDirectory("$projectDir/schemas")
+}
+
+// Wire 编译配置
+wire {
+    sourcePath {
+        srcDir("src/commonMain/proto")
+    }
+
+    kotlin {
+        escapeKotlinKeywords = true
+        enumMode = "enum_class"
+        rpcRole = "none"
+    }
+}
+
+// 打包离线资源 Task
+val packSchoolsZip = tasks.register<Zip>("packSchoolsZip") {
+    group = "build"
+    description = "将离线适配资源打包为 composeResources ZIP 资源文件。"
+
+    from(layout.projectDirectory.dir("assets/offline_repo"))
+    destinationDirectory.set(layout.projectDirectory.dir("src/commonMain/composeResources/files"))
+    archiveFileName.set("offline_schools.zip")
+}
+
+// 绑定生成 Task 至 Compose Resources 编译生命周期
+val exportLibraryDefinitions = tasks.named("exportLibraryDefinitions")
+
+tasks.matching {
+    it.name.startsWith("generateComposeResClass") ||
+            it.name.startsWith("copyNonXmlValueResources") ||
+            it.name.startsWith("prepareComposeResources")
+}.configureEach {
+    dependsOn(packSchoolsZip)
+    dependsOn(exportLibraryDefinitions)
+}

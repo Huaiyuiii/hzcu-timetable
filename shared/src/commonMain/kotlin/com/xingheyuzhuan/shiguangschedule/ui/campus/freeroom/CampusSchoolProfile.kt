@@ -1,1 +1,219 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLmNhbXB1cy5mcmVlcm9vbQ0KDQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS5kYXRhLmNhbXB1cy5kZXZpY2UuQ2FtcHVzQ3JlZGVudGlhbFN0b3JlDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLm11dGFibGVJbnRTdGF0ZU9mDQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS51aS5zY2hvb2xzZWxlY3Rpb24ubGlzdC5TY2hvb2xJbXBvcnRVcmwNCg0KLyoqDQogKiDmlZnliqHns7vnu5/lhoXmoLjnsbvlnovvvJrlhrPlrprnqbrmlZnlrqTmn6Xor6Lkvb/nlKjlk6rlpZfmjqXlj6PljY/orq7jgIINCiAqDQogKiDmlK/mjIHmlrDmraPmlrnjgIHmoJHnu7TlkozlvLrmmbrjgILml6Dms5Xor4bliKvml7bkvb/nlKjnvZHpobXmqKHlvI/jgIINCiAqLw0KaW50ZXJuYWwgZW51bSBjbGFzcyBBY2FkZW1pY0VuZ2luZSh2YWwgaWQ6IFN0cmluZywgdmFsIGxhYmVsOiBTdHJpbmcpIHsNCiAgICBBVVRPKCJhdXRvIiwgIuiHquWKqOivhuWIqyIpLA0KICAgIFpGU09GVCgiemZzb2Z0IiwgIuaWsOato+aWueaVmeWKoSAoL2p3Z2x4dCkiKSwNCiAgICBFQU1TKCJlYW1zIiwgIuagkee7tOaVmeWKoSAoL2VhbXMpIiksDQogICAgUVooInF6IiwgIuW8uuaZuuaVmeWKoSAoL2pzeHNkKSIpLA0KICAgIFdFQl9PTkxZKCJ3ZWIiLCAi6YCa55So572R6aG15qih5byPIik7DQoNCiAgICBjb21wYW5pb24gb2JqZWN0IHsNCiAgICAgICAgZnVuIGZyb21JZChyYXc6IFN0cmluZz8pOiBBY2FkZW1pY0VuZ2luZSA9DQogICAgICAgICAgICBlbnRyaWVzLmZpcnN0T3JOdWxsIHsgaXQuaWQuZXF1YWxzKHJhdywgaWdub3JlQ2FzZSA9IHRydWUpIH0gPzogQVVUTw0KICAgIH0NCn0NCg0KLyoqIOS4gOaJgOmrmOagoeeahOmAmueUqOmFjee9ru+8iOeUqOS6juepuuaVmeWupOafpeivouOAgeW4uOeUqOacjeWKoeS4juaIkOe7qeWFpeWPo++8ieOAgiAqLw0KaW50ZXJuYWwgZGF0YSBjbGFzcyBDYW1wdXNTY2hvb2xQcm9maWxlKA0KICAgIHZhbCBpZDogU3RyaW5nLA0KICAgIHZhbCBuYW1lOiBTdHJpbmcsDQogICAgdmFsIGp3eHRVcmw6IFN0cmluZywNCiAgICB2YWwgZnJlZVJvb21Vcmw6IFN0cmluZyA9ICIiLA0KICAgIHZhbCBwb3J0YWxVcmw6IFN0cmluZyA9ICIiLA0KICAgIHZhbCBsaWJyYXJ5VXJsOiBTdHJpbmcgPSAiIiwNCiAgICB2YWwgZW5naW5lOiBBY2FkZW1pY0VuZ2luZSA9IEFjYWRlbWljRW5naW5lLkFVVE8sDQogICAgdmFsIGlzQ3VzdG9tOiBCb29sZWFuID0gZmFsc2UsDQopIHsNCiAgICAvKiog5a6e6ZmF55Sf5pWI55qE56m65pWZ5a6k6LW35aeL5Zyw5Z2A77ya5LyY5YWI55So5pi+5byP6YWN572u55qE56m65pWZ5a6k6aG177yM5YW25qyh5pWZ5Yqh5YWl5Y+j44CCICovDQogICAgdmFsIGVmZmVjdGl2ZUVudHJ5VXJsOiBTdHJpbmcNCiAgICAgICAgZ2V0KCkgPSBqd3h0VXJsLmlmQmxhbmsgeyBmcmVlUm9vbVVybCB9DQoNCiAgICAvKiog55m75b2V5ZCO5bu66K6u6Lez6L2s55qE56m65pWZ5a6k6aG16Z2i77yI572R6aG15qih5byPIC8g5YWc5bqV55u06L6+77yJ44CCICovDQogICAgZnVuIHJlc29sdmVkRnJlZVJvb21QYWdlVXJsKGN1cnJlbnRPcmlnaW46IFN0cmluZyA9ICIiKTogU3RyaW5nIHsNCiAgICAgICAgaWYgKGZyZWVSb29tVXJsLmlzTm90QmxhbmsoKSkgcmV0dXJuIGZyZWVSb29tVXJsDQogICAgICAgIHZhbCBvcmlnaW4gPSBjdXJyZW50T3JpZ2luLmlmQmxhbmsgeyBleHRyYWN0T3JpZ2luKGp3eHRVcmwpIH0NCiAgICAgICAgaWYgKG9yaWdpbi5pc0JsYW5rKCkpIHJldHVybiBqd3h0VXJsDQogICAgICAgIHJldHVybiB3aGVuIChkZXRlY3RBY2FkZW1pY0VuZ2luZShqd3h0VXJsLCBlbmdpbmUpKSB7DQogICAgICAgICAgICBBY2FkZW1pY0VuZ2luZS5aRlNPRlQgLT4gIiRvcmlnaW4vandnbHh0L2NkankvY2RqeV9jeEt4Y2RsYi5odG1sIg0KICAgICAgICAgICAgQWNhZGVtaWNFbmdpbmUuRUFNUyAtPiAiJG9yaWdpbi9lYW1zL2NsYXNzcm9vbS9hcHBseS9mcmVlLmFjdGlvbiINCiAgICAgICAgICAgIEFjYWRlbWljRW5naW5lLlFaIC0+ICIkb3JpZ2luL2pzeHNkL2tieHgva3hqc19xdWVyeSINCiAgICAgICAgICAgIGVsc2UgLT4gand4dFVybA0KICAgICAgICB9DQogICAgfQ0KfQ0KDQppbnRlcm5hbCBvYmplY3QgUHJlc2V0U2Nob29scyB7DQogICAgdmFsIEpYVVRDTSA9IENhbXB1c1NjaG9vbFByb2ZpbGUoDQogICAgICAgIGlkID0gImp4dXRjbSIsDQogICAgICAgIG5hbWUgPSAi5rGf6KW/5Lit5Yy76I2v5aSn5a2mIiwNCiAgICAgICAgand4dFVybCA9ICJodHRwczovL2ppYW93dS5qeHV0Y20uZWR1LmNuLyIsDQogICAgICAgIHBvcnRhbFVybCA9ICJodHRwOi8vcG9ydGFsLmp4dXRjbS5lZHUuY24iLA0KICAgICAgICBsaWJyYXJ5VXJsID0gImh0dHBzOi8vbGliLmp4dXRjbS5lZHUuY24iLA0KICAgICAgICBlbmdpbmUgPSBBY2FkZW1pY0VuZ2luZS5BVVRPLA0KICAgICkNCg0KICAgIHZhbCBDVEdVID0gQ2FtcHVzU2Nob29sUHJvZmlsZSgNCiAgICAgICAgaWQgPSAiY3RndSIsDQogICAgICAgIG5hbWUgPSAi5LiJ5bOh5aSn5a2mIiwNCiAgICAgICAgand4dFVybCA9ICJodHRwOi8vand4dC5jdGd1LmVkdS5jbi8iLA0KICAgICAgICBwb3J0YWxVcmwgPSAiaHR0cHM6Ly9wb3J0YWwuY3RndS5lZHUuY24vIiwNCiAgICAgICAgbGlicmFyeVVybCA9ICJodHRwczovL2xpYi5jdGd1LmVkdS5jbi8iLA0KICAgICAgICBlbmdpbmUgPSBBY2FkZW1pY0VuZ2luZS5BVVRPLA0KICAgICkNCg0KICAgIHZhbCBCVUlMRF9DVVNUT006IENhbXB1c1NjaG9vbFByb2ZpbGU/ID0NCiAgICAgICAgaWYgKEJ1aWxkU2Nob29sQ29uZmlnLklEICE9ICJ1bml2ZXJzYWwiICYmIEJ1aWxkU2Nob29sQ29uZmlnLkpXWFRfVVJMLmlzTm90QmxhbmsoKSkgew0KICAgICAgICAgICAgdmFsIGNsZWFuSnd4dCA9IG5vcm1hbGl6ZVNjaG9vbFVybChCdWlsZFNjaG9vbENvbmZpZy5KV1hUX1VSTCkNCiAgICAgICAgICAgIGlmIChjbGVhbkp3eHQuaXNOb3RCbGFuaygpKSB7DQogICAgICAgICAgICAgICAgdmFsIGJhc2VQcmVzZXQgPSBsaXN0T2YoSlhVVENNLCBDVEdVKS5maXJzdE9yTnVsbCB7IGl0LmlkID09IEJ1aWxkU2Nob29sQ29uZmlnLklEIH0NCiAgICAgICAgICAgICAgICBDYW1wdXNTY2hvb2xQcm9maWxlKA0KICAgICAgICAgICAgICAgICAgICBpZCA9IEJ1aWxkU2Nob29sQ29uZmlnLklELA0KICAgICAgICAgICAgICAgICAgICBuYW1lID0gQnVpbGRTY2hvb2xDb25maWcuU0NIT09MX05BTUUuaWZCbGFuayB7IGJhc2VQcmVzZXQ/Lm5hbWUgPzogQnVpbGRTY2hvb2xDb25maWcuQVBQX05BTUUgfSwNCiAgICAgICAgICAgICAgICAgICAgand4dFVybCA9IGNsZWFuSnd4dCwNCiAgICAgICAgICAgICAgICAgICAgZnJlZVJvb21VcmwgPSBub3JtYWxpemVTY2hvb2xVcmwoQnVpbGRTY2hvb2xDb25maWcuRlJFRV9ST09NX1VSTCkuaWZCbGFuayB7IGJhc2VQcmVzZXQ/LmZyZWVSb29tVXJsLm9yRW1wdHkoKSB9LA0KICAgICAgICAgICAgICAgICAgICBwb3J0YWxVcmwgPSBub3JtYWxpemVTY2hvb2xVcmwoQnVpbGRTY2hvb2xDb25maWcuUE9SVEFMX1VSTCkuaWZCbGFuayB7IGJhc2VQcmVzZXQ/LnBvcnRhbFVybC5vckVtcHR5KCkgfSwNCiAgICAgICAgICAgICAgICAgICAgbGlicmFyeVVybCA9IG5vcm1hbGl6ZVNjaG9vbFVybChCdWlsZFNjaG9vbENvbmZpZy5MSUJSQVJZX1VSTCkuaWZCbGFuayB7IGJhc2VQcmVzZXQ/LmxpYnJhcnlVcmwub3JFbXB0eSgpIH0sDQogICAgICAgICAgICAgICAgICAgIGVuZ2luZSA9IEFjYWRlbWljRW5naW5lLmZyb21JZChCdWlsZFNjaG9vbENvbmZpZy5FTkdJTkUpLA0KICAgICAgICAgICAgICAgICAgICBpc0N1c3RvbSA9IGZhbHNlLA0KICAgICAgICAgICAgICAgICkNCiAgICAgICAgICAgIH0gZWxzZSBudWxsDQogICAgICAgIH0gZWxzZSBudWxsDQoNCiAgICB2YWwgQUxMOiBMaXN0PENhbXB1c1NjaG9vbFByb2ZpbGU+ID0gYnVpbGRMaXN0IHsNCiAgICAgICAgQlVJTERfQ1VTVE9NPy5sZXQgeyBhZGQoaXQpIH0NCiAgICAgICAgbGlzdE9mKEpYVVRDTSwgQ1RHVSkuZm9yRWFjaCB7IHByZXNldCAtPg0KICAgICAgICAgICAgaWYgKG5vbmUgeyBpdC5pZCA9PSBwcmVzZXQuaWQgfSkgYWRkKHByZXNldCkNCiAgICAgICAgfQ0KICAgIH0NCg0KICAgIHZhbCBERUZBVUxUOiBDYW1wdXNTY2hvb2xQcm9maWxlID0gQlVJTERfQ1VTVE9NID86IEpYVVRDTQ0KDQogICAgZnVuIGJ5SWQoaWQ6IFN0cmluZz8pOiBDYW1wdXNTY2hvb2xQcm9maWxlPyA9DQogICAgICAgIEFMTC5maXJzdE9yTnVsbCB7IGl0LmlkID09IGlkIH0NCn0NCg0KLyoqIOS7juWujOaVtCBVUkwg5o+Q5Y+WIHNjaGVtZTovL2hvc3RbOnBvcnRd44CCICovDQppbnRlcm5hbCBmdW4gZXh0cmFjdE9yaWdpbih1cmw6IFN0cmluZyk6IFN0cmluZyB7DQogICAgdmFsIHRyaW1tZWQgPSB1cmwudHJpbSgpDQogICAgdmFsIHNjaGVtZUlkeCA9IHRyaW1tZWQuaW5kZXhPZigiOi8vIikNCiAgICBpZiAoc2NoZW1lSWR4IDwgMCkgcmV0dXJuICIiDQogICAgdmFsIGVuZCA9IHRyaW1tZWQuaW5kZXhPZkFueShjaGFyQXJyYXlPZignLycsICc/JywgJyMnKSwgc2NoZW1lSWR4ICsgMykNCiAgICByZXR1cm4gaWYgKGVuZCA8IDApIHRyaW1tZWQgZWxzZSB0cmltbWVkLnN1YnN0cmluZygwLCBlbmQpDQp9DQoNCi8qKiDop4TojIPljJbnlKjmiLfovpPlhaXnmoTnvZHlnYDvvIznvLrlsJHljY/orq7ml7bpu5jorqTooaUgaHR0cHM6Ly/jgIIgKi8NCmludGVybmFsIGZ1biBub3JtYWxpemVTY2hvb2xVcmwocmF3OiBTdHJpbmcpOiBTdHJpbmcgPSBTY2hvb2xJbXBvcnRVcmwucGFyc2UocmF3KT8uZnVsbFVybC5vckVtcHR5KCkNCg0KLyoqDQogKiDmjIkgVVJMIOeJueW+geS4jumFjee9ruivhuWIq+aVmeWKoeW8leaTjuOAgg0KICog5a6e5pe2IFVSTCDmmI7noa7okL3lhaUgL2p3Z2x4dOOAgS9lYW1z44CBL2pzeHNkIOaXtuS8mOWFiOaMieecn+Wunui3r+W+hOivhuWIq+OAgg0KICovDQppbnRlcm5hbCBmdW4gZGV0ZWN0QWNhZGVtaWNFbmdpbmUoDQogICAgdXJsOiBTdHJpbmcsDQogICAgY29uZmlndXJlZDogQWNhZGVtaWNFbmdpbmUgPSBBY2FkZW1pY0VuZ2luZS5BVVRPLA0KKTogQWNhZGVtaWNFbmdpbmUgew0KICAgIHZhbCBsb3dlciA9IHVybC5sb3dlcmNhc2UoKQ0KICAgIHJldHVybiB3aGVuIHsNCiAgICAgICAgIi9qd2dseHQiIGluIGxvd2VyIC0+IEFjYWRlbWljRW5naW5lLlpGU09GVA0KICAgICAgICAiL2VhbXMiIGluIGxvd2VyIC0+IEFjYWRlbWljRW5naW5lLkVBTVMNCiAgICAgICAgIi9qc3hzZCIgaW4gbG93ZXIgLT4gQWNhZGVtaWNFbmdpbmUuUVoNCiAgICAgICAgY29uZmlndXJlZCAhPSBBY2FkZW1pY0VuZ2luZS5BVVRPIC0+IGNvbmZpZ3VyZWQNCiAgICAgICAgZWxzZSAtPiBBY2FkZW1pY0VuZ2luZS5XRUJfT05MWQ0KICAgIH0NCn0NCg0KLyoqDQogKiDliKTmlq3lvZPliY0gV2ViVmlldyBVUkwg5piv5ZCm5LuN5aSE5LqO57uf5LiA6Lqr5Lu96K6k6K+BIC8g5pWZ5Yqh55m75b2V6aG144CCDQogKi8NCmludGVybmFsIGZ1biBpc0FjYWRlbWljTG9naW5VcmwodXJsOiBTdHJpbmcpOiBCb29sZWFuIHsNCiAgICB2YWwgbG93ZXIgPSB1cmwubG93ZXJjYXNlKCkNCiAgICBpZiAobG93ZXIuaXNCbGFuaygpIHx8IGxvd2VyID09ICJhYm91dDpibGFuayIpIHJldHVybiB0cnVlDQogICAgdmFsIGxvZ2luU2lnbmFscyA9IGxpc3RPZigNCiAgICAgICAgImF1dGhzZXJ2ZXIiLA0KICAgICAgICAiL2Nhcy9sb2dpbiIsDQogICAgICAgICIvc3NvL2xvZ2luIiwNCiAgICAgICAgImxvZ2luX3Nsb2dpbiIsDQogICAgICAgICIvZWFtcy9sb2dpbiIsDQogICAgICAgICIvanN4c2QveGsvbG9naW50byIsDQogICAgICAgICIvanN4c2QvbG9naW4iLA0KICAgICAgICAiaWRzLmp4dXRjbSIsDQogICAgICAgICJ1bmlmaWVkbG9naW4iLA0KICAgICAgICAib2F1dGgvYXV0aG9yaXplIiwNCiAgICApDQogICAgcmV0dXJuIGxvZ2luU2lnbmFscy5hbnkgeyBpdCBpbiBsb3dlciB9DQp9DQoNCi8qKiDmnKzlnLDmjIHkuYXljJblvZPliY3pgInkuK3nmoTlrabmoKHphY3nva7jgIIgKi8NCmludGVybmFsIG9iamVjdCBDYW1wdXNTY2hvb2xQcm9maWxlU3RvcmUgew0KICAgIHByaXZhdGUgY29uc3QgdmFsIFBST1ZJREVSID0gInVuaXZlcnNhbF9zY2hvb2wiDQogICAgdmFsIHJldmlzaW9uID0gbXV0YWJsZUludFN0YXRlT2YoMCkNCg0KICAgIGZ1biBsb2FkKHN0b3JlOiBDYW1wdXNDcmVkZW50aWFsU3RvcmUpOiBDYW1wdXNTY2hvb2xQcm9maWxlIHsNCiAgICAgICAgdmFsIHNhdmVkID0gc3RvcmUucmVhZChQUk9WSURFUikNCiAgICAgICAgdmFsIGlkID0gc2F2ZWRbImlkIl0ub3JFbXB0eSgpDQogICAgICAgIGlmIChpZC5pc0JsYW5rKCkpIHsNCiAgICAgICAgICAgIC8vIOWumuWItuWMhem7mOiupOebtOaOpeS9v+eUqCBzY2hvb2wuanNvbiDms6jlhaXnmoTmnKzmoKHphY3nva7vvJvpgJrnlKjljIXpu5jorqTmsZ/opb/kuK3ljLvoja/lpKflrabvvIzpmo/ml7blj6/liIfmjaINCiAgICAgICAgICAgIHJldHVybiBQcmVzZXRTY2hvb2xzLkRFRkFVTFQNCiAgICAgICAgfQ0KICAgICAgICB2YWwgcHJlc2V0ID0gUHJlc2V0U2Nob29scy5ieUlkKGlkKQ0KICAgICAgICBpZiAocHJlc2V0ICE9IG51bGwgJiYgc2F2ZWRbImlzQ3VzdG9tIl0gIT0gInRydWUiKSB7DQogICAgICAgICAgICB2YWwgc2F2ZWRGcmVlUm9vbVVybCA9IHNhdmVkWyJmcmVlUm9vbVVybCJdPy50YWtlSWYgew0KICAgICAgICAgICAgICAgIGl0LmlzTm90QmxhbmsoKSAmJg0KICAgICAgICAgICAgICAgICAgICAhKGlkID09ICJqeHV0Y20iICYmDQogICAgICAgICAgICAgICAgICAgICAgICBpdCA9PSAiaHR0cHM6Ly9qd3h0Lmp4dXRjbS5lZHUuY24vandnbHh0L2NkankvY2RqeV9jeEt4Y2RsYi5odG1sIikNCiAgICAgICAgICAgIH0NCiAgICAgICAgICAgIHJldHVybiBwcmVzZXQuY29weSgNCiAgICAgICAgICAgICAgICBmcmVlUm9vbVVybCA9IHNhdmVkRnJlZVJvb21VcmwgPzogcHJlc2V0LmZyZWVSb29tVXJsLA0KICAgICAgICAgICAgKQ0KICAgICAgICB9DQogICAgICAgIHZhbCBuYW1lID0gc2F2ZWRbIm5hbWUiXS5vckVtcHR5KCkuaWZCbGFuayB7ICLoh6rlrprkuYnlrabmoKEiIH0NCiAgICAgICAgdmFsIGp3eHRVcmwgPSBzYXZlZFsiand4dFVybCJdLm9yRW1wdHkoKQ0KICAgICAgICB2YWwgZnJlZVJvb21VcmwgPSBzYXZlZFsiZnJlZVJvb21VcmwiXS5vckVtcHR5KCkNCiAgICAgICAgdmFsIHBvcnRhbFVybCA9IHNhdmVkWyJwb3J0YWxVcmwiXS5vckVtcHR5KCkNCiAgICAgICAgdmFsIGxpYnJhcnlVcmwgPSBzYXZlZFsibGlicmFyeVVybCJdLm9yRW1wdHkoKQ0KICAgICAgICB2YWwgZW5naW5lID0gQWNhZGVtaWNFbmdpbmUuZnJvbUlkKHNhdmVkWyJlbmdpbmUiXSkNCiAgICAgICAgcmV0dXJuIENhbXB1c1NjaG9vbFByb2ZpbGUoDQogICAgICAgICAgICBpZCA9IGlkLA0KICAgICAgICAgICAgbmFtZSA9IG5hbWUsDQogICAgICAgICAgICBqd3h0VXJsID0gand4dFVybCwNCiAgICAgICAgICAgIGZyZWVSb29tVXJsID0gZnJlZVJvb21VcmwsDQogICAgICAgICAgICBwb3J0YWxVcmwgPSBwb3J0YWxVcmwsDQogICAgICAgICAgICBsaWJyYXJ5VXJsID0gbGlicmFyeVVybCwNCiAgICAgICAgICAgIGVuZ2luZSA9IGVuZ2luZSwNCiAgICAgICAgICAgIGlzQ3VzdG9tID0gdHJ1ZSwNCiAgICAgICAgKQ0KICAgIH0NCg0KICAgIGZ1biBzYXZlKHN0b3JlOiBDYW1wdXNDcmVkZW50aWFsU3RvcmUsIHByb2ZpbGU6IENhbXB1c1NjaG9vbFByb2ZpbGUpIHsNCiAgICAgICAgc3RvcmUud3JpdGUoDQogICAgICAgICAgICBQUk9WSURFUiwNCiAgICAgICAgICAgIG1hcE9mKA0KICAgICAgICAgICAgICAgICJpZCIgdG8gcHJvZmlsZS5pZCwNCiAgICAgICAgICAgICAgICAibmFtZSIgdG8gcHJvZmlsZS5uYW1lLA0KICAgICAgICAgICAgICAgICJqd3h0VXJsIiB0byBub3JtYWxpemVTY2hvb2xVcmwocHJvZmlsZS5qd3h0VXJsKSwNCiAgICAgICAgICAgICAgICAiZnJlZVJvb21VcmwiIHRvIG5vcm1hbGl6ZVNjaG9vbFVybChwcm9maWxlLmZyZWVSb29tVXJsKSwNCiAgICAgICAgICAgICAgICAicG9ydGFsVXJsIiB0byBub3JtYWxpemVTY2hvb2xVcmwocHJvZmlsZS5wb3J0YWxVcmwpLA0KICAgICAgICAgICAgICAgICJsaWJyYXJ5VXJsIiB0byBub3JtYWxpemVTY2hvb2xVcmwocHJvZmlsZS5saWJyYXJ5VXJsKSwNCiAgICAgICAgICAgICAgICAiZW5naW5lIiB0byBwcm9maWxlLmVuZ2luZS5pZCwNCiAgICAgICAgICAgICAgICAiaXNDdXN0b20iIHRvIHByb2ZpbGUuaXNDdXN0b20udG9TdHJpbmcoKSwNCiAgICAgICAgICAgICkNCiAgICAgICAgKQ0KICAgICAgICByZXZpc2lvbi5pbnRWYWx1ZSsrDQogICAgfQ0KDQogICAgLyoqIOWcqOe9kemhteaooeW8j+S4reeCueWHu+OAjOiuvuS4uuacrOagoeepuuaVmeWupOmhteOAjeWQjuiusOS9j+ivpeWcsOWdgOOAgiAqLw0KICAgIGZ1biBzYXZlUmVtZW1iZXJlZEZyZWVSb29tVXJsKHN0b3JlOiBDYW1wdXNDcmVkZW50aWFsU3RvcmUsIHVybDogU3RyaW5nKSB7DQogICAgICAgIHZhbCBjbGVhbiA9IG5vcm1hbGl6ZVNjaG9vbFVybCh1cmwpDQogICAgICAgIGlmIChjbGVhbi5pc0JsYW5rKCkpIHJldHVybg0KICAgICAgICBzdG9yZS53cml0ZShQUk9WSURFUiwgbWFwT2YoImZyZWVSb29tVXJsIiB0byBjbGVhbikpDQogICAgfQ0KfQ0K
+package com.xingheyuzhuan.shiguangschedule.ui.campus.freeroom
+
+import com.xingheyuzhuan.shiguangschedule.data.campus.device.CampusCredentialStore
+import androidx.compose.runtime.mutableIntStateOf
+import com.xingheyuzhuan.shiguangschedule.ui.schoolselection.list.SchoolImportUrl
+
+/**
+ * 教务系统内核类型：决定空教室查询使用哪套接口协议。
+ *
+ * 支持新正方、树维和强智。无法识别时使用网页模式。
+ */
+internal enum class AcademicEngine(val id: String, val label: String) {
+    AUTO("auto", "自动识别"),
+    ZFSOFT("zfsoft", "新正方教务 (/jwglxt)"),
+    EAMS("eams", "树维教务 (/eams)"),
+    QZ("qz", "强智教务 (/jsxsd)"),
+    WEB_ONLY("web", "通用网页模式");
+
+    companion object {
+        fun fromId(raw: String?): AcademicEngine =
+            entries.firstOrNull { it.id.equals(raw, ignoreCase = true) } ?: AUTO
+    }
+}
+
+/** 一所高校的通用配置（用于空教室查询、常用服务与成绩入口）。 */
+internal data class CampusSchoolProfile(
+    val id: String,
+    val name: String,
+    val jwxtUrl: String,
+    val freeRoomUrl: String = "",
+    val portalUrl: String = "",
+    val libraryUrl: String = "",
+    val engine: AcademicEngine = AcademicEngine.AUTO,
+    val isCustom: Boolean = false,
+) {
+    /** 实际生效的空教室起始地址：优先用显式配置的空教室页，其次教务入口。 */
+    val effectiveEntryUrl: String
+        get() = jwxtUrl.ifBlank { freeRoomUrl }
+
+    /** 登录后建议跳转的空教室页面（网页模式 / 兜底直达）。 */
+    fun resolvedFreeRoomPageUrl(currentOrigin: String = ""): String {
+        if (freeRoomUrl.isNotBlank()) return freeRoomUrl
+        val origin = currentOrigin.ifBlank { extractOrigin(jwxtUrl) }
+        if (origin.isBlank()) return jwxtUrl
+        return when (detectAcademicEngine(jwxtUrl, engine)) {
+            AcademicEngine.ZFSOFT -> "$origin/jwglxt/cdjy/cdjy_cxKxcdlb.html"
+            AcademicEngine.EAMS -> "$origin/eams/classroom/apply/free.action"
+            AcademicEngine.QZ -> "$origin/jsxsd/kbxx/kxjs_query"
+            else -> jwxtUrl
+        }
+    }
+}
+
+internal object PresetSchools {
+    val JXUTCM = CampusSchoolProfile(
+        id = "jxutcm",
+        name = "江西中医药大学",
+        jwxtUrl = "https://jiaowu.jxutcm.edu.cn/",
+        portalUrl = "http://portal.jxutcm.edu.cn",
+        libraryUrl = "https://lib.jxutcm.edu.cn",
+        engine = AcademicEngine.AUTO,
+    )
+
+    val CTGU = CampusSchoolProfile(
+        id = "ctgu",
+        name = "三峡大学",
+        jwxtUrl = "http://jwxt.ctgu.edu.cn/",
+        portalUrl = "https://portal.ctgu.edu.cn/",
+        libraryUrl = "https://lib.ctgu.edu.cn/",
+        engine = AcademicEngine.AUTO,
+    )
+
+    val BUILD_CUSTOM: CampusSchoolProfile? =
+        if (BuildSchoolConfig.ID != "universal" && BuildSchoolConfig.JWXT_URL.isNotBlank()) {
+            val cleanJwxt = normalizeSchoolUrl(BuildSchoolConfig.JWXT_URL)
+            if (cleanJwxt.isNotBlank()) {
+                val basePreset = listOf(JXUTCM, CTGU).firstOrNull { it.id == BuildSchoolConfig.ID }
+                CampusSchoolProfile(
+                    id = BuildSchoolConfig.ID,
+                    name = BuildSchoolConfig.SCHOOL_NAME.ifBlank { basePreset?.name ?: BuildSchoolConfig.APP_NAME },
+                    jwxtUrl = cleanJwxt,
+                    freeRoomUrl = normalizeSchoolUrl(BuildSchoolConfig.FREE_ROOM_URL).ifBlank { basePreset?.freeRoomUrl.orEmpty() },
+                    portalUrl = normalizeSchoolUrl(BuildSchoolConfig.PORTAL_URL).ifBlank { basePreset?.portalUrl.orEmpty() },
+                    libraryUrl = normalizeSchoolUrl(BuildSchoolConfig.LIBRARY_URL).ifBlank { basePreset?.libraryUrl.orEmpty() },
+                    engine = AcademicEngine.fromId(BuildSchoolConfig.ENGINE),
+                    isCustom = false,
+                )
+            } else null
+        } else null
+
+    val ALL: List<CampusSchoolProfile> = buildList {
+        BUILD_CUSTOM?.let { add(it) }
+        listOf(JXUTCM, CTGU).forEach { preset ->
+            if (none { it.id == preset.id }) add(preset)
+        }
+    }
+
+    val DEFAULT: CampusSchoolProfile = BUILD_CUSTOM ?: JXUTCM
+
+    fun byId(id: String?): CampusSchoolProfile? =
+        ALL.firstOrNull { it.id == id }
+}
+
+/** 从完整 URL 提取 scheme://host[:port]。 */
+internal fun extractOrigin(url: String): String {
+    val trimmed = url.trim()
+    val schemeIdx = trimmed.indexOf("://")
+    if (schemeIdx < 0) return ""
+    val end = trimmed.indexOfAny(charArrayOf('/', '?', '#'), schemeIdx + 3)
+    return if (end < 0) trimmed else trimmed.substring(0, end)
+}
+
+/** 规范化用户输入的网址，缺少协议时默认补 https://。 */
+internal fun normalizeSchoolUrl(raw: String): String = SchoolImportUrl.parse(raw)?.fullUrl.orEmpty()
+
+/**
+ * 按 URL 特征与配置识别教务引擎。
+ * 实时 URL 明确落入 /jwglxt、/eams、/jsxsd 时优先按真实路径识别。
+ */
+internal fun detectAcademicEngine(
+    url: String,
+    configured: AcademicEngine = AcademicEngine.AUTO,
+): AcademicEngine {
+    val lower = url.lowercase()
+    return when {
+        "/jwglxt" in lower -> AcademicEngine.ZFSOFT
+        "/eams" in lower -> AcademicEngine.EAMS
+        "/jsxsd" in lower -> AcademicEngine.QZ
+        configured != AcademicEngine.AUTO -> configured
+        else -> AcademicEngine.WEB_ONLY
+    }
+}
+
+/**
+ * 判断当前 WebView URL 是否仍处于统一身份认证 / 教务登录页。
+ */
+internal fun isAcademicLoginUrl(url: String): Boolean {
+    val lower = url.lowercase()
+    if (lower.isBlank() || lower == "about:blank") return true
+    val loginSignals = listOf(
+        "authserver",
+        "/cas/login",
+        "/sso/login",
+        "login_slogin",
+        "/eams/login",
+        "/jsxsd/xk/loginto",
+        "/jsxsd/login",
+        "ids.jxutcm",
+        "unifiedlogin",
+        "oauth/authorize",
+    )
+    return loginSignals.any { it in lower }
+}
+
+/** 本地持久化当前选中的学校配置。 */
+internal object CampusSchoolProfileStore {
+    private const val PROVIDER = "universal_school"
+    val revision = mutableIntStateOf(0)
+
+    fun load(store: CampusCredentialStore): CampusSchoolProfile {
+        val saved = store.read(PROVIDER)
+        val id = saved["id"].orEmpty()
+        if (id.isBlank()) {
+            // 定制包默认直接使用 school.json 注入的本校配置；通用包默认江西中医药大学，随时可切换
+            return PresetSchools.DEFAULT
+        }
+        val preset = PresetSchools.byId(id)
+        if (preset != null && saved["isCustom"] != "true") {
+            val savedFreeRoomUrl = saved["freeRoomUrl"]?.takeIf {
+                it.isNotBlank() &&
+                    !(id == "jxutcm" &&
+                        it == "https://jwxt.jxutcm.edu.cn/jwglxt/cdjy/cdjy_cxKxcdlb.html")
+            }
+            return preset.copy(
+                freeRoomUrl = savedFreeRoomUrl ?: preset.freeRoomUrl,
+            )
+        }
+        val name = saved["name"].orEmpty().ifBlank { "自定义学校" }
+        val jwxtUrl = saved["jwxtUrl"].orEmpty()
+        val freeRoomUrl = saved["freeRoomUrl"].orEmpty()
+        val portalUrl = saved["portalUrl"].orEmpty()
+        val libraryUrl = saved["libraryUrl"].orEmpty()
+        val engine = AcademicEngine.fromId(saved["engine"])
+        return CampusSchoolProfile(
+            id = id,
+            name = name,
+            jwxtUrl = jwxtUrl,
+            freeRoomUrl = freeRoomUrl,
+            portalUrl = portalUrl,
+            libraryUrl = libraryUrl,
+            engine = engine,
+            isCustom = true,
+        )
+    }
+
+    fun save(store: CampusCredentialStore, profile: CampusSchoolProfile) {
+        store.write(
+            PROVIDER,
+            mapOf(
+                "id" to profile.id,
+                "name" to profile.name,
+                "jwxtUrl" to normalizeSchoolUrl(profile.jwxtUrl),
+                "freeRoomUrl" to normalizeSchoolUrl(profile.freeRoomUrl),
+                "portalUrl" to normalizeSchoolUrl(profile.portalUrl),
+                "libraryUrl" to normalizeSchoolUrl(profile.libraryUrl),
+                "engine" to profile.engine.id,
+                "isCustom" to profile.isCustom.toString(),
+            )
+        )
+        revision.intValue++
+    }
+
+    /** 在网页模式中点击「设为本校空教室页」后记住该地址。 */
+    fun saveRememberedFreeRoomUrl(store: CampusCredentialStore, url: String) {
+        val clean = normalizeSchoolUrl(url)
+        if (clean.isBlank()) return
+        store.write(PROVIDER, mapOf("freeRoomUrl" to clean))
+    }
+}

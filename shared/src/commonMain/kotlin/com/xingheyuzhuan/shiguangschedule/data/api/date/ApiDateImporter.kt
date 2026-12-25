@@ -1,1 +1,139 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEuYXBpLmRhdGUNCg0KaW1wb3J0IGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUuZGF0YS5tb2RlbC5Ib2xpZGF5DQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS5kYXRhLnJlcG9zaXRvcnkuQXBwU2V0dGluZ3NSZXBvc2l0b3J5DQppbXBvcnQgaW8ua3Rvci5jbGllbnQuKg0KaW1wb3J0IGlvLmt0b3IuY2xpZW50LmNhbGwuKg0KaW1wb3J0IGlvLmt0b3IuY2xpZW50LnBsdWdpbnMuKg0KaW1wb3J0IGlvLmt0b3IuY2xpZW50LnBsdWdpbnMuY29udGVudG5lZ290aWF0aW9uLioNCmltcG9ydCBpby5rdG9yLmNsaWVudC5wbHVnaW5zLmxvZ2dpbmcuKg0KaW1wb3J0IGlvLmt0b3IuY2xpZW50LnJlcXVlc3QuKg0KaW1wb3J0IGlvLmt0b3Iuc2VyaWFsaXphdGlvbi5rb3RsaW54Lmpzb24uKg0KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LmZpcnN0DQppbXBvcnQga290bGlueC5kYXRldGltZS5Mb2NhbERhdGUNCmltcG9ydCBrb3RsaW54LmRhdGV0aW1lLlRpbWVab25lDQppbXBvcnQga290bGlueC5kYXRldGltZS5udW1iZXINCmltcG9ydCBrb3RsaW54LmRhdGV0aW1lLnRvTG9jYWxEYXRlVGltZQ0KaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5TZXJpYWxOYW1lDQppbXBvcnQga290bGlueC5zZXJpYWxpemF0aW9uLlNlcmlhbGl6YWJsZQ0KaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5qc29uLkpzb24NCmltcG9ydCBrb3RsaW4udGltZS5DbG9jaw0KDQpAU2VyaWFsaXphYmxlDQpkYXRhIGNsYXNzIEFwaVJlc3BvbnNlKA0KICAgIEBTZXJpYWxOYW1lKCJjb2RlIikNCiAgICB2YWwgY29kZTogSW50ID0gMCwNCiAgICBAU2VyaWFsTmFtZSgiaG9saWRheSIpDQogICAgdmFsIGhvbGlkYXlzOiBNYXA8U3RyaW5nLCBIb2xpZGF5SW5mbz4gPSBlbXB0eU1hcCgpDQopDQoNCkBTZXJpYWxpemFibGUNCmRhdGEgY2xhc3MgSG9saWRheUluZm8oDQogICAgQFNlcmlhbE5hbWUoIm5hbWUiKQ0KICAgIHZhbCBuYW1lOiBTdHJpbmcsDQogICAgQFNlcmlhbE5hbWUoImhvbGlkYXkiKQ0KICAgIHZhbCBpc0hvbGlkYXk6IEJvb2xlYW4sDQogICAgQFNlcmlhbE5hbWUoImRhdGUiKQ0KICAgIHZhbCBkYXRlOiBTdHJpbmcNCikNCg0KLyoqDQogKiBBUEkg6IqC5YGH5pel5a+85YWl5bel5YW377yM5Z+65LqOIEt0b3IgMy4wIOWunueOsOOAgg0KICovDQpvYmplY3QgQXBpRGF0ZUltcG9ydGVyIHsNCiAgICBwcml2YXRlIGNvbnN0IHZhbCBCQVNFX1VSTCA9ICJodHRwczovL3RpbW9yLnRlY2gvYXBpL2hvbGlkYXkveWVhci8iDQoNCiAgICBwcml2YXRlIHZhbCBqc29uSW5zdGFuY2UgPSBKc29uIHsNCiAgICAgICAgaWdub3JlVW5rbm93bktleXMgPSB0cnVlDQogICAgICAgIGNvZXJjZUlucHV0VmFsdWVzID0gdHJ1ZQ0KICAgIH0NCg0KICAgIHByaXZhdGUgdmFsIGNsaWVudCA9IEh0dHBDbGllbnQgew0KICAgICAgICBpbnN0YWxsKExvZ2dpbmcpIHsNCiAgICAgICAgICAgIGxldmVsID0gTG9nTGV2ZWwuSU5GTw0KICAgICAgICAgICAgbG9nZ2VyID0gTG9nZ2VyLkRFRkFVTFQNCiAgICAgICAgfQ0KDQogICAgICAgIGluc3RhbGwoQ29udGVudE5lZ290aWF0aW9uKSB7DQogICAgICAgICAgICBqc29uKGpzb25JbnN0YW5jZSkNCiAgICAgICAgfQ0KDQogICAgICAgIGRlZmF1bHRSZXF1ZXN0IHsNCiAgICAgICAgICAgIGhlYWRlcigiVXNlci1BZ2VudCIsICJNb3ppbGxhLzUuMCAoTGludXg7IEFuZHJvaWQgMTA7IFNNLUc5NzNGKSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvOTEuMC40NDcyLjEyMCBNb2JpbGUgU2FmYXJpLzUzNy4zNiIpDQogICAgICAgIH0NCg0KICAgICAgICBpbnN0YWxsKEh0dHBUaW1lb3V0KSB7DQogICAgICAgICAgICByZXF1ZXN0VGltZW91dE1pbGxpcyA9IDE1MDAwDQogICAgICAgICAgICBjb25uZWN0VGltZW91dE1pbGxpcyA9IDE1MDAwDQogICAgICAgIH0NCiAgICB9DQoNCiAgICAvKioNCiAgICAgKiDor7fmsYLmjIflrprlubTku73nmoToioLlgYfml6XmlbDmja4NCiAgICAgKi8NCiAgICBwcml2YXRlIHN1c3BlbmQgZnVuIGZldGNoSG9saWRheURhdGFGb3JZZWFyKHllYXI6IEludCk6IE1hcDxTdHJpbmcsIEhvbGlkYXlJbmZvPiB7DQogICAgICAgIHJldHVybiB0cnkgew0KICAgICAgICAgICAgdmFsIHVybCA9ICIkQkFTRV9VUkwkeWVhciINCiAgICAgICAgICAgIHZhbCByZXNwb25zZTogQXBpUmVzcG9uc2UgPSBjbGllbnQuZ2V0KHVybCkuYm9keSgpDQogICAgICAgICAgICBpZiAocmVzcG9uc2UuY29kZSA9PSAwKSB7DQogICAgICAgICAgICAgICAgcmVzcG9uc2UuaG9saWRheXMNCiAgICAgICAgICAgIH0gZWxzZSB7DQogICAgICAgICAgICAgICAgZW1wdHlNYXAoKQ0KICAgICAgICAgICAgfQ0KICAgICAgICB9IGNhdGNoIChfOiBFeGNlcHRpb24pIHsNCiAgICAgICAgICAgIGVtcHR5TWFwKCkNCiAgICAgICAgfQ0KICAgIH0NCg0KICAgIC8qKg0KICAgICAqIOS7jiBBUEkg6I635Y+W6IqC5YGH5pelL+iwg+S8keaVsOaNru+8jOaMieWQjeensOiBmuWQiOWQjuS/neWtmOWIsCBBcHBTZXR0aW5nc1JlcG9zaXRvcnkg5Lit44CCDQogICAgICovDQogICAgc3VzcGVuZCBmdW4gaW1wb3J0QW5kU2F2ZVNraXBwZWREYXRlcyhhcHBTZXR0aW5nc1JlcG9zaXRvcnk6IEFwcFNldHRpbmdzUmVwb3NpdG9yeSkgew0KICAgICAgICB0cnkgew0KICAgICAgICAgICAgdmFsIHRvZGF5ID0gQ2xvY2suU3lzdGVtLm5vdygpLnRvTG9jYWxEYXRlVGltZShUaW1lWm9uZS5jdXJyZW50U3lzdGVtRGVmYXVsdCgpKS5kYXRlDQogICAgICAgICAgICB2YWwgY3VycmVudFllYXIgPSB0b2RheS55ZWFyDQogICAgICAgICAgICB2YWwgY3VycmVudE1vbnRoID0gdG9kYXkubW9udGgubnVtYmVyDQoNCiAgICAgICAgICAgIHZhbCBjb21iaW5lZEhvbGlkYXlNYXAgPSBmZXRjaEhvbGlkYXlEYXRhRm9yWWVhcihjdXJyZW50WWVhcikudG9NdXRhYmxlTWFwKCkNCg0KICAgICAgICAgICAgaWYgKGN1cnJlbnRNb250aCA+PSAxMSkgew0KICAgICAgICAgICAgICAgIHZhbCBuZXh0WWVhckhvbGlkYXlzID0gZmV0Y2hIb2xpZGF5RGF0YUZvclllYXIoY3VycmVudFllYXIgKyAxKQ0KICAgICAgICAgICAgICAgIGNvbWJpbmVkSG9saWRheU1hcC5wdXRBbGwobmV4dFllYXJIb2xpZGF5cykNCiAgICAgICAgICAgIH0NCg0KICAgICAgICAgICAgaWYgKGNvbWJpbmVkSG9saWRheU1hcC5pc0VtcHR5KCkpIHsNCiAgICAgICAgICAgICAgICByZXR1cm4NCiAgICAgICAgICAgIH0NCg0KICAgICAgICAgICAgdmFsIGdyb3VwZWRIb2xpZGF5czogTGlzdDxIb2xpZGF5PiA9IGNvbWJpbmVkSG9saWRheU1hcC52YWx1ZXMNCiAgICAgICAgICAgICAgICAuZ3JvdXBCeSB7IGluZm8gLT4gUGFpcihpbmZvLm5hbWUsIGluZm8uaXNIb2xpZGF5KSB9DQogICAgICAgICAgICAgICAgLm1hcE5vdE51bGwgeyAoa2V5LCBpbmZvTGlzdCkgLT4NCiAgICAgICAgICAgICAgICAgICAgdmFsIChuYW1lLCBpc0hvbGlkYXkpID0ga2V5DQogICAgICAgICAgICAgICAgICAgIHZhbCBkYXRlc1NldCA9IGluZm9MaXN0Lm1hcE5vdE51bGwgeyBpbmZvIC0+DQogICAgICAgICAgICAgICAgICAgICAgICB0cnkgew0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIExvY2FsRGF0ZS5wYXJzZShpbmZvLmRhdGUpDQogICAgICAgICAgICAgICAgICAgICAgICB9IGNhdGNoIChfOiBFeGNlcHRpb24pIHsNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBudWxsDQogICAgICAgICAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgICAgIH0udG9TZXQoKQ0KDQogICAgICAgICAgICAgICAgICAgIGlmIChkYXRlc1NldC5pc05vdEVtcHR5KCkpIHsNCiAgICAgICAgICAgICAgICAgICAgICAgIEhvbGlkYXkoDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgbmFtZSA9IG5hbWUsDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgaXNIb2xpZGF5ID0gaXNIb2xpZGF5LA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIGRhdGVzID0gZGF0ZXNTZXQNCiAgICAgICAgICAgICAgICAgICAgICAgICkNCiAgICAgICAgICAgICAgICAgICAgfSBlbHNlIHsNCiAgICAgICAgICAgICAgICAgICAgICAgIG51bGwNCiAgICAgICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgICAgIH0NCg0KICAgICAgICAgICAgdmFsIGN1cnJlbnRTZXR0aW5ncyA9IGFwcFNldHRpbmdzUmVwb3NpdG9yeS5nZXRBcHBTZXR0aW5ncygpLmZpcnN0KCkNCiAgICAgICAgICAgIHZhbCB1cGRhdGVkU2V0dGluZ3MgPSBjdXJyZW50U2V0dGluZ3MuY29weShob2xpZGF5cyA9IGdyb3VwZWRIb2xpZGF5cykNCiAgICAgICAgICAgIGFwcFNldHRpbmdzUmVwb3NpdG9yeS5pbnNlcnRPclVwZGF0ZUFwcFNldHRpbmdzKHVwZGF0ZWRTZXR0aW5ncykNCiAgICAgICAgfSBjYXRjaCAoXzogRXhjZXB0aW9uKSB7DQogICAgICAgIH0NCiAgICB9DQoNCiAgICBmdW4gY2xvc2UoKSA9IGNsaWVudC5jbG9zZSgpDQp9
+package com.xingheyuzhuan.shiguangschedule.data.api.date
+
+import com.xingheyuzhuan.shiguangschedule.data.model.Holiday
+import com.xingheyuzhuan.shiguangschedule.data.repository.AppSettingsRepository
+import io.ktor.client.*
+import io.ktor.client.call.*
+import io.ktor.client.plugins.*
+import io.ktor.client.plugins.contentnegotiation.*
+import io.ktor.client.plugins.logging.*
+import io.ktor.client.request.*
+import io.ktor.serialization.kotlinx.json.*
+import kotlinx.coroutines.flow.first
+import kotlinx.datetime.LocalDate
+import kotlinx.datetime.TimeZone
+import kotlinx.datetime.number
+import kotlinx.datetime.toLocalDateTime
+import kotlinx.serialization.SerialName
+import kotlinx.serialization.Serializable
+import kotlinx.serialization.json.Json
+import kotlin.time.Clock
+
+@Serializable
+data class ApiResponse(
+    @SerialName("code")
+    val code: Int = 0,
+    @SerialName("holiday")
+    val holidays: Map<String, HolidayInfo> = emptyMap()
+)
+
+@Serializable
+data class HolidayInfo(
+    @SerialName("name")
+    val name: String,
+    @SerialName("holiday")
+    val isHoliday: Boolean,
+    @SerialName("date")
+    val date: String
+)
+
+/**
+ * API 节假日导入工具，基于 Ktor 3.0 实现。
+ */
+object ApiDateImporter {
+    private const val BASE_URL = "https://timor.tech/api/holiday/year/"
+
+    private val jsonInstance = Json {
+        ignoreUnknownKeys = true
+        coerceInputValues = true
+    }
+
+    private val client = HttpClient {
+        install(Logging) {
+            level = LogLevel.INFO
+            logger = Logger.DEFAULT
+        }
+
+        install(ContentNegotiation) {
+            json(jsonInstance)
+        }
+
+        defaultRequest {
+            header("User-Agent", "Mozilla/5.0 (Linux; Android 10; SM-G973F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.120 Mobile Safari/537.36")
+        }
+
+        install(HttpTimeout) {
+            requestTimeoutMillis = 15000
+            connectTimeoutMillis = 15000
+        }
+    }
+
+    /**
+     * 请求指定年份的节假日数据
+     */
+    private suspend fun fetchHolidayDataForYear(year: Int): Map<String, HolidayInfo> {
+        return try {
+            val url = "$BASE_URL$year"
+            val response: ApiResponse = client.get(url).body()
+            if (response.code == 0) {
+                response.holidays
+            } else {
+                emptyMap()
+            }
+        } catch (_: Exception) {
+            emptyMap()
+        }
+    }
+
+    /**
+     * 从 API 获取节假日/调休数据，按名称聚合后保存到 AppSettingsRepository 中。
+     */
+    suspend fun importAndSaveSkippedDates(appSettingsRepository: AppSettingsRepository) {
+        try {
+            val today = Clock.System.now().toLocalDateTime(TimeZone.currentSystemDefault()).date
+            val currentYear = today.year
+            val currentMonth = today.month.number
+
+            val combinedHolidayMap = fetchHolidayDataForYear(currentYear).toMutableMap()
+
+            if (currentMonth >= 11) {
+                val nextYearHolidays = fetchHolidayDataForYear(currentYear + 1)
+                combinedHolidayMap.putAll(nextYearHolidays)
+            }
+
+            if (combinedHolidayMap.isEmpty()) {
+                return
+            }
+
+            val groupedHolidays: List<Holiday> = combinedHolidayMap.values
+                .groupBy { info -> Pair(info.name, info.isHoliday) }
+                .mapNotNull { (key, infoList) ->
+                    val (name, isHoliday) = key
+                    val datesSet = infoList.mapNotNull { info ->
+                        try {
+                            LocalDate.parse(info.date)
+                        } catch (_: Exception) {
+                            null
+                        }
+                    }.toSet()
+
+                    if (datesSet.isNotEmpty()) {
+                        Holiday(
+                            name = name,
+                            isHoliday = isHoliday,
+                            dates = datesSet
+                        )
+                    } else {
+                        null
+                    }
+                }
+
+            val currentSettings = appSettingsRepository.getAppSettings().first()
+            val updatedSettings = currentSettings.copy(holidays = groupedHolidays)
+            appSettingsRepository.insertOrUpdateAppSettings(updatedSettings)
+        } catch (_: Exception) {
+        }
+    }
+
+    fun close() = client.close()
+}

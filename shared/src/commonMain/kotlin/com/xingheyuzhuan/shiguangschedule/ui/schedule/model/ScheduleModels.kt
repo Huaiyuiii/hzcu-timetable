@@ -1,1 +1,63 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLnNjaGVkdWxlLm1vZGVsDQoNCmltcG9ydCBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEuZGIubWFpbi5Db3Vyc2VUYWJsZUNvbmZpZw0KaW1wb3J0IGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUuZGF0YS5kYi5tYWluLkNvdXJzZVdpdGhXZWVrcw0KaW1wb3J0IGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUuZGF0YS5kYi5tYWluLlRpbWVTbG90DQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS5kYXRhLm1vZGVsLkFwcFNldHRpbmdzTW9kZWwNCmltcG9ydCBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEubW9kZWwuU2NoZWR1bGVHcmlkU3R5bGUNCmltcG9ydCBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLnNjaGVkdWxlLnV0aWwuZ2V0VG9kYXlMb2NhbERhdGUNCmltcG9ydCBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLnNjaGVkdWxlLnV0aWwuc3RhcnRPZldlZWsNCmltcG9ydCBrb3RsaW54LmRhdGV0aW1lLkRheU9mV2Vlaw0KaW1wb3J0IGtvdGxpbnguZGF0ZXRpbWUuTG9jYWxEYXRlDQppbXBvcnQga290bGlueC5kYXRldGltZS5pc29EYXlOdW1iZXINCg0KLyoqDQogKiDor77ooajlsZXnpLrlnZfvvJrlsIHoo4XljZXmrKHmiJblhrLnqoHor77nqIsNCiAqIHN0YXJ0U2VjdGlvbi9lbmRTZWN0aW9u77ya6YC76L6R6IqC5qyh5YGP56e76YeP77yIMC4wIOS7o+ihqOe9keagvOacgOmhtuerr++8muesrOS4gOiKguivvumhtumDqCAvIOaIluiAheaYrzI05bCP5pe25qih5byP5LiL55qEIDAwOjAw77yJDQogKi8NCmRhdGEgY2xhc3MgTWVyZ2VkQ291cnNlQmxvY2soDQogICAgdmFsIGRheTogSW50LA0KICAgIHZhbCBzdGFydFNlY3Rpb246IEZsb2F0LA0KICAgIHZhbCBlbmRTZWN0aW9uOiBGbG9hdCwNCiAgICB2YWwgY291cnNlczogTGlzdDxDb3Vyc2VXaXRoV2Vla3M+LA0KICAgIHZhbCBuZWVkc1Byb3BvcnRpb25hbFJlbmRlcmluZzogQm9vbGVhbiA9IGZhbHNlLA0KICAgIHZhbCBpc1Zpc3VhbERlbW90ZWQ6IEJvb2xlYW4gPSBmYWxzZSwNCiAgICB2YWwgbm9uQWN0aXZlUmFuZ2VzOiBMaXN0PFBhaXI8RmxvYXQsIEZsb2F0Pj4gPSBlbXB0eUxpc3QoKSwNCiAgICB2YWwgY2x1c3RlckNvdXJzZXM6IExpc3Q8Q291cnNlV2l0aFdlZWtzPiA9IGVtcHR5TGlzdCgpDQopDQoNCmRhdGEgY2xhc3MgV2Vla2x5U2NoZWR1bGVVaVN0YXRlKA0KICAgIHZhbCBzdHlsZTogU2NoZWR1bGVHcmlkU3R5bGUgPSBTY2hlZHVsZUdyaWRTdHlsZSgpLA0KICAgIHZhbCBzaG93V2Vla2VuZHM6IEJvb2xlYW4gPSBmYWxzZSwNCiAgICB2YWwgdG90YWxXZWVrczogSW50ID0gMjAsDQogICAgdmFsIHRpbWVTbG90czogTGlzdDxUaW1lU2xvdD4gPSBlbXB0eUxpc3QoKSwNCiAgICB2YWwgY291cnNlQ2FjaGU6IE1hcDxTdHJpbmcsIExpc3Q8TWVyZ2VkQ291cnNlQmxvY2s+PiA9IGVtcHR5TWFwKCksDQogICAgdmFsIGN1cnJlbnRNZXJnZWRDb3Vyc2VzOiBMaXN0PE1lcmdlZENvdXJzZUJsb2NrPiA9IGVtcHR5TGlzdCgpLA0KICAgIHZhbCBpc1NlbWVzdGVyU2V0OiBCb29sZWFuID0gZmFsc2UsDQogICAgdmFsIHNlbWVzdGVyU3RhcnREYXRlOiBMb2NhbERhdGU/ID0gbnVsbCwNCiAgICB2YWwgZmlyc3REYXlPZldlZWs6IEludCA9IERheU9mV2Vlay5NT05EQVkuaXNvRGF5TnVtYmVyLA0KICAgIHZhbCB3ZWVrSW5kZXhJblBhZ2VyOiBJbnQ/ID0gbnVsbCwNCiAgICB2YWwgY3VycmVudFdlZWtOdW1iZXI6IEludD8gPSBudWxsLA0KICAgIHZhbCBwYWdlck1vbmRheURhdGU6IExvY2FsRGF0ZSA9IGdldFRvZGF5TG9jYWxEYXRlKCkuc3RhcnRPZldlZWsoRGF5T2ZXZWVrLk1PTkRBWSksDQogICAgdmFsIGN1cnJlbnRTZWN0aW9uSW5kZXg6IEludCA9IC0xLA0KICAgIHZhbCBkYXlzVW50aWxTdGFydDogTG9uZyA9IDAsDQogICAgdmFsIGZsb2F0aW5nQ291cnNlOiBDb3Vyc2VXaXRoV2Vla3M/ID0gbnVsbCwNCiAgICB2YWwgZmxvYXRpbmdTb3VyY2VXZWVrOiBJbnQ/ID0gbnVsbCwNCiAgICB2YWwgd2FsbHBhcGVyUGF0aDogU3RyaW5nPyA9IG51bGwNCikNCg0KLyoqDQogKiDop4TojIPljJbor77nqIvlnZDmoIfnmoTkuK3pl7Tlr7nosaENCiAqLw0KaW50ZXJuYWwgZGF0YSBjbGFzcyBOb3JtYWxpemVkQ291cnNlKA0KICAgIHZhbCByYXc6IENvdXJzZVdpdGhXZWVrcywNCiAgICB2YWwgc3RhcnQ6IEZsb2F0LA0KICAgIHZhbCBlbmQ6IEZsb2F0DQopDQoNCmludGVybmFsIGRhdGEgY2xhc3MgU2NoZWR1bGVDb25maWdQYWNrYWdlKA0KICAgIHZhbCBzZXR0aW5nczogQXBwU2V0dGluZ3NNb2RlbCwNCiAgICB2YWwgY29uZmlnOiBDb3Vyc2VUYWJsZUNvbmZpZz8sDQogICAgdmFsIHN0eWxlOiBTY2hlZHVsZUdyaWRTdHlsZSwNCiAgICB2YWwgbW9uZGF5RGF0ZTogTG9jYWxEYXRlDQop
+package com.xingheyuzhuan.shiguangschedule.ui.schedule.model
+
+import com.xingheyuzhuan.shiguangschedule.data.db.main.CourseTableConfig
+import com.xingheyuzhuan.shiguangschedule.data.db.main.CourseWithWeeks
+import com.xingheyuzhuan.shiguangschedule.data.db.main.TimeSlot
+import com.xingheyuzhuan.shiguangschedule.data.model.AppSettingsModel
+import com.xingheyuzhuan.shiguangschedule.data.model.ScheduleGridStyle
+import com.xingheyuzhuan.shiguangschedule.ui.schedule.util.getTodayLocalDate
+import com.xingheyuzhuan.shiguangschedule.ui.schedule.util.startOfWeek
+import kotlinx.datetime.DayOfWeek
+import kotlinx.datetime.LocalDate
+import kotlinx.datetime.isoDayNumber
+
+/**
+ * 课表展示块：封装单次或冲突课程
+ * startSection/endSection：逻辑节次偏移量（0.0 代表网格最顶端：第一节课顶部 / 或者是24小时模式下的 00:00）
+ */
+data class MergedCourseBlock(
+    val day: Int,
+    val startSection: Float,
+    val endSection: Float,
+    val courses: List<CourseWithWeeks>,
+    val needsProportionalRendering: Boolean = false,
+    val isVisualDemoted: Boolean = false,
+    val nonActiveRanges: List<Pair<Float, Float>> = emptyList(),
+    val clusterCourses: List<CourseWithWeeks> = emptyList()
+)
+
+data class WeeklyScheduleUiState(
+    val style: ScheduleGridStyle = ScheduleGridStyle(),
+    val showWeekends: Boolean = false,
+    val totalWeeks: Int = 20,
+    val timeSlots: List<TimeSlot> = emptyList(),
+    val courseCache: Map<String, List<MergedCourseBlock>> = emptyMap(),
+    val currentMergedCourses: List<MergedCourseBlock> = emptyList(),
+    val isSemesterSet: Boolean = false,
+    val semesterStartDate: LocalDate? = null,
+    val firstDayOfWeek: Int = DayOfWeek.MONDAY.isoDayNumber,
+    val weekIndexInPager: Int? = null,
+    val currentWeekNumber: Int? = null,
+    val pagerMondayDate: LocalDate = getTodayLocalDate().startOfWeek(DayOfWeek.MONDAY),
+    val currentSectionIndex: Int = -1,
+    val daysUntilStart: Long = 0,
+    val floatingCourse: CourseWithWeeks? = null,
+    val floatingSourceWeek: Int? = null,
+    val wallpaperPath: String? = null
+)
+
+/**
+ * 规范化课程坐标的中间对象
+ */
+internal data class NormalizedCourse(
+    val raw: CourseWithWeeks,
+    val start: Float,
+    val end: Float
+)
+
+internal data class ScheduleConfigPackage(
+    val settings: AppSettingsModel,
+    val config: CourseTableConfig?,
+    val style: ScheduleGridStyle,
+    val mondayDate: LocalDate
+)

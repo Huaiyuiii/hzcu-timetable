@@ -1,1 +1,6 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEudXBkYXRlDQoNCmludGVybmFsIGFjdHVhbCBzdXNwZW5kIGZ1biBkb3dubG9hZEFuZEluc3RhbGxVcGRhdGUoDQogICAgdXJsOiBTdHJpbmcsDQogICAgb25Qcm9ncmVzczogKEZsb2F0KSAtPiBVbml0LA0KKTogQm9vbGVhbiA9IGZhbHNlDQo=
+package com.xingheyuzhuan.shiguangschedule.data.update
+
+internal actual suspend fun downloadAndInstallUpdate(
+    url: String,
+    onProgress: (Float) -> Unit,
+): Boolean = false

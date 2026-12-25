@@ -1,1 +1,31 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLmNhbXB1cw0KDQppbXBvcnQgYW5kcm9pZC5jb250ZW50LkFjdGl2aXR5Tm90Rm91bmRFeGNlcHRpb24NCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuSW50ZW50DQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUucmVtZW1iZXINCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnBsYXRmb3JtLkxvY2FsQ29udGV4dA0KDQpAQ29tcG9zYWJsZQ0KaW50ZXJuYWwgYWN0dWFsIGZ1biByZW1lbWJlckNhbXB1c0FwcExhdW5jaGVyKCk6IChMaXN0PFN0cmluZz4pIC0+IEJvb2xlYW4gew0KICAgIHZhbCBjb250ZXh0ID0gTG9jYWxDb250ZXh0LmN1cnJlbnQNCiAgICByZXR1cm4gcmVtZW1iZXIoY29udGV4dCkgew0KICAgICAgICB7IHBhY2thZ2VzIC0+DQogICAgICAgICAgICBwYWNrYWdlcy5hbnkgeyBwYWNrYWdlTmFtZSAtPg0KICAgICAgICAgICAgICAgIHZhbCBpbnRlbnQgPSBjb250ZXh0LnBhY2thZ2VNYW5hZ2VyLmdldExhdW5jaEludGVudEZvclBhY2thZ2UocGFja2FnZU5hbWUpDQogICAgICAgICAgICAgICAgaWYgKGludGVudCA9PSBudWxsKSB7DQogICAgICAgICAgICAgICAgICAgIGZhbHNlDQogICAgICAgICAgICAgICAgfSBlbHNlIHsNCiAgICAgICAgICAgICAgICAgICAgdHJ5IHsNCiAgICAgICAgICAgICAgICAgICAgICAgIGNvbnRleHQuc3RhcnRBY3Rpdml0eShpbnRlbnQuYWRkRmxhZ3MoSW50ZW50LkZMQUdfQUNUSVZJVFlfTkVXX1RBU0spKQ0KICAgICAgICAgICAgICAgICAgICAgICAgdHJ1ZQ0KICAgICAgICAgICAgICAgICAgICB9IGNhdGNoIChfOiBBY3Rpdml0eU5vdEZvdW5kRXhjZXB0aW9uKSB7DQogICAgICAgICAgICAgICAgICAgICAgICBmYWxzZQ0KICAgICAgICAgICAgICAgICAgICB9IGNhdGNoIChfOiBTZWN1cml0eUV4Y2VwdGlvbikgew0KICAgICAgICAgICAgICAgICAgICAgICAgZmFsc2UNCiAgICAgICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KICAgIH0NCn0NCg==
+package com.xingheyuzhuan.shiguangschedule.ui.campus
+
+import android.content.ActivityNotFoundException
+import android.content.Intent
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.remember
+import androidx.compose.ui.platform.LocalContext
+
+@Composable
+internal actual fun rememberCampusAppLauncher(): (List<String>) -> Boolean {
+    val context = LocalContext.current
+    return remember(context) {
+        { packages ->
+            packages.any { packageName ->
+                val intent = context.packageManager.getLaunchIntentForPackage(packageName)
+                if (intent == null) {
+                    false
+                } else {
+                    try {
+                        context.startActivity(intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
+                        true
+                    } catch (_: ActivityNotFoundException) {
+                        false
+                    } catch (_: SecurityException) {
+                        false
+                    }
+                }
+            }
+        }
+    }
+}

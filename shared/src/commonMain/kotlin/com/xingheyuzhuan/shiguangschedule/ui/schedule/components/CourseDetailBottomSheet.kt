@@ -1,1 +1,508 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLnNjaGVkdWxlLmNvbXBvbmVudHMNCg0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5iYWNrZ3JvdW5kDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmdlc3R1cmVzLmF3YWl0RWFjaEdlc3R1cmUNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24uZ2VzdHVyZXMuYXdhaXRGaXJzdERvd24NCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkFycmFuZ2VtZW50DQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Cb3gNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkNvbHVtbg0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuUm93DQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5TcGFjZXINCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LmZpbGxNYXhXaWR0aA0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQucGFkZGluZw0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuc2l6ZQ0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQud2lkdGgNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LndyYXBDb250ZW50SGVpZ2h0DQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLnBhZ2VyLkhvcml6b250YWxQYWdlcg0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5wYWdlci5QYWdlclN0YXRlDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLnBhZ2VyLnJlbWVtYmVyUGFnZXJTdGF0ZQ0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5zaGFwZS5DaXJjbGVTaGFwZQ0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLkV4cGVyaW1lbnRhbE1hdGVyaWFsM0FwaQ0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLkZpbGxlZEljb25CdXR0b24NCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5JY29uDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuSWNvbkJ1dHRvbkRlZmF1bHRzDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuTWF0ZXJpYWxUaGVtZQ0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLk1vZGFsQm90dG9tU2hlZXQNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5TaGVldFZhbHVlDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuVGV4dA0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLnJlbWVtYmVyQm90dG9tU2hlZXRTdGF0ZQ0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5Db21wb3NhYmxlDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkltbXV0YWJsZQ0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5nZXRWYWx1ZQ0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5rZXkNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUubXV0YWJsZVN0YXRlTWFwT2YNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUubXV0YWJsZVN0YXRlT2YNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUucmVtZW1iZXINCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUucmVtZW1iZXJDb3JvdXRpbmVTY29wZQ0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5zZXRWYWx1ZQ0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuQWxpZ25tZW50DQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5Nb2RpZmllcg0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZHJhdy5jbGlwDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5kcmF3LmRyYXdXaXRoQ29udGVudA0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ2VvbWV0cnkuQ29ybmVyUmFkaXVzDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5nZW9tZXRyeS5PZmZzZXQNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdlb21ldHJ5LlNpemUNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdyYXBoaWNzLkNvbG9yDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5ncmFwaGljcy52ZWN0b3IuSW1hZ2VWZWN0b3INCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmlucHV0LnBvaW50ZXIucG9pbnRlcklucHV0DQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5sYXlvdXQubGF5b3V0DQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5sYXlvdXQub25HbG9iYWxseVBvc2l0aW9uZWQNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnBsYXRmb3JtLkxvY2FsRGVuc2l0eQ0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudGV4dC5yZW1lbWJlclRleHRNZWFzdXJlcg0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5EcA0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5kcA0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5sZXJwDQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS51aS5zY2hlZHVsZS5tb2RlbC5NZXJnZWRDb3Vyc2VCbG9jaw0KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5sYXVuY2gNCmltcG9ydCBvcmcuamV0YnJhaW5zLmNvbXBvc2UucmVzb3VyY2VzLnN0cmluZ0FycmF5UmVzb3VyY2UNCmltcG9ydCBvcmcuamV0YnJhaW5zLmNvbXBvc2UucmVzb3VyY2VzLnN0cmluZ1Jlc291cmNlDQppbXBvcnQgb3JnLmpldGJyYWlucy5jb21wb3NlLnJlc291cmNlcy52ZWN0b3JSZXNvdXJjZQ0KaW1wb3J0IHNoaWd1YW5nc2NoZWR1bGUuc2hhcmVkLmdlbmVyYXRlZC5yZXNvdXJjZXMuUmVzDQppbXBvcnQgc2hpZ3VhbmdzY2hlZHVsZS5zaGFyZWQuZ2VuZXJhdGVkLnJlc291cmNlcy5hMTF5X2VkaXQNCmltcG9ydCBzaGlndWFuZ3NjaGVkdWxlLnNoYXJlZC5nZW5lcmF0ZWQucmVzb3VyY2VzLmFjdGlvbl9kb3VibGVfd2Vlaw0KaW1wb3J0IHNoaWd1YW5nc2NoZWR1bGUuc2hhcmVkLmdlbmVyYXRlZC5yZXNvdXJjZXMuYWN0aW9uX3NpbmdsZV93ZWVrDQppbXBvcnQgc2hpZ3VhbmdzY2hlZHVsZS5zaGFyZWQuZ2VuZXJhdGVkLnJlc291cmNlcy5hd2FyZF9zdGFyXzI0cHgNCmltcG9ydCBzaGlndWFuZ3NjaGVkdWxlLnNoYXJlZC5nZW5lcmF0ZWQucmVzb3VyY2VzLmNhbGVuZGFyX3RvZGF5XzI0cHgNCmltcG9ydCBzaGlndWFuZ3NjaGVkdWxlLnNoYXJlZC5nZW5lcmF0ZWQucmVzb3VyY2VzLmNsYXNzXzI0cHgNCmltcG9ydCBzaGlndWFuZ3NjaGVkdWxlLnNoYXJlZC5nZW5lcmF0ZWQucmVzb3VyY2VzLmVkaXRfMjRweA0KaW1wb3J0IHNoaWd1YW5nc2NoZWR1bGUuc2hhcmVkLmdlbmVyYXRlZC5yZXNvdXJjZXMubGFiZWxfc2VjdGlvbl9yYW5nZV9zdWZmaXgNCmltcG9ydCBzaGlndWFuZ3NjaGVkdWxlLnNoYXJlZC5nZW5lcmF0ZWQucmVzb3VyY2VzLmxvY2F0aW9uX29uXzI0cHgNCmltcG9ydCBzaGlndWFuZ3NjaGVkdWxlLnNoYXJlZC5nZW5lcmF0ZWQucmVzb3VyY2VzLnBlcnNvbl8yNHB4DQppbXBvcnQgc2hpZ3VhbmdzY2hlZHVsZS5zaGFyZWQuZ2VuZXJhdGVkLnJlc291cmNlcy5zY2hlZHVsZV8yNHB4DQppbXBvcnQgc2hpZ3VhbmdzY2hlZHVsZS5zaGFyZWQuZ2VuZXJhdGVkLnJlc291cmNlcy5zdGlja3lfbm90ZV8yXzI0cHgNCmltcG9ydCBzaGlndWFuZ3NjaGVkdWxlLnNoYXJlZC5nZW5lcmF0ZWQucmVzb3VyY2VzLndlZWtfZGF5c19mdWxsX25hbWVzDQppbXBvcnQga290bGluLm1hdGguYWJzDQppbXBvcnQga290bGluLm1hdGgucm91bmRUb0ludA0KDQovKioNCiAqIOivvueoi+ivpuaDhSBVSSDmlbDmja7mqKHlnosNCiAqLw0KQEltbXV0YWJsZQ0KcHJpdmF0ZSBkYXRhIGNsYXNzIENvdXJzZURldGFpbFVJTW9kZWwoDQogICAgdmFsIGlkOiBTdHJpbmcsDQogICAgdmFsIG5hbWU6IFN0cmluZywNCiAgICB2YWwgdGVhY2hlcjogU3RyaW5nLA0KICAgIHZhbCBwb3NpdGlvbjogU3RyaW5nLA0KICAgIHZhbCB3ZWVrc0Rpc3BsYXlTdHI6IFN0cmluZywNCiAgICB2YWwgZGF5U3RyOiBTdHJpbmcsDQogICAgdmFsIHRpbWVTdHI6IFN0cmluZywNCiAgICB2YWwgY3JlZGl0OiBGbG9hdD8sDQogICAgdmFsIHJlbWFyazogU3RyaW5nPw0KKQ0KDQovKioNCiAqIOivvueoi+ivpuaDheW6lemDqOW8ueeql+e7hOS7tg0KICovDQpAT3B0SW4oRXhwZXJpbWVudGFsTWF0ZXJpYWwzQXBpOjpjbGFzcykNCkBDb21wb3NhYmxlDQpmdW4gQ291cnNlRGV0YWlsQm90dG9tU2hlZXQoDQogICAgYmxvY2s6IE1lcmdlZENvdXJzZUJsb2NrLA0KICAgIG9uRGlzbWlzc1JlcXVlc3Q6ICgpIC0+IFVuaXQsDQogICAgb25FZGl0Q2xpY2s6IChTdHJpbmcpIC0+IFVuaXQNCikgew0KICAgIHZhbCByYXdDb3Vyc2VzTGlzdCA9IHJlbWVtYmVyKGJsb2NrKSB7DQogICAgICAgIGJsb2NrLmNsdXN0ZXJDb3Vyc2VzLmlmRW1wdHkgeyBibG9jay5jb3Vyc2VzIH0NCiAgICB9DQogICAgaWYgKHJhd0NvdXJzZXNMaXN0LmlzRW1wdHkoKSkgcmV0dXJuDQoNCiAgICB2YWwgd2Vla0RheXNGdWxsTmFtZXMgPSBzdHJpbmdBcnJheVJlc291cmNlKFJlcy5hcnJheS53ZWVrX2RheXNfZnVsbF9uYW1lcykNCiAgICB2YWwgc2VjdGlvblN1ZmZpeCA9IHN0cmluZ1Jlc291cmNlKFJlcy5zdHJpbmcubGFiZWxfc2VjdGlvbl9yYW5nZV9zdWZmaXgpDQogICAgdmFsIHNpbmdsZUxhYmVsID0gc3RyaW5nUmVzb3VyY2UoUmVzLnN0cmluZy5hY3Rpb25fc2luZ2xlX3dlZWspDQogICAgdmFsIGRvdWJsZUxhYmVsID0gc3RyaW5nUmVzb3VyY2UoUmVzLnN0cmluZy5hY3Rpb25fZG91YmxlX3dlZWspDQoNCiAgICB2YWwgdWlNb2RlbHMgPSByZW1lbWJlcihibG9jaykgew0KICAgICAgICByYXdDb3Vyc2VzTGlzdC5tYXAgeyB3cmFwcGVyIC0+DQogICAgICAgICAgICB2YWwgY291cnNlID0gd3JhcHBlci5jb3Vyc2UNCiAgICAgICAgICAgIHZhbCBkYXlTdHIgPSB3ZWVrRGF5c0Z1bGxOYW1lcy5nZXRPck51bGwoY291cnNlLmRheSAtIDEpID86ICIiDQogICAgICAgICAgICB2YWwgdGltZVN0ciA9IGlmIChjb3Vyc2UuaXNDdXN0b21UaW1lKSB7DQogICAgICAgICAgICAgICAgIiR7Y291cnNlLmN1c3RvbVN0YXJ0VGltZX0gLSAke2NvdXJzZS5jdXN0b21FbmRUaW1lfSINCiAgICAgICAgICAgIH0gZWxzZSB7DQogICAgICAgICAgICAgICAgIiR7Y291cnNlLnN0YXJ0U2VjdGlvbiA/OiAwfS0ke2NvdXJzZS5lbmRTZWN0aW9uID86IDB9ICRzZWN0aW9uU3VmZml4Ig0KICAgICAgICAgICAgfQ0KICAgICAgICAgICAgQ291cnNlRGV0YWlsVUlNb2RlbCgNCiAgICAgICAgICAgICAgICBpZCA9IGNvdXJzZS5pZCwNCiAgICAgICAgICAgICAgICBuYW1lID0gY291cnNlLm5hbWUsDQogICAgICAgICAgICAgICAgdGVhY2hlciA9IGNvdXJzZS50ZWFjaGVyLA0KICAgICAgICAgICAgICAgIHBvc2l0aW9uID0gY291cnNlLnBvc2l0aW9uLA0KICAgICAgICAgICAgICAgIHdlZWtzRGlzcGxheVN0ciA9IGZvcm1hdFdlZWtzKHdyYXBwZXIud2Vla3MubWFwIHsgaXQud2Vla051bWJlciB9LCBzaW5nbGVMYWJlbCwgZG91YmxlTGFiZWwpLA0KICAgICAgICAgICAgICAgIGRheVN0ciA9IGRheVN0ciwNCiAgICAgICAgICAgICAgICB0aW1lU3RyID0gdGltZVN0ciwNCiAgICAgICAgICAgICAgICBjcmVkaXQgPSBjb3Vyc2UuY3JlZGl0LA0KICAgICAgICAgICAgICAgIHJlbWFyayA9IGNvdXJzZS5yZW1hcmsNCiAgICAgICAgICAgICkNCiAgICAgICAgfQ0KICAgIH0NCg0KICAgIHZhbCBjbGlja2VkQ291cnNlSWQgPSBibG9jay5jb3Vyc2VzLmZpcnN0T3JOdWxsKCk/LmNvdXJzZT8uaWQNCiAgICB2YWwgaW5pdGlhbFBhZ2VJbmRleCA9IHJlbWVtYmVyKGJsb2NrKSB7DQogICAgICAgIHZhbCBpbmRleCA9IHVpTW9kZWxzLmluZGV4T2ZGaXJzdCB7IGl0LmlkID09IGNsaWNrZWRDb3Vyc2VJZCB9DQogICAgICAgIGlmIChpbmRleCA+PSAwKSBpbmRleCBlbHNlIDANCiAgICB9DQoNCiAgICB2YWwgcGFnZXJTdGF0ZSA9IGtleShibG9jaykgew0KICAgICAgICByZW1lbWJlclBhZ2VyU3RhdGUoDQogICAgICAgICAgICBpbml0aWFsUGFnZSA9IGluaXRpYWxQYWdlSW5kZXgsDQogICAgICAgICAgICBwYWdlQ291bnQgPSB7IHVpTW9kZWxzLnNpemUgfQ0KICAgICAgICApDQogICAgfQ0KDQogICAgdmFsIGRlbnNpdHkgPSBMb2NhbERlbnNpdHkuY3VycmVudA0KICAgIHZhbCBwYWdlSGVpZ2h0cyA9IHJlbWVtYmVyKGJsb2NrKSB7IG11dGFibGVTdGF0ZU1hcE9mPEludCwgRHA+KCkgfQ0KDQogICAgdmFsIGR5bmFtaWNIZWlnaHRNb2RpZmllciA9IE1vZGlmaWVyDQogICAgICAgIC5maWxsTWF4V2lkdGgoKQ0KICAgICAgICAubGF5b3V0IHsgbWVhc3VyYWJsZSwgY29uc3RyYWludHMgLT4NCiAgICAgICAgICAgIHZhbCBjdXJyZW50UGFnZSA9IHBhZ2VyU3RhdGUuY3VycmVudFBhZ2UNCiAgICAgICAgICAgIHZhbCBvZmZzZXQgPSBwYWdlclN0YXRlLmN1cnJlbnRQYWdlT2Zmc2V0RnJhY3Rpb24NCiAgICAgICAgICAgIHZhbCB0YXJnZXRQYWdlID0gd2hlbiB7DQogICAgICAgICAgICAgICAgb2Zmc2V0ID4gMGYgLT4gY3VycmVudFBhZ2UgKyAxDQogICAgICAgICAgICAgICAgb2Zmc2V0IDwgMGYgLT4gY3VycmVudFBhZ2UgLSAxDQogICAgICAgICAgICAgICAgZWxzZSAtPiBjdXJyZW50UGFnZQ0KICAgICAgICAgICAgfS5jb2VyY2VJbigwLCB1aU1vZGVscy5zaXplIC0gMSkNCg0KICAgICAgICAgICAgdmFsIGN1cnJlbnRIZWlnaHQgPSBwYWdlSGVpZ2h0c1tjdXJyZW50UGFnZV0NCiAgICAgICAgICAgIHZhbCB0YXJnZXRIZWlnaHQgPSBwYWdlSGVpZ2h0c1t0YXJnZXRQYWdlXSA/OiBjdXJyZW50SGVpZ2h0DQoNCiAgICAgICAgICAgIGlmIChjdXJyZW50SGVpZ2h0ICE9IG51bGwgJiYgdGFyZ2V0SGVpZ2h0ICE9IG51bGwpIHsNCiAgICAgICAgICAgICAgICB2YWwgaGVpZ2h0ID0gbGVycChjdXJyZW50SGVpZ2h0LCB0YXJnZXRIZWlnaHQsIGFicyhvZmZzZXQpKQ0KICAgICAgICAgICAgICAgIHZhbCBoZWlnaHRQeCA9IHdpdGgoZGVuc2l0eSkgeyBoZWlnaHQucm91bmRUb1B4KCkgfQ0KICAgICAgICAgICAgICAgIHZhbCBwbGFjZWFibGUgPSBtZWFzdXJhYmxlLm1lYXN1cmUoY29uc3RyYWludHMuY29weShtaW5IZWlnaHQgPSBoZWlnaHRQeCwgbWF4SGVpZ2h0ID0gaGVpZ2h0UHgpKQ0KICAgICAgICAgICAgICAgIGxheW91dChwbGFjZWFibGUud2lkdGgsIHBsYWNlYWJsZS5oZWlnaHQpIHsNCiAgICAgICAgICAgICAgICAgICAgcGxhY2VhYmxlLnBsYWNlUmVsYXRpdmUoMCwgMCkNCiAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICB9IGVsc2Ugew0KICAgICAgICAgICAgICAgIHZhbCBwbGFjZWFibGUgPSBtZWFzdXJhYmxlLm1lYXN1cmUoY29uc3RyYWludHMpDQogICAgICAgICAgICAgICAgbGF5b3V0KHBsYWNlYWJsZS53aWR0aCwgcGxhY2VhYmxlLmhlaWdodCkgew0KICAgICAgICAgICAgICAgICAgICBwbGFjZWFibGUucGxhY2VSZWxhdGl2ZSgwLCAwKQ0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KDQogICAgdmFsIGNsYXNzSWNvbiA9IHZlY3RvclJlc291cmNlKFJlcy5kcmF3YWJsZS5jbGFzc18yNHB4KQ0KICAgIHZhbCBwZXJzb25JY29uID0gdmVjdG9yUmVzb3VyY2UoUmVzLmRyYXdhYmxlLnBlcnNvbl8yNHB4KQ0KICAgIHZhbCBsb2NhdGlvbkljb24gPSB2ZWN0b3JSZXNvdXJjZShSZXMuZHJhd2FibGUubG9jYXRpb25fb25fMjRweCkNCiAgICB2YWwgY2FsZW5kYXJJY29uID0gdmVjdG9yUmVzb3VyY2UoUmVzLmRyYXdhYmxlLmNhbGVuZGFyX3RvZGF5XzI0cHgpDQogICAgdmFsIHNjaGVkdWxlSWNvbiA9IHZlY3RvclJlc291cmNlKFJlcy5kcmF3YWJsZS5zY2hlZHVsZV8yNHB4KQ0KICAgIHZhbCBjcmVkaXRJY29uID0gdmVjdG9yUmVzb3VyY2UoUmVzLmRyYXdhYmxlLmF3YXJkX3N0YXJfMjRweCkNCiAgICB2YWwgbm90ZUljb24gPSB2ZWN0b3JSZXNvdXJjZShSZXMuZHJhd2FibGUuc3RpY2t5X25vdGVfMl8yNHB4KQ0KICAgIHZhbCBlZGl0SWNvbiA9IHZlY3RvclJlc291cmNlKFJlcy5kcmF3YWJsZS5lZGl0XzI0cHgpDQogICAgdmFsIGVkaXRBMTF5VGV4dCA9IHN0cmluZ1Jlc291cmNlKFJlcy5zdHJpbmcuYTExeV9lZGl0KQ0KDQogICAgTW9kYWxCb3R0b21TaGVldCgNCiAgICAgICAgb25EaXNtaXNzUmVxdWVzdCA9IG9uRGlzbWlzc1JlcXVlc3QsDQogICAgICAgIHNoZWV0U3RhdGUgPSByZW1lbWJlckJvdHRvbVNoZWV0U3RhdGUoDQogICAgICAgICAgICBpbml0aWFsVmFsdWUgPSBTaGVldFZhbHVlLkhpZGRlbiwNCiAgICAgICAgICAgIGVuYWJsZWRWYWx1ZXMgPSBzZXRPZihTaGVldFZhbHVlLkhpZGRlbiwgU2hlZXRWYWx1ZS5FeHBhbmRlZCkNCiAgICAgICAgKSwNCiAgICAgICAgc2hlZXRHZXN0dXJlc0VuYWJsZWQgPSBmYWxzZQ0KICAgICkgew0KICAgICAgICBDb2x1bW4oDQogICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyDQogICAgICAgICAgICAgICAgLmZpbGxNYXhXaWR0aCgpDQogICAgICAgICAgICAgICAgLnBhZGRpbmcoYm90dG9tID0gMzYuZHApDQogICAgICAgICkgew0KICAgICAgICAgICAgQm94KG1vZGlmaWVyID0gZHluYW1pY0hlaWdodE1vZGlmaWVyKSB7DQogICAgICAgICAgICAgICAgSG9yaXpvbnRhbFBhZ2VyKA0KICAgICAgICAgICAgICAgICAgICBzdGF0ZSA9IHBhZ2VyU3RhdGUsDQogICAgICAgICAgICAgICAgICAgIGtleSA9IHsgcGFnZSAtPiB1aU1vZGVsc1twYWdlXS5pZCB9LA0KICAgICAgICAgICAgICAgICAgICBiZXlvbmRWaWV3cG9ydFBhZ2VDb3VudCA9IDEsDQogICAgICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIuZmlsbE1heFdpZHRoKCkNCiAgICAgICAgICAgICAgICApIHsgcGFnZSAtPg0KICAgICAgICAgICAgICAgICAgICBCb3goDQogICAgICAgICAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgLmZpbGxNYXhXaWR0aCgpDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgLndyYXBDb250ZW50SGVpZ2h0KHVuYm91bmRlZCA9IHRydWUpDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgLm9uR2xvYmFsbHlQb3NpdGlvbmVkIHsgY29vcmRpbmF0ZXMgLT4NCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdmFsIGhlaWdodERwID0gd2l0aChkZW5zaXR5KSB7IGNvb3JkaW5hdGVzLnNpemUuaGVpZ2h0LnRvRHAoKSB9DQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGlmIChwYWdlSGVpZ2h0c1twYWdlXSAhPSBoZWlnaHREcCkgew0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgcGFnZUhlaWdodHNbcGFnZV0gPSBoZWlnaHREcA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgICAgICAgICApIHsNCiAgICAgICAgICAgICAgICAgICAgICAgIENvdXJzZURldGFpbEl0ZW1Db250ZW50KA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIG1vZGVsID0gdWlNb2RlbHNbcGFnZV0sDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgY2xhc3NJY29uID0gY2xhc3NJY29uLA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIHBlcnNvbkljb24gPSBwZXJzb25JY29uLA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIGxvY2F0aW9uSWNvbiA9IGxvY2F0aW9uSWNvbiwNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBjYWxlbmRhckljb24gPSBjYWxlbmRhckljb24sDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgc2NoZWR1bGVJY29uID0gc2NoZWR1bGVJY29uLA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNyZWRpdEljb24gPSBjcmVkaXRJY29uLA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIG5vdGVJY29uID0gbm90ZUljb24sDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgZWRpdEljb24gPSBlZGl0SWNvbiwNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBlZGl0QTExeVRleHQgPSBlZGl0QTExeVRleHQsDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgb25FZGl0Q2xpY2sgPSBvbkVkaXRDbGljaw0KICAgICAgICAgICAgICAgICAgICAgICAgKQ0KICAgICAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgfQ0KICAgICAgICAgICAgaWYgKHVpTW9kZWxzLnNpemUgPiAxKSB7DQogICAgICAgICAgICAgICAgV29ybVBhZ2VySW5kaWNhdG9yKA0KICAgICAgICAgICAgICAgICAgICBwYWdlclN0YXRlID0gcGFnZXJTdGF0ZSwNCiAgICAgICAgICAgICAgICAgICAgcGFnZUNvdW50ID0gdWlNb2RlbHMuc2l6ZSwNCiAgICAgICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllcg0KICAgICAgICAgICAgICAgICAgICAgICAgLmZpbGxNYXhXaWR0aCgpDQogICAgICAgICAgICAgICAgICAgICAgICAucGFkZGluZyh0b3AgPSAzNi5kcCwgYm90dG9tID0gMC5kcCkNCiAgICAgICAgICAgICAgICApDQogICAgICAgICAgICB9DQogICAgICAgIH0NCiAgICB9DQp9DQoNCi8qKg0KICog6IO25ZuK5ouJ5Ly45YiG6aG15oyH56S65Zmo57uE5Lu2DQogKiDmlK/mjIHmiYvmjIfmu5HliqjpgInmi6nlkozngrnlh7vot7PovawNCiAqLw0KQENvbXBvc2FibGUNCnByaXZhdGUgZnVuIFdvcm1QYWdlckluZGljYXRvcigNCiAgICBwYWdlclN0YXRlOiBQYWdlclN0YXRlLA0KICAgIHBhZ2VDb3VudDogSW50LA0KICAgIG1vZGlmaWVyOiBNb2RpZmllciA9IE1vZGlmaWVyLA0KICAgIGRvdFNpemU6IERwID0gNi5kcCwNCiAgICBzcGFjaW5nOiBEcCA9IDguZHAsDQogICAgYWN0aXZlQ29sb3I6IENvbG9yID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5wcmltYXJ5LA0KICAgIGluYWN0aXZlQ29sb3I6IENvbG9yID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5vblN1cmZhY2VWYXJpYW50LmNvcHkoYWxwaGEgPSAwLjNmKQ0KKSB7DQogICAgdmFsIHNjb3BlID0gcmVtZW1iZXJDb3JvdXRpbmVTY29wZSgpDQogICAgdmFsIGRlbnNpdHkgPSBMb2NhbERlbnNpdHkuY3VycmVudA0KICAgIHZhciBkcmFnU2VsZWN0ZWRQYWdlIGJ5IHJlbWVtYmVyIHsgbXV0YWJsZVN0YXRlT2Y8SW50Pz4obnVsbCkgfQ0KDQogICAgQm94KA0KICAgICAgICBtb2RpZmllciA9IG1vZGlmaWVyLA0KICAgICAgICBjb250ZW50QWxpZ25tZW50ID0gQWxpZ25tZW50LkNlbnRlcg0KICAgICkgew0KICAgICAgICBSb3coDQogICAgICAgICAgICBob3Jpem9udGFsQXJyYW5nZW1lbnQgPSBBcnJhbmdlbWVudC5zcGFjZWRCeShzcGFjaW5nKSwNCiAgICAgICAgICAgIHZlcnRpY2FsQWxpZ25tZW50ID0gQWxpZ25tZW50LkNlbnRlclZlcnRpY2FsbHksDQogICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyDQogICAgICAgICAgICAgICAgLmRyYXdXaXRoQ29udGVudCB7DQogICAgICAgICAgICAgICAgICAgIGRyYXdDb250ZW50KCkNCg0KICAgICAgICAgICAgICAgICAgICB2YWwgZG90U2l6ZVB4ID0gZG90U2l6ZS50b1B4KCkNCiAgICAgICAgICAgICAgICAgICAgdmFsIHN0ZXBQeCA9IGRvdFNpemVQeCArIHNwYWNpbmcudG9QeCgpDQogICAgICAgICAgICAgICAgICAgIHZhbCBjdXJyZW50UGFnZSA9IGRyYWdTZWxlY3RlZFBhZ2UgPzogcGFnZXJTdGF0ZS5jdXJyZW50UGFnZQ0KICAgICAgICAgICAgICAgICAgICB2YWwgZnJhY3Rpb24gPSBpZiAoZHJhZ1NlbGVjdGVkUGFnZSAhPSBudWxsKSAwZiBlbHNlIHBhZ2VyU3RhdGUuY3VycmVudFBhZ2VPZmZzZXRGcmFjdGlvbg0KDQogICAgICAgICAgICAgICAgICAgIHZhbCBzdGFydERvdCA9IGlmIChmcmFjdGlvbiA+PSAwKSBjdXJyZW50UGFnZSBlbHNlIGN1cnJlbnRQYWdlIC0gMQ0KICAgICAgICAgICAgICAgICAgICB2YWwgcHJvZ3Jlc3MgPSBpZiAoZnJhY3Rpb24gPj0gMCkgZnJhY3Rpb24gZWxzZSAxZiArIGZyYWN0aW9uDQoNCiAgICAgICAgICAgICAgICAgICAgdmFsIGhlYWRQcm9ncmVzcyA9IChwcm9ncmVzcyAqIDJmKS5jb2VyY2VBdE1vc3QoMWYpDQogICAgICAgICAgICAgICAgICAgIHZhbCB0YWlsUHJvZ3Jlc3MgPSAoKHByb2dyZXNzIC0gMC41ZikgKiAyZikuY29lcmNlQXRMZWFzdCgwZikNCg0KICAgICAgICAgICAgICAgICAgICB2YWwgbGVmdFggPSBzdGFydERvdCAqIHN0ZXBQeCArIHRhaWxQcm9ncmVzcyAqIHN0ZXBQeA0KICAgICAgICAgICAgICAgICAgICB2YWwgcmlnaHRYID0gc3RhcnREb3QgKiBzdGVwUHggKyBkb3RTaXplUHggKyBoZWFkUHJvZ3Jlc3MgKiBzdGVwUHgNCg0KICAgICAgICAgICAgICAgICAgICBkcmF3Um91bmRSZWN0KA0KICAgICAgICAgICAgICAgICAgICAgICAgY29sb3IgPSBhY3RpdmVDb2xvciwNCiAgICAgICAgICAgICAgICAgICAgICAgIHRvcExlZnQgPSBPZmZzZXQoeCA9IGxlZnRYLCB5ID0gKHNpemUuaGVpZ2h0IC0gZG90U2l6ZVB4KSAvIDJmKSwNCiAgICAgICAgICAgICAgICAgICAgICAgIHNpemUgPSBTaXplKHdpZHRoID0gKHJpZ2h0WCAtIGxlZnRYKS5jb2VyY2VBdExlYXN0KGRvdFNpemVQeCksIGhlaWdodCA9IGRvdFNpemVQeCksDQogICAgICAgICAgICAgICAgICAgICAgICBjb3JuZXJSYWRpdXMgPSBDb3JuZXJSYWRpdXMoZG90U2l6ZVB4IC8gMmYsIGRvdFNpemVQeCAvIDJmKQ0KICAgICAgICAgICAgICAgICAgICApDQogICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgICAgIC5wb2ludGVySW5wdXQocGFnZUNvdW50KSB7DQogICAgICAgICAgICAgICAgICAgIGF3YWl0RWFjaEdlc3R1cmUgew0KICAgICAgICAgICAgICAgICAgICAgICAgdmFsIGRvd24gPSBhd2FpdEZpcnN0RG93bigpDQogICAgICAgICAgICAgICAgICAgICAgICB2YWwgc3RlcFB4ID0gd2l0aChkZW5zaXR5KSB7IChkb3RTaXplICsgc3BhY2luZykudG9QeCgpIH0NCiAgICAgICAgICAgICAgICAgICAgICAgIHZhbCBzdGFydFBhZ2UgPSAoZG93bi5wb3NpdGlvbi54IC8gc3RlcFB4KS5yb3VuZFRvSW50KCkuY29lcmNlSW4oMCwgcGFnZUNvdW50IC0gMSkNCiAgICAgICAgICAgICAgICAgICAgICAgIGRyYWdTZWxlY3RlZFBhZ2UgPSBzdGFydFBhZ2UNCg0KICAgICAgICAgICAgICAgICAgICAgICAgc2NvcGUubGF1bmNoIHsNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBwYWdlclN0YXRlLnNjcm9sbFRvUGFnZShzdGFydFBhZ2UpDQogICAgICAgICAgICAgICAgICAgICAgICB9DQoNCiAgICAgICAgICAgICAgICAgICAgICAgIHdoaWxlICh0cnVlKSB7DQogICAgICAgICAgICAgICAgICAgICAgICAgICAgdmFsIGV2ZW50ID0gYXdhaXRQb2ludGVyRXZlbnQoKQ0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZhbCBwb3NpdGlvbiA9IGV2ZW50LmNoYW5nZXMuZmlyc3RPck51bGwoKT8ucG9zaXRpb24gPzogYnJlYWsNCg0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIGlmIChldmVudC5jaGFuZ2VzLmZpcnN0T3JOdWxsKCk/LnByZXNzZWQgIT0gdHJ1ZSkgew0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBkcmFnU2VsZWN0ZWRQYWdlID0gbnVsbA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBicmVhaw0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0NCg0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZhbCBzZWxlY3RlZFBhZ2UgPSAocG9zaXRpb24ueCAvIHN0ZXBQeCkucm91bmRUb0ludCgpLmNvZXJjZUluKDAsIHBhZ2VDb3VudCAtIDEpDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgaWYgKHNlbGVjdGVkUGFnZSAhPSBkcmFnU2VsZWN0ZWRQYWdlKSB7DQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGRyYWdTZWxlY3RlZFBhZ2UgPSBzZWxlY3RlZFBhZ2UNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgc2NvcGUubGF1bmNoIHsNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHBhZ2VyU3RhdGUuc2Nyb2xsVG9QYWdlKHNlbGVjdGVkUGFnZSkNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgKSB7DQogICAgICAgICAgICByZXBlYXQocGFnZUNvdW50KSB7IF8gLT4NCiAgICAgICAgICAgICAgICBCb3goDQogICAgICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXINCiAgICAgICAgICAgICAgICAgICAgICAgIC5zaXplKGRvdFNpemUpDQogICAgICAgICAgICAgICAgICAgICAgICAuY2xpcChDaXJjbGVTaGFwZSkNCiAgICAgICAgICAgICAgICAgICAgICAgIC5iYWNrZ3JvdW5kKGluYWN0aXZlQ29sb3IpDQogICAgICAgICAgICAgICAgKQ0KICAgICAgICAgICAgfQ0KICAgICAgICB9DQogICAgfQ0KfQ0KDQovKioNCiAqIOivvueoi+ivpuaDheWGheWuuee7hOS7tg0KICovDQpAQ29tcG9zYWJsZQ0KcHJpdmF0ZSBmdW4gQ291cnNlRGV0YWlsSXRlbUNvbnRlbnQoDQogICAgbW9kZWw6IENvdXJzZURldGFpbFVJTW9kZWwsDQogICAgY2xhc3NJY29uOiBJbWFnZVZlY3RvciwNCiAgICBwZXJzb25JY29uOiBJbWFnZVZlY3RvciwNCiAgICBsb2NhdGlvbkljb246IEltYWdlVmVjdG9yLA0KICAgIGNhbGVuZGFySWNvbjogSW1hZ2VWZWN0b3IsDQogICAgc2NoZWR1bGVJY29uOiBJbWFnZVZlY3RvciwNCiAgICBjcmVkaXRJY29uOiBJbWFnZVZlY3RvciwNCiAgICBub3RlSWNvbjogSW1hZ2VWZWN0b3IsDQogICAgZWRpdEljb246IEltYWdlVmVjdG9yLA0KICAgIGVkaXRBMTF5VGV4dDogU3RyaW5nLA0KICAgIG9uRWRpdENsaWNrOiAoU3RyaW5nKSAtPiBVbml0DQopIHsNCiAgICBCb3goDQogICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXINCiAgICAgICAgICAgIC5maWxsTWF4V2lkdGgoKQ0KICAgICAgICAgICAgLnBhZGRpbmcoaG9yaXpvbnRhbCA9IDI0LmRwKQ0KICAgICkgew0KICAgICAgICBDb2x1bW4oDQogICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyDQogICAgICAgICAgICAgICAgLmZpbGxNYXhXaWR0aCgpDQogICAgICAgICAgICAgICAgLnBhZGRpbmcoZW5kID0gNDguZHApLA0KICAgICAgICAgICAgdmVydGljYWxBcnJhbmdlbWVudCA9IEFycmFuZ2VtZW50LnNwYWNlZEJ5KDE2LmRwKQ0KICAgICAgICApIHsNCiAgICAgICAgICAgIFJvdyhtb2RpZmllciA9IE1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpLCB2ZXJ0aWNhbEFsaWdubWVudCA9IEFsaWdubWVudC5DZW50ZXJWZXJ0aWNhbGx5KSB7DQogICAgICAgICAgICAgICAgSWNvbihjbGFzc0ljb24sIG51bGwsIHRpbnQgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLnByaW1hcnksIG1vZGlmaWVyID0gTW9kaWZpZXIuc2l6ZSgyNC5kcCkpDQogICAgICAgICAgICAgICAgU3BhY2VyKG1vZGlmaWVyID0gTW9kaWZpZXIud2lkdGgoMTIuZHApKQ0KICAgICAgICAgICAgICAgIFRleHQobW9kZWwubmFtZSwgc3R5bGUgPSBNYXRlcmlhbFRoZW1lLnR5cG9ncmFwaHkudGl0bGVMYXJnZSwgY29sb3IgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLm9uU3VyZmFjZSkNCiAgICAgICAgICAgIH0NCg0KICAgICAgICAgICAgaWYgKG1vZGVsLnRlYWNoZXIuaXNOb3RCbGFuaygpKSB7DQogICAgICAgICAgICAgICAgRGV0YWlsSXRlbShwZXJzb25JY29uLCBtb2RlbC50ZWFjaGVyKQ0KICAgICAgICAgICAgfQ0KDQogICAgICAgICAgICBpZiAobW9kZWwucG9zaXRpb24uaXNOb3RCbGFuaygpKSB7DQogICAgICAgICAgICAgICAgRGV0YWlsSXRlbShsb2NhdGlvbkljb24sIG1vZGVsLnBvc2l0aW9uKQ0KICAgICAgICAgICAgfQ0KDQogICAgICAgICAgICBpZiAobW9kZWwud2Vla3NEaXNwbGF5U3RyLmlzTm90RW1wdHkoKSkgew0KICAgICAgICAgICAgICAgIERldGFpbEl0ZW0oY2FsZW5kYXJJY29uLCBtb2RlbC53ZWVrc0Rpc3BsYXlTdHIpDQogICAgICAgICAgICB9DQoNCiAgICAgICAgICAgIERldGFpbEl0ZW0oc2NoZWR1bGVJY29uLCBtb2RlbC5kYXlTdHIpIHsNCiAgICAgICAgICAgICAgICBDb2x1bW4gew0KICAgICAgICAgICAgICAgICAgICBUZXh0KG1vZGVsLmRheVN0ciwgc3R5bGUgPSBNYXRlcmlhbFRoZW1lLnR5cG9ncmFwaHkuYm9keUxhcmdlLCBjb2xvciA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUub25TdXJmYWNlVmFyaWFudCkNCiAgICAgICAgICAgICAgICAgICAgVGV4dChtb2RlbC50aW1lU3RyLCBzdHlsZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS5ib2R5TWVkaXVtLCBjb2xvciA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUub25TdXJmYWNlVmFyaWFudC5jb3B5KGFscGhhID0gMC43ZikpDQogICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgfQ0KDQogICAgICAgICAgICBpZiAobW9kZWwuY3JlZGl0ICE9IG51bGwgJiYgbW9kZWwuY3JlZGl0ID4gMGYpIHsNCiAgICAgICAgICAgICAgICB2YWwgY3JlZGl0VGV4dCA9IGlmIChtb2RlbC5jcmVkaXQgJSAxZiA9PSAwZikgew0KICAgICAgICAgICAgICAgICAgICAiJHttb2RlbC5jcmVkaXQudG9JbnQoKX0iDQogICAgICAgICAgICAgICAgfSBlbHNlIHsNCiAgICAgICAgICAgICAgICAgICAgIiR7bW9kZWwuY3JlZGl0fSINCiAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgRGV0YWlsSXRlbShjcmVkaXRJY29uLCBjcmVkaXRUZXh0KQ0KICAgICAgICAgICAgfQ0KDQogICAgICAgICAgICBpZiAoIW1vZGVsLnJlbWFyay5pc051bGxPckJsYW5rKCkpIHsNCiAgICAgICAgICAgICAgICBEZXRhaWxJdGVtKG5vdGVJY29uLCBtb2RlbC5yZW1hcmspDQogICAgICAgICAgICB9DQogICAgICAgIH0NCg0KICAgICAgICBGaWxsZWRJY29uQnV0dG9uKA0KICAgICAgICAgICAgb25DbGljayA9IHsgb25FZGl0Q2xpY2sobW9kZWwuaWQpIH0sDQogICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLmFsaWduKEFsaWdubWVudC5Ub3BFbmQpLnNpemUoNDAuZHApLA0KICAgICAgICAgICAgY29sb3JzID0gSWNvbkJ1dHRvbkRlZmF1bHRzLmZpbGxlZEljb25CdXR0b25Db2xvcnMoDQogICAgICAgICAgICAgICAgY29udGFpbmVyQ29sb3IgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLnByaW1hcnlDb250YWluZXIsDQogICAgICAgICAgICAgICAgY29udGVudENvbG9yID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5vblByaW1hcnlDb250YWluZXINCiAgICAgICAgICAgICkNCiAgICAgICAgKSB7DQogICAgICAgICAgICBJY29uKGVkaXRJY29uLCBjb250ZW50RGVzY3JpcHRpb24gPSBlZGl0QTExeVRleHQsIG1vZGlmaWVyID0gTW9kaWZpZXIuc2l6ZSgyMC5kcCkpDQogICAgICAgIH0NCiAgICB9DQp9DQoNCi8qKg0KICog6K+m5oOF6aG557uE5Lu277yI5bim5Zu+5qCH5ZKM5paH5pys77yJDQogKi8NCkBDb21wb3NhYmxlDQpwcml2YXRlIGZ1biBEZXRhaWxJdGVtKGljb246IEltYWdlVmVjdG9yLCB0ZXh0OiBTdHJpbmcpIHsNCiAgICBEZXRhaWxJdGVtKGljb24gPSBpY29uLCBmaXJzdExpbmVUZXh0ID0gdGV4dCkgew0KICAgICAgICBUZXh0KHRleHQsIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LmJvZHlMYXJnZSwgY29sb3IgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLm9uU3VyZmFjZVZhcmlhbnQpDQogICAgfQ0KfQ0KDQovKioNCiAqIOivpuaDhemhuee7hOS7tu+8iOW4puWbvuagh+WSjOiHquWumuS5ieWGheWuue+8iQ0KICovDQpAQ29tcG9zYWJsZQ0KcHJpdmF0ZSBmdW4gRGV0YWlsSXRlbShpY29uOiBJbWFnZVZlY3RvciwgZmlyc3RMaW5lVGV4dDogU3RyaW5nLCBjb250ZW50OiBAQ29tcG9zYWJsZSAoKSAtPiBVbml0KSB7DQogICAgdmFsIHRleHRNZWFzdXJlciA9IHJlbWVtYmVyVGV4dE1lYXN1cmVyKCkNCiAgICB2YWwgZmlyc3RMaW5lSGVpZ2h0ID0gd2l0aChMb2NhbERlbnNpdHkuY3VycmVudCkgew0KICAgICAgICB0ZXh0TWVhc3VyZXIubWVhc3VyZSgNCiAgICAgICAgICAgIHRleHQgPSBmaXJzdExpbmVUZXh0LnN1YnN0cmluZ0JlZm9yZSgnXG4nKSwNCiAgICAgICAgICAgIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LmJvZHlMYXJnZSwNCiAgICAgICAgICAgIHNvZnRXcmFwID0gZmFsc2UsDQogICAgICAgICAgICBtYXhMaW5lcyA9IDENCiAgICAgICAgKS5zaXplLmhlaWdodC50b0RwKCkNCiAgICB9DQogICAgdmFsIGljb25Ub3BQYWRkaW5nID0gKChmaXJzdExpbmVIZWlnaHQgLSAyNC5kcCkgLyAyKS5jb2VyY2VBdExlYXN0KDAuZHApDQogICAgdmFsIGNvbnRlbnRUb3BQYWRkaW5nID0gKCgyNC5kcCAtIGZpcnN0TGluZUhlaWdodCkgLyAyKS5jb2VyY2VBdExlYXN0KDAuZHApDQoNCiAgICBSb3cobW9kaWZpZXIgPSBNb2RpZmllci5maWxsTWF4V2lkdGgoKSwgdmVydGljYWxBbGlnbm1lbnQgPSBBbGlnbm1lbnQuVG9wKSB7DQogICAgICAgIEJveCgNCiAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIucGFkZGluZyh0b3AgPSBpY29uVG9wUGFkZGluZykuc2l6ZSgyNC5kcCksDQogICAgICAgICAgICBjb250ZW50QWxpZ25tZW50ID0gQWxpZ25tZW50LkNlbnRlcg0KICAgICAgICApIHsNCiAgICAgICAgICAgIEljb24oDQogICAgICAgICAgICAgICAgaWNvbiwNCiAgICAgICAgICAgICAgICBjb250ZW50RGVzY3JpcHRpb24gPSBudWxsLA0KICAgICAgICAgICAgICAgIHRpbnQgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLm9uU3VyZmFjZVZhcmlhbnQuY29weShhbHBoYSA9IDAuNmYpLA0KICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIuc2l6ZSgyMC5kcCkNCiAgICAgICAgICAgICkNCiAgICAgICAgfQ0KICAgICAgICBTcGFjZXIobW9kaWZpZXIgPSBNb2RpZmllci53aWR0aCgxMi5kcCkpDQogICAgICAgIEJveChtb2RpZmllciA9IE1vZGlmaWVyLnBhZGRpbmcodG9wID0gY29udGVudFRvcFBhZGRpbmcpKSB7DQogICAgICAgICAgICBjb250ZW50KCkNCiAgICAgICAgfQ0KICAgIH0NCn0NCg0KLyoqDQogKiDmoLzlvI/ljJblkajmlbDmmL7npLoNCiAqIOaUr+aMgeWNleWPjOWRqOOAgei/nue7reWRqOWSjOa3t+WQiOWRqOeahOaYvuekug0KICovDQpwcml2YXRlIGZ1biBmb3JtYXRXZWVrcyh3ZWVrczogTGlzdDxJbnQ+LCBzaW5nbGVMYWJlbDogU3RyaW5nLCBkb3VibGVMYWJlbDogU3RyaW5nKTogU3RyaW5nIHsNCiAgICBpZiAod2Vla3MuaXNFbXB0eSgpKSByZXR1cm4gIiINCiAgICB2YWwgc29ydGVkID0gd2Vla3MuZGlzdGluY3QoKS5zb3J0ZWQoKQ0KICAgIHZhbCByZXN1bHQgPSBtdXRhYmxlTGlzdE9mPFN0cmluZz4oKQ0KDQogICAgdmFyIGkgPSAwDQogICAgd2hpbGUgKGkgPCBzb3J0ZWQuc2l6ZSkgew0KICAgICAgICAvLyDor4bliKvnrYnlt67luo/liJfvvIjljZXlj4zlkajvvIkNCiAgICAgICAgaWYgKGkgKyAxIDwgc29ydGVkLnNpemUgJiYgc29ydGVkW2kgKyAxXSAtIHNvcnRlZFtpXSA9PSAyKSB7DQogICAgICAgICAgICB2YXIgayA9IGkNCiAgICAgICAgICAgIHdoaWxlIChrICsgMSA8IHNvcnRlZC5zaXplICYmIHNvcnRlZFtrICsgMV0gLSBzb3J0ZWRba10gPT0gMikgew0KICAgICAgICAgICAgICAgIGsrKw0KICAgICAgICAgICAgfQ0KICAgICAgICAgICAgdmFsIHN1ZmZpeCA9IGlmIChzb3J0ZWRbaV0gJSAyICE9IDApIHNpbmdsZUxhYmVsIGVsc2UgZG91YmxlTGFiZWwNCiAgICAgICAgICAgIHJlc3VsdC5hZGQoIiR7c29ydGVkW2ldfS0ke3NvcnRlZFtrXX0oJHN1ZmZpeCkiKQ0KICAgICAgICAgICAgaSA9IGsgKyAxDQogICAgICAgIH0NCiAgICAgICAgLy8g6K+G5Yir6L+e57ut5Yy66Ze0DQogICAgICAgIGVsc2UgaWYgKGkgKyAxIDwgc29ydGVkLnNpemUgJiYgc29ydGVkW2kgKyAxXSA9PSBzb3J0ZWRbaV0gKyAxKSB7DQogICAgICAgICAgICB2YWwgc3RhcnQgPSBzb3J0ZWRbaV0NCiAgICAgICAgICAgIHZhciBrID0gaQ0KICAgICAgICAgICAgd2hpbGUgKGsgKyAxIDwgc29ydGVkLnNpemUgJiYgc29ydGVkW2sgKyAxXSA9PSBzb3J0ZWRba10gKyAxKSB7DQogICAgICAgICAgICAgICAgaysrDQogICAgICAgICAgICB9DQogICAgICAgICAgICByZXN1bHQuYWRkKCIke3N0YXJ0fS0ke3NvcnRlZFtrXX0iKQ0KICAgICAgICAgICAgaSA9IGsgKyAxDQogICAgICAgIH0NCiAgICAgICAgLy8g5a2k56uL55qE5ZGo5qyhDQogICAgICAgIGVsc2Ugew0KICAgICAgICAgICAgcmVzdWx0LmFkZCgiJHtzb3J0ZWRbaV19IikNCiAgICAgICAgICAgIGkrKw0KICAgICAgICB9DQogICAgfQ0KICAgIHJldHVybiByZXN1bHQuam9pblRvU3RyaW5nKCIsICIpDQp9
+package com.xingheyuzhuan.shiguangschedule.ui.schedule.components
+
+import androidx.compose.foundation.background
+import androidx.compose.foundation.gestures.awaitEachGesture
+import androidx.compose.foundation.gestures.awaitFirstDown
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.layout.wrapContentHeight
+import androidx.compose.foundation.pager.HorizontalPager
+import androidx.compose.foundation.pager.PagerState
+import androidx.compose.foundation.pager.rememberPagerState
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.FilledIconButton
+import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButtonDefaults
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.ModalBottomSheet
+import androidx.compose.material3.SheetValue
+import androidx.compose.material3.Text
+import androidx.compose.material3.rememberBottomSheetState
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.Immutable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.key
+import androidx.compose.runtime.mutableStateMapOf
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.draw.drawWithContent
+import androidx.compose.ui.geometry.CornerRadius
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.geometry.Size
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.input.pointer.pointerInput
+import androidx.compose.ui.layout.layout
+import androidx.compose.ui.layout.onGloballyPositioned
+import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.text.rememberTextMeasurer
+import androidx.compose.ui.unit.Dp
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.lerp
+import com.xingheyuzhuan.shiguangschedule.ui.schedule.model.MergedCourseBlock
+import kotlinx.coroutines.launch
+import org.jetbrains.compose.resources.stringArrayResource
+import org.jetbrains.compose.resources.stringResource
+import org.jetbrains.compose.resources.vectorResource
+import shiguangschedule.shared.generated.resources.Res
+import shiguangschedule.shared.generated.resources.a11y_edit
+import shiguangschedule.shared.generated.resources.action_double_week
+import shiguangschedule.shared.generated.resources.action_single_week
+import shiguangschedule.shared.generated.resources.award_star_24px
+import shiguangschedule.shared.generated.resources.calendar_today_24px
+import shiguangschedule.shared.generated.resources.class_24px
+import shiguangschedule.shared.generated.resources.edit_24px
+import shiguangschedule.shared.generated.resources.label_section_range_suffix
+import shiguangschedule.shared.generated.resources.location_on_24px
+import shiguangschedule.shared.generated.resources.person_24px
+import shiguangschedule.shared.generated.resources.schedule_24px
+import shiguangschedule.shared.generated.resources.sticky_note_2_24px
+import shiguangschedule.shared.generated.resources.week_days_full_names
+import kotlin.math.abs
+import kotlin.math.roundToInt
+
+/**
+ * 课程详情 UI 数据模型
+ */
+@Immutable
+private data class CourseDetailUIModel(
+    val id: String,
+    val name: String,
+    val teacher: String,
+    val position: String,
+    val weeksDisplayStr: String,
+    val dayStr: String,
+    val timeStr: String,
+    val credit: Float?,
+    val remark: String?
+)
+
+/**
+ * 课程详情底部弹窗组件
+ */
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+fun CourseDetailBottomSheet(
+    block: MergedCourseBlock,
+    onDismissRequest: () -> Unit,
+    onEditClick: (String) -> Unit
+) {
+    val rawCoursesList = remember(block) {
+        block.clusterCourses.ifEmpty { block.courses }
+    }
+    if (rawCoursesList.isEmpty()) return
+
+    val weekDaysFullNames = stringArrayResource(Res.array.week_days_full_names)
+    val sectionSuffix = stringResource(Res.string.label_section_range_suffix)
+    val singleLabel = stringResource(Res.string.action_single_week)
+    val doubleLabel = stringResource(Res.string.action_double_week)
+
+    val uiModels = remember(block) {
+        rawCoursesList.map { wrapper ->
+            val course = wrapper.course
+            val dayStr = weekDaysFullNames.getOrNull(course.day - 1) ?: ""
+            val timeStr = if (course.isCustomTime) {
+                "${course.customStartTime} - ${course.customEndTime}"
+            } else {
+                "${course.startSection ?: 0}-${course.endSection ?: 0} $sectionSuffix"
+            }
+            CourseDetailUIModel(
+                id = course.id,
+                name = course.name,
+                teacher = course.teacher,
+                position = course.position,
+                weeksDisplayStr = formatWeeks(wrapper.weeks.map { it.weekNumber }, singleLabel, doubleLabel),
+                dayStr = dayStr,
+                timeStr = timeStr,
+                credit = course.credit,
+                remark = course.remark
+            )
+        }
+    }
+
+    val clickedCourseId = block.courses.firstOrNull()?.course?.id
+    val initialPageIndex = remember(block) {
+        val index = uiModels.indexOfFirst { it.id == clickedCourseId }
+        if (index >= 0) index else 0
+    }
+
+    val pagerState = key(block) {
+        rememberPagerState(
+            initialPage = initialPageIndex,
+            pageCount = { uiModels.size }
+        )
+    }
+
+    val density = LocalDensity.current
+    val pageHeights = remember(block) { mutableStateMapOf<Int, Dp>() }
+
+    val dynamicHeightModifier = Modifier
+        .fillMaxWidth()
+        .layout { measurable, constraints ->
+            val currentPage = pagerState.currentPage
+            val offset = pagerState.currentPageOffsetFraction
+            val targetPage = when {
+                offset > 0f -> currentPage + 1
+                offset < 0f -> currentPage - 1
+                else -> currentPage
+            }.coerceIn(0, uiModels.size - 1)
+
+            val currentHeight = pageHeights[currentPage]
+            val targetHeight = pageHeights[targetPage] ?: currentHeight
+
+            if (currentHeight != null && targetHeight != null) {
+                val height = lerp(currentHeight, targetHeight, abs(offset))
+                val heightPx = with(density) { height.roundToPx() }
+                val placeable = measurable.measure(constraints.copy(minHeight = heightPx, maxHeight = heightPx))
+                layout(placeable.width, placeable.height) {
+                    placeable.placeRelative(0, 0)
+                }
+            } else {
+                val placeable = measurable.measure(constraints)
+                layout(placeable.width, placeable.height) {
+                    placeable.placeRelative(0, 0)
+                }
+            }
+        }
+
+    val classIcon = vectorResource(Res.drawable.class_24px)
+    val personIcon = vectorResource(Res.drawable.person_24px)
+    val locationIcon = vectorResource(Res.drawable.location_on_24px)
+    val calendarIcon = vectorResource(Res.drawable.calendar_today_24px)
+    val scheduleIcon = vectorResource(Res.drawable.schedule_24px)
+    val creditIcon = vectorResource(Res.drawable.award_star_24px)
+    val noteIcon = vectorResource(Res.drawable.sticky_note_2_24px)
+    val editIcon = vectorResource(Res.drawable.edit_24px)
+    val editA11yText = stringResource(Res.string.a11y_edit)
+
+    ModalBottomSheet(
+        onDismissRequest = onDismissRequest,
+        sheetState = rememberBottomSheetState(
+            initialValue = SheetValue.Hidden,
+            enabledValues = setOf(SheetValue.Hidden, SheetValue.Expanded)
+        ),
+        sheetGesturesEnabled = false
+    ) {
+        Column(
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(bottom = 36.dp)
+        ) {
+            Box(modifier = dynamicHeightModifier) {
+                HorizontalPager(
+                    state = pagerState,
+                    key = { page -> uiModels[page].id },
+                    beyondViewportPageCount = 1,
+                    modifier = Modifier.fillMaxWidth()
+                ) { page ->
+                    Box(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .wrapContentHeight(unbounded = true)
+                            .onGloballyPositioned { coordinates ->
+                                val heightDp = with(density) { coordinates.size.height.toDp() }
+                                if (pageHeights[page] != heightDp) {
+                                    pageHeights[page] = heightDp
+                                }
+                            }
+                    ) {
+                        CourseDetailItemContent(
+                            model = uiModels[page],
+                            classIcon = classIcon,
+                            personIcon = personIcon,
+                            locationIcon = locationIcon,
+                            calendarIcon = calendarIcon,
+                            scheduleIcon = scheduleIcon,
+                            creditIcon = creditIcon,
+                            noteIcon = noteIcon,
+                            editIcon = editIcon,
+                            editA11yText = editA11yText,
+                            onEditClick = onEditClick
+                        )
+                    }
+                }
+            }
+            if (uiModels.size > 1) {
+                WormPagerIndicator(
+                    pagerState = pagerState,
+                    pageCount = uiModels.size,
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .padding(top = 36.dp, bottom = 0.dp)
+                )
+            }
+        }
+    }
+}
+
+/**
+ * 胶囊拉伸分页指示器组件
+ * 支持手指滑动选择和点击跳转
+ */
+@Composable
+private fun WormPagerIndicator(
+    pagerState: PagerState,
+    pageCount: Int,
+    modifier: Modifier = Modifier,
+    dotSize: Dp = 6.dp,
+    spacing: Dp = 8.dp,
+    activeColor: Color = MaterialTheme.colorScheme.primary,
+    inactiveColor: Color = MaterialTheme.colorScheme.onSurfaceVariant.copy(alpha = 0.3f)
+) {
+    val scope = rememberCoroutineScope()
+    val density = LocalDensity.current
+    var dragSelectedPage by remember { mutableStateOf<Int?>(null) }
+
+    Box(
+        modifier = modifier,
+        contentAlignment = Alignment.Center
+    ) {
+        Row(
+            horizontalArrangement = Arrangement.spacedBy(spacing),
+            verticalAlignment = Alignment.CenterVertically,
+            modifier = Modifier
+                .drawWithContent {
+                    drawContent()
+
+                    val dotSizePx = dotSize.toPx()
+                    val stepPx = dotSizePx + spacing.toPx()
+                    val currentPage = dragSelectedPage ?: pagerState.currentPage
+                    val fraction = if (dragSelectedPage != null) 0f else pagerState.currentPageOffsetFraction
+
+                    val startDot = if (fraction >= 0) currentPage else currentPage - 1
+                    val progress = if (fraction >= 0) fraction else 1f + fraction
+
+                    val headProgress = (progress * 2f).coerceAtMost(1f)
+                    val tailProgress = ((progress - 0.5f) * 2f).coerceAtLeast(0f)
+
+                    val leftX = startDot * stepPx + tailProgress * stepPx
+                    val rightX = startDot * stepPx + dotSizePx + headProgress * stepPx
+
+                    drawRoundRect(
+                        color = activeColor,
+                        topLeft = Offset(x = leftX, y = (size.height - dotSizePx) / 2f),
+                        size = Size(width = (rightX - leftX).coerceAtLeast(dotSizePx), height = dotSizePx),
+                        cornerRadius = CornerRadius(dotSizePx / 2f, dotSizePx / 2f)
+                    )
+                }
+                .pointerInput(pageCount) {
+                    awaitEachGesture {
+                        val down = awaitFirstDown()
+                        val stepPx = with(density) { (dotSize + spacing).toPx() }
+                        val startPage = (down.position.x / stepPx).roundToInt().coerceIn(0, pageCount - 1)
+                        dragSelectedPage = startPage
+
+                        scope.launch {
+                            pagerState.scrollToPage(startPage)
+                        }
+
+                        while (true) {
+                            val event = awaitPointerEvent()
+                            val position = event.changes.firstOrNull()?.position ?: break
+
+                            if (event.changes.firstOrNull()?.pressed != true) {
+                                dragSelectedPage = null
+                                break
+                            }
+
+                            val selectedPage = (position.x / stepPx).roundToInt().coerceIn(0, pageCount - 1)
+                            if (selectedPage != dragSelectedPage) {
+                                dragSelectedPage = selectedPage
+                                scope.launch {
+                                    pagerState.scrollToPage(selectedPage)
+                                }
+                            }
+                        }
+                    }
+                }
+        ) {
+            repeat(pageCount) { _ ->
+                Box(
+                    modifier = Modifier
+                        .size(dotSize)
+                        .clip(CircleShape)
+                        .background(inactiveColor)
+                )
+            }
+        }
+    }
+}
+
+/**
+ * 课程详情内容组件
+ */
+@Composable
+private fun CourseDetailItemContent(
+    model: CourseDetailUIModel,
+    classIcon: ImageVector,
+    personIcon: ImageVector,
+    locationIcon: ImageVector,
+    calendarIcon: ImageVector,
+    scheduleIcon: ImageVector,
+    creditIcon: ImageVector,
+    noteIcon: ImageVector,
+    editIcon: ImageVector,
+    editA11yText: String,
+    onEditClick: (String) -> Unit
+) {
+    Box(
+        modifier = Modifier
+            .fillMaxWidth()
+            .padding(horizontal = 24.dp)
+    ) {
+        Column(
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(end = 48.dp),
+            verticalArrangement = Arrangement.spacedBy(16.dp)
+        ) {
+            Row(modifier = Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+                Icon(classIcon, null, tint = MaterialTheme.colorScheme.primary, modifier = Modifier.size(24.dp))
+                Spacer(modifier = Modifier.width(12.dp))
+                Text(model.name, style = MaterialTheme.typography.titleLarge, color = MaterialTheme.colorScheme.onSurface)
+            }
+
+            if (model.teacher.isNotBlank()) {
+                DetailItem(personIcon, model.teacher)
+            }
+
+            if (model.position.isNotBlank()) {
+                DetailItem(locationIcon, model.position)
+            }
+
+            if (model.weeksDisplayStr.isNotEmpty()) {
+                DetailItem(calendarIcon, model.weeksDisplayStr)
+            }
+
+            DetailItem(scheduleIcon, model.dayStr) {
+                Column {
+                    Text(model.dayStr, style = MaterialTheme.typography.bodyLarge, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    Text(model.timeStr, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant.copy(alpha = 0.7f))
+                }
+            }
+
+            if (model.credit != null && model.credit > 0f) {
+                val creditText = if (model.credit % 1f == 0f) {
+                    "${model.credit.toInt()}"
+                } else {
+                    "${model.credit}"
+                }
+                DetailItem(creditIcon, creditText)
+            }
+
+            if (!model.remark.isNullOrBlank()) {
+                DetailItem(noteIcon, model.remark)
+            }
+        }
+
+        FilledIconButton(
+            onClick = { onEditClick(model.id) },
+            modifier = Modifier.align(Alignment.TopEnd).size(40.dp),
+            colors = IconButtonDefaults.filledIconButtonColors(
+                containerColor = MaterialTheme.colorScheme.primaryContainer,
+                contentColor = MaterialTheme.colorScheme.onPrimaryContainer
+            )
+        ) {
+            Icon(editIcon, contentDescription = editA11yText, modifier = Modifier.size(20.dp))
+        }
+    }
+}
+
+/**
+ * 详情项组件（带图标和文本）
+ */
+@Composable
+private fun DetailItem(icon: ImageVector, text: String) {
+    DetailItem(icon = icon, firstLineText = text) {
+        Text(text, style = MaterialTheme.typography.bodyLarge, color = MaterialTheme.colorScheme.onSurfaceVariant)
+    }
+}
+
+/**
+ * 详情项组件（带图标和自定义内容）
+ */
+@Composable
+private fun DetailItem(icon: ImageVector, firstLineText: String, content: @Composable () -> Unit) {
+    val textMeasurer = rememberTextMeasurer()
+    val firstLineHeight = with(LocalDensity.current) {
+        textMeasurer.measure(
+            text = firstLineText.substringBefore('\n'),
+            style = MaterialTheme.typography.bodyLarge,
+            softWrap = false,
+            maxLines = 1
+        ).size.height.toDp()
+    }
+    val iconTopPadding = ((firstLineHeight - 24.dp) / 2).coerceAtLeast(0.dp)
+    val contentTopPadding = ((24.dp - firstLineHeight) / 2).coerceAtLeast(0.dp)
+
+    Row(modifier = Modifier.fillMaxWidth(), verticalAlignment = Alignment.Top) {
+        Box(
+            modifier = Modifier.padding(top = iconTopPadding).size(24.dp),
+            contentAlignment = Alignment.Center
+        ) {
+            Icon(
+                icon,
+                contentDescription = null,
+                tint = MaterialTheme.colorScheme.onSurfaceVariant.copy(alpha = 0.6f),
+                modifier = Modifier.size(20.dp)
+            )
+        }
+        Spacer(modifier = Modifier.width(12.dp))
+        Box(modifier = Modifier.padding(top = contentTopPadding)) {
+            content()
+        }
+    }
+}
+
+/**
+ * 格式化周数显示
+ * 支持单双周、连续周和混合周的显示
+ */
+private fun formatWeeks(weeks: List<Int>, singleLabel: String, doubleLabel: String): String {
+    if (weeks.isEmpty()) return ""
+    val sorted = weeks.distinct().sorted()
+    val result = mutableListOf<String>()
+
+    var i = 0
+    while (i < sorted.size) {
+        // 识别等差序列（单双周）
+        if (i + 1 < sorted.size && sorted[i + 1] - sorted[i] == 2) {
+            var k = i
+            while (k + 1 < sorted.size && sorted[k + 1] - sorted[k] == 2) {
+                k++
+            }
+            val suffix = if (sorted[i] % 2 != 0) singleLabel else doubleLabel
+            result.add("${sorted[i]}-${sorted[k]}($suffix)")
+            i = k + 1
+        }
+        // 识别连续区间
+        else if (i + 1 < sorted.size && sorted[i + 1] == sorted[i] + 1) {
+            val start = sorted[i]
+            var k = i
+            while (k + 1 < sorted.size && sorted[k + 1] == sorted[k] + 1) {
+                k++
+            }
+            result.add("${start}-${sorted[k]}")
+            i = k + 1
+        }
+        // 孤立的周次
+        else {
+            result.add("${sorted[i]}")
+            i++
+        }
+    }
+    return result.joinToString(", ")
+}

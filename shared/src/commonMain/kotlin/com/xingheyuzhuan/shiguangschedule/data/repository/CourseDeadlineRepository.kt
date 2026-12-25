@@ -1,1 +1,68 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEucmVwb3NpdG9yeQ0KDQppbXBvcnQgYW5kcm9pZHguZGF0YXN0b3JlLmNvcmUuRGF0YVN0b3JlDQppbXBvcnQgYW5kcm9pZHguZGF0YXN0b3JlLnByZWZlcmVuY2VzLmNvcmUuUHJlZmVyZW5jZXMNCmltcG9ydCBhbmRyb2lkeC5kYXRhc3RvcmUucHJlZmVyZW5jZXMuY29yZS5lZGl0DQppbXBvcnQgYW5kcm9pZHguZGF0YXN0b3JlLnByZWZlcmVuY2VzLmNvcmUuc3RyaW5nUHJlZmVyZW5jZXNLZXkNCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5kaXN0aW5jdFVudGlsQ2hhbmdlZA0KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93Lm1hcA0KaW1wb3J0IGtvdGxpbnguZGF0ZXRpbWUuTG9jYWxEYXRlVGltZQ0KaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5TZXJpYWxpemFibGUNCmltcG9ydCBrb3RsaW54LnNlcmlhbGl6YXRpb24uanNvbi5Kc29uDQppbXBvcnQgb3JnLmtvaW4uY29yZS5hbm5vdGF0aW9uLk5hbWVkDQppbXBvcnQgb3JnLmtvaW4uY29yZS5hbm5vdGF0aW9uLlNpbmdsZQ0KDQpAU2VyaWFsaXphYmxlDQppbnRlcm5hbCBlbnVtIGNsYXNzIERlYWRsaW5lUGxhdGZvcm0geyBDaGFveGluZywgWmhpZGFvLCBPdGhlciB9DQoNCkBTZXJpYWxpemFibGUNCmludGVybmFsIGRhdGEgY2xhc3MgQ291cnNlRGVhZGxpbmUoDQogICAgdmFsIGlkOiBTdHJpbmcsDQogICAgdmFsIHBsYXRmb3JtOiBEZWFkbGluZVBsYXRmb3JtLA0KICAgIHZhbCBjb3Vyc2U6IFN0cmluZywNCiAgICB2YWwgZHVlOiBMb2NhbERhdGVUaW1lDQopDQoNCkBTaW5nbGUNCmludGVybmFsIGNsYXNzIENvdXJzZURlYWRsaW5lUmVwb3NpdG9yeShATmFtZWQoIkFwcFNldHRpbmdzIikgcHJpdmF0ZSB2YWwgc3RvcmU6IERhdGFTdG9yZTxQcmVmZXJlbmNlcz4pIHsNCiAgICBwcml2YXRlIHZhbCBrZXkgPSBzdHJpbmdQcmVmZXJlbmNlc0tleSgiYnJhdmVfY291cnNlX2RlYWRsaW5lcyIpDQoNCiAgICB2YWwgZGVhZGxpbmVzID0gc3RvcmUuZGF0YS5tYXAgeyBwcmVmZXJlbmNlcyAtPg0KICAgICAgICByZWFkKHByZWZlcmVuY2VzKS5zb3J0ZWRXaXRoKGNvbXBhcmVCeSh7IGl0LmR1ZSB9LCB7IGl0LmNvdXJzZSB9LCB7IGl0LmlkIH0pKQ0KICAgIH0uZGlzdGluY3RVbnRpbENoYW5nZWQoKQ0KDQogICAgc3VzcGVuZCBmdW4gc2F2ZShkZWFkbGluZTogQ291cnNlRGVhZGxpbmUpIHsNCiAgICAgICAgc3RvcmUuZWRpdCB7IHByZWZlcmVuY2VzIC0+DQogICAgICAgICAgICBwcmVmZXJlbmNlc1trZXldID0gSnNvbi5lbmNvZGVUb1N0cmluZyhyZWFkKHByZWZlcmVuY2VzKS5maWx0ZXJOb3QgeyBpdC5pZCA9PSBkZWFkbGluZS5pZCB9ICsgZGVhZGxpbmUpDQogICAgICAgIH0NCiAgICB9DQoNCiAgICAvKioNCiAgICAgKiDlkIjlubbmibnph4/lkIzmraXnu5PmnpzvvJrlkIwgaWQg6KaG55uW77yM5pawIGlkIOi/veWKoOOAgg0KICAgICAqIOi/lOWbnuecn+ato+acieWPmOWMlu+8iOaWsOWinuaIluaIquatouaXtumXtOaUueWPmO+8ieeahOadoeaVsOOAgg0KICAgICAqLw0KICAgIHN1c3BlbmQgZnVuIG1lcmdlKGluY29taW5nOiBMaXN0PENvdXJzZURlYWRsaW5lPik6IEludCB7DQogICAgICAgIGlmIChpbmNvbWluZy5pc0VtcHR5KCkpIHJldHVybiAwDQogICAgICAgIHZhciBjaGFuZ2VkID0gMA0KICAgICAgICBzdG9yZS5lZGl0IHsgcHJlZmVyZW5jZXMgLT4NCiAgICAgICAgICAgIHZhbCBleGlzdGluZyA9IHJlYWQocHJlZmVyZW5jZXMpLmFzc29jaWF0ZUJ5IHsgaXQuaWQgfQ0KICAgICAgICAgICAgdmFsIG1lcmdlZCA9IGV4aXN0aW5nLnRvTXV0YWJsZU1hcCgpDQogICAgICAgICAgICBpbmNvbWluZy5mb3JFYWNoIHsgaXRlbSAtPg0KICAgICAgICAgICAgICAgIHZhbCBvbGQgPSBtZXJnZWRbaXRlbS5pZF0NCiAgICAgICAgICAgICAgICBpZiAob2xkID09IG51bGwgfHwgb2xkLmR1ZSAhPSBpdGVtLmR1ZSB8fCBvbGQuY291cnNlICE9IGl0ZW0uY291cnNlKSBjaGFuZ2VkKysNCiAgICAgICAgICAgICAgICBtZXJnZWRbaXRlbS5pZF0gPSBpdGVtDQogICAgICAgICAgICB9DQogICAgICAgICAgICBwcmVmZXJlbmNlc1trZXldID0gSnNvbi5lbmNvZGVUb1N0cmluZyhtZXJnZWQudmFsdWVzLnRvTGlzdCgpKQ0KICAgICAgICB9DQogICAgICAgIHJldHVybiBjaGFuZ2VkDQogICAgfQ0KDQogICAgc3VzcGVuZCBmdW4gZGVsZXRlKGlkOiBTdHJpbmcpIHsNCiAgICAgICAgc3RvcmUuZWRpdCB7IHByZWZlcmVuY2VzIC0+DQogICAgICAgICAgICBwcmVmZXJlbmNlc1trZXldID0gSnNvbi5lbmNvZGVUb1N0cmluZyhyZWFkKHByZWZlcmVuY2VzKS5maWx0ZXJOb3QgeyBpdC5pZCA9PSBpZCB9KQ0KICAgICAgICB9DQogICAgfQ0KDQogICAgcHJpdmF0ZSBmdW4gcmVhZChwcmVmZXJlbmNlczogUHJlZmVyZW5jZXMpOiBMaXN0PENvdXJzZURlYWRsaW5lPiA9DQogICAgICAgIHByZWZlcmVuY2VzW2tleV0/LmxldCB7IEpzb24uZGVjb2RlRnJvbVN0cmluZzxMaXN0PENvdXJzZURlYWRsaW5lPj4oaXQpIH0ub3JFbXB0eSgpDQp9DQo=
+package com.xingheyuzhuan.shiguangschedule.data.repository
+
+import androidx.datastore.core.DataStore
+import androidx.datastore.preferences.core.Preferences
+import androidx.datastore.preferences.core.edit
+import androidx.datastore.preferences.core.stringPreferencesKey
+import kotlinx.coroutines.flow.distinctUntilChanged
+import kotlinx.coroutines.flow.map
+import kotlinx.datetime.LocalDateTime
+import kotlinx.serialization.Serializable
+import kotlinx.serialization.json.Json
+import org.koin.core.annotation.Named
+import org.koin.core.annotation.Single
+
+@Serializable
+internal enum class DeadlinePlatform { Chaoxing, Zhidao, Other }
+
+@Serializable
+internal data class CourseDeadline(
+    val id: String,
+    val platform: DeadlinePlatform,
+    val course: String,
+    val due: LocalDateTime
+)
+
+@Single
+internal class CourseDeadlineRepository(@Named("AppSettings") private val store: DataStore<Preferences>) {
+    private val key = stringPreferencesKey("brave_course_deadlines")
+
+    val deadlines = store.data.map { preferences ->
+        read(preferences).sortedWith(compareBy({ it.due }, { it.course }, { it.id }))
+    }.distinctUntilChanged()
+
+    suspend fun save(deadline: CourseDeadline) {
+        store.edit { preferences ->
+            preferences[key] = Json.encodeToString(read(preferences).filterNot { it.id == deadline.id } + deadline)
+        }
+    }
+
+    /**
+     * 合并批量同步结果：同 id 覆盖，新 id 追加。
+     * 返回真正有变化（新增或截止时间改变）的条数。
+     */
+    suspend fun merge(incoming: List<CourseDeadline>): Int {
+        if (incoming.isEmpty()) return 0
+        var changed = 0
+        store.edit { preferences ->
+            val existing = read(preferences).associateBy { it.id }
+            val merged = existing.toMutableMap()
+            incoming.forEach { item ->
+                val old = merged[item.id]
+                if (old == null || old.due != item.due || old.course != item.course) changed++
+                merged[item.id] = item
+            }
+            preferences[key] = Json.encodeToString(merged.values.toList())
+        }
+        return changed
+    }
+
+    suspend fun delete(id: String) {
+        store.edit { preferences ->
+            preferences[key] = Json.encodeToString(read(preferences).filterNot { it.id == id })
+        }
+    }
+
+    private fun read(preferences: Preferences): List<CourseDeadline> =
+        preferences[key]?.let { Json.decodeFromString<List<CourseDeadline>>(it) }.orEmpty()
+}

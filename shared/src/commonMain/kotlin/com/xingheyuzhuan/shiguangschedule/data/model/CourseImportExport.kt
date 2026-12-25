@@ -1,1 +1,164 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEubW9kZWwNCg0KaW1wb3J0IGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUuZGF0YS5kYi5tYWluLkNvdXJzZQ0KaW1wb3J0IGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUuZGF0YS5kYi5tYWluLkNvdXJzZVRhYmxlDQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS5kYXRhLmRiLm1haW4uQ291cnNlVGFibGVDb25maWcNCmltcG9ydCBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEuZGIubWFpbi5Db3Vyc2VUaW1lQmluZGluZw0KaW1wb3J0IGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUuZGF0YS5kYi5tYWluLkNvdXJzZVdlZWsNCmltcG9ydCBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEuZGIubWFpbi5UaW1lU2xvdA0KaW1wb3J0IGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUuZGF0YS5kYi5tYWluLlRpbWVUYWJsZQ0KaW1wb3J0IGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUuZGF0YS5kYi5tYWluLlRpbWVUYWJsZUNvbWJvDQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS5kYXRhLmRiLm1haW4uVGltZVRhYmxlQ29tYm9SdWxlDQppbXBvcnQga290bGlueC5zZXJpYWxpemF0aW9uLkV4cGVyaW1lbnRhbFNlcmlhbGl6YXRpb25BcGkNCmltcG9ydCBrb3RsaW54LnNlcmlhbGl6YXRpb24uU2VyaWFsaXphYmxlDQppbXBvcnQga290bGlueC5zZXJpYWxpemF0aW9uLmNib3IuQ2Jvcg0KaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5qc29uLkpzb24NCg0Kb2JqZWN0IENvdXJzZUltcG9ydEV4cG9ydCB7DQoNCiAgICAvKioNCiAgICAgKiDoh6rlrprkuYkgSnNvbiDop6PmnpDlmajvvIjnlKjkuo7ljZXooaggSlNPTiDlr7zlh7rlr7zlhaXvvIkNCiAgICAgKiBpZ25vcmVVbmtub3duS2V5cyA9IHRydWU6IOehruS/neaXp+eJiCBBcHAg6YGH5Yiw5paw5Yqg55qE5a2X5q615pe26IO96Lez6L+H6ICM5LiN5bSp5rqDDQogICAgICogZW5jb2RlRGVmYXVsdHMgPSB0cnVlOiDlr7zlh7rml7bljbPkvb/lrZfmrrXmmK/pu5jorqTlgLzkuZ/kvJrljIXlkKvlnKggSlNPTiDkuK0NCiAgICAgKiBjb2VyY2VJbnB1dFZhbHVlcyA9IHRydWU6IOWuuemUmeino+aekO+8jOWmgiBudWxsIOi9rOS4uum7mOiupOWAvA0KICAgICAqLw0KICAgIHZhbCBqc29uID0gSnNvbiB7DQogICAgICAgIGlnbm9yZVVua25vd25LZXlzID0gdHJ1ZQ0KICAgICAgICBlbmNvZGVEZWZhdWx0cyA9IHRydWUNCiAgICAgICAgY29lcmNlSW5wdXRWYWx1ZXMgPSB0cnVlDQogICAgfQ0KDQogICAgLyoqDQogICAgICogQ0JPUiDop6PmnpDlmajvvIjnlKjkuo7lhajnm5jmlbDmja7nu5PmnoTljJblpIfku73mtYHlnLrmma/vvIkNCiAgICAgKi8NCiAgICBAT3B0SW4oRXhwZXJpbWVudGFsU2VyaWFsaXphdGlvbkFwaTo6Y2xhc3MpDQogICAgdmFsIGNib3IgPSBDYm9yIHsNCiAgICAgICAgaWdub3JlVW5rbm93bktleXMgPSB0cnVlDQogICAgfQ0KDQogICAgLyoqDQogICAgICog5YWo55uY5aSH5Lu95paH5Lu255qE5pyA5aSW5bGC4oCc6ZuG6KOF566x4oCdDQogICAgICoNCiAgICAgKiBzY2hlbWFWZXJzaW9uIOaJv+i9veaVsOaNruWNj+iurueJiOacrO+8iOW9k+WJjSBDT1VSU0VfU0NIRU1BX1ZFUlNJT04gPSAy77yJ44CCDQogICAgICog5paw5aSH5Lu96JC955uY6ZSu5ZCN5Li6ICJzY2hlbWFWZXJzaW9uIu+8m+aXp+Wkh+S7veS4reivpeWtl+auteWQjeS4uiAiYXBwVmVyc2lvbkNvZGUi77yMDQogICAgICog5ZugIGlnbm9yZVVua25vd25LZXlzID0gdHJ1ZSDkvJrooqvlv73nlaXvvIznvLrlpLHnmoQgc2NoZW1hVmVyc2lvbiDlj5bpu5jorqTlgLwgMu+8jA0KICAgICAqIOS4juaXpyBDQk9SIOS/oeWwgeeahOWOhuWPsueJiOacrOS4gOiHtOOAgum7mOiupOWAvOWLv+maj+WNh+e6p+S/ruaUueOAgg0KICAgICAqLw0KICAgIEBTZXJpYWxpemFibGUNCiAgICBkYXRhIGNsYXNzIFRvdGFsQXBwQmFja3VwRW52ZWxvcGUoDQogICAgICAgIHZhbCBiYWNrdXBUaW1lc3RhbXA6IExvbmcsICAgICAgICAgIC8vIOWkh+S7veeUn+aIkOeahOaXtumXtOaIsw0KICAgICAgICB2YWwgc2NoZW1hVmVyc2lvbjogSW50ID0gMiwgICAgICAgICAvLyDpu5jorqTlgLw95penIENCT1Ig5L+h5bCB5Y6G5Y+y54mI5pys77yM5Yu/6ZqP5Y2H57qn5L+u5pS5DQogICAgICAgIHZhbCBkYXRhYmFzZVBheWxvYWQ6IENvdXJzZURhdGFiYXNlUGF5bG9hZCAvLyDmoLjlv4PmlbDmja7lupPmiYDmnInlrp7kvZPnmoTnu5PmnoTljJbovb3kvZMNCiAgICApDQoNCiAgICAvKioNCiAgICAgKiDlhajph4/mlbDmja7lupPlrp7kvZPovb3kvZPvvIjmm7/mjaLljp/mnKznmoTkuozov5vliLYgLmRiIOWtl+iKguaVsOe7hOi9veS9k++8iQ0KICAgICAqLw0KICAgIEBTZXJpYWxpemFibGUNCiAgICBkYXRhIGNsYXNzIENvdXJzZURhdGFiYXNlUGF5bG9hZCgNCiAgICAgICAgLy8gMS4g6K++6KGo5qC45b+D55u45YWz6KGo5pWw5o2uDQogICAgICAgIHZhbCBjb3Vyc2VUYWJsZXM6IExpc3Q8Q291cnNlVGFibGU+ID0gZW1wdHlMaXN0KCksDQogICAgICAgIHZhbCBjb3Vyc2VUYWJsZUNvbmZpZ3M6IExpc3Q8Q291cnNlVGFibGVDb25maWc+ID0gZW1wdHlMaXN0KCksDQogICAgICAgIHZhbCBjb3Vyc2VUaW1lQmluZGluZ3M6IExpc3Q8Q291cnNlVGltZUJpbmRpbmc+ID0gZW1wdHlMaXN0KCksDQogICAgICAgIHZhbCBjb3Vyc2VzOiBMaXN0PENvdXJzZT4gPSBlbXB0eUxpc3QoKSwNCiAgICAgICAgdmFsIGNvdXJzZVdlZWtzOiBMaXN0PENvdXJzZVdlZWs+ID0gZW1wdHlMaXN0KCksDQoNCiAgICAgICAgLy8gMi4g5L2c5oGv5pa55qGI55u45YWz6KGo5pWw5o2uDQogICAgICAgIHZhbCB0aW1lVGFibGVzOiBMaXN0PFRpbWVUYWJsZT4gPSBlbXB0eUxpc3QoKSwNCiAgICAgICAgdmFsIHRpbWVTbG90czogTGlzdDxUaW1lU2xvdD4gPSBlbXB0eUxpc3QoKSwNCiAgICAgICAgdmFsIHRpbWVUYWJsZUNvbWJvczogTGlzdDxUaW1lVGFibGVDb21ibz4gPSBlbXB0eUxpc3QoKSwNCiAgICAgICAgdmFsIHRpbWVUYWJsZUNvbWJvUnVsZXM6IExpc3Q8VGltZVRhYmxlQ29tYm9SdWxlPiA9IGVtcHR5TGlzdCgpDQogICAgKQ0KDQogICAgLy8gPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PQ0KICAgIC8vIOWNleihqCBKU09OIOWvvOWFpS/lr7zlh7rmlbDmja7nu5PmnoTvvIjnlKjkuo4gQ291cnNlQ29udmVyc2lvblJlcG9zaXRvcnnvvIkNCg0KICAgIC8vIOeUqOS6jiBKU09OIOWvvOWFpeWSjOWvvOWHuueahOmFjee9ruaooeWeiw0KICAgIEBTZXJpYWxpemFibGUNCiAgICBkYXRhIGNsYXNzIENvdXJzZUNvbmZpZ0pzb25Nb2RlbCgNCiAgICAgICAgdmFsIHNlbWVzdGVyU3RhcnREYXRlOiBTdHJpbmc/ID0gbnVsbCwNCiAgICAgICAgdmFsIHNlbWVzdGVyVG90YWxXZWVrczogSW50ID0gMjAsDQogICAgICAgIHZhbCBkZWZhdWx0Q2xhc3NEdXJhdGlvbjogSW50ID0gNDUsIC8vIOWfuuWHhuS9nOaBr+eahOm7mOiupOWNleiKguaXtumVvw0KICAgICAgICB2YWwgZGVmYXVsdEJyZWFrRHVyYXRpb246IEludCA9IDEwLCAvLyDln7rlh4bkvZzmga/nmoTpu5jorqTkvJHmga/ml7bplb8NCiAgICAgICAgdmFsIGZpcnN0RGF5T2ZXZWVrOiBJbnQgPSAxDQogICAgKQ0KDQogICAgLy8g5a+85YWl5pe25L2/55So55qEIEpTT04g5qih5Z6LDQogICAgQFNlcmlhbGl6YWJsZQ0KICAgIGRhdGEgY2xhc3MgQ291cnNlVGFibGVJbXBvcnRNb2RlbCgNCiAgICAgICAgdmFsIGNvdXJzZXM6IExpc3Q8SW1wb3J0Q291cnNlSnNvbk1vZGVsPiwNCiAgICAgICAgdmFsIHRpbWVTbG90czogTGlzdDxUaW1lU2xvdEpzb25Nb2RlbD4/ID0gZW1wdHlMaXN0KCksIC8vIOi3n+majy/ln7rlh4bkvZzmga8NCiAgICAgICAgdmFsIGNvbmZpZzogQ291cnNlQ29uZmlnSnNvbk1vZGVsPyA9IG51bGwsDQogICAgICAgIHZhbCBjb21ib1NjaGVkdWxlOiBDb21ib1NjaGVkdWxlSnNvbk1vZGVsPyA9IG51bGwgICAgICAgLy8g57uE5ZCI5L2c5oGv5omp5bGV77yI5Y+v6YCJ77yJDQogICAgKQ0KDQogICAgQFNlcmlhbGl6YWJsZQ0KICAgIGRhdGEgY2xhc3MgSW1wb3J0Q291cnNlSnNvbk1vZGVsKA0KICAgICAgICB2YWwgbmFtZTogU3RyaW5nLA0KICAgICAgICB2YWwgdGVhY2hlcjogU3RyaW5nLA0KICAgICAgICB2YWwgcG9zaXRpb246IFN0cmluZywNCiAgICAgICAgdmFsIGRheTogSW50LA0KICAgICAgICB2YWwgc3RhcnRTZWN0aW9uOiBJbnQ/ID0gbnVsbCwNCiAgICAgICAgdmFsIGVuZFNlY3Rpb246IEludD8gPSBudWxsLA0KICAgICAgICB2YWwgd2Vla3M6IExpc3Q8SW50PiA9IGVtcHR5TGlzdCgpLA0KICAgICAgICB2YWwgaXNDdXN0b21UaW1lOiBCb29sZWFuID0gZmFsc2UsDQogICAgICAgIHZhbCBjdXN0b21TdGFydFRpbWU6IFN0cmluZz8gPSBudWxsLA0KICAgICAgICB2YWwgY3VzdG9tRW5kVGltZTogU3RyaW5nPyA9IG51bGwsDQogICAgICAgIHZhbCBjb2xvcjogSW50PyA9IG51bGwsDQogICAgICAgIHZhbCByZW1hcms6IFN0cmluZz8gPSBudWxsLA0KICAgICAgICB2YWwgY3JlZGl0OiBGbG9hdD8gPSBudWxsDQogICAgKQ0KDQogICAgLy8g5a+85Ye65pe25L2/55So55qEIEpTT04g5qih5Z6LDQogICAgQFNlcmlhbGl6YWJsZQ0KICAgIGRhdGEgY2xhc3MgQ291cnNlVGFibGVFeHBvcnRNb2RlbCgNCiAgICAgICAgdmFsIGNvdXJzZXM6IExpc3Q8RXhwb3J0Q291cnNlSnNvbk1vZGVsPiwNCiAgICAgICAgdmFsIHRpbWVTbG90czogTGlzdDxUaW1lU2xvdEpzb25Nb2RlbD4sICAgICAgICAgICAgIC8vIOi3n+majy/ln7rlh4bkvZzmga8NCiAgICAgICAgdmFsIGNvbmZpZzogQ291cnNlQ29uZmlnSnNvbk1vZGVsLA0KICAgICAgICB2YWwgY29tYm9TY2hlZHVsZTogQ29tYm9TY2hlZHVsZUpzb25Nb2RlbD8gPSBudWxsICAgLy8g57uE5ZCI5L2c5oGv5omp5bGV77yI5Y+v6YCJ77yJDQogICAgKQ0KDQogICAgQFNlcmlhbGl6YWJsZQ0KICAgIGRhdGEgY2xhc3MgRXhwb3J0Q291cnNlSnNvbk1vZGVsKA0KICAgICAgICB2YWwgbmFtZTogU3RyaW5nLA0KICAgICAgICB2YWwgdGVhY2hlcjogU3RyaW5nLA0KICAgICAgICB2YWwgcG9zaXRpb246IFN0cmluZywNCiAgICAgICAgdmFsIGRheTogSW50LA0KICAgICAgICB2YWwgc3RhcnRTZWN0aW9uOiBJbnQ/ID0gbnVsbCwNCiAgICAgICAgdmFsIGVuZFNlY3Rpb246IEludD8gPSBudWxsLA0KICAgICAgICB2YWwgd2Vla3M6IExpc3Q8SW50PiwNCiAgICAgICAgdmFsIGlzQ3VzdG9tVGltZTogQm9vbGVhbiA9IGZhbHNlLA0KICAgICAgICB2YWwgY3VzdG9tU3RhcnRUaW1lOiBTdHJpbmc/ID0gbnVsbCwNCiAgICAgICAgdmFsIGN1c3RvbUVuZFRpbWU6IFN0cmluZz8gPSBudWxsLA0KICAgICAgICB2YWwgY29sb3I6IEludCwNCiAgICAgICAgdmFsIHJlbWFyazogU3RyaW5nPyA9IG51bGwsDQogICAgICAgIHZhbCBjcmVkaXQ6IEZsb2F0PyA9IG51bGwNCiAgICApDQoNCiAgICAvLyDlr7zlhaXlkozlr7zlh7rpg73pgJrnlKjnmoTml7bpl7TmrrXmqKHlnosNCiAgICBAU2VyaWFsaXphYmxlDQogICAgZGF0YSBjbGFzcyBUaW1lU2xvdEpzb25Nb2RlbCgNCiAgICAgICAgdmFsIG51bWJlcjogSW50LA0KICAgICAgICB2YWwgc3RhcnRUaW1lOiBTdHJpbmcsDQogICAgICAgIHZhbCBlbmRUaW1lOiBTdHJpbmcsDQogICAgICAgIHZhbCBhbGlhczogU3RyaW5nPyA9IG51bGwNCiAgICApDQoNCiAgICAvLyDnu4TlkIjkvZzmga/phY3nva7mqKHlnosNCiAgICBAU2VyaWFsaXphYmxlDQogICAgZGF0YSBjbGFzcyBDb21ib1NjaGVkdWxlSnNvbk1vZGVsKA0KICAgICAgICB2YWwgbmFtZTogU3RyaW5nPyA9IG51bGwsIC8vIOe7hOWQiOS9nOaBr+aWueahiOWQjeensA0KICAgICAgICB2YWwgcHVibGljU2NoZWR1bGVzOiBMaXN0PFB1YmxpY1NjaGVkdWxlVGVtcGxhdGVKc29uTW9kZWw+ID0gZW1wdHlMaXN0KCkgLy8g5YWs5YWx5L2c5oGv5qih5p2/6KeE5YiZ5YiX6KGoDQogICAgKQ0KDQogICAgLy8g57uE5ZCI5L2c5oGv5LiL6L6W55qE5YWs5YWx5L2c5oGv5qih5p2/5qih5Z6LDQogICAgQFNlcmlhbGl6YWJsZQ0KICAgIGRhdGEgY2xhc3MgUHVibGljU2NoZWR1bGVUZW1wbGF0ZUpzb25Nb2RlbCgNCiAgICAgICAgdmFsIG5hbWU6IFN0cmluZywgICAgICAgICAgICAgICAgICAgLy8g5YWs5YWx5L2c5oGv5ZCN56ew77yI5aaCIuWkj+Wto+S9nOaBryLvvIkNCiAgICAgICAgdmFsIHN0YXJ0RGF0ZTogU3RyaW5nLCAgICAgICAgICAgICAgLy8g55Sf5pWI6LW35aeL5pel5pyfICIyMDI2LTA1LTAxIg0KICAgICAgICB2YWwgZW5kRGF0ZTogU3RyaW5nLCAgICAgICAgICAgICAgICAvLyDnlJ/mlYjnu5PmnZ/ml6XmnJ8gIjIwMjYtMDktMzAiDQogICAgICAgIHZhbCBkZWZhdWx0Q2xhc3NEdXJhdGlvbjogSW50ID0gNDUsIC8vIOivpeWFrOWFseS9nOaBr+S4i+eahOWNleiKguaXtumVvw0KICAgICAgICB2YWwgZGVmYXVsdEJyZWFrRHVyYXRpb246IEludCA9IDEwLCAvLyDor6XlhazlhbHkvZzmga/kuIvnmoTkvJHmga/ml7bplb8NCiAgICAgICAgdmFsIHRpbWVTbG90czogTGlzdDxUaW1lU2xvdEpzb25Nb2RlbD4gLy8g6K+l5YWs5YWx5L2c5oGv5a+55bqU55qE6IqC5qyh5pe26Ze054K5DQogICAgKQ0KfQ==
+package com.xingheyuzhuan.shiguangschedule.data.model
+
+import com.xingheyuzhuan.shiguangschedule.data.db.main.Course
+import com.xingheyuzhuan.shiguangschedule.data.db.main.CourseTable
+import com.xingheyuzhuan.shiguangschedule.data.db.main.CourseTableConfig
+import com.xingheyuzhuan.shiguangschedule.data.db.main.CourseTimeBinding
+import com.xingheyuzhuan.shiguangschedule.data.db.main.CourseWeek
+import com.xingheyuzhuan.shiguangschedule.data.db.main.TimeSlot
+import com.xingheyuzhuan.shiguangschedule.data.db.main.TimeTable
+import com.xingheyuzhuan.shiguangschedule.data.db.main.TimeTableCombo
+import com.xingheyuzhuan.shiguangschedule.data.db.main.TimeTableComboRule
+import kotlinx.serialization.ExperimentalSerializationApi
+import kotlinx.serialization.Serializable
+import kotlinx.serialization.cbor.Cbor
+import kotlinx.serialization.json.Json
+
+object CourseImportExport {
+
+    /**
+     * 自定义 Json 解析器（用于单表 JSON 导出导入）
+     * ignoreUnknownKeys = true: 确保旧版 App 遇到新加的字段时能跳过而不崩溃
+     * encodeDefaults = true: 导出时即使字段是默认值也会包含在 JSON 中
+     * coerceInputValues = true: 容错解析，如 null 转为默认值
+     */
+    val json = Json {
+        ignoreUnknownKeys = true
+        encodeDefaults = true
+        coerceInputValues = true
+    }
+
+    /**
+     * CBOR 解析器（用于全盘数据结构化备份流场景）
+     */
+    @OptIn(ExperimentalSerializationApi::class)
+    val cbor = Cbor {
+        ignoreUnknownKeys = true
+    }
+
+    /**
+     * 全盘备份文件的最外层“集装箱”
+     *
+     * schemaVersion 承载数据协议版本（当前 COURSE_SCHEMA_VERSION = 2）。
+     * 新备份落盘键名为 "schemaVersion"；旧备份中该字段名为 "appVersionCode"，
+     * 因 ignoreUnknownKeys = true 会被忽略，缺失的 schemaVersion 取默认值 2，
+     * 与旧 CBOR 信封的历史版本一致。默认值勿随升级修改。
+     */
+    @Serializable
+    data class TotalAppBackupEnvelope(
+        val backupTimestamp: Long,          // 备份生成的时间戳
+        val schemaVersion: Int = 2,         // 默认值=旧 CBOR 信封历史版本，勿随升级修改
+        val databasePayload: CourseDatabasePayload // 核心数据库所有实体的结构化载体
+    )
+
+    /**
+     * 全量数据库实体载体（替换原本的二进制 .db 字节数组载体）
+     */
+    @Serializable
+    data class CourseDatabasePayload(
+        // 1. 课表核心相关表数据
+        val courseTables: List<CourseTable> = emptyList(),
+        val courseTableConfigs: List<CourseTableConfig> = emptyList(),
+        val courseTimeBindings: List<CourseTimeBinding> = emptyList(),
+        val courses: List<Course> = emptyList(),
+        val courseWeeks: List<CourseWeek> = emptyList(),
+
+        // 2. 作息方案相关表数据
+        val timeTables: List<TimeTable> = emptyList(),
+        val timeSlots: List<TimeSlot> = emptyList(),
+        val timeTableCombos: List<TimeTableCombo> = emptyList(),
+        val timeTableComboRules: List<TimeTableComboRule> = emptyList()
+    )
+
+    // =========================================================================
+    // 单表 JSON 导入/导出数据结构（用于 CourseConversionRepository）
+
+    // 用于 JSON 导入和导出的配置模型
+    @Serializable
+    data class CourseConfigJsonModel(
+        val semesterStartDate: String? = null,
+        val semesterTotalWeeks: Int = 20,
+        val defaultClassDuration: Int = 45, // 基准作息的默认单节时长
+        val defaultBreakDuration: Int = 10, // 基准作息的默认休息时长
+        val firstDayOfWeek: Int = 1
+    )
+
+    // 导入时使用的 JSON 模型
+    @Serializable
+    data class CourseTableImportModel(
+        val courses: List<ImportCourseJsonModel>,
+        val timeSlots: List<TimeSlotJsonModel>? = emptyList(), // 跟随/基准作息
+        val config: CourseConfigJsonModel? = null,
+        val comboSchedule: ComboScheduleJsonModel? = null       // 组合作息扩展（可选）
+    )
+
+    @Serializable
+    data class ImportCourseJsonModel(
+        val name: String,
+        val teacher: String,
+        val position: String,
+        val day: Int,
+        val startSection: Int? = null,
+        val endSection: Int? = null,
+        val weeks: List<Int> = emptyList(),
+        val isCustomTime: Boolean = false,
+        val customStartTime: String? = null,
+        val customEndTime: String? = null,
+        val color: Int? = null,
+        val remark: String? = null,
+        val credit: Float? = null
+    )
+
+    // 导出时使用的 JSON 模型
+    @Serializable
+    data class CourseTableExportModel(
+        val courses: List<ExportCourseJsonModel>,
+        val timeSlots: List<TimeSlotJsonModel>,             // 跟随/基准作息
+        val config: CourseConfigJsonModel,
+        val comboSchedule: ComboScheduleJsonModel? = null   // 组合作息扩展（可选）
+    )
+
+    @Serializable
+    data class ExportCourseJsonModel(
+        val name: String,
+        val teacher: String,
+        val position: String,
+        val day: Int,
+        val startSection: Int? = null,
+        val endSection: Int? = null,
+        val weeks: List<Int>,
+        val isCustomTime: Boolean = false,
+        val customStartTime: String? = null,
+        val customEndTime: String? = null,
+        val color: Int,
+        val remark: String? = null,
+        val credit: Float? = null
+    )
+
+    // 导入和导出都通用的时间段模型
+    @Serializable
+    data class TimeSlotJsonModel(
+        val number: Int,
+        val startTime: String,
+        val endTime: String,
+        val alias: String? = null
+    )
+
+    // 组合作息配置模型
+    @Serializable
+    data class ComboScheduleJsonModel(
+        val name: String? = null, // 组合作息方案名称
+        val publicSchedules: List<PublicScheduleTemplateJsonModel> = emptyList() // 公共作息模板规则列表
+    )
+
+    // 组合作息下辖的公共作息模板模型
+    @Serializable
+    data class PublicScheduleTemplateJsonModel(
+        val name: String,                   // 公共作息名称（如"夏季作息"）
+        val startDate: String,              // 生效起始日期 "2026-05-01"
+        val endDate: String,                // 生效结束日期 "2026-09-30"
+        val defaultClassDuration: Int = 45, // 该公共作息下的单节时长
+        val defaultBreakDuration: Int = 10, // 该公共作息下的休息时长
+        val timeSlots: List<TimeSlotJsonModel> // 该公共作息对应的节次时间点
+    )
+}

@@ -1,1 +1,70 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnRvb2wNCg0KaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0DQppbXBvcnQgYW5kcm9pZC5jb250ZW50LkludGVudA0KaW1wb3J0IGFuZHJvaWQub3MuQnVpbGQNCmltcG9ydCBhbmRyb2lkeC5jb3JlLm5ldC50b1VyaQ0KaW1wb3J0IG9yZy5rb2luLmNvcmUuY29tcG9uZW50LktvaW5Db21wb25lbnQNCmltcG9ydCBvcmcua29pbi5jb3JlLmNvbXBvbmVudC5nZXQNCg0KYWN0dWFsIG9iamVjdCBQbGF0Zm9ybVVwZGF0ZVN0cmF0ZWd5IDogS29pbkNvbXBvbmVudCB7DQogICAgYWN0dWFsIHZhbCBpc1VwZGF0ZVN1cHBvcnRlZDogQm9vbGVhbiA9IHRydWUNCg0KICAgIHByaXZhdGUgdmFsIFNVUFBPUlRFRF9BQklTID0gbGlzdE9mKCJhcm02NC12OGEiLCAiYXJtZWFiaS12N2EiLCAieDg2XzY0IiwgIng4NiIsICJ1bml2ZXJzYWwiKQ0KDQogICAgcHJpdmF0ZSBmdW4gZ2V0RGV2aWNlQWJpKCk6IFN0cmluZyB7DQogICAgICAgIHZhbCBkZXZpY2VBYmlzID0gQnVpbGQuU1VQUE9SVEVEX0FCSVMNCiAgICAgICAgdmFsIGtub3duU3BsaXRzID0gc2V0T2YoImFybTY0LXY4YSIsICJhcm1lYWJpLXY3YSIsICJ4ODZfNjQiLCAieDg2IikNCiAgICAgICAgcmV0dXJuIGRldmljZUFiaXMuZmlyc3RPck51bGwgeyBpdCBpbiBrbm93blNwbGl0cyB9ID86ICJ1bml2ZXJzYWwiDQogICAgfQ0KDQogICAgYWN0dWFsIGZ1biBwYXJzZVRhcmdldFVybChyZXNwb25zZTogQXBpUmVsZWFzZVJlc3BvbnNlKTogU3RyaW5nPyB7DQoNCiAgICAgICAgdmFsIGFiaVVybE1hcCA9IG11dGFibGVNYXBPZjxTdHJpbmcsIFN0cmluZz4oKQ0KDQogICAgICAgIC8vIDEuIOeyvuWHhuWMuemFjQ0KICAgICAgICBmb3IgKChuYW1lLCBkb3dubG9hZFVybCkgaW4gcmVzcG9uc2UuYXNzZXRzKSB7DQogICAgICAgICAgICB2YWwgZmlsZU5hbWUgPSBuYW1lLmxvd2VyY2FzZSgpDQogICAgICAgICAgICBpZiAoIWZpbGVOYW1lLmVuZHNXaXRoKCIuYXBrIikpIGNvbnRpbnVlDQoNCiAgICAgICAgICAgIGZvciAoYWJpIGluIFNVUFBPUlRFRF9BQklTKSB7DQogICAgICAgICAgICAgICAgaWYgKGZpbGVOYW1lLmNvbnRhaW5zKCItJGFiaS0iKSB8fCBmaWxlTmFtZS5lbmRzV2l0aCgiLSRhYmkuYXBrIikpIHsNCiAgICAgICAgICAgICAgICAgICAgYWJpVXJsTWFwW2FiaV0gPSBkb3dubG9hZFVybA0KICAgICAgICAgICAgICAgICAgICBicmVhaw0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KDQogICAgICAgIC8vIDIuIOWuveadvuWMuemFjQ0KICAgICAgICBpZiAoYWJpVXJsTWFwLmlzRW1wdHkoKSkgew0KICAgICAgICAgICAgZm9yICgobmFtZSwgZG93bmxvYWRVcmwpIGluIHJlc3BvbnNlLmFzc2V0cykgew0KICAgICAgICAgICAgICAgIHZhbCBmaWxlTmFtZSA9IG5hbWUubG93ZXJjYXNlKCkNCiAgICAgICAgICAgICAgICBpZiAoIWZpbGVOYW1lLmVuZHNXaXRoKCIuYXBrIikpIGNvbnRpbnVlDQoNCiAgICAgICAgICAgICAgICBmb3IgKGFiaSBpbiBTVVBQT1JURURfQUJJUykgew0KICAgICAgICAgICAgICAgICAgICBpZiAoZmlsZU5hbWUuY29udGFpbnMoYWJpKSkgew0KICAgICAgICAgICAgICAgICAgICAgICAgYWJpVXJsTWFwW2FiaV0gPSBkb3dubG9hZFVybA0KICAgICAgICAgICAgICAgICAgICAgICAgYnJlYWsNCiAgICAgICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KDQogICAgICAgIHZhbCBkZXZpY2VBYmkgPSBnZXREZXZpY2VBYmkoKQ0KICAgICAgICByZXR1cm4gYWJpVXJsTWFwW2RldmljZUFiaV0NCiAgICAgICAgICAgID86IGFiaVVybE1hcFsidW5pdmVyc2FsIl0NCiAgICAgICAgICAgID86IGFiaVVybE1hcC52YWx1ZXMuZmlyc3RPck51bGwoKQ0KICAgIH0NCg0KICAgIGFjdHVhbCBmdW4gb3BlblVybCh1cmw6IFN0cmluZykgew0KICAgICAgICB0cnkgew0KICAgICAgICAgICAgdmFsIGNvbnRleHQ6IENvbnRleHQgPSBnZXQoKQ0KICAgICAgICAgICAgdmFsIGludGVudCA9IEludGVudChJbnRlbnQuQUNUSU9OX1ZJRVcsIHVybC50b1VyaSgpKS5hcHBseSB7DQogICAgICAgICAgICAgICAgYWRkRmxhZ3MoSW50ZW50LkZMQUdfQUNUSVZJVFlfTkVXX1RBU0spDQogICAgICAgICAgICB9DQogICAgICAgICAgICBjb250ZXh0LnN0YXJ0QWN0aXZpdHkoaW50ZW50KQ0KICAgICAgICB9IGNhdGNoIChlOiBFeGNlcHRpb24pIHsNCiAgICAgICAgICAgIGUucHJpbnRTdGFja1RyYWNlKCkNCiAgICAgICAgfQ0KICAgIH0NCn0=
+package com.xingheyuzhuan.shiguangschedule.tool
+
+import android.content.Context
+import android.content.Intent
+import android.os.Build
+import androidx.core.net.toUri
+import org.koin.core.component.KoinComponent
+import org.koin.core.component.get
+
+actual object PlatformUpdateStrategy : KoinComponent {
+    actual val isUpdateSupported: Boolean = true
+
+    private val SUPPORTED_ABIS = listOf("arm64-v8a", "armeabi-v7a", "x86_64", "x86", "universal")
+
+    private fun getDeviceAbi(): String {
+        val deviceAbis = Build.SUPPORTED_ABIS
+        val knownSplits = setOf("arm64-v8a", "armeabi-v7a", "x86_64", "x86")
+        return deviceAbis.firstOrNull { it in knownSplits } ?: "universal"
+    }
+
+    actual fun parseTargetUrl(response: ApiReleaseResponse): String? {
+
+        val abiUrlMap = mutableMapOf<String, String>()
+
+        // 1. 精准匹配
+        for ((name, downloadUrl) in response.assets) {
+            val fileName = name.lowercase()
+            if (!fileName.endsWith(".apk")) continue
+
+            for (abi in SUPPORTED_ABIS) {
+                if (fileName.contains("-$abi-") || fileName.endsWith("-$abi.apk")) {
+                    abiUrlMap[abi] = downloadUrl
+                    break
+                }
+            }
+        }
+
+        // 2. 宽松匹配
+        if (abiUrlMap.isEmpty()) {
+            for ((name, downloadUrl) in response.assets) {
+                val fileName = name.lowercase()
+                if (!fileName.endsWith(".apk")) continue
+
+                for (abi in SUPPORTED_ABIS) {
+                    if (fileName.contains(abi)) {
+                        abiUrlMap[abi] = downloadUrl
+                        break
+                    }
+                }
+            }
+        }
+
+        val deviceAbi = getDeviceAbi()
+        return abiUrlMap[deviceAbi]
+            ?: abiUrlMap["universal"]
+            ?: abiUrlMap.values.firstOrNull()
+    }
+
+    actual fun openUrl(url: String) {
+        try {
+            val context: Context = get()
+            val intent = Intent(Intent.ACTION_VIEW, url.toUri()).apply {
+                addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+            }
+            context.startActivity(intent)
+        } catch (e: Exception) {
+            e.printStackTrace()
+        }
+    }
+}

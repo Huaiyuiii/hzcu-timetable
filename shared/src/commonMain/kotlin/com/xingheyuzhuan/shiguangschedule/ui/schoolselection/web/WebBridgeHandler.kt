@@ -1,1 +1,452 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLnNjaG9vbHNlbGVjdGlvbi53ZWINCg0KaW1wb3J0IGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUuZGF0YS5tb2RlbC5Db3Vyc2VJbXBvcnRFeHBvcnQNCmltcG9ydCBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEucmVwb3NpdG9yeS5Db3Vyc2VDb252ZXJzaW9uUmVwb3NpdG9yeQ0KaW1wb3J0IGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUudWkuY29tcG9uZW50cy5Ub2FzdE1hbmFnZXINCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuQ29yb3V0aW5lU2NvcGUNCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuRGlzcGF0Y2hlcnMNCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuY2hhbm5lbHMuU2VuZENoYW5uZWwNCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5NdXRhYmxlU2hhcmVkRmxvdw0KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LmFzU2hhcmVkRmxvdw0KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5sYXVuY2gNCg0KLyoqDQogKiBKUyBCcmlkZ2Ug5raI5oGv5aSE55CG5Zmo77yM6LSf6LSj6Lev55Sx6YCa5L+h6K+35rGC5bm25LiOIE5hdGl2ZSDkuJrliqHlj4ogVUkg6L+b6KGM5Lqk5LqS44CCDQogKi8NCmNsYXNzIFdlYkJyaWRnZUhhbmRsZXIoDQogICAgcHJpdmF0ZSB2YWwgY29yb3V0aW5lU2NvcGU6IENvcm91dGluZVNjb3BlLA0KICAgIHByaXZhdGUgdmFsIHVpRXZlbnRDaGFubmVsOiBTZW5kQ2hhbm5lbDxXZWJVaUV2ZW50PiwNCiAgICBwcml2YXRlIHZhbCBjb3Vyc2VDb252ZXJzaW9uUmVwb3NpdG9yeTogQ291cnNlQ29udmVyc2lvblJlcG9zaXRvcnksDQogICAgcHJpdmF0ZSB2YWwgb25UYXNrQ29tcGxldGVkOiAoKSAtPiBVbml0LA0KICAgIHByaXZhdGUgdmFsIGV2YWx1YXRlSnM6IChzY3JpcHQ6IFN0cmluZywgY2FsbGJhY2s6ICgoU3RyaW5nPykgLT4gVW5pdCk/KSAtPiBVbml0DQopIHsNCiAgICBwcml2YXRlIHZhbCBqc29uID0gQ291cnNlSW1wb3J0RXhwb3J0Lmpzb24NCiAgICBwcml2YXRlIHZhciBpbXBvcnRUYWJsZUlkOiBTdHJpbmc/ID0gbnVsbA0KDQogICAgLyoqDQogICAgICog54q25oCB5qCH6K6w77ya5qCH6K6w5b2T5YmN5Lu75Yqh5LiL5piv5ZCm5bey57uP5oiQ5Yqf5omn6KGM5LqG4oCc5L2c5oGv5pa55qGI77yI57uE5ZCI5L2c5oGv77yJ4oCd5a+85YWl44CCDQogICAgICog55So5LqO6Ziy5q2i5L2c5oGv5pa55qGI5a+85YWl5ZCO77yM5ZCO57ut5Y+I6LCD55So5Z+656GA5pe26Ze05a+85YWl6KaG55uW5o6J4oCc5pa55qGI4oCd54q25oCB44CCDQogICAgICovDQogICAgcHJpdmF0ZSB2YXIgaXNDb21ib1NjaGVkdWxlSW1wb3J0ZWQgPSBmYWxzZQ0KDQogICAgLyoqDQogICAgICog5YaF5a2Y57yT5a2Y77ya6K6w5b2V5b2T5YmN5a+85YWl5Lu75Yqh5Lit5pyA5paw5L+d5a2Y55qE5Z+656GA5pe26Ze05YiX6KGo44CCDQogICAgICog5L2c55So77yaDQogICAgICogMS4g5L2c5Li65by65L6d6LWW5oum5oiq5L6d5o2u77yIc2F2ZUNvbWJvU2NoZWR1bGUg5b+F6aG75Zyo5YW25a2Y5Zyo5pe25omN6IO95omn6KGM77yJ44CCDQogICAgICogMi4g5L2c5Li65L2c5oGv5pa55qGI6KGl6b2Q5LiO5a+56b2Q55qE5Z+65YeG6aqo5p6244CCDQogICAgICovDQogICAgcHJpdmF0ZSB2YXIgbGF0ZXN0UHJlc2V0VGltZVNsb3RzOiBMaXN0PENvdXJzZUltcG9ydEV4cG9ydC5UaW1lU2xvdEpzb25Nb2RlbD4/ID0gbnVsbA0KDQogICAgLyoqDQogICAgICog6K6+572u5b2T5YmN5a+85YWl55qE55uu5qCH6K++6KGoIElE44CCDQogICAgICovDQogICAgZnVuIHNldEltcG9ydFRhYmxlSWQodGFibGVJZDogU3RyaW5nPykgew0KICAgICAgICB0aGlzLmltcG9ydFRhYmxlSWQgPSB0YWJsZUlkDQogICAgICAgIHRoaXMuaXNDb21ib1NjaGVkdWxlSW1wb3J0ZWQgPSBmYWxzZSAvLyDliIfmjaLmiJbph43nva7or77ooajml7bph43nva7nirbmgIENCiAgICAgICAgdGhpcy5sYXRlc3RQcmVzZXRUaW1lU2xvdHMgPSBudWxsICAgIC8vIOmHjee9ruWfuuWHhuaXtumXtOe8k+WtmA0KICAgIH0NCg0KICAgIC8qKg0KICAgICAqIOaOpeaUtuW5tuino+aekOadpeiHqiBKUyDnq6/nmoTmtojmga8gSlNPTiDlrZfnrKbkuLLjgIINCiAgICAgKi8NCiAgICBmdW4gb25NZXNzYWdlUmVjZWl2ZWQoanNvblN0cmluZzogU3RyaW5nKSB7DQogICAgICAgIHRyeSB7DQogICAgICAgICAgICB2YWwgbWVzc2FnZSA9IGJyaWRnZUpzb24uZGVjb2RlRnJvbVN0cmluZzxKc0JyaWRnZU1lc3NhZ2U+KGpzb25TdHJpbmcpDQogICAgICAgICAgICB2YWwgY2FsbGJhY2tJZCA9IG1lc3NhZ2UuY2FsbGJhY2tJZA0KDQogICAgICAgICAgICB3aGVuIChtZXNzYWdlLmFjdGlvbikgew0KICAgICAgICAgICAgICAgICJzaG93VG9hc3QiIC0+IHBhcnNlUGF5bG9hZDxTaG93VG9hc3RQYXlsb2FkPihtZXNzYWdlLnBheWxvYWQpPy5sZXQgew0KICAgICAgICAgICAgICAgICAgICBzaG93VG9hc3QoaXQubWVzc2FnZSkNCiAgICAgICAgICAgICAgICB9DQoNCiAgICAgICAgICAgICAgICAic2hvd0FsZXJ0IiAtPiBwYXJzZVBheWxvYWQ8U2hvd0FsZXJ0UGF5bG9hZD4obWVzc2FnZS5wYXlsb2FkKT8ubGV0IHsNCiAgICAgICAgICAgICAgICAgICAgc2hvd0FsZXJ0KGl0LnRpdGxlVGV4dCwgaXQuY29udGVudFRleHQsIGl0LmNvbmZpcm1UZXh0LCBjYWxsYmFja0lkKQ0KICAgICAgICAgICAgICAgIH0NCg0KICAgICAgICAgICAgICAgICJzaG93UHJvbXB0IiAtPiBwYXJzZVBheWxvYWQ8U2hvd1Byb21wdFBheWxvYWQ+KG1lc3NhZ2UucGF5bG9hZCk/LmxldCB7DQogICAgICAgICAgICAgICAgICAgIHNob3dQcm9tcHQoaXQudGl0bGVUZXh0LCBpdC50aXBUZXh0LCBpdC5kZWZhdWx0VGV4dCwgaXQudmFsaWRhdG9ySnNGdW5jdGlvbiwgY2FsbGJhY2tJZCkNCiAgICAgICAgICAgICAgICB9DQoNCiAgICAgICAgICAgICAgICAic2hvd1NpbmdsZVNlbGVjdGlvbiIgLT4gcGFyc2VQYXlsb2FkPFNob3dTaW5nbGVTZWxlY3Rpb25QYXlsb2FkPihtZXNzYWdlLnBheWxvYWQpPy5sZXQgew0KICAgICAgICAgICAgICAgICAgICBzaG93U2luZ2xlU2VsZWN0aW9uKGl0LnRpdGxlVGV4dCwgaXQuaXRlbXNKc29uU3RyaW5nLCBpdC5kZWZhdWx0U2VsZWN0ZWRJbmRleCwgY2FsbGJhY2tJZCkNCiAgICAgICAgICAgICAgICB9DQoNCiAgICAgICAgICAgICAgICAic2F2ZUltcG9ydGVkQ291cnNlcyIgLT4gcGFyc2VQYXlsb2FkPFNhdmVDb3Vyc2VzUGF5bG9hZD4obWVzc2FnZS5wYXlsb2FkKT8ubGV0IHsNCiAgICAgICAgICAgICAgICAgICAgc2F2ZUltcG9ydGVkQ291cnNlcyhpdC5jb3Vyc2VzSnNvblN0cmluZywgY2FsbGJhY2tJZCkNCiAgICAgICAgICAgICAgICB9DQoNCiAgICAgICAgICAgICAgICAic2F2ZUNvdXJzZUNvbmZpZyIgLT4gcGFyc2VQYXlsb2FkPFNhdmVDb25maWdQYXlsb2FkPihtZXNzYWdlLnBheWxvYWQpPy5sZXQgew0KICAgICAgICAgICAgICAgICAgICBzYXZlQ291cnNlQ29uZmlnKGl0LmNvbmZpZ0pzb25TdHJpbmcsIGNhbGxiYWNrSWQpDQogICAgICAgICAgICAgICAgfQ0KDQogICAgICAgICAgICAgICAgInNhdmVQcmVzZXRUaW1lU2xvdHMiIC0+IHBhcnNlUGF5bG9hZDxTYXZlVGltZVNsb3RzUGF5bG9hZD4obWVzc2FnZS5wYXlsb2FkKT8ubGV0IHsNCiAgICAgICAgICAgICAgICAgICAgc2F2ZVByZXNldFRpbWVTbG90cyhpdC50aW1lU2xvdHNKc29uU3RyaW5nLCBjYWxsYmFja0lkKQ0KICAgICAgICAgICAgICAgIH0NCg0KICAgICAgICAgICAgICAgICJzYXZlQ29tYm9TY2hlZHVsZSIgLT4gcGFyc2VQYXlsb2FkPFNhdmVDb21ib1NjaGVkdWxlUGF5bG9hZD4obWVzc2FnZS5wYXlsb2FkKT8ubGV0IHsNCiAgICAgICAgICAgICAgICAgICAgc2F2ZUNvbWJvU2NoZWR1bGUoaXQuY29tYm9TY2hlZHVsZUpzb25TdHJpbmcsIGNhbGxiYWNrSWQpDQogICAgICAgICAgICAgICAgfQ0KDQogICAgICAgICAgICAgICAgIm5vdGlmeVRhc2tDb21wbGV0aW9uIiAtPiBub3RpZnlUYXNrQ29tcGxldGlvbigpDQogICAgICAgICAgICB9DQogICAgICAgIH0gY2F0Y2ggKGU6IEV4Y2VwdGlvbikgew0KICAgICAgICAgICAgZS5wcmludFN0YWNrVHJhY2UoKQ0KICAgICAgICB9DQogICAgfQ0KDQogICAgLyoqDQogICAgICog5pi+56S655+t5o+Q56S6IFRvYXN044CCDQogICAgICovDQogICAgZnVuIHNob3dUb2FzdChtZXNzYWdlOiBTdHJpbmcpIHsNCiAgICAgICAgVG9hc3RNYW5hZ2VyLnNob3cobWVzc2FnZSkNCiAgICB9DQoNCiAgICAvKioNCiAgICAgKiDmmL7npLogQWxlcnQg56Gu6K6k5by556qX44CCDQogICAgICovDQogICAgZnVuIHNob3dBbGVydCgNCiAgICAgICAgdGl0bGVUZXh0OiBTdHJpbmcsDQogICAgICAgIGNvbnRlbnRUZXh0OiBTdHJpbmcsDQogICAgICAgIGNvbmZpcm1UZXh0OiBTdHJpbmc/ID0gbnVsbCwNCiAgICAgICAgY2FsbGJhY2tJZDogU3RyaW5nPyA9IG51bGwNCiAgICApIHsNCiAgICAgICAgdmFsIHJlc29sdmVkQ29uZmlybVRleHQgPSBjb25maXJtVGV4dCA/OiAi56Gu5a6aIg0KICAgICAgICB2YWwgZGF0YSA9IEFsZXJ0RGlhbG9nRGF0YSh0aXRsZVRleHQsIGNvbnRlbnRUZXh0LCByZXNvbHZlZENvbmZpcm1UZXh0KQ0KDQogICAgICAgIHZhbCBwcm9taXNlQ2FsbGJhY2s6IChCb29sZWFuKSAtPiBVbml0ID0geyBjb25maXJtZWQgLT4NCiAgICAgICAgICAgIGlmIChjYWxsYmFja0lkICE9IG51bGwpIHsNCiAgICAgICAgICAgICAgICByZXNvbHZlSnNQcm9taXNlKGNhbGxiYWNrSWQsIGlmIChjb25maXJtZWQpICJ0cnVlIiBlbHNlICJmYWxzZSIpDQogICAgICAgICAgICB9DQogICAgICAgIH0NCg0KICAgICAgICB2YWwgc2VuZFJlc3VsdCA9IHVpRXZlbnRDaGFubmVsLnRyeVNlbmQoV2ViVWlFdmVudC5TaG93QWxlcnQoZGF0YSwgcHJvbWlzZUNhbGxiYWNrKSkNCiAgICAgICAgaWYgKHNlbmRSZXN1bHQuaXNGYWlsdXJlICYmIGNhbGxiYWNrSWQgIT0gbnVsbCkgew0KICAgICAgICAgICAgcmVqZWN0SnNQcm9taXNlKGNhbGxiYWNrSWQsICLml6Dms5XmmL7npLrlvLnnqpfvvJrkuovku7bpmJ/liJflt7Lmu6EiKQ0KICAgICAgICB9DQogICAgfQ0KDQogICAgLyoqDQogICAgICog5pi+56S6IFByb21wdCDovpPlhaXlvLnnqpflubbmlK/mjIEgSlMg5qCh6aqM44CCDQogICAgICovDQogICAgZnVuIHNob3dQcm9tcHQoDQogICAgICAgIHRpdGxlVGV4dDogU3RyaW5nLA0KICAgICAgICB0aXBUZXh0OiBTdHJpbmcsDQogICAgICAgIGRlZmF1bHRUZXh0OiBTdHJpbmcgPSAiIiwNCiAgICAgICAgdmFsaWRhdG9ySnNGdW5jdGlvbjogU3RyaW5nPyA9IG51bGwsDQogICAgICAgIGNhbGxiYWNrSWQ6IFN0cmluZz8gPSBudWxsDQogICAgKSB7DQogICAgICAgIHZhbCBkYXRhID0gUHJvbXB0RGlhbG9nRGF0YSgNCiAgICAgICAgICAgIHRpdGxlID0gdGl0bGVUZXh0LA0KICAgICAgICAgICAgdGlwID0gdGlwVGV4dCwNCiAgICAgICAgICAgIGRlZmF1bHRUZXh0ID0gZGVmYXVsdFRleHQsDQogICAgICAgICAgICB2YWxpZGF0b3JKc0Z1bmN0aW9uID0gdmFsaWRhdG9ySnNGdW5jdGlvbg0KICAgICAgICApDQoNCiAgICAgICAgdmFsIGVycm9yRmxvdyA9IE11dGFibGVTaGFyZWRGbG93PFN0cmluZz8+KGV4dHJhQnVmZmVyQ2FwYWNpdHkgPSAxKQ0KDQogICAgICAgIHZhbCBvbkNhbmNlbDogKCkgLT4gVW5pdCA9IHsNCiAgICAgICAgICAgIGlmIChjYWxsYmFja0lkICE9IG51bGwpIHsNCiAgICAgICAgICAgICAgICByZXNvbHZlSnNQcm9taXNlKGNhbGxiYWNrSWQsICJudWxsIikNCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KDQogICAgICAgIHZhbCBvblJlcXVlc3RWYWxpZGF0aW9uOiAoU3RyaW5nLCAoKSAtPiBVbml0KSAtPiBVbml0ID0geyBpbnB1dCwgb25TdWNjZXNzIC0+DQogICAgICAgICAgICB2YWwgZW5jb2RlZElucHV0ID0gYnJpZGdlSnNvbi5lbmNvZGVUb1N0cmluZyhpbnB1dCkNCg0KICAgICAgICAgICAgaWYgKGRhdGEudmFsaWRhdG9ySnNGdW5jdGlvbi5pc051bGxPckVtcHR5KCkpIHsNCiAgICAgICAgICAgICAgICBpZiAoY2FsbGJhY2tJZCAhPSBudWxsKSB7DQogICAgICAgICAgICAgICAgICAgIHJlc29sdmVKc1Byb21pc2UoY2FsbGJhY2tJZCwgZW5jb2RlZElucHV0KQ0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICBvblN1Y2Nlc3MoKQ0KICAgICAgICAgICAgfSBlbHNlIHsNCiAgICAgICAgICAgICAgICB2YWwganNTY3JpcHQgPSAiJHtkYXRhLnZhbGlkYXRvckpzRnVuY3Rpb259KCRlbmNvZGVkSW5wdXQpIg0KICAgICAgICAgICAgICAgIGV2YWx1YXRlSnMoanNTY3JpcHQpIHsgcmVzdWx0IC0+DQogICAgICAgICAgICAgICAgICAgIHZhbCB2YWxpZGF0aW9uUmVzdWx0ID0gcmVzdWx0Py50cmltKCdcIicpDQogICAgICAgICAgICAgICAgICAgIGlmICh2YWxpZGF0aW9uUmVzdWx0LmlzTnVsbE9yRW1wdHkoKSB8fCB2YWxpZGF0aW9uUmVzdWx0LmVxdWFscygiZmFsc2UiLCBpZ25vcmVDYXNlID0gdHJ1ZSkpIHsNCiAgICAgICAgICAgICAgICAgICAgICAgIGlmIChjYWxsYmFja0lkICE9IG51bGwpIHsNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICByZXNvbHZlSnNQcm9taXNlKGNhbGxiYWNrSWQsIGVuY29kZWRJbnB1dCkNCiAgICAgICAgICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICAgICAgICAgIG9uU3VjY2VzcygpDQogICAgICAgICAgICAgICAgICAgIH0gZWxzZSB7DQogICAgICAgICAgICAgICAgICAgICAgICBjb3JvdXRpbmVTY29wZS5sYXVuY2ggew0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIGVycm9yRmxvdy5lbWl0KHZhbGlkYXRpb25SZXN1bHQpDQogICAgICAgICAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICB9DQogICAgICAgIH0NCg0KICAgICAgICB2YWwgc2VuZFJlc3VsdCA9IHVpRXZlbnRDaGFubmVsLnRyeVNlbmQoDQogICAgICAgICAgICBXZWJVaUV2ZW50LlNob3dQcm9tcHQoZGF0YSwgb25SZXF1ZXN0VmFsaWRhdGlvbiwgZXJyb3JGbG93LmFzU2hhcmVkRmxvdygpLCBvbkNhbmNlbCkNCiAgICAgICAgKQ0KICAgICAgICBpZiAoc2VuZFJlc3VsdC5pc0ZhaWx1cmUgJiYgY2FsbGJhY2tJZCAhPSBudWxsKSB7DQogICAgICAgICAgICByZWplY3RKc1Byb21pc2UoY2FsbGJhY2tJZCwgIuaXoOazleaYvuekuui+k+WFpeahhu+8muS6i+S7tumYn+WIl+W3sua7oSIpDQogICAgICAgIH0NCiAgICB9DQoNCiAgICAvKioNCiAgICAgKiDmmL7npLrljZXpgInliJfooajlvLnnqpfjgIINCiAgICAgKi8NCiAgICBmdW4gc2hvd1NpbmdsZVNlbGVjdGlvbigNCiAgICAgICAgdGl0bGVUZXh0OiBTdHJpbmcsDQogICAgICAgIGl0ZW1zSnNvblN0cmluZzogU3RyaW5nLA0KICAgICAgICBkZWZhdWx0U2VsZWN0ZWRJbmRleDogSW50ID0gLTEsDQogICAgICAgIGNhbGxiYWNrSWQ6IFN0cmluZz8gPSBudWxsDQogICAgKSB7DQogICAgICAgIHRyeSB7DQogICAgICAgICAgICB2YWwgaXRlbXMgPSBqc29uLmRlY29kZUZyb21TdHJpbmc8TGlzdDxTdHJpbmc+PihpdGVtc0pzb25TdHJpbmcpDQogICAgICAgICAgICB2YWwgZGF0YSA9IFNpbmdsZVNlbGVjdGlvbkRpYWxvZ0RhdGEodGl0bGVUZXh0LCBpdGVtcywgZGVmYXVsdFNlbGVjdGVkSW5kZXgpDQoNCiAgICAgICAgICAgIHZhbCBwcm9taXNlQ2FsbGJhY2s6IChJbnQ/KSAtPiBVbml0ID0geyBzZWxlY3RlZEluZGV4IC0+DQogICAgICAgICAgICAgICAgaWYgKGNhbGxiYWNrSWQgIT0gbnVsbCkgew0KICAgICAgICAgICAgICAgICAgICByZXNvbHZlSnNQcm9taXNlKGNhbGxiYWNrSWQsIHNlbGVjdGVkSW5kZXg/LnRvU3RyaW5nKCkgPzogIm51bGwiKQ0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgIH0NCg0KICAgICAgICAgICAgdmFsIHNlbmRSZXN1bHQgPSB1aUV2ZW50Q2hhbm5lbC50cnlTZW5kKFdlYlVpRXZlbnQuU2hvd1NpbmdsZVNlbGVjdGlvbihkYXRhLCBwcm9taXNlQ2FsbGJhY2spKQ0KICAgICAgICAgICAgaWYgKHNlbmRSZXN1bHQuaXNGYWlsdXJlICYmIGNhbGxiYWNrSWQgIT0gbnVsbCkgew0KICAgICAgICAgICAgICAgIHJlamVjdEpzUHJvbWlzZShjYWxsYmFja0lkLCAi5peg5rOV5pi+56S65YiX6KGo77ya5LqL5Lu26Zif5YiX5bey5ruhIikNCiAgICAgICAgICAgIH0NCiAgICAgICAgfSBjYXRjaCAoZTogRXhjZXB0aW9uKSB7DQogICAgICAgICAgICBUb2FzdE1hbmFnZXIuc2hvdygi5Y2V6YCJ5YiX6KGo5pWw5o2u6ZSZ6K+v77yM5peg5rOV5pi+56S644CCIikNCiAgICAgICAgICAgIGlmIChjYWxsYmFja0lkICE9IG51bGwpIHsNCiAgICAgICAgICAgICAgICByZWplY3RKc1Byb21pc2UoY2FsbGJhY2tJZCwgIumAiemhueWIl+ihqCBKU09OIOaXoOaViDogJHtlLm1lc3NhZ2V9IikNCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KICAgIH0NCg0KICAgIC8qKg0KICAgICAqIOino+aekOW5tuS/neWtmOWvvOWFpeeahOivvueoi+aVsOaNruOAgg0KICAgICAqIOazqOaEj++8muW8uuWItua4hemZpOivvueoi+eahCBjb2xvciDlkowgcmVtYXJrIOWtl+aute+8iOe9ruS4uiBudWxs77yJ44CCDQogICAgICovDQogICAgZnVuIHNhdmVJbXBvcnRlZENvdXJzZXMoY291cnNlc0pzb25TdHJpbmc6IFN0cmluZywgY2FsbGJhY2tJZDogU3RyaW5nPyA9IG51bGwpIHsNCiAgICAgICAgY29yb3V0aW5lU2NvcGUubGF1bmNoKERpc3BhdGNoZXJzLkRlZmF1bHQpIHsNCiAgICAgICAgICAgIHZhbCB0YWJsZUlkID0gaW1wb3J0VGFibGVJZA0KICAgICAgICAgICAgaWYgKHRhYmxlSWQgPT0gbnVsbCkgew0KICAgICAgICAgICAgICAgIGNvcm91dGluZVNjb3BlLmxhdW5jaChEaXNwYXRjaGVycy5NYWluKSB7DQogICAgICAgICAgICAgICAgICAgIFRvYXN0TWFuYWdlci5zaG93KCLlr7zlhaXlpLHotKXvvJrmnKrpgInmi6nor77ooajjgIIiKQ0KICAgICAgICAgICAgICAgICAgICBpZiAoY2FsbGJhY2tJZCAhPSBudWxsKSByZWplY3RKc1Byb21pc2UoY2FsbGJhY2tJZCwgIuivvuihqOmAieaLqeW3suWPlua2iOOAgiIpDQogICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgICAgIHJldHVybkBsYXVuY2gNCiAgICAgICAgICAgIH0NCg0KICAgICAgICAgICAgdmFsIHJlc3VsdCA9IHJ1bkNhdGNoaW5nIHsNCiAgICAgICAgICAgICAgICB2YWwgcmF3Q291cnNlc0xpc3QgPSBqc29uLmRlY29kZUZyb21TdHJpbmc8TGlzdDxDb3Vyc2VJbXBvcnRFeHBvcnQuSW1wb3J0Q291cnNlSnNvbk1vZGVsPj4oY291cnNlc0pzb25TdHJpbmcpDQogICAgICAgICAgICAgICAgdmFsIHNhbml0aXplZENvdXJzZXNMaXN0ID0gcmF3Q291cnNlc0xpc3QubWFwIHsgY291cnNlIC0+DQogICAgICAgICAgICAgICAgICAgIGNvdXJzZS5jb3B5KA0KICAgICAgICAgICAgICAgICAgICAgICAgY29sb3IgPSBudWxsLA0KICAgICAgICAgICAgICAgICAgICAgICAgcmVtYXJrID0gbnVsbA0KICAgICAgICAgICAgICAgICAgICApDQogICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgICAgIGNvdXJzZUNvbnZlcnNpb25SZXBvc2l0b3J5LmltcG9ydENvdXJzZXModGFibGVJZCwgc2FuaXRpemVkQ291cnNlc0xpc3QpDQogICAgICAgICAgICB9DQoNCiAgICAgICAgICAgIGNvcm91dGluZVNjb3BlLmxhdW5jaChEaXNwYXRjaGVycy5NYWluKSB7DQogICAgICAgICAgICAgICAgcmVzdWx0Lm9uU3VjY2VzcyB7DQogICAgICAgICAgICAgICAgICAgIFRvYXN0TWFuYWdlci5zaG93KCLor77nqIvlr7zlhaXmiJDlip/vvIHor77ooajlt7Lmm7TmlrDjgIIiKQ0KICAgICAgICAgICAgICAgICAgICBpZiAoY2FsbGJhY2tJZCAhPSBudWxsKSByZXNvbHZlSnNQcm9taXNlKGNhbGxiYWNrSWQsICJ0cnVlIikNCiAgICAgICAgICAgICAgICB9Lm9uRmFpbHVyZSB7IGUgLT4NCiAgICAgICAgICAgICAgICAgICAgVG9hc3RNYW5hZ2VyLnNob3coIuivvueoi+WvvOWFpeWksei0pTogJHtlLm1lc3NhZ2V9IikNCiAgICAgICAgICAgICAgICAgICAgaWYgKGNhbGxiYWNrSWQgIT0gbnVsbCkgcmVqZWN0SnNQcm9taXNlKGNhbGxiYWNrSWQsICLor77nqIvlr7zlhaXlpLHotKU6ICR7ZS5tZXNzYWdlfSIpDQogICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgfQ0KICAgICAgICB9DQogICAgfQ0KDQogICAgLyoqDQogICAgICog6Kej5p6Q5bm25L+d5a2Y6K++6KGo6YWN572u5L+h5oGv44CCDQogICAgICovDQogICAgZnVuIHNhdmVDb3Vyc2VDb25maWcoY29uZmlnSnNvblN0cmluZzogU3RyaW5nLCBjYWxsYmFja0lkOiBTdHJpbmc/ID0gbnVsbCkgew0KICAgICAgICBjb3JvdXRpbmVTY29wZS5sYXVuY2goRGlzcGF0Y2hlcnMuRGVmYXVsdCkgew0KICAgICAgICAgICAgdmFsIHRhYmxlSWQgPSBpbXBvcnRUYWJsZUlkDQogICAgICAgICAgICBpZiAodGFibGVJZCA9PSBudWxsKSB7DQogICAgICAgICAgICAgICAgY29yb3V0aW5lU2NvcGUubGF1bmNoKERpc3BhdGNoZXJzLk1haW4pIHsNCiAgICAgICAgICAgICAgICAgICAgVG9hc3RNYW5hZ2VyLnNob3coIumFjee9ruWvvOWFpeWksei0pe+8muacqumAieaLqeebruagh+ivvuihqOOAgiIpDQogICAgICAgICAgICAgICAgICAgIGlmIChjYWxsYmFja0lkICE9IG51bGwpIHJlamVjdEpzUHJvbWlzZShjYWxsYmFja0lkLCAi6K++6KGo6YCJ5oup5bey5Y+W5raI5oiW5pyq6K6+572u44CCIikNCiAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgcmV0dXJuQGxhdW5jaA0KICAgICAgICAgICAgfQ0KDQogICAgICAgICAgICB2YWwgcmVzdWx0ID0gcnVuQ2F0Y2hpbmcgew0KICAgICAgICAgICAgICAgIHZhbCBpbXBvcnRlZENvbmZpZyA9IGpzb24uZGVjb2RlRnJvbVN0cmluZzxDb3Vyc2VJbXBvcnRFeHBvcnQuQ291cnNlQ29uZmlnSnNvbk1vZGVsPihjb25maWdKc29uU3RyaW5nKQ0KICAgICAgICAgICAgICAgIGNvdXJzZUNvbnZlcnNpb25SZXBvc2l0b3J5LmltcG9ydENvdXJzZUNvbmZpZyh0YWJsZUlkLCBpbXBvcnRlZENvbmZpZykNCiAgICAgICAgICAgIH0NCg0KICAgICAgICAgICAgY29yb3V0aW5lU2NvcGUubGF1bmNoKERpc3BhdGNoZXJzLk1haW4pIHsNCiAgICAgICAgICAgICAgICByZXN1bHQub25TdWNjZXNzIHsNCiAgICAgICAgICAgICAgICAgICAgVG9hc3RNYW5hZ2VyLnNob3coIuivvuihqOmFjee9ruWvvOWFpeaIkOWKn++8gSIpDQogICAgICAgICAgICAgICAgICAgIGlmIChjYWxsYmFja0lkICE9IG51bGwpIHJlc29sdmVKc1Byb21pc2UoY2FsbGJhY2tJZCwgInRydWUiKQ0KICAgICAgICAgICAgICAgIH0ub25GYWlsdXJlIHsgZSAtPg0KICAgICAgICAgICAgICAgICAgICBUb2FzdE1hbmFnZXIuc2hvdygi6K++6KGo6YWN572u5a+85YWl5aSx6LSlOiAke2UubWVzc2FnZX0iKQ0KICAgICAgICAgICAgICAgICAgICBpZiAoY2FsbGJhY2tJZCAhPSBudWxsKSByZWplY3RKc1Byb21pc2UoY2FsbGJhY2tJZCwgIuivvuihqOmFjee9ruWvvOWFpeWksei0pTogJHtlLm1lc3NhZ2V9IikNCiAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICB9DQogICAgICAgIH0NCiAgICB9DQoNCiAgICAvKioNCiAgICAgKiDop6PmnpDlubbkv53lrZjpooTorr7ml7bpl7TmrrXkv6Hmga/vvIjln7rnoYDml7bpl7Tlr7zlhaXvvInjgIINCiAgICAgKiDms6jmhI/vvJrlvLrliLbmuIXpmaTml7bpl7TmrrXnmoQgYWxpYXMg5a2X5q6177yI572u5Li6IG51bGzvvInjgIINCiAgICAgKi8NCiAgICBmdW4gc2F2ZVByZXNldFRpbWVTbG90cyh0aW1lU2xvdHNKc29uU3RyaW5nOiBTdHJpbmcsIGNhbGxiYWNrSWQ6IFN0cmluZz8gPSBudWxsKSB7DQogICAgICAgIC8vIOWFs+mUruaXtuW6j+aLpuaIqu+8muWmguaenOS9nOaBr+aWueahiOW3sue7j+WvvOWFpeaIkOWKn++8jOemgeatouWGjeWvvOWFpeWfuuehgOaXtumXtO+8jOmYsuatouimhuebluaWueahiOeahOe7keWumueKtuaAgQ0KICAgICAgICBpZiAoaXNDb21ib1NjaGVkdWxlSW1wb3J0ZWQpIHsNCiAgICAgICAgICAgIHZhbCBlcnJvck1zZyA9ICLpobrluo/mi6bmiKrvvJrlt7Llr7zlhaXkvZzmga/mlrnmoYjvvIznpoHmraLlho3osIPnlKjln7rnoYDml7bpl7Tlr7zlhaXku6XpmLLopobnm5bmlrnmoYjnirbmgIHjgIIiDQogICAgICAgICAgICBUb2FzdE1hbmFnZXIuc2hvdygi5L2c5oGv5a+85YWl5aSx6LSl77ya6YCC6YWN6ISa5pys6LCD55So6aG65bqP6Z2e5rOV44CCIikNCiAgICAgICAgICAgIGlmIChjYWxsYmFja0lkICE9IG51bGwpIHsNCiAgICAgICAgICAgICAgICByZWplY3RKc1Byb21pc2UoY2FsbGJhY2tJZCwgZXJyb3JNc2cpDQogICAgICAgICAgICB9DQogICAgICAgICAgICByZXR1cm4NCiAgICAgICAgfQ0KDQogICAgICAgIGNvcm91dGluZVNjb3BlLmxhdW5jaChEaXNwYXRjaGVycy5EZWZhdWx0KSB7DQogICAgICAgICAgICB2YWwgdGFibGVJZCA9IGltcG9ydFRhYmxlSWQNCiAgICAgICAgICAgIGlmICh0YWJsZUlkID09IG51bGwpIHsNCiAgICAgICAgICAgICAgICBjb3JvdXRpbmVTY29wZS5sYXVuY2goRGlzcGF0Y2hlcnMuTWFpbikgew0KICAgICAgICAgICAgICAgICAgICBUb2FzdE1hbmFnZXIuc2hvdygi5a+85YWl5aSx6LSl77ya5pyq6YCJ5oup6K++6KGo44CCIikNCiAgICAgICAgICAgICAgICAgICAgaWYgKGNhbGxiYWNrSWQgIT0gbnVsbCkgcmVqZWN0SnNQcm9taXNlKGNhbGxiYWNrSWQsICLor77ooajpgInmi6nlt7Llj5bmtojjgIIiKQ0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICByZXR1cm5AbGF1bmNoDQogICAgICAgICAgICB9DQoNCiAgICAgICAgICAgIHZhbCByZXN1bHQgPSBydW5DYXRjaGluZyB7DQogICAgICAgICAgICAgICAgdmFsIHJhd1RpbWVTbG90c0pzb24gPSBqc29uLmRlY29kZUZyb21TdHJpbmc8TGlzdDxDb3Vyc2VJbXBvcnRFeHBvcnQuVGltZVNsb3RKc29uTW9kZWw+Pih0aW1lU2xvdHNKc29uU3RyaW5nKQ0KICAgICAgICAgICAgICAgIC8vIOW8uuWItui/h+a7pOa4heepuiBhbGlhcw0KICAgICAgICAgICAgICAgIHZhbCBzYW5pdGl6ZWRUaW1lU2xvdHNKc29uID0gcmF3VGltZVNsb3RzSnNvbi5tYXAgeyBzbG90IC0+DQogICAgICAgICAgICAgICAgICAgIHNsb3QuY29weShhbGlhcyA9IG51bGwpDQogICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgICAgIGNvdXJzZUNvbnZlcnNpb25SZXBvc2l0b3J5LmltcG9ydFRpbWVTbG90cyh0YWJsZUlkLCBzYW5pdGl6ZWRUaW1lU2xvdHNKc29uKQ0KICAgICAgICAgICAgICAgIHNhbml0aXplZFRpbWVTbG90c0pzb24NCiAgICAgICAgICAgIH0NCg0KICAgICAgICAgICAgY29yb3V0aW5lU2NvcGUubGF1bmNoKERpc3BhdGNoZXJzLk1haW4pIHsNCiAgICAgICAgICAgICAgICByZXN1bHQub25TdWNjZXNzIHsgdGltZVNsb3RzIC0+DQogICAgICAgICAgICAgICAgICAgIC8vIOe8k+WtmOW9k+WJjeS7u+WKoeeahOWfuuWHhuaXtumXtOaute+8iOW3suaMiSBudW1iZXIg5Y2H5bqP5o6S5bqP77yJDQogICAgICAgICAgICAgICAgICAgIGxhdGVzdFByZXNldFRpbWVTbG90cyA9IHRpbWVTbG90cy5zb3J0ZWRCeSB7IGl0Lm51bWJlciB9DQogICAgICAgICAgICAgICAgICAgIFRvYXN0TWFuYWdlci5zaG93KCLpooTorr7ml7bpl7TmrrXlr7zlhaXmiJDlip/vvIEiKQ0KICAgICAgICAgICAgICAgICAgICBpZiAoY2FsbGJhY2tJZCAhPSBudWxsKSByZXNvbHZlSnNQcm9taXNlKGNhbGxiYWNrSWQsICJ0cnVlIikNCiAgICAgICAgICAgICAgICB9Lm9uRmFpbHVyZSB7IGUgLT4NCiAgICAgICAgICAgICAgICAgICAgVG9hc3RNYW5hZ2VyLnNob3coIumihOiuvuaXtumXtOauteWvvOWFpeWksei0pTogJHtlLm1lc3NhZ2V9IikNCiAgICAgICAgICAgICAgICAgICAgaWYgKGNhbGxiYWNrSWQgIT0gbnVsbCkgcmVqZWN0SnNQcm9taXNlKGNhbGxiYWNrSWQsICLpooTorr7ml7bpl7TmrrXlr7zlhaXlpLHotKU6ICR7ZS5tZXNzYWdlfSIpDQogICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgfQ0KICAgICAgICB9DQogICAgfQ0KDQogICAgLyoqDQogICAgICog6Kej5p6Q5bm25L+d5a2Y5L2c5oGv5pa55qGI77yI57uE5ZCI5L2c5oGv5a+85YWl77yJ44CCDQogICAgICog6K+t5rOV57OW5pSv5oyB77ya6KaB5rGC5b+F6aG75L6d6LWWIHNhdmVQcmVzZXRUaW1lU2xvdHMg55qE57yT5a2Y57uT5p6c44CC6Ieq5Yqo5aGr5YWF5pyq5o+Q5L6b55qE6IqC5qyh77yM5bGP6JS96LaF6aKd6IqC5qyh44CCDQogICAgICovDQogICAgZnVuIHNhdmVDb21ib1NjaGVkdWxlKGNvbWJvU2NoZWR1bGVKc29uU3RyaW5nOiBTdHJpbmcsIGNhbGxiYWNrSWQ6IFN0cmluZz8gPSBudWxsKSB7DQogICAgICAgIC8vIOW8uuagoemqjO+8muajgOafpeS5i+WJjeaYr+WQpuaIkOWKn+iwg+eUqOS6hiBzYXZlUHJlc2V0VGltZVNsb3RzDQogICAgICAgIHZhbCBiYXNlU2xvdHMgPSBsYXRlc3RQcmVzZXRUaW1lU2xvdHMNCiAgICAgICAgaWYgKGJhc2VTbG90cy5pc051bGxPckVtcHR5KCkpIHsNCiAgICAgICAgICAgIHZhbCBlcnJvck1zZyA9ICLpobrluo/mi6bmiKrvvJpzYXZlQ29tYm9TY2hlZHVsZSDlv4XpobvlnKggc2F2ZVByZXNldFRpbWVTbG90cyDmiafooYzmiJDlip/lkI7osIPnlKjvvIEiDQogICAgICAgICAgICBUb2FzdE1hbmFnZXIuc2hvdygi5L2c5oGv5pa55qGI5a+85YWl5aSx6LSl77ya5pyq5om+5Yiw5YmN572u55qE5Z+656GA5pe26Ze06YWN572u44CCIikNCiAgICAgICAgICAgIGlmIChjYWxsYmFja0lkICE9IG51bGwpIHsNCiAgICAgICAgICAgICAgICByZWplY3RKc1Byb21pc2UoY2FsbGJhY2tJZCwgZXJyb3JNc2cpDQogICAgICAgICAgICB9DQogICAgICAgICAgICByZXR1cm4NCiAgICAgICAgfQ0KDQogICAgICAgIGNvcm91dGluZVNjb3BlLmxhdW5jaChEaXNwYXRjaGVycy5EZWZhdWx0KSB7DQogICAgICAgICAgICB2YWwgdGFibGVJZCA9IGltcG9ydFRhYmxlSWQNCiAgICAgICAgICAgIGlmICh0YWJsZUlkID09IG51bGwpIHsNCiAgICAgICAgICAgICAgICBjb3JvdXRpbmVTY29wZS5sYXVuY2goRGlzcGF0Y2hlcnMuTWFpbikgew0KICAgICAgICAgICAgICAgICAgICBUb2FzdE1hbmFnZXIuc2hvdygi5L2c5oGv5pa55qGI5a+85YWl5aSx6LSl77ya5pyq6YCJ5oup6K++6KGo44CCIikNCiAgICAgICAgICAgICAgICAgICAgaWYgKGNhbGxiYWNrSWQgIT0gbnVsbCkgcmVqZWN0SnNQcm9taXNlKGNhbGxiYWNrSWQsICLor77ooajpgInmi6nlt7Llj5bmtojjgIIiKQ0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICByZXR1cm5AbGF1bmNoDQogICAgICAgICAgICB9DQoNCiAgICAgICAgICAgIHZhbCByZXN1bHQgPSBydW5DYXRjaGluZyB7DQogICAgICAgICAgICAgICAgdmFsIHJhd0NvbWJvU2NoZWR1bGUgPSBqc29uLmRlY29kZUZyb21TdHJpbmc8Q291cnNlSW1wb3J0RXhwb3J0LkNvbWJvU2NoZWR1bGVKc29uTW9kZWw+KGNvbWJvU2NoZWR1bGVKc29uU3RyaW5nKQ0KDQogICAgICAgICAgICAgICAgLy8g6YGN5Y6G5q+P5Liq5YWs5YWx5L2c5oGv5qih5p2/77yM55SoIHNhdmVQcmVzZXRUaW1lU2xvdHMg5ou/5Yiw55qE5Z+656GA5pe26Ze06aqo5p625a+55YW26L+b6KGM6Ieq5Yqo5ZCI5bm25LiO5a+56b2QDQogICAgICAgICAgICAgICAgdmFsIGFsaWduZWRQdWJsaWNTY2hlZHVsZXMgPSByYXdDb21ib1NjaGVkdWxlLnB1YmxpY1NjaGVkdWxlcy5tYXAgeyB0ZW1wbGF0ZSAtPg0KICAgICAgICAgICAgICAgICAgICB2YWwgYWxpZ25lZFNsb3RzID0gbWVyZ2VBbmRBbGlnblRpbWVTbG90cygNCiAgICAgICAgICAgICAgICAgICAgICAgIGJhc2VUaW1lU2xvdHMgPSBiYXNlU2xvdHMsDQogICAgICAgICAgICAgICAgICAgICAgICBkcmFmdFRpbWVTbG90cyA9IHRlbXBsYXRlLnRpbWVTbG90cw0KICAgICAgICAgICAgICAgICAgICApDQogICAgICAgICAgICAgICAgICAgIHRlbXBsYXRlLmNvcHkodGltZVNsb3RzID0gYWxpZ25lZFNsb3RzKQ0KICAgICAgICAgICAgICAgIH0NCg0KICAgICAgICAgICAgICAgIHZhbCBmaW5hbENvbWJvU2NoZWR1bGUgPSByYXdDb21ib1NjaGVkdWxlLmNvcHkocHVibGljU2NoZWR1bGVzID0gYWxpZ25lZFB1YmxpY1NjaGVkdWxlcykNCiAgICAgICAgICAgICAgICBjb3Vyc2VDb252ZXJzaW9uUmVwb3NpdG9yeS5pbXBvcnRDb21ib1NjaGVkdWxlKHRhYmxlSWQsIGZpbmFsQ29tYm9TY2hlZHVsZSkNCiAgICAgICAgICAgIH0NCg0KICAgICAgICAgICAgY29yb3V0aW5lU2NvcGUubGF1bmNoKERpc3BhdGNoZXJzLk1haW4pIHsNCiAgICAgICAgICAgICAgICByZXN1bHQub25TdWNjZXNzIHsNCiAgICAgICAgICAgICAgICAgICAgLy8g5qCH6K6w5L2c5oGv5pa55qGI5oiQ5Yqf5a+85YWl77yM5bCG6ZSB5a6a5ZCO57utIHNhdmVQcmVzZXRUaW1lU2xvdHMg55qE6LCD55SoDQogICAgICAgICAgICAgICAgICAgIGlzQ29tYm9TY2hlZHVsZUltcG9ydGVkID0gdHJ1ZQ0KICAgICAgICAgICAgICAgICAgICBUb2FzdE1hbmFnZXIuc2hvdygi5L2c5oGv5pa55qGI5a+85YWl5oiQ5Yqf77yBIikNCiAgICAgICAgICAgICAgICAgICAgaWYgKGNhbGxiYWNrSWQgIT0gbnVsbCkgcmVzb2x2ZUpzUHJvbWlzZShjYWxsYmFja0lkLCAidHJ1ZSIpDQogICAgICAgICAgICAgICAgfS5vbkZhaWx1cmUgeyBlIC0+DQogICAgICAgICAgICAgICAgICAgIFRvYXN0TWFuYWdlci5zaG93KCLkvZzmga/mlrnmoYjlr7zlhaXlpLHotKU6ICR7ZS5tZXNzYWdlfSIpDQogICAgICAgICAgICAgICAgICAgIGlmIChjYWxsYmFja0lkICE9IG51bGwpIHJlamVjdEpzUHJvbWlzZShjYWxsYmFja0lkLCAi5L2c5oGv5pa55qGI5a+85YWl5aSx6LSlOiAke2UubWVzc2FnZX0iKQ0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KICAgIH0NCg0KICAgIC8qKg0KICAgICAqIOmAmuefpSBXZWIg5Lu75Yqh5omn6KGM5a6M5oiQ77yM5riF55CG5LiK5LiL5paH54q25oCB44CCDQogICAgICovDQogICAgZnVuIG5vdGlmeVRhc2tDb21wbGV0aW9uKCkgew0KICAgICAgICBpbXBvcnRUYWJsZUlkID0gbnVsbA0KICAgICAgICBpc0NvbWJvU2NoZWR1bGVJbXBvcnRlZCA9IGZhbHNlDQogICAgICAgIGxhdGVzdFByZXNldFRpbWVTbG90cyA9IG51bGwgLy8g5Lu75Yqh57uT5p2f5riF55CG5YaF5a2YDQogICAgICAgIG9uVGFza0NvbXBsZXRlZCgpDQogICAgfQ0KDQogICAgLyoqDQogICAgICog6K+t5rOV57OW5beu6YeP5ZCI5bm2IEhlbHBlciDlh73mlbDvvJoNCiAgICAgKiDku6UgYmFzZVRpbWVTbG90cyDnmoToioLmrKHpm4blkIjkuLrpqqjmnrbvvIzlvIDlj5HogIXmnInkvKDlhaXnmoToioLmrKHliJnopobnm5bvvIzmnKrkvKDlhaXnmoToioLmrKHliJnnlKjln7rnoYDmlbDmja7ooaXpvZDvvIzotoXov4fln7rnoYDmlbDph4/nmoToh6rliqjmipvlvIPjgIINCiAgICAgKiDms6jmhI/vvJrlkIjlubblkI7nmoQgYWxpYXMg57uf5LiA572u5Li656m677yIbnVsbO+8ieOAgg0KICAgICAqLw0KICAgIHByaXZhdGUgZnVuIG1lcmdlQW5kQWxpZ25UaW1lU2xvdHMoDQogICAgICAgIGJhc2VUaW1lU2xvdHM6IExpc3Q8Q291cnNlSW1wb3J0RXhwb3J0LlRpbWVTbG90SnNvbk1vZGVsPiwNCiAgICAgICAgZHJhZnRUaW1lU2xvdHM6IExpc3Q8Q291cnNlSW1wb3J0RXhwb3J0LlRpbWVTbG90SnNvbk1vZGVsPg0KICAgICk6IExpc3Q8Q291cnNlSW1wb3J0RXhwb3J0LlRpbWVTbG90SnNvbk1vZGVsPiB7DQogICAgICAgIHZhbCBkcmFmdFNsb3RNYXAgPSBkcmFmdFRpbWVTbG90cy5hc3NvY2lhdGVCeSB7IGl0Lm51bWJlciB9DQoNCiAgICAgICAgcmV0dXJuIGJhc2VUaW1lU2xvdHMubWFwIHsgYmFzZVNsb3QgLT4NCiAgICAgICAgICAgIHZhbCBvdmVycmlkZVNsb3QgPSBkcmFmdFNsb3RNYXBbYmFzZVNsb3QubnVtYmVyXQ0KICAgICAgICAgICAgaWYgKG92ZXJyaWRlU2xvdCAhPSBudWxsKSB7DQogICAgICAgICAgICAgICAgQ291cnNlSW1wb3J0RXhwb3J0LlRpbWVTbG90SnNvbk1vZGVsKA0KICAgICAgICAgICAgICAgICAgICBudW1iZXIgPSBiYXNlU2xvdC5udW1iZXIsDQogICAgICAgICAgICAgICAgICAgIHN0YXJ0VGltZSA9IG92ZXJyaWRlU2xvdC5zdGFydFRpbWUsDQogICAgICAgICAgICAgICAgICAgIGVuZFRpbWUgPSBvdmVycmlkZVNsb3QuZW5kVGltZSwNCiAgICAgICAgICAgICAgICAgICAgYWxpYXMgPSBudWxsDQogICAgICAgICAgICAgICAgKQ0KICAgICAgICAgICAgfSBlbHNlIHsNCiAgICAgICAgICAgICAgICBiYXNlU2xvdC5jb3B5KGFsaWFzID0gbnVsbCkNCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KICAgIH0NCg0KICAgIHByaXZhdGUgaW5saW5lIGZ1biA8cmVpZmllZCBUPiBwYXJzZVBheWxvYWQocGF5bG9hZEpzb246IFN0cmluZz8pOiBUPyB7DQogICAgICAgIGlmIChwYXlsb2FkSnNvbiA9PSBudWxsKSByZXR1cm4gbnVsbA0KICAgICAgICByZXR1cm4gdHJ5IHsNCiAgICAgICAgICAgIGJyaWRnZUpzb24uZGVjb2RlRnJvbVN0cmluZzxUPihwYXlsb2FkSnNvbikNCiAgICAgICAgfSBjYXRjaCAoZTogRXhjZXB0aW9uKSB7DQogICAgICAgICAgICBlLnByaW50U3RhY2tUcmFjZSgpDQogICAgICAgICAgICBudWxsDQogICAgICAgIH0NCiAgICB9DQoNCiAgICBwcml2YXRlIGZ1biByZXNvbHZlSnNQcm9taXNlKGNhbGxiYWNrSWQ6IFN0cmluZywgcmVzdWx0UmF3SnM6IFN0cmluZykgew0KICAgICAgICB2YWwgc2NyaXB0ID0gYnVpbGRKc0NhbGxiYWNrU2NyaXB0KGNhbGxiYWNrSWQsIGlzU3VjY2VzcyA9IHRydWUsIHJlc3VsdFJhd0pzID0gcmVzdWx0UmF3SnMpDQogICAgICAgIGNvcm91dGluZVNjb3BlLmxhdW5jaChEaXNwYXRjaGVycy5NYWluKSB7DQogICAgICAgICAgICBldmFsdWF0ZUpzKHNjcmlwdCwgbnVsbCkNCiAgICAgICAgfQ0KICAgIH0NCg0KICAgIHByaXZhdGUgZnVuIHJlamVjdEpzUHJvbWlzZShjYWxsYmFja0lkOiBTdHJpbmcsIGVycm9yVGV4dDogU3RyaW5nKSB7DQogICAgICAgIHZhbCBzYWZlRXJyb3JKc29uID0gYnJpZGdlSnNvbi5lbmNvZGVUb1N0cmluZyhlcnJvclRleHQpDQogICAgICAgIHZhbCBzY3JpcHQgPSBidWlsZEpzQ2FsbGJhY2tTY3JpcHQoY2FsbGJhY2tJZCwgaXNTdWNjZXNzID0gZmFsc2UsIHJlc3VsdFJhd0pzID0gc2FmZUVycm9ySnNvbikNCiAgICAgICAgY29yb3V0aW5lU2NvcGUubGF1bmNoKERpc3BhdGNoZXJzLk1haW4pIHsNCiAgICAgICAgICAgIGV2YWx1YXRlSnMoc2NyaXB0LCBudWxsKQ0KICAgICAgICB9DQogICAgfQ0KfQ==
+package com.xingheyuzhuan.shiguangschedule.ui.schoolselection.web
+
+import com.xingheyuzhuan.shiguangschedule.data.model.CourseImportExport
+import com.xingheyuzhuan.shiguangschedule.data.repository.CourseConversionRepository
+import com.xingheyuzhuan.shiguangschedule.ui.components.ToastManager
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.channels.SendChannel
+import kotlinx.coroutines.flow.MutableSharedFlow
+import kotlinx.coroutines.flow.asSharedFlow
+import kotlinx.coroutines.launch
+
+/**
+ * JS Bridge 消息处理器，负责路由通信请求并与 Native 业务及 UI 进行交互。
+ */
+class WebBridgeHandler(
+    private val coroutineScope: CoroutineScope,
+    private val uiEventChannel: SendChannel<WebUiEvent>,
+    private val courseConversionRepository: CourseConversionRepository,
+    private val onTaskCompleted: () -> Unit,
+    private val evaluateJs: (script: String, callback: ((String?) -> Unit)?) -> Unit
+) {
+    private val json = CourseImportExport.json
+    private var importTableId: String? = null
+
+    /**
+     * 状态标记：标记当前任务下是否已经成功执行了“作息方案（组合作息）”导入。
+     * 用于防止作息方案导入后，后续又调用基础时间导入覆盖掉“方案”状态。
+     */
+    private var isComboScheduleImported = false
+
+    /**
+     * 内存缓存：记录当前导入任务中最新保存的基础时间列表。
+     * 作用：
+     * 1. 作为强依赖拦截依据（saveComboSchedule 必须在其存在时才能执行）。
+     * 2. 作为作息方案补齐与对齐的基准骨架。
+     */
+    private var latestPresetTimeSlots: List<CourseImportExport.TimeSlotJsonModel>? = null
+
+    /**
+     * 设置当前导入的目标课表 ID。
+     */
+    fun setImportTableId(tableId: String?) {
+        this.importTableId = tableId
+        this.isComboScheduleImported = false // 切换或重置课表时重置状态
+        this.latestPresetTimeSlots = null    // 重置基准时间缓存
+    }
+
+    /**
+     * 接收并解析来自 JS 端的消息 JSON 字符串。
+     */
+    fun onMessageReceived(jsonString: String) {
+        try {
+            val message = bridgeJson.decodeFromString<JsBridgeMessage>(jsonString)
+            val callbackId = message.callbackId
+
+            when (message.action) {
+                "showToast" -> parsePayload<ShowToastPayload>(message.payload)?.let {
+                    showToast(it.message)
+                }
+
+                "showAlert" -> parsePayload<ShowAlertPayload>(message.payload)?.let {
+                    showAlert(it.titleText, it.contentText, it.confirmText, callbackId)
+                }
+
+                "showPrompt" -> parsePayload<ShowPromptPayload>(message.payload)?.let {
+                    showPrompt(it.titleText, it.tipText, it.defaultText, it.validatorJsFunction, callbackId)
+                }
+
+                "showSingleSelection" -> parsePayload<ShowSingleSelectionPayload>(message.payload)?.let {
+                    showSingleSelection(it.titleText, it.itemsJsonString, it.defaultSelectedIndex, callbackId)
+                }
+
+                "saveImportedCourses" -> parsePayload<SaveCoursesPayload>(message.payload)?.let {
+                    saveImportedCourses(it.coursesJsonString, callbackId)
+                }
+
+                "saveCourseConfig" -> parsePayload<SaveConfigPayload>(message.payload)?.let {
+                    saveCourseConfig(it.configJsonString, callbackId)
+                }
+
+                "savePresetTimeSlots" -> parsePayload<SaveTimeSlotsPayload>(message.payload)?.let {
+                    savePresetTimeSlots(it.timeSlotsJsonString, callbackId)
+                }
+
+                "saveComboSchedule" -> parsePayload<SaveComboSchedulePayload>(message.payload)?.let {
+                    saveComboSchedule(it.comboScheduleJsonString, callbackId)
+                }
+
+                "notifyTaskCompletion" -> notifyTaskCompletion()
+            }
+        } catch (e: Exception) {
+            e.printStackTrace()
+        }
+    }
+
+    /**
+     * 显示短提示 Toast。
+     */
+    fun showToast(message: String) {
+        ToastManager.show(message)
+    }
+
+    /**
+     * 显示 Alert 确认弹窗。
+     */
+    fun showAlert(
+        titleText: String,
+        contentText: String,
+        confirmText: String? = null,
+        callbackId: String? = null
+    ) {
+        val resolvedConfirmText = confirmText ?: "确定"
+        val data = AlertDialogData(titleText, contentText, resolvedConfirmText)
+
+        val promiseCallback: (Boolean) -> Unit = { confirmed ->
+            if (callbackId != null) {
+                resolveJsPromise(callbackId, if (confirmed) "true" else "false")
+            }
+        }
+
+        val sendResult = uiEventChannel.trySend(WebUiEvent.ShowAlert(data, promiseCallback))
+        if (sendResult.isFailure && callbackId != null) {
+            rejectJsPromise(callbackId, "无法显示弹窗：事件队列已满")
+        }
+    }
+
+    /**
+     * 显示 Prompt 输入弹窗并支持 JS 校验。
+     */
+    fun showPrompt(
+        titleText: String,
+        tipText: String,
+        defaultText: String = "",
+        validatorJsFunction: String? = null,
+        callbackId: String? = null
+    ) {
+        val data = PromptDialogData(
+            title = titleText,
+            tip = tipText,
+            defaultText = defaultText,
+            validatorJsFunction = validatorJsFunction
+        )
+
+        val errorFlow = MutableSharedFlow<String?>(extraBufferCapacity = 1)
+
+        val onCancel: () -> Unit = {
+            if (callbackId != null) {
+                resolveJsPromise(callbackId, "null")
+            }
+        }
+
+        val onRequestValidation: (String, () -> Unit) -> Unit = { input, onSuccess ->
+            val encodedInput = bridgeJson.encodeToString(input)
+
+            if (data.validatorJsFunction.isNullOrEmpty()) {
+                if (callbackId != null) {
+                    resolveJsPromise(callbackId, encodedInput)
+                }
+                onSuccess()
+            } else {
+                val jsScript = "${data.validatorJsFunction}($encodedInput)"
+                evaluateJs(jsScript) { result ->
+                    val validationResult = result?.trim('\"')
+                    if (validationResult.isNullOrEmpty() || validationResult.equals("false", ignoreCase = true)) {
+                        if (callbackId != null) {
+                            resolveJsPromise(callbackId, encodedInput)
+                        }
+                        onSuccess()
+                    } else {
+                        coroutineScope.launch {
+                            errorFlow.emit(validationResult)
+                        }
+                    }
+                }
+            }
+        }
+
+        val sendResult = uiEventChannel.trySend(
+            WebUiEvent.ShowPrompt(data, onRequestValidation, errorFlow.asSharedFlow(), onCancel)
+        )
+        if (sendResult.isFailure && callbackId != null) {
+            rejectJsPromise(callbackId, "无法显示输入框：事件队列已满")
+        }
+    }
+
+    /**
+     * 显示单选列表弹窗。
+     */
+    fun showSingleSelection(
+        titleText: String,
+        itemsJsonString: String,
+        defaultSelectedIndex: Int = -1,
+        callbackId: String? = null
+    ) {
+        try {
+            val items = json.decodeFromString<List<String>>(itemsJsonString)
+            val data = SingleSelectionDialogData(titleText, items, defaultSelectedIndex)
+
+            val promiseCallback: (Int?) -> Unit = { selectedIndex ->
+                if (callbackId != null) {
+                    resolveJsPromise(callbackId, selectedIndex?.toString() ?: "null")
+                }
+            }
+
+            val sendResult = uiEventChannel.trySend(WebUiEvent.ShowSingleSelection(data, promiseCallback))
+            if (sendResult.isFailure && callbackId != null) {
+                rejectJsPromise(callbackId, "无法显示列表：事件队列已满")
+            }
+        } catch (e: Exception) {
+            ToastManager.show("单选列表数据错误，无法显示。")
+            if (callbackId != null) {
+                rejectJsPromise(callbackId, "选项列表 JSON 无效: ${e.message}")
+            }
+        }
+    }
+
+    /**
+     * 解析并保存导入的课程数据。
+     * 注意：强制清除课程的 color 和 remark 字段（置为 null）。
+     */
+    fun saveImportedCourses(coursesJsonString: String, callbackId: String? = null) {
+        coroutineScope.launch(Dispatchers.Default) {
+            val tableId = importTableId
+            if (tableId == null) {
+                coroutineScope.launch(Dispatchers.Main) {
+                    ToastManager.show("导入失败：未选择课表。")
+                    if (callbackId != null) rejectJsPromise(callbackId, "课表选择已取消。")
+                }
+                return@launch
+            }
+
+            val result = runCatching {
+                val rawCoursesList = json.decodeFromString<List<CourseImportExport.ImportCourseJsonModel>>(coursesJsonString)
+                val sanitizedCoursesList = rawCoursesList.map { course ->
+                    course.copy(
+                        color = null,
+                        remark = null
+                    )
+                }
+                courseConversionRepository.importCourses(tableId, sanitizedCoursesList)
+            }
+
+            coroutineScope.launch(Dispatchers.Main) {
+                result.onSuccess {
+                    ToastManager.show("课程导入成功！课表已更新。")
+                    if (callbackId != null) resolveJsPromise(callbackId, "true")
+                }.onFailure { e ->
+                    ToastManager.show("课程导入失败: ${e.message}")
+                    if (callbackId != null) rejectJsPromise(callbackId, "课程导入失败: ${e.message}")
+                }
+            }
+        }
+    }
+
+    /**
+     * 解析并保存课表配置信息。
+     */
+    fun saveCourseConfig(configJsonString: String, callbackId: String? = null) {
+        coroutineScope.launch(Dispatchers.Default) {
+            val tableId = importTableId
+            if (tableId == null) {
+                coroutineScope.launch(Dispatchers.Main) {
+                    ToastManager.show("配置导入失败：未选择目标课表。")
+                    if (callbackId != null) rejectJsPromise(callbackId, "课表选择已取消或未设置。")
+                }
+                return@launch
+            }
+
+            val result = runCatching {
+                val importedConfig = json.decodeFromString<CourseImportExport.CourseConfigJsonModel>(configJsonString)
+                courseConversionRepository.importCourseConfig(tableId, importedConfig)
+            }
+
+            coroutineScope.launch(Dispatchers.Main) {
+                result.onSuccess {
+                    ToastManager.show("课表配置导入成功！")
+                    if (callbackId != null) resolveJsPromise(callbackId, "true")
+                }.onFailure { e ->
+                    ToastManager.show("课表配置导入失败: ${e.message}")
+                    if (callbackId != null) rejectJsPromise(callbackId, "课表配置导入失败: ${e.message}")
+                }
+            }
+        }
+    }
+
+    /**
+     * 解析并保存预设时间段信息（基础时间导入）。
+     * 注意：强制清除时间段的 alias 字段（置为 null）。
+     */
+    fun savePresetTimeSlots(timeSlotsJsonString: String, callbackId: String? = null) {
+        // 关键时序拦截：如果作息方案已经导入成功，禁止再导入基础时间，防止覆盖方案的绑定状态
+        if (isComboScheduleImported) {
+            val errorMsg = "顺序拦截：已导入作息方案，禁止再调用基础时间导入以防覆盖方案状态。"
+            ToastManager.show("作息导入失败：适配脚本调用顺序非法。")
+            if (callbackId != null) {
+                rejectJsPromise(callbackId, errorMsg)
+            }
+            return
+        }
+
+        coroutineScope.launch(Dispatchers.Default) {
+            val tableId = importTableId
+            if (tableId == null) {
+                coroutineScope.launch(Dispatchers.Main) {
+                    ToastManager.show("导入失败：未选择课表。")
+                    if (callbackId != null) rejectJsPromise(callbackId, "课表选择已取消。")
+                }
+                return@launch
+            }
+
+            val result = runCatching {
+                val rawTimeSlotsJson = json.decodeFromString<List<CourseImportExport.TimeSlotJsonModel>>(timeSlotsJsonString)
+                // 强制过滤清空 alias
+                val sanitizedTimeSlotsJson = rawTimeSlotsJson.map { slot ->
+                    slot.copy(alias = null)
+                }
+                courseConversionRepository.importTimeSlots(tableId, sanitizedTimeSlotsJson)
+                sanitizedTimeSlotsJson
+            }
+
+            coroutineScope.launch(Dispatchers.Main) {
+                result.onSuccess { timeSlots ->
+                    // 缓存当前任务的基准时间段（已按 number 升序排序）
+                    latestPresetTimeSlots = timeSlots.sortedBy { it.number }
+                    ToastManager.show("预设时间段导入成功！")
+                    if (callbackId != null) resolveJsPromise(callbackId, "true")
+                }.onFailure { e ->
+                    ToastManager.show("预设时间段导入失败: ${e.message}")
+                    if (callbackId != null) rejectJsPromise(callbackId, "预设时间段导入失败: ${e.message}")
+                }
+            }
+        }
+    }
+
+    /**
+     * 解析并保存作息方案（组合作息导入）。
+     * 语法糖支持：要求必须依赖 savePresetTimeSlots 的缓存结果。自动填充未提供的节次，屏蔽超额节次。
+     */
+    fun saveComboSchedule(comboScheduleJsonString: String, callbackId: String? = null) {
+        // 强校验：检查之前是否成功调用了 savePresetTimeSlots
+        val baseSlots = latestPresetTimeSlots
+        if (baseSlots.isNullOrEmpty()) {
+            val errorMsg = "顺序拦截：saveComboSchedule 必须在 savePresetTimeSlots 执行成功后调用！"
+            ToastManager.show("作息方案导入失败：未找到前置的基础时间配置。")
+            if (callbackId != null) {
+                rejectJsPromise(callbackId, errorMsg)
+            }
+            return
+        }
+
+        coroutineScope.launch(Dispatchers.Default) {
+            val tableId = importTableId
+            if (tableId == null) {
+                coroutineScope.launch(Dispatchers.Main) {
+                    ToastManager.show("作息方案导入失败：未选择课表。")
+                    if (callbackId != null) rejectJsPromise(callbackId, "课表选择已取消。")
+                }
+                return@launch
+            }
+
+            val result = runCatching {
+                val rawComboSchedule = json.decodeFromString<CourseImportExport.ComboScheduleJsonModel>(comboScheduleJsonString)
+
+                // 遍历每个公共作息模板，用 savePresetTimeSlots 拿到的基础时间骨架对其进行自动合并与对齐
+                val alignedPublicSchedules = rawComboSchedule.publicSchedules.map { template ->
+                    val alignedSlots = mergeAndAlignTimeSlots(
+                        baseTimeSlots = baseSlots,
+                        draftTimeSlots = template.timeSlots
+                    )
+                    template.copy(timeSlots = alignedSlots)
+                }
+
+                val finalComboSchedule = rawComboSchedule.copy(publicSchedules = alignedPublicSchedules)
+                courseConversionRepository.importComboSchedule(tableId, finalComboSchedule)
+            }
+
+            coroutineScope.launch(Dispatchers.Main) {
+                result.onSuccess {
+                    // 标记作息方案成功导入，将锁定后续 savePresetTimeSlots 的调用
+                    isComboScheduleImported = true
+                    ToastManager.show("作息方案导入成功！")
+                    if (callbackId != null) resolveJsPromise(callbackId, "true")
+                }.onFailure { e ->
+                    ToastManager.show("作息方案导入失败: ${e.message}")
+                    if (callbackId != null) rejectJsPromise(callbackId, "作息方案导入失败: ${e.message}")
+                }
+            }
+        }
+    }
+
+    /**
+     * 通知 Web 任务执行完成，清理上下文状态。
+     */
+    fun notifyTaskCompletion() {
+        importTableId = null
+        isComboScheduleImported = false
+        latestPresetTimeSlots = null // 任务结束清理内存
+        onTaskCompleted()
+    }
+
+    /**
+     * 语法糖差量合并 Helper 函数：
+     * 以 baseTimeSlots 的节次集合为骨架，开发者有传入的节次则覆盖，未传入的节次则用基础数据补齐，超过基础数量的自动抛弃。
+     * 注意：合并后的 alias 统一置为空（null）。
+     */
+    private fun mergeAndAlignTimeSlots(
+        baseTimeSlots: List<CourseImportExport.TimeSlotJsonModel>,
+        draftTimeSlots: List<CourseImportExport.TimeSlotJsonModel>
+    ): List<CourseImportExport.TimeSlotJsonModel> {
+        val draftSlotMap = draftTimeSlots.associateBy { it.number }
+
+        return baseTimeSlots.map { baseSlot ->
+            val overrideSlot = draftSlotMap[baseSlot.number]
+            if (overrideSlot != null) {
+                CourseImportExport.TimeSlotJsonModel(
+                    number = baseSlot.number,
+                    startTime = overrideSlot.startTime,
+                    endTime = overrideSlot.endTime,
+                    alias = null
+                )
+            } else {
+                baseSlot.copy(alias = null)
+            }
+        }
+    }
+
+    private inline fun <reified T> parsePayload(payloadJson: String?): T? {
+        if (payloadJson == null) return null
+        return try {
+            bridgeJson.decodeFromString<T>(payloadJson)
+        } catch (e: Exception) {
+            e.printStackTrace()
+            null
+        }
+    }
+
+    private fun resolveJsPromise(callbackId: String, resultRawJs: String) {
+        val script = buildJsCallbackScript(callbackId, isSuccess = true, resultRawJs = resultRawJs)
+        coroutineScope.launch(Dispatchers.Main) {
+            evaluateJs(script, null)
+        }
+    }
+
+    private fun rejectJsPromise(callbackId: String, errorText: String) {
+        val safeErrorJson = bridgeJson.encodeToString(errorText)
+        val script = buildJsCallbackScript(callbackId, isSuccess = false, resultRawJs = safeErrorJson)
+        coroutineScope.launch(Dispatchers.Main) {
+            evaluateJs(script, null)
+        }
+    }
+}

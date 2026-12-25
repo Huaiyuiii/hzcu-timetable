@@ -1,1 +1,143 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLmNhbXB1cy5mcmVlcm9vbQ0KDQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS5kYXRhLmNhbXB1cy5kZXZpY2UuQ2FtcHVzQ3JlZGVudGlhbFN0b3JlDQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS51aS5jYW1wdXMuc2VydmljZXMuS0VZX0NVU1RPTV9TRVJWSUNFUw0KaW1wb3J0IGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUudWkuY2FtcHVzLnNlcnZpY2VzLktFWV9ISURERU5fSURTDQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS51aS5jYW1wdXMuc2VydmljZXMuU2VydmljZVNob3J0Y3V0DQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS51aS5jYW1wdXMuc2VydmljZXMucGFyc2VDdXN0b21TZXJ2aWNlc0pzb24NCmltcG9ydCBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLmNhbXB1cy5zZXJ2aWNlcy5zZXJ2aWNlU3RvcmVLZXkNCmltcG9ydCBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLmNhbXB1cy5zZXJ2aWNlcy5zaG9ydGN1dHNGb3JTY2hvb2wNCmltcG9ydCBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLnNjaG9vbHNlbGVjdGlvbi5saXN0LlVuaXZlcnNhbENvdXJzZUltcG9ydA0KaW1wb3J0IGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUudWkuc2Nob29sc2VsZWN0aW9uLmxpc3QuV2ViSW1wb3J0RmFpbHVyZVN0YWdlDQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLnJ1bkJsb2NraW5nDQppbXBvcnQga290bGluLnRlc3QuVGVzdA0KaW1wb3J0IGtvdGxpbi50ZXN0LmFzc2VydEVxdWFscw0KaW1wb3J0IGtvdGxpbi50ZXN0LmFzc2VydEZhbHNlDQppbXBvcnQga290bGluLnRlc3QuYXNzZXJ0Tm90TnVsbA0KaW1wb3J0IGtvdGxpbi50ZXN0LmFzc2VydE51bGwNCmltcG9ydCBrb3RsaW4udGVzdC5hc3NlcnRUcnVlDQoNCmNsYXNzIFNjaG9vbENvbmZpZ0J1bmRsZVRlc3Qgew0KICAgIHByaXZhdGUgY2xhc3MgTWVtb3J5U3RvcmUgOiBDYW1wdXNDcmVkZW50aWFsU3RvcmUgew0KICAgICAgICBwcml2YXRlIHZhbCBkYXRhID0gbXV0YWJsZU1hcE9mPFN0cmluZywgTXV0YWJsZU1hcDxTdHJpbmcsIFN0cmluZz4+KCkNCiAgICAgICAgb3ZlcnJpZGUgZnVuIHJlYWQocHJvdmlkZXI6IFN0cmluZyk6IE1hcDxTdHJpbmcsIFN0cmluZz4gPSBkYXRhW3Byb3ZpZGVyXT8udG9NYXAoKS5vckVtcHR5KCkNCiAgICAgICAgb3ZlcnJpZGUgZnVuIHdyaXRlKHByb3ZpZGVyOiBTdHJpbmcsIHZhbHVlczogTWFwPFN0cmluZywgU3RyaW5nPikgew0KICAgICAgICAgICAgZGF0YS5nZXRPclB1dChwcm92aWRlcikgeyBtdXRhYmxlTWFwT2YoKSB9LnB1dEFsbCh2YWx1ZXMpDQogICAgICAgIH0NCiAgICAgICAgb3ZlcnJpZGUgZnVuIGNsZWFyKHByb3ZpZGVyOiBTdHJpbmcpIHsgZGF0YS5yZW1vdmUocHJvdmlkZXIpIH0NCiAgICB9DQoNCiAgICBAVGVzdA0KICAgIGZ1biByb3VuZFRyaXBzQW5kQXBwbGllc0Z1bGxTY2hvb2xDb25maWdCdW5kbGUoKSA9IHJ1bkJsb2NraW5nIHsNCiAgICAgICAgdmFsIG9yaWdpbmFsID0gU2Nob29sQ29uZmlnQnVuZGxlKA0KICAgICAgICAgICAgc2Nob29sID0gQ2FtcHVzU2Nob29sUHJvZmlsZSgNCiAgICAgICAgICAgICAgICBpZCA9ICJkZW1vX3VuaXYiLA0KICAgICAgICAgICAgICAgIG5hbWUgPSAi56S65L6L5aSn5a2mIiwNCiAgICAgICAgICAgICAgICBqd3h0VXJsID0gImh0dHBzOi8vand4dC5kZW1vLmVkdS5jbi9qd2dseHQiLA0KICAgICAgICAgICAgICAgIGZyZWVSb29tVXJsID0gImh0dHBzOi8vand4dC5kZW1vLmVkdS5jbi9qd2dseHQvY2RqeS9jZGp5X2N4S3hjZGxiLmh0bWwiLA0KICAgICAgICAgICAgICAgIHBvcnRhbFVybCA9ICJodHRwczovL2VoYWxsLmRlbW8uZWR1LmNuLyIsDQogICAgICAgICAgICAgICAgbGlicmFyeVVybCA9ICJodHRwczovL2xpYi5kZW1vLmVkdS5jbi8iLA0KICAgICAgICAgICAgICAgIGVuZ2luZSA9IEFjYWRlbWljRW5naW5lLlpGU09GVCwNCiAgICAgICAgICAgICAgICBpc0N1c3RvbSA9IHRydWUsDQogICAgICAgICAgICApLA0KICAgICAgICAgICAgc2VydmljZXMgPSBsaXN0T2YoDQogICAgICAgICAgICAgICAgU2VydmljZVNob3J0Y3V0KCJjX2xlYXZlIiwgIuivt+mUgOWBhyIsICJodHRwczovL3hnLmRlbW8uZWR1LmNuL2xlYXZlIiwgIvCfk50iLCBpc0N1c3RvbSA9IHRydWUpLA0KICAgICAgICAgICAgICAgIFNlcnZpY2VTaG9ydGN1dCgiY19zcG9ydCIsICLkvZPmtYvpooTnuqYiLCAiaHR0cHM6Ly90eS5kZW1vLmVkdS5jbi8iLCAi8J+PgyIsIGlzQ3VzdG9tID0gdHJ1ZSksDQogICAgICAgICAgICApLA0KICAgICAgICAgICAgaGlkZGVuU2VydmljZUlkcyA9IHNldE9mKCJuZXQiLCAiY3BkYWlseSIpLA0KICAgICAgICAgICAgdGltZVNsb3RzID0gbGlzdE9mKA0KICAgICAgICAgICAgICAgIEJ1bmRsZVRpbWVTbG90KDEsICIwODowMCIsICIwODo0NSIpLA0KICAgICAgICAgICAgICAgIEJ1bmRsZVRpbWVTbG90KDIsICIwODo1NSIsICIwOTo0MCIpLA0KICAgICAgICAgICAgKSwNCiAgICAgICAgKQ0KDQogICAgICAgIHZhbCBzaGFyZWRUZXh0ID0gIui/meaYr+aIkeS7rOWtpuagoeeahOivvuihqOmFjee9ru+8jOWkjeWItuWvvOWFpeWNs+WPr++8mlxuYGBganNvblxuJHtzZXJpYWxpemVTY2hvb2xDb25maWdCdW5kbGUob3JpZ2luYWwpfVxuYGBgIg0KICAgICAgICB2YWwgcGFyc2VkID0gYXNzZXJ0Tm90TnVsbChwYXJzZVNjaG9vbENvbmZpZ0J1bmRsZShzaGFyZWRUZXh0KSkNCiAgICAgICAgYXNzZXJ0RXF1YWxzKCLnpLrkvovlpKflraYiLCBwYXJzZWQuc2Nob29sLm5hbWUpDQogICAgICAgIGFzc2VydEVxdWFscygiaHR0cHM6Ly9qd3h0LmRlbW8uZWR1LmNuL2p3Z2x4dCIsIHBhcnNlZC5zY2hvb2wuand4dFVybCkNCiAgICAgICAgYXNzZXJ0RXF1YWxzKDIsIHBhcnNlZC5zZXJ2aWNlcy5zaXplKQ0KICAgICAgICBhc3NlcnRFcXVhbHMoc2V0T2YoIm5ldCIsICJjcGRhaWx5IiksIHBhcnNlZC5oaWRkZW5TZXJ2aWNlSWRzKQ0KICAgICAgICBhc3NlcnRFcXVhbHMoMiwgcGFyc2VkLnRpbWVTbG90cy5zaXplKQ0KDQogICAgICAgIC8vIOaWsOWQjOWtpuijheWlvemAmueUqOeJiOWQjuWvvOWFpemFjee9ru+8jOeri+WIu+iDveS7juivvuihqC/ogIPor5Uv5qCh5Zut5omT5byA5pys5qCh5pWZ5YqhDQogICAgICAgIHZhbCBzdG9yZSA9IE1lbW9yeVN0b3JlKCkNCiAgICAgICAgdmFyIGFwcGxpZWRTbG90czogTGlzdDxCdW5kbGVUaW1lU2xvdD4gPSBlbXB0eUxpc3QoKQ0KICAgICAgICBhcHBseVNjaG9vbENvbmZpZ0J1bmRsZShzdG9yZSwgcGFyc2VkKSB7IHNsb3RzIC0+IGFwcGxpZWRTbG90cyA9IHNsb3RzIH0NCg0KICAgICAgICB2YWwgbG9hZGVkID0gQ2FtcHVzU2Nob29sUHJvZmlsZVN0b3JlLmxvYWQoc3RvcmUpDQogICAgICAgIGFzc2VydEVxdWFscygi56S65L6L5aSn5a2mIiwgbG9hZGVkLm5hbWUpDQogICAgICAgIGFzc2VydEVxdWFscygiaHR0cHM6Ly9qd3h0LmRlbW8uZWR1LmNuL2p3Z2x4dCIsIGxvYWRlZC5qd3h0VXJsKQ0KICAgICAgICBhc3NlcnRFcXVhbHMoImh0dHBzOi8vZWhhbGwuZGVtby5lZHUuY24vIiwgbG9hZGVkLnBvcnRhbFVybCkNCiAgICAgICAgYXNzZXJ0RXF1YWxzKGxvYWRlZC5qd3h0VXJsLCBzaG9ydGN1dHNGb3JTY2hvb2wobG9hZGVkKS5maXJzdCgpLnVybCkNCg0KICAgICAgICB2YWwgc2F2ZWRTdmMgPSBzdG9yZS5yZWFkKHNlcnZpY2VTdG9yZUtleShsb2FkZWQpKQ0KICAgICAgICB2YWwgcmVzdG9yZWRDdXN0b20gPSBwYXJzZUN1c3RvbVNlcnZpY2VzSnNvbihzYXZlZFN2Y1tLRVlfQ1VTVE9NX1NFUlZJQ0VTXS5vckVtcHR5KCkpDQogICAgICAgIGFzc2VydEVxdWFscyhsaXN0T2YoIuivt+mUgOWBhyIsICLkvZPmtYvpooTnuqYiKSwgcmVzdG9yZWRDdXN0b20ubWFwIHsgaXQubmFtZSB9KQ0KICAgICAgICBhc3NlcnRFcXVhbHMoImNwZGFpbHksbmV0Iiwgc2F2ZWRTdmNbS0VZX0hJRERFTl9JRFNdKQ0KICAgICAgICBhc3NlcnRFcXVhbHMoMiwgYXBwbGllZFNsb3RzLnNpemUpDQogICAgfQ0KDQogICAgQFRlc3QNCiAgICBmdW4gcmVqZWN0c0ludmFsaWRCdW5kbGVBbmRGaWx0ZXJzQmFkVGltZVNsb3RzKCkgew0KICAgICAgICBhc3NlcnROdWxsKHBhcnNlU2Nob29sQ29uZmlnQnVuZGxlKCIiInsic2Nob29sTmFtZSI6IuWdj+mFjee9riIsImp3eHRVcmwiOiJqYXZhc2NyaXB0OmFsZXJ0KDEpIn0iIiIpKQ0KICAgICAgICBhc3NlcnROdWxsKHBhcnNlU2Nob29sQ29uZmlnQnVuZGxlKCIiInsic2Nob29sTmFtZSI6IiIsImp3eHRVcmwiOiJodHRwczovL2p3LmV4YW1wbGUuZWR1LmNuLyJ9IiIiKSkNCg0KICAgICAgICB2YWwgcGFyc2VkID0gYXNzZXJ0Tm90TnVsbCgNCiAgICAgICAgICAgIHBhcnNlU2Nob29sQ29uZmlnQnVuZGxlKA0KICAgICAgICAgICAgICAgICIiIg0KICAgICAgICAgICAgICAgIHsNCiAgICAgICAgICAgICAgICAgICJzY2hvb2xOYW1lIjogIua1i+ivlemrmOagoSIsDQogICAgICAgICAgICAgICAgICAiand4dFVybCI6ICJodHRwczovL2p3LnRlc3QuZWR1LmNuLyIsDQogICAgICAgICAgICAgICAgICAiaGlkZGVuU2VydmljZUlkcyI6IFsiand4dCIsICJuZXQiLCAidW5rbm93bl9pZCJdLA0KICAgICAgICAgICAgICAgICAgInRpbWVTbG90cyI6IFsNCiAgICAgICAgICAgICAgICAgICAgeyJudW1iZXIiOiAxLCAic3RhcnRUaW1lIjogIjA4OjMwIiwgImVuZFRpbWUiOiAiMDk6MTUifSwNCiAgICAgICAgICAgICAgICAgICAgeyJudW1iZXIiOiAyLCAic3RhcnRUaW1lIjogIjEwOjAwIiwgImVuZFRpbWUiOiAiMDk6MDAifSwNCiAgICAgICAgICAgICAgICAgICAgeyJudW1iZXIiOiA5OSwgInN0YXJ0VGltZSI6ICIxMDowMCIsICJlbmRUaW1lIjogIjEwOjQ1In0NCiAgICAgICAgICAgICAgICAgIF0NCiAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgIiIiLnRyaW1JbmRlbnQoKQ0KICAgICAgICAgICAgKQ0KICAgICAgICApDQogICAgICAgIGFzc2VydEVxdWFscyhzZXRPZigibmV0IiksIHBhcnNlZC5oaWRkZW5TZXJ2aWNlSWRzKQ0KICAgICAgICBhc3NlcnRFcXVhbHMoMSwgcGFyc2VkLnRpbWVTbG90cy5zaXplKQ0KICAgICAgICBhc3NlcnRFcXVhbHMoMSwgcGFyc2VkLnRpbWVTbG90cy5zaW5nbGUoKS5udW1iZXIpDQogICAgfQ0KDQogICAgQFRlc3QNCiAgICBmdW4gd2ViSW1wb3J0RGlhZ25vc3RpY0Rpc3Rpbmd1aXNoZXNBbGxGb3VyRmFpbHVyZVN0YWdlc1dpdGhvdXRMZWFraW5nUHJpdmFjeSgpIHsNCiAgICAgICAgdmFsIHNlbnNpdGl2ZVVybCA9ICJodHRwczovL3N0dWRlbnQyMDI1MDAxOnNlY3JldEBqd3h0LmRlbW8uZWR1LmNuOjg0NDMvandnbHh0L2tiY3g/eGg9MjAyNTAwMSZ0b2tlbj1hYmMiDQoNCiAgICAgICAgdmFsIChfLCBuZXREaWFnKSA9IFVuaXZlcnNhbENvdXJzZUltcG9ydC5kaWFnbm9zZVdlYkltcG9ydCgiIiwgc2Vuc2l0aXZlVXJsLCBwYWdlRXJyb3JDb2RlID0gLTIsIGRlc2t0b3BNb2RlID0gZmFsc2UpDQogICAgICAgIGFzc2VydE5vdE51bGwobmV0RGlhZykNCiAgICAgICAgYXNzZXJ0RXF1YWxzKFdlYkltcG9ydEZhaWx1cmVTdGFnZS5ORVRXT1JLX0VSUk9SLCBuZXREaWFnLnN0YWdlKQ0KICAgICAgICB2YWwgbmV0U3VtbWFyeSA9IG5ldERpYWcudG9TYWZlU3VtbWFyeSgpDQogICAgICAgIGFzc2VydFRydWUoImhvc3Q9and4dC5kZW1vLmVkdS5jbiIgaW4gbmV0U3VtbWFyeSkNCiAgICAgICAgYXNzZXJ0VHJ1ZSgic3RhZ2U9TkVUV09SS19FUlJPUiIgaW4gbmV0U3VtbWFyeSkNCiAgICAgICAgYXNzZXJ0VHJ1ZSgiY29kZT1FUlJfLTIiIGluIG5ldFN1bW1hcnkpDQogICAgICAgIGFzc2VydEZhbHNlKCIyMDI1MDAxIiBpbiBuZXRTdW1tYXJ5KQ0KICAgICAgICBhc3NlcnRGYWxzZSgic2VjcmV0IiBpbiBuZXRTdW1tYXJ5KQ0KICAgICAgICBhc3NlcnRGYWxzZSgidG9rZW4iIGluIG5ldFN1bW1hcnkpDQoNCiAgICAgICAgdmFsIChfLCBsb2dpbkRpYWcpID0gVW5pdmVyc2FsQ291cnNlSW1wb3J0LmRpYWdub3NlV2ViSW1wb3J0KA0KICAgICAgICAgICAgcmVzdWx0ID0gIltdIiwNCiAgICAgICAgICAgIHBhZ2VVcmwgPSAiaHR0cHM6Ly9hdXRoc2VydmVyLmRlbW8uZWR1LmNuL2F1dGhzZXJ2ZXIvbG9naW4/c2VydmljZT1odHRwcyUzQSUyRiUyRmp3eHQuZGVtby5lZHUuY24iLA0KICAgICAgICAgICAgZGVza3RvcE1vZGUgPSBmYWxzZSwNCiAgICAgICAgKQ0KICAgICAgICBhc3NlcnRFcXVhbHMoV2ViSW1wb3J0RmFpbHVyZVN0YWdlLkxPR0lOX1BBR0UsIGxvZ2luRGlhZz8uc3RhZ2UpDQoNCiAgICAgICAgdmFsIChfLCBub1RhYmxlRGlhZykgPSBVbml2ZXJzYWxDb3Vyc2VJbXBvcnQuZGlhZ25vc2VXZWJJbXBvcnQoDQogICAgICAgICAgICByZXN1bHQgPSAiW10iLA0KICAgICAgICAgICAgcGFnZVVybCA9ICJodHRwczovL2p3eHQuZGVtby5lZHUuY24vandnbHh0L2luZGV4Lmh0bWwiLA0KICAgICAgICAgICAgZGVza3RvcE1vZGUgPSB0cnVlLA0KICAgICAgICApDQogICAgICAgIGFzc2VydEVxdWFscyhXZWJJbXBvcnRGYWlsdXJlU3RhZ2UuTk9fVEFCTEVfRk9VTkQsIG5vVGFibGVEaWFnPy5zdGFnZSkNCiAgICAgICAgYXNzZXJ0VHJ1ZSgibW9kZT1kZXNrdG9wIiBpbiBub1RhYmxlRGlhZyEhLnRvU2FmZVN1bW1hcnkoKSkNCg0KICAgICAgICB2YWwgKF8sIGZvcm1hdERpYWcpID0gVW5pdmVyc2FsQ291cnNlSW1wb3J0LmRpYWdub3NlV2ViSW1wb3J0KA0KICAgICAgICAgICAgcmVzdWx0ID0gIiIiW1tbIuWFrOWRiuagh+mimCIsIuWPkeW4g+aXtumXtCJdLFsi5pS+5YGH6YCa55+lIiwiMjAyNi0xMi0wNyJdXV0iIiIsDQogICAgICAgICAgICBwYWdlVXJsID0gImh0dHBzOi8vand4dC5kZW1vLmVkdS5jbi9qd2dseHQvbm90aWNlLmh0bWwiLA0KICAgICAgICAgICAgZGVza3RvcE1vZGUgPSBmYWxzZSwNCiAgICAgICAgKQ0KICAgICAgICBhc3NlcnRFcXVhbHMoV2ViSW1wb3J0RmFpbHVyZVN0YWdlLlVOU1VQUE9SVEVEX0ZPUk1BVCwgZm9ybWF0RGlhZz8uc3RhZ2UpDQogICAgfQ0KfQ0K
+package com.xingheyuzhuan.shiguangschedule.ui.campus.freeroom
+
+import com.xingheyuzhuan.shiguangschedule.data.campus.device.CampusCredentialStore
+import com.xingheyuzhuan.shiguangschedule.ui.campus.services.KEY_CUSTOM_SERVICES
+import com.xingheyuzhuan.shiguangschedule.ui.campus.services.KEY_HIDDEN_IDS
+import com.xingheyuzhuan.shiguangschedule.ui.campus.services.ServiceShortcut
+import com.xingheyuzhuan.shiguangschedule.ui.campus.services.parseCustomServicesJson
+import com.xingheyuzhuan.shiguangschedule.ui.campus.services.serviceStoreKey
+import com.xingheyuzhuan.shiguangschedule.ui.campus.services.shortcutsForSchool
+import com.xingheyuzhuan.shiguangschedule.ui.schoolselection.list.UniversalCourseImport
+import com.xingheyuzhuan.shiguangschedule.ui.schoolselection.list.WebImportFailureStage
+import kotlinx.coroutines.runBlocking
+import kotlin.test.Test
+import kotlin.test.assertEquals
+import kotlin.test.assertFalse
+import kotlin.test.assertNotNull
+import kotlin.test.assertNull
+import kotlin.test.assertTrue
+
+class SchoolConfigBundleTest {
+    private class MemoryStore : CampusCredentialStore {
+        private val data = mutableMapOf<String, MutableMap<String, String>>()
+        override fun read(provider: String): Map<String, String> = data[provider]?.toMap().orEmpty()
+        override fun write(provider: String, values: Map<String, String>) {
+            data.getOrPut(provider) { mutableMapOf() }.putAll(values)
+        }
+        override fun clear(provider: String) { data.remove(provider) }
+    }
+
+    @Test
+    fun roundTripsAndAppliesFullSchoolConfigBundle() = runBlocking {
+        val original = SchoolConfigBundle(
+            school = CampusSchoolProfile(
+                id = "demo_univ",
+                name = "示例大学",
+                jwxtUrl = "https://jwxt.demo.edu.cn/jwglxt",
+                freeRoomUrl = "https://jwxt.demo.edu.cn/jwglxt/cdjy/cdjy_cxKxcdlb.html",
+                portalUrl = "https://ehall.demo.edu.cn/",
+                libraryUrl = "https://lib.demo.edu.cn/",
+                engine = AcademicEngine.ZFSOFT,
+                isCustom = true,
+            ),
+            services = listOf(
+                ServiceShortcut("c_leave", "请销假", "https://xg.demo.edu.cn/leave", "📝", isCustom = true),
+                ServiceShortcut("c_sport", "体测预约", "https://ty.demo.edu.cn/", "🏃", isCustom = true),
+            ),
+            hiddenServiceIds = setOf("net", "cpdaily"),
+            timeSlots = listOf(
+                BundleTimeSlot(1, "08:00", "08:45"),
+                BundleTimeSlot(2, "08:55", "09:40"),
+            ),
+        )
+
+        val sharedText = "这是我们学校的课表配置，复制导入即可：\n```json\n${serializeSchoolConfigBundle(original)}\n```"
+        val parsed = assertNotNull(parseSchoolConfigBundle(sharedText))
+        assertEquals("示例大学", parsed.school.name)
+        assertEquals("https://jwxt.demo.edu.cn/jwglxt", parsed.school.jwxtUrl)
+        assertEquals(2, parsed.services.size)
+        assertEquals(setOf("net", "cpdaily"), parsed.hiddenServiceIds)
+        assertEquals(2, parsed.timeSlots.size)
+
+        // 新同学装好通用版后导入配置，立刻能从课表/考试/校园打开本校教务
+        val store = MemoryStore()
+        var appliedSlots: List<BundleTimeSlot> = emptyList()
+        applySchoolConfigBundle(store, parsed) { slots -> appliedSlots = slots }
+
+        val loaded = CampusSchoolProfileStore.load(store)
+        assertEquals("示例大学", loaded.name)
+        assertEquals("https://jwxt.demo.edu.cn/jwglxt", loaded.jwxtUrl)
+        assertEquals("https://ehall.demo.edu.cn/", loaded.portalUrl)
+        assertEquals(loaded.jwxtUrl, shortcutsForSchool(loaded).first().url)
+
+        val savedSvc = store.read(serviceStoreKey(loaded))
+        val restoredCustom = parseCustomServicesJson(savedSvc[KEY_CUSTOM_SERVICES].orEmpty())
+        assertEquals(listOf("请销假", "体测预约"), restoredCustom.map { it.name })
+        assertEquals("cpdaily,net", savedSvc[KEY_HIDDEN_IDS])
+        assertEquals(2, appliedSlots.size)
+    }
+
+    @Test
+    fun rejectsInvalidBundleAndFiltersBadTimeSlots() {
+        assertNull(parseSchoolConfigBundle("""{"schoolName":"坏配置","jwxtUrl":"javascript:alert(1)"}"""))
+        assertNull(parseSchoolConfigBundle("""{"schoolName":"","jwxtUrl":"https://jw.example.edu.cn/"}"""))
+
+        val parsed = assertNotNull(
+            parseSchoolConfigBundle(
+                """
+                {
+                  "schoolName": "测试高校",
+                  "jwxtUrl": "https://jw.test.edu.cn/",
+                  "hiddenServiceIds": ["jwxt", "net", "unknown_id"],
+                  "timeSlots": [
+                    {"number": 1, "startTime": "08:30", "endTime": "09:15"},
+                    {"number": 2, "startTime": "10:00", "endTime": "09:00"},
+                    {"number": 99, "startTime": "10:00", "endTime": "10:45"}
+                  ]
+                }
+                """.trimIndent()
+            )
+        )
+        assertEquals(setOf("net"), parsed.hiddenServiceIds)
+        assertEquals(1, parsed.timeSlots.size)
+        assertEquals(1, parsed.timeSlots.single().number)
+    }
+
+    @Test
+    fun webImportDiagnosticDistinguishesAllFourFailureStagesWithoutLeakingPrivacy() {
+        val sensitiveUrl = "https://student2025001:secret@jwxt.demo.edu.cn:8443/jwglxt/kbcx?xh=2025001&token=abc"
+
+        val (_, netDiag) = UniversalCourseImport.diagnoseWebImport("", sensitiveUrl, pageErrorCode = -2, desktopMode = false)
+        assertNotNull(netDiag)
+        assertEquals(WebImportFailureStage.NETWORK_ERROR, netDiag.stage)
+        val netSummary = netDiag.toSafeSummary()
+        assertTrue("host=jwxt.demo.edu.cn" in netSummary)
+        assertTrue("stage=NETWORK_ERROR" in netSummary)
+        assertTrue("code=ERR_-2" in netSummary)
+        assertFalse("2025001" in netSummary)
+        assertFalse("secret" in netSummary)
+        assertFalse("token" in netSummary)
+
+        val (_, loginDiag) = UniversalCourseImport.diagnoseWebImport(
+            result = "[]",
+            pageUrl = "https://authserver.demo.edu.cn/authserver/login?service=https%3A%2F%2Fjwxt.demo.edu.cn",
+            desktopMode = false,
+        )
+        assertEquals(WebImportFailureStage.LOGIN_PAGE, loginDiag?.stage)
+
+        val (_, noTableDiag) = UniversalCourseImport.diagnoseWebImport(
+            result = "[]",
+            pageUrl = "https://jwxt.demo.edu.cn/jwglxt/index.html",
+            desktopMode = true,
+        )
+        assertEquals(WebImportFailureStage.NO_TABLE_FOUND, noTableDiag?.stage)
+        assertTrue("mode=desktop" in noTableDiag!!.toSafeSummary())
+
+        val (_, formatDiag) = UniversalCourseImport.diagnoseWebImport(
+            result = """[[["公告标题","发布时间"],["放假通知","2026-12-07"]]]""",
+            pageUrl = "https://jwxt.demo.edu.cn/jwglxt/notice.html",
+            desktopMode = false,
+        )
+        assertEquals(WebImportFailureStage.UNSUPPORTED_FORMAT, formatDiag?.stage)
+    }
+}

@@ -1,1 +1,8 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLmNhbXB1cy5waWNrdXANCg0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5Db21wb3NhYmxlDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5Nb2RpZmllcg0KDQovKiogaW9zTWFpbiDmsqHmnInpgJrnn6XmoI/kuI7mt5jlrp0v5ou85aSa5aSaIEFwcO+8jOWPluS7tuWNoeeJh+S4jeWxleekuuOAgiAqLw0KQENvbXBvc2FibGUNCmludGVybmFsIGFjdHVhbCBmdW4gUGlja3VwSWRlbnRpdHlDYXJkKG1vZGlmaWVyOiBNb2RpZmllcikgPSBVbml0DQo=
+package com.xingheyuzhuan.shiguangschedule.ui.campus.pickup
+
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Modifier
+
+/** iosMain 没有通知栏与淘宝/拼多多 App，取件卡片不展示。 */
+@Composable
+internal actual fun PickupIdentityCard(modifier: Modifier) = Unit

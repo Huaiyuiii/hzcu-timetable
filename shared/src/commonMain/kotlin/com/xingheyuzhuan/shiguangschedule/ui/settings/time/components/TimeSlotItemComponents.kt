@@ -1,1 +1,141 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLnNldHRpbmdzLnRpbWUuY29tcG9uZW50cw0KDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Db2x1bW4NCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LlJvdw0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuU3BhY2VyDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5maWxsTWF4V2lkdGgNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LmhlaWdodA0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQucGFkZGluZw0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQud2lkdGgNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24udGV4dC5LZXlib2FyZE9wdGlvbnMNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5DYXJkDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuSWNvbg0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLkljb25CdXR0b24NCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5NYXRlcmlhbFRoZW1lDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuT3V0bGluZWRUZXh0RmllbGQNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5UZXh0DQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLkFsaWdubWVudA0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuTW9kaWZpZXINCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnRleHQuaW5wdXQuS2V5Ym9hcmRUeXBlDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS50ZXh0LnN0eWxlLlRleHRBbGlnbg0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudGV4dC5zdHlsZS5UZXh0T3ZlcmZsb3cNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnVuaXQuZHANCmltcG9ydCBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEuZGIubWFpbi5UaW1lU2xvdA0KaW1wb3J0IGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUudWkuY29tcG9uZW50cy5Ub2FzdE1hbmFnZXINCmltcG9ydCBvcmcuamV0YnJhaW5zLmNvbXBvc2UucmVzb3VyY2VzLnN0cmluZ1Jlc291cmNlDQppbXBvcnQgb3JnLmpldGJyYWlucy5jb21wb3NlLnJlc291cmNlcy52ZWN0b3JSZXNvdXJjZQ0KaW1wb3J0IHNoaWd1YW5nc2NoZWR1bGUuc2hhcmVkLmdlbmVyYXRlZC5yZXNvdXJjZXMuUmVzDQppbXBvcnQgc2hpZ3VhbmdzY2hlZHVsZS5zaGFyZWQuZ2VuZXJhdGVkLnJlc291cmNlcy5hMTF5X2RlbGV0ZV90aW1lX3Nsb3QNCmltcG9ydCBzaGlndWFuZ3NjaGVkdWxlLnNoYXJlZC5nZW5lcmF0ZWQucmVzb3VyY2VzLmRlbGV0ZV8yNHB4DQppbXBvcnQgc2hpZ3VhbmdzY2hlZHVsZS5zaGFyZWQuZ2VuZXJhdGVkLnJlc291cmNlcy5sYWJlbF9icmVha19kdXJhdGlvbl9taW51dGVzDQppbXBvcnQgc2hpZ3VhbmdzY2hlZHVsZS5zaGFyZWQuZ2VuZXJhdGVkLnJlc291cmNlcy5sYWJlbF9jbGFzc19kdXJhdGlvbl9taW51dGVzDQppbXBvcnQgc2hpZ3VhbmdzY2hlZHVsZS5zaGFyZWQuZ2VuZXJhdGVkLnJlc291cmNlcy50aW1lX3Nsb3Rfc2VjdGlvbl9udW1iZXINCmltcG9ydCBzaGlndWFuZ3NjaGVkdWxlLnNoYXJlZC5nZW5lcmF0ZWQucmVzb3VyY2VzLnRpdGxlX2RlZmF1bHRfZHVyYXRpb25fc2V0dGluZ3MNCmltcG9ydCBzaGlndWFuZ3NjaGVkdWxlLnNoYXJlZC5nZW5lcmF0ZWQucmVzb3VyY2VzLnRvYXN0X2JyZWFrX2R1cmF0aW9uX25vbl9uZWdhdGl2ZQ0KaW1wb3J0IHNoaWd1YW5nc2NoZWR1bGUuc2hhcmVkLmdlbmVyYXRlZC5yZXNvdXJjZXMudG9hc3RfY2xhc3NfZHVyYXRpb25fcG9zaXRpdmUNCg0KQENvbXBvc2FibGUNCmZ1biBEZWZhdWx0RHVyYXRpb25TZXR0aW5ncygNCiAgICBkZWZhdWx0Q2xhc3NEdXJhdGlvbjogSW50LA0KICAgIG9uQ2xhc3NEdXJhdGlvbkNoYW5nZTogKEludCkgLT4gVW5pdCwNCiAgICBkZWZhdWx0QnJlYWtEdXJhdGlvbjogSW50LA0KICAgIG9uQnJlYWtEdXJhdGlvbkNoYW5nZTogKEludCkgLT4gVW5pdA0KKSB7DQogICAgdmFsIHRpdGxlRGVmYXVsdER1cmF0aW9uU2V0dGluZ3MgPSBzdHJpbmdSZXNvdXJjZShSZXMuc3RyaW5nLnRpdGxlX2RlZmF1bHRfZHVyYXRpb25fc2V0dGluZ3MpDQogICAgdmFsIGxhYmVsQ2xhc3NEdXJhdGlvbiA9IHN0cmluZ1Jlc291cmNlKFJlcy5zdHJpbmcubGFiZWxfY2xhc3NfZHVyYXRpb25fbWludXRlcykNCiAgICB2YWwgdG9hc3RDbGFzc0R1cmF0aW9uUG9zaXRpdmUgPSBzdHJpbmdSZXNvdXJjZShSZXMuc3RyaW5nLnRvYXN0X2NsYXNzX2R1cmF0aW9uX3Bvc2l0aXZlKQ0KICAgIHZhbCBsYWJlbEJyZWFrRHVyYXRpb24gPSBzdHJpbmdSZXNvdXJjZShSZXMuc3RyaW5nLmxhYmVsX2JyZWFrX2R1cmF0aW9uX21pbnV0ZXMpDQogICAgdmFsIHRvYXN0QnJlYWtEdXJhdGlvbk5vbk5lZ2F0aXZlID0gc3RyaW5nUmVzb3VyY2UoUmVzLnN0cmluZy50b2FzdF9icmVha19kdXJhdGlvbl9ub25fbmVnYXRpdmUpDQoNCiAgICBDb2x1bW4obW9kaWZpZXIgPSBNb2RpZmllci5wYWRkaW5nKHZlcnRpY2FsID0gOC5kcCkpIHsNCiAgICAgICAgVGV4dCh0aXRsZURlZmF1bHREdXJhdGlvblNldHRpbmdzLCBzdHlsZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS50aXRsZU1lZGl1bSkNCiAgICAgICAgU3BhY2VyKG1vZGlmaWVyID0gTW9kaWZpZXIuaGVpZ2h0KDguZHApKQ0KICAgICAgICBSb3codmVydGljYWxBbGlnbm1lbnQgPSBBbGlnbm1lbnQuQ2VudGVyVmVydGljYWxseSkgew0KICAgICAgICAgICAgT3V0bGluZWRUZXh0RmllbGQoDQogICAgICAgICAgICAgICAgdmFsdWUgPSBpZiAoZGVmYXVsdENsYXNzRHVyYXRpb24gPT0gMCkgIiIgZWxzZSBkZWZhdWx0Q2xhc3NEdXJhdGlvbi50b1N0cmluZygpLA0KICAgICAgICAgICAgICAgIG9uVmFsdWVDaGFuZ2UgPSB7IG5ld1ZhbHVlU3RyIC0+DQogICAgICAgICAgICAgICAgICAgIHZhbCBuZXdJbnRWYWx1ZSA9IG5ld1ZhbHVlU3RyLnRvSW50T3JOdWxsKCkNCiAgICAgICAgICAgICAgICAgICAgaWYgKG5ld1ZhbHVlU3RyLmlzRW1wdHkoKSkgew0KICAgICAgICAgICAgICAgICAgICAgICAgb25DbGFzc0R1cmF0aW9uQ2hhbmdlKDApDQogICAgICAgICAgICAgICAgICAgIH0gZWxzZSBpZiAobmV3SW50VmFsdWUgIT0gbnVsbCAmJiBuZXdJbnRWYWx1ZSA+IDApIHsNCiAgICAgICAgICAgICAgICAgICAgICAgIG9uQ2xhc3NEdXJhdGlvbkNoYW5nZShuZXdJbnRWYWx1ZSkNCiAgICAgICAgICAgICAgICAgICAgfSBlbHNlIGlmIChuZXdJbnRWYWx1ZSAhPSBudWxsKSB7DQogICAgICAgICAgICAgICAgICAgICAgICBUb2FzdE1hbmFnZXIuc2hvdyh0b2FzdENsYXNzRHVyYXRpb25Qb3NpdGl2ZSkNCiAgICAgICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgICAgIH0sDQogICAgICAgICAgICAgICAgbGFiZWwgPSB7IFRleHQobGFiZWxDbGFzc0R1cmF0aW9uKSB9LA0KICAgICAgICAgICAgICAgIGtleWJvYXJkT3B0aW9ucyA9IEtleWJvYXJkT3B0aW9ucyhrZXlib2FyZFR5cGUgPSBLZXlib2FyZFR5cGUuTnVtYmVyKSwNCiAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLndlaWdodCgxZikNCiAgICAgICAgICAgICkNCiAgICAgICAgICAgIFNwYWNlcihtb2RpZmllciA9IE1vZGlmaWVyLndpZHRoKDE2LmRwKSkNCiAgICAgICAgICAgIE91dGxpbmVkVGV4dEZpZWxkKA0KICAgICAgICAgICAgICAgIHZhbHVlID0gaWYgKGRlZmF1bHRCcmVha0R1cmF0aW9uID09IC0xKSAiIiBlbHNlIGRlZmF1bHRCcmVha0R1cmF0aW9uLnRvU3RyaW5nKCksDQogICAgICAgICAgICAgICAgb25WYWx1ZUNoYW5nZSA9IHsgbmV3VmFsdWVTdHIgLT4NCiAgICAgICAgICAgICAgICAgICAgdmFsIG5ld0ludFZhbHVlID0gbmV3VmFsdWVTdHIudG9JbnRPck51bGwoKQ0KICAgICAgICAgICAgICAgICAgICBpZiAobmV3VmFsdWVTdHIuaXNFbXB0eSgpKSB7DQogICAgICAgICAgICAgICAgICAgICAgICBvbkJyZWFrRHVyYXRpb25DaGFuZ2UoLTEpDQogICAgICAgICAgICAgICAgICAgIH0gZWxzZSBpZiAobmV3SW50VmFsdWUgIT0gbnVsbCAmJiBuZXdJbnRWYWx1ZSA+PSAwKSB7DQogICAgICAgICAgICAgICAgICAgICAgICBvbkJyZWFrRHVyYXRpb25DaGFuZ2UobmV3SW50VmFsdWUpDQogICAgICAgICAgICAgICAgICAgIH0gZWxzZSBpZiAobmV3SW50VmFsdWUgIT0gbnVsbCkgew0KICAgICAgICAgICAgICAgICAgICAgICAgVG9hc3RNYW5hZ2VyLnNob3codG9hc3RCcmVha0R1cmF0aW9uTm9uTmVnYXRpdmUpDQogICAgICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICB9LA0KICAgICAgICAgICAgICAgIGxhYmVsID0geyBUZXh0KGxhYmVsQnJlYWtEdXJhdGlvbikgfSwNCiAgICAgICAgICAgICAgICBrZXlib2FyZE9wdGlvbnMgPSBLZXlib2FyZE9wdGlvbnMoa2V5Ym9hcmRUeXBlID0gS2V5Ym9hcmRUeXBlLk51bWJlciksDQogICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci53ZWlnaHQoMWYpDQogICAgICAgICAgICApDQogICAgICAgIH0NCiAgICB9DQp9DQoNCkBDb21wb3NhYmxlDQpmdW4gVGltZVNsb3RJdGVtKA0KICAgIHRpbWVTbG90OiBUaW1lU2xvdCwNCiAgICBvbkVkaXRDbGljazogKCkgLT4gVW5pdCwNCiAgICBvbkRlbGV0ZUNsaWNrOiAoKSAtPiBVbml0DQopIHsNCiAgICB2YWwgYTExeURlbGV0ZVRpbWVTbG90ID0gc3RyaW5nUmVzb3VyY2UoUmVzLnN0cmluZy5hMTF5X2RlbGV0ZV90aW1lX3Nsb3QpDQoNCiAgICBDYXJkKA0KICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpLA0KICAgICAgICBvbkNsaWNrID0gb25FZGl0Q2xpY2sNCiAgICApIHsNCiAgICAgICAgUm93KA0KICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllcg0KICAgICAgICAgICAgICAgIC5maWxsTWF4V2lkdGgoKQ0KICAgICAgICAgICAgICAgIC5wYWRkaW5nKGhvcml6b250YWwgPSAxNi5kcCwgdmVydGljYWwgPSAxMi5kcCksDQogICAgICAgICAgICB2ZXJ0aWNhbEFsaWdubWVudCA9IEFsaWdubWVudC5DZW50ZXJWZXJ0aWNhbGx5DQogICAgICAgICkgew0KICAgICAgICAgICAgVGV4dCgNCiAgICAgICAgICAgICAgICB0ZXh0ID0gc3RyaW5nUmVzb3VyY2UoUmVzLnN0cmluZy50aW1lX3Nsb3Rfc2VjdGlvbl9udW1iZXIsIHRpbWVTbG90Lm51bWJlci50b1N0cmluZygpKSwNCiAgICAgICAgICAgICAgICBzdHlsZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS50aXRsZU1lZGl1bSwNCiAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLndpZHRoKDcyLmRwKSwNCiAgICAgICAgICAgICAgICBtYXhMaW5lcyA9IDENCiAgICAgICAgICAgICkNCiAgICAgICAgICAgIFRleHQoDQogICAgICAgICAgICAgICAgdGV4dCA9IHRpbWVTbG90LmFsaWFzID86ICIiLA0KICAgICAgICAgICAgICAgIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LmJvZHlMYXJnZSwNCiAgICAgICAgICAgICAgICBjb2xvciA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUucHJpbWFyeSwNCiAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyDQogICAgICAgICAgICAgICAgICAgIC53ZWlnaHQoMWYpDQogICAgICAgICAgICAgICAgICAgIC5wYWRkaW5nKGhvcml6b250YWwgPSA0LmRwKSwNCiAgICAgICAgICAgICAgICBtYXhMaW5lcyA9IDEsDQogICAgICAgICAgICAgICAgb3ZlcmZsb3cgPSBUZXh0T3ZlcmZsb3cuRWxsaXBzaXMNCiAgICAgICAgICAgICkNCiAgICAgICAgICAgIFRleHQoDQogICAgICAgICAgICAgICAgdGV4dCA9ICIke3RpbWVTbG90LnN0YXJ0VGltZX0gLSAke3RpbWVTbG90LmVuZFRpbWV9IiwNCiAgICAgICAgICAgICAgICBzdHlsZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS5ib2R5TWVkaXVtLA0KICAgICAgICAgICAgICAgIHRleHRBbGlnbiA9IFRleHRBbGlnbi5FbmQsDQogICAgICAgICAgICAgICAgbWF4TGluZXMgPSAxLA0KICAgICAgICAgICAgICAgIHNvZnRXcmFwID0gZmFsc2UNCiAgICAgICAgICAgICkNCiAgICAgICAgICAgIEljb25CdXR0b24ob25DbGljayA9IG9uRGVsZXRlQ2xpY2spIHsNCiAgICAgICAgICAgICAgICBJY29uKA0KICAgICAgICAgICAgICAgICAgICBpbWFnZVZlY3RvciA9IHZlY3RvclJlc291cmNlKFJlcy5kcmF3YWJsZS5kZWxldGVfMjRweCksDQogICAgICAgICAgICAgICAgICAgIGNvbnRlbnREZXNjcmlwdGlvbiA9IGExMXlEZWxldGVUaW1lU2xvdA0KICAgICAgICAgICAgICAgICkNCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KICAgIH0NCn0=
+package com.xingheyuzhuan.shiguangschedule.ui.settings.time.components
+
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.text.KeyboardOptions
+import androidx.compose.material3.Card
+import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.text.input.KeyboardType
+import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.dp
+import com.xingheyuzhuan.shiguangschedule.data.db.main.TimeSlot
+import com.xingheyuzhuan.shiguangschedule.ui.components.ToastManager
+import org.jetbrains.compose.resources.stringResource
+import org.jetbrains.compose.resources.vectorResource
+import shiguangschedule.shared.generated.resources.Res
+import shiguangschedule.shared.generated.resources.a11y_delete_time_slot
+import shiguangschedule.shared.generated.resources.delete_24px
+import shiguangschedule.shared.generated.resources.label_break_duration_minutes
+import shiguangschedule.shared.generated.resources.label_class_duration_minutes
+import shiguangschedule.shared.generated.resources.time_slot_section_number
+import shiguangschedule.shared.generated.resources.title_default_duration_settings
+import shiguangschedule.shared.generated.resources.toast_break_duration_non_negative
+import shiguangschedule.shared.generated.resources.toast_class_duration_positive
+
+@Composable
+fun DefaultDurationSettings(
+    defaultClassDuration: Int,
+    onClassDurationChange: (Int) -> Unit,
+    defaultBreakDuration: Int,
+    onBreakDurationChange: (Int) -> Unit
+) {
+    val titleDefaultDurationSettings = stringResource(Res.string.title_default_duration_settings)
+    val labelClassDuration = stringResource(Res.string.label_class_duration_minutes)
+    val toastClassDurationPositive = stringResource(Res.string.toast_class_duration_positive)
+    val labelBreakDuration = stringResource(Res.string.label_break_duration_minutes)
+    val toastBreakDurationNonNegative = stringResource(Res.string.toast_break_duration_non_negative)
+
+    Column(modifier = Modifier.padding(vertical = 8.dp)) {
+        Text(titleDefaultDurationSettings, style = MaterialTheme.typography.titleMedium)
+        Spacer(modifier = Modifier.height(8.dp))
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            OutlinedTextField(
+                value = if (defaultClassDuration == 0) "" else defaultClassDuration.toString(),
+                onValueChange = { newValueStr ->
+                    val newIntValue = newValueStr.toIntOrNull()
+                    if (newValueStr.isEmpty()) {
+                        onClassDurationChange(0)
+                    } else if (newIntValue != null && newIntValue > 0) {
+                        onClassDurationChange(newIntValue)
+                    } else if (newIntValue != null) {
+                        ToastManager.show(toastClassDurationPositive)
+                    }
+                },
+                label = { Text(labelClassDuration) },
+                keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number),
+                modifier = Modifier.weight(1f)
+            )
+            Spacer(modifier = Modifier.width(16.dp))
+            OutlinedTextField(
+                value = if (defaultBreakDuration == -1) "" else defaultBreakDuration.toString(),
+                onValueChange = { newValueStr ->
+                    val newIntValue = newValueStr.toIntOrNull()
+                    if (newValueStr.isEmpty()) {
+                        onBreakDurationChange(-1)
+                    } else if (newIntValue != null && newIntValue >= 0) {
+                        onBreakDurationChange(newIntValue)
+                    } else if (newIntValue != null) {
+                        ToastManager.show(toastBreakDurationNonNegative)
+                    }
+                },
+                label = { Text(labelBreakDuration) },
+                keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number),
+                modifier = Modifier.weight(1f)
+            )
+        }
+    }
+}
+
+@Composable
+fun TimeSlotItem(
+    timeSlot: TimeSlot,
+    onEditClick: () -> Unit,
+    onDeleteClick: () -> Unit
+) {
+    val a11yDeleteTimeSlot = stringResource(Res.string.a11y_delete_time_slot)
+
+    Card(
+        modifier = Modifier.fillMaxWidth(),
+        onClick = onEditClick
+    ) {
+        Row(
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(horizontal = 16.dp, vertical = 12.dp),
+            verticalAlignment = Alignment.CenterVertically
+        ) {
+            Text(
+                text = stringResource(Res.string.time_slot_section_number, timeSlot.number.toString()),
+                style = MaterialTheme.typography.titleMedium,
+                modifier = Modifier.width(72.dp),
+                maxLines = 1
+            )
+            Text(
+                text = timeSlot.alias ?: "",
+                style = MaterialTheme.typography.bodyLarge,
+                color = MaterialTheme.colorScheme.primary,
+                modifier = Modifier
+                    .weight(1f)
+                    .padding(horizontal = 4.dp),
+                maxLines = 1,
+                overflow = TextOverflow.Ellipsis
+            )
+            Text(
+                text = "${timeSlot.startTime} - ${timeSlot.endTime}",
+                style = MaterialTheme.typography.bodyMedium,
+                textAlign = TextAlign.End,
+                maxLines = 1,
+                softWrap = false
+            )
+            IconButton(onClick = onDeleteClick) {
+                Icon(
+                    imageVector = vectorResource(Res.drawable.delete_24px),
+                    contentDescription = a11yDeleteTimeSlot
+                )
+            }
+        }
+    }
+}

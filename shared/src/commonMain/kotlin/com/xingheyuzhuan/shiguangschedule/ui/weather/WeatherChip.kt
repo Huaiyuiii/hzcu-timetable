@@ -1,1 +1,107 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLndlYXRoZXINCg0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5iYWNrZ3JvdW5kDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmNsaWNrYWJsZQ0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuQXJyYW5nZW1lbnQNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkJveA0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuQ29sdW1uDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Sb3cNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LlNwYWNlcg0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuZmlsbE1heFdpZHRoDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5oZWlnaHRJbg0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQucGFkZGluZw0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuc2l6ZQ0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQud2lkdGgNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24uc2hhcGUuQ2lyY2xlU2hhcGUNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24uc2hhcGUuUm91bmRlZENvcm5lclNoYXBlDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuTWF0ZXJpYWxUaGVtZQ0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlN1cmZhY2UNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5UZXh0DQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuVGV4dEJ1dHRvbg0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5Db21wb3NhYmxlDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkxhdW5jaGVkRWZmZWN0DQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLmdldFZhbHVlDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLm11dGFibGVTdGF0ZU9mDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnJlbWVtYmVyDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnNldFZhbHVlDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5BbGlnbm1lbnQNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLk1vZGlmaWVyDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5kcmF3LmNsaXANCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdyYXBoaWNzLkNvbG9yDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS50ZXh0LmZvbnQuRm9udFdlaWdodA0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5kcA0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5zcA0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkud2luZG93LkRpYWxvZw0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkud2luZG93LkRpYWxvZ1Byb3BlcnRpZXMNCmltcG9ydCBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEud2VhdGhlci5XZWF0aGVyDQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS5kYXRhLndlYXRoZXIuV2VhdGhlckFwaQ0KaW1wb3J0IGlvLmt0b3IuY2xpZW50Lkh0dHBDbGllbnQNCmltcG9ydCBpby5rdG9yLmNsaWVudC5lbmdpbmUub2todHRwLk9rSHR0cA0KDQovKioNCiAqIOS7iuaXpeivvuihqOWPs+S4iuinkueahOWwj+WkqeawlOaMiemSru+8mg0KICogICDlubPml7blj6rljaDkuIDooYzjgIw5wrAg5q+b5q+b6Zuo44CN77yM54K55byA5omN55yL5a6M5pW05aSp5rCU5Y2h54mH77yM5LiN5oyh6K++6KGo44CCDQogKi8NCkBDb21wb3NhYmxlDQppbnRlcm5hbCBmdW4gV2VhdGhlckNoaXAoDQogICAgd2VhdGhlcjogV2VhdGhlcj8sDQogICAgbW9kaWZpZXI6IE1vZGlmaWVyID0gTW9kaWZpZXIsDQopIHsNCiAgICB2YXIgc2hvd0RpYWxvZyBieSByZW1lbWJlciB7IG11dGFibGVTdGF0ZU9mKGZhbHNlKSB9DQogICAgdmFsIHcgPSB3ZWF0aGVyDQogICAgU3VyZmFjZSgNCiAgICAgICAgbW9kaWZpZXIgPSBtb2RpZmllcg0KICAgICAgICAgICAgLmhlaWdodEluKG1pbiA9IDQ0LmRwKQ0KICAgICAgICAgICAgLmNsaXAoUm91bmRlZENvcm5lclNoYXBlKDIyLmRwKSkNCiAgICAgICAgICAgIC5jbGlja2FibGUgeyBpZiAodyAhPSBudWxsKSBzaG93RGlhbG9nID0gdHJ1ZSB9LA0KICAgICAgICBzaGFwZSA9IFJvdW5kZWRDb3JuZXJTaGFwZSgyMi5kcCksDQogICAgICAgIGNvbG9yID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5zdXJmYWNlVmFyaWFudC5jb3B5KGFscGhhID0gMC41NWYpDQogICAgKSB7DQogICAgICAgIFJvdygNCiAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIucGFkZGluZyhob3Jpem9udGFsID0gMTIuZHAsIHZlcnRpY2FsID0gNi5kcCksDQogICAgICAgICAgICB2ZXJ0aWNhbEFsaWdubWVudCA9IEFsaWdubWVudC5DZW50ZXJWZXJ0aWNhbGx5LA0KICAgICAgICAgICAgaG9yaXpvbnRhbEFycmFuZ2VtZW50ID0gQXJyYW5nZW1lbnQuc3BhY2VkQnkoNi5kcCkNCiAgICAgICAgKSB7DQogICAgICAgICAgICBpZiAodyA9PSBudWxsKSB7DQogICAgICAgICAgICAgICAgVGV4dCgi5aSp5rCUIiwgZm9udFNpemUgPSAxMy5zcCwgY29sb3IgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLm9uU3VyZmFjZVZhcmlhbnQpDQogICAgICAgICAgICB9IGVsc2Ugew0KICAgICAgICAgICAgICAgIFRleHQoDQogICAgICAgICAgICAgICAgICAgIGlmICh3LmlzUmFpbmluZykgIvCfjKciIGVsc2UgaWYgKHcudGV4dCA9PSAi5pm0IikgIuKYgO+4jyIgZWxzZSAi4puFIiwNCiAgICAgICAgICAgICAgICAgICAgZm9udFNpemUgPSAxNC5zcA0KICAgICAgICAgICAgICAgICkNCiAgICAgICAgICAgICAgICBUZXh0KA0KICAgICAgICAgICAgICAgICAgICAiJHt3LnRlbXB9wrAiLA0KICAgICAgICAgICAgICAgICAgICBmb250U2l6ZSA9IDE3LnNwLA0KICAgICAgICAgICAgICAgICAgICBmb250V2VpZ2h0ID0gRm9udFdlaWdodC5TZW1pQm9sZA0KICAgICAgICAgICAgICAgICkNCiAgICAgICAgICAgICAgICBUZXh0KA0KICAgICAgICAgICAgICAgICAgICB3LnRleHQsDQogICAgICAgICAgICAgICAgICAgIGZvbnRTaXplID0gMTMuc3AsDQogICAgICAgICAgICAgICAgICAgIGNvbG9yID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5vblN1cmZhY2VWYXJpYW50DQogICAgICAgICAgICAgICAgKQ0KICAgICAgICAgICAgfQ0KICAgICAgICB9DQogICAgfQ0KDQogICAgaWYgKHNob3dEaWFsb2cgJiYgdyAhPSBudWxsKSB7DQogICAgICAgIERpYWxvZygNCiAgICAgICAgICAgIG9uRGlzbWlzc1JlcXVlc3QgPSB7IHNob3dEaWFsb2cgPSBmYWxzZSB9LA0KICAgICAgICAgICAgcHJvcGVydGllcyA9IERpYWxvZ1Byb3BlcnRpZXModXNlUGxhdGZvcm1EZWZhdWx0V2lkdGggPSBmYWxzZSkNCiAgICAgICAgKSB7DQogICAgICAgICAgICBDb2x1bW4oDQogICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllcg0KICAgICAgICAgICAgICAgICAgICAuZmlsbE1heFdpZHRoKCkNCiAgICAgICAgICAgICAgICAgICAgLnBhZGRpbmcoaG9yaXpvbnRhbCA9IDEyLmRwKQ0KICAgICAgICAgICAgKSB7DQogICAgICAgICAgICAgICAgV2VhdGhlckhlcm9DYXJkKHdlYXRoZXIgPSB3LCBtb2RpZmllciA9IE1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpKQ0KICAgICAgICAgICAgICAgIFNwYWNlcihNb2RpZmllci5oZWlnaHRJbihtaW4gPSA4LmRwKSkNCiAgICAgICAgICAgICAgICBUZXh0QnV0dG9uKA0KICAgICAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyDQogICAgICAgICAgICAgICAgICAgICAgICAuYWxpZ24oQWxpZ25tZW50LkNlbnRlckhvcml6b250YWxseSkNCiAgICAgICAgICAgICAgICAgICAgICAgIC5oZWlnaHRJbihtaW4gPSA0NC5kcCksDQogICAgICAgICAgICAgICAgICAgIG9uQ2xpY2sgPSB7IHNob3dEaWFsb2cgPSBmYWxzZSB9DQogICAgICAgICAgICAgICAgKSB7IFRleHQoIuWFs+mXrSIsIGZvbnRTaXplID0gMTcuc3ApIH0NCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KICAgIH0NCn0NCg==
+package com.xingheyuzhuan.shiguangschedule.ui.weather
+
+import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Surface
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import androidx.compose.ui.window.Dialog
+import androidx.compose.ui.window.DialogProperties
+import com.xingheyuzhuan.shiguangschedule.data.weather.Weather
+import com.xingheyuzhuan.shiguangschedule.data.weather.WeatherApi
+import io.ktor.client.HttpClient
+import io.ktor.client.engine.okhttp.OkHttp
+
+/**
+ * 今日课表右上角的小天气按钮：
+ *   平时只占一行「9° 毛毛雨」，点开才看完整天气卡片，不挡课表。
+ */
+@Composable
+internal fun WeatherChip(
+    weather: Weather?,
+    modifier: Modifier = Modifier,
+) {
+    var showDialog by remember { mutableStateOf(false) }
+    val w = weather
+    Surface(
+        modifier = modifier
+            .heightIn(min = 44.dp)
+            .clip(RoundedCornerShape(22.dp))
+            .clickable { if (w != null) showDialog = true },
+        shape = RoundedCornerShape(22.dp),
+        color = MaterialTheme.colorScheme.surfaceVariant.copy(alpha = 0.55f)
+    ) {
+        Row(
+            modifier = Modifier.padding(horizontal = 12.dp, vertical = 6.dp),
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(6.dp)
+        ) {
+            if (w == null) {
+                Text("天气", fontSize = 13.sp, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            } else {
+                Text(
+                    if (w.isRaining) "🌧" else if (w.text == "晴") "☀️" else "⛅",
+                    fontSize = 14.sp
+                )
+                Text(
+                    "${w.temp}°",
+                    fontSize = 17.sp,
+                    fontWeight = FontWeight.SemiBold
+                )
+                Text(
+                    w.text,
+                    fontSize = 13.sp,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                )
+            }
+        }
+    }
+
+    if (showDialog && w != null) {
+        Dialog(
+            onDismissRequest = { showDialog = false },
+            properties = DialogProperties(usePlatformDefaultWidth = false)
+        ) {
+            Column(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .padding(horizontal = 12.dp)
+            ) {
+                WeatherHeroCard(weather = w, modifier = Modifier.fillMaxWidth())
+                Spacer(Modifier.heightIn(min = 8.dp))
+                TextButton(
+                    modifier = Modifier
+                        .align(Alignment.CenterHorizontally)
+                        .heightIn(min = 44.dp),
+                    onClick = { showDialog = false }
+                ) { Text("关闭", fontSize = 17.sp) }
+            }
+        }
+    }
+}

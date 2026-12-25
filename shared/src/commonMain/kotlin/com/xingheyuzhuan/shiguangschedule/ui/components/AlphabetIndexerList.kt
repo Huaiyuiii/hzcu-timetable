@@ -1,1 +1,158 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLmNvbXBvbmVudHMNCg0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5FeHBlcmltZW50YWxGb3VuZGF0aW9uQXBpDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmJhY2tncm91bmQNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24uZ2VzdHVyZXMuZGV0ZWN0RHJhZ0dlc3R1cmVzDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmdlc3R1cmVzLmRldGVjdFRhcEdlc3R1cmVzDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC4qDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxhenkuTGF6eUNvbHVtbg0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXp5LkxhenlJdGVtU2NvcGUNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF6eS5MYXp5TGlzdFN0YXRlDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxhenkucmVtZW1iZXJMYXp5TGlzdFN0YXRlDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuTWF0ZXJpYWxUaGVtZQ0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlRleHQNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuKg0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuQWxpZ25tZW50DQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5Nb2RpZmllcg0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuaW5wdXQucG9pbnRlci5wb2ludGVySW5wdXQNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmxheW91dC5vbkdsb2JhbGx5UG9zaXRpb25lZA0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudGV4dC5mb250LkZvbnRXZWlnaHQNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnVuaXQuZHANCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnVuaXQuc3ANCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMubGF1bmNoDQoNCkBPcHRJbihFeHBlcmltZW50YWxGb3VuZGF0aW9uQXBpOjpjbGFzcykNCkBDb21wb3NhYmxlDQpmdW4gPFQ+IEFscGhhYmV0SW5kZXhlckxpc3QoDQogICAgZGF0YTogTGlzdDxUPiwNCiAgICBnZXRJbml0aWFsOiAoVCkgLT4gU3RyaW5nLA0KICAgIG1vZGlmaWVyOiBNb2RpZmllciA9IE1vZGlmaWVyLA0KICAgIGxhenlMaXN0U3RhdGU6IExhenlMaXN0U3RhdGUgPSByZW1lbWJlckxhenlMaXN0U3RhdGUoKSwNCiAgICBoZWFkZXJDb250ZW50OiAoQENvbXBvc2FibGUgTGF6eUl0ZW1TY29wZS4oKSAtPiBVbml0KT8gPSBudWxsLA0KICAgIGl0ZW1Db250ZW50OiBAQ29tcG9zYWJsZSAoVCkgLT4gVW5pdA0KKSB7DQogICAgdmFsIGNvcm91dGluZVNjb3BlID0gcmVtZW1iZXJDb3JvdXRpbmVTY29wZSgpDQoNCiAgICAvLyAxLiDmj5Dlj5bljrvph43lkI7nmoTpppblrZfmr40NCiAgICB2YWwgaW5pdGlhbHMgPSByZW1lbWJlcihkYXRhKSB7DQogICAgICAgIGRhdGEubWFwIHsgZ2V0SW5pdGlhbChpdCkudXBwZXJjYXNlKCkgfS5kaXN0aW5jdCgpLnNvcnRlZCgpDQogICAgfQ0KDQogICAgLy8gMi4g5L2N572u5pig5bCE6KGo77ya6K6h566X5q+P5Liq5a2X5q+NIEhlYWRlciDlr7nlupTnmoQgTGF6eUNvbHVtbiDntKLlvJUNCiAgICB2YWwgaW5kZXhNYXAgPSByZW1lbWJlcihkYXRhLCBpbml0aWFscywgaGVhZGVyQ29udGVudCkgew0KICAgICAgICB2YWwgbWFwID0gbXV0YWJsZU1hcE9mPFN0cmluZywgSW50PigpDQogICAgICAgIHZhciBjdXJyZW50SW5kZXggPSAwDQogICAgICAgIGlmIChoZWFkZXJDb250ZW50ICE9IG51bGwpIGN1cnJlbnRJbmRleCsrDQogICAgICAgIHZhciBsYXN0SW5pdGlhbCA9ICIiDQogICAgICAgIGRhdGEuZm9yRWFjaCB7IGl0ZW0gLT4NCiAgICAgICAgICAgIHZhbCBpbml0aWFsID0gZ2V0SW5pdGlhbChpdGVtKS51cHBlcmNhc2UoKQ0KICAgICAgICAgICAgaWYgKGluaXRpYWwgIT0gbGFzdEluaXRpYWwpIHsNCiAgICAgICAgICAgICAgICBtYXBbaW5pdGlhbF0gPSBjdXJyZW50SW5kZXgNCiAgICAgICAgICAgICAgICBsYXN0SW5pdGlhbCA9IGluaXRpYWwNCiAgICAgICAgICAgICAgICBjdXJyZW50SW5kZXgrKw0KICAgICAgICAgICAgfQ0KICAgICAgICAgICAgY3VycmVudEluZGV4KysNCiAgICAgICAgfQ0KICAgICAgICBtYXANCiAgICB9DQoNCiAgICBSb3cobW9kaWZpZXIgPSBtb2RpZmllci5maWxsTWF4U2l6ZSgpKSB7DQogICAgICAgIC8vIC0tLSDlt6bkvqfvvJrkuLvliJfooaggLS0tDQogICAgICAgIExhenlDb2x1bW4oDQogICAgICAgICAgICBzdGF0ZSA9IGxhenlMaXN0U3RhdGUsDQogICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLndlaWdodCgxZikuZmlsbE1heEhlaWdodCgpLA0KICAgICAgICAgICAgY29udGVudFBhZGRpbmcgPSBQYWRkaW5nVmFsdWVzKHZlcnRpY2FsID0gNC5kcCkNCiAgICAgICAgKSB7DQogICAgICAgICAgICBoZWFkZXJDb250ZW50Py5sZXQgeyBpdGVtIHsgaXQoKSB9IH0NCiAgICAgICAgICAgIHZhciBjdXJyZW50SW5pdGlhbCA9ICIiDQogICAgICAgICAgICBkYXRhLmZvckVhY2ggeyBpdGVtIC0+DQogICAgICAgICAgICAgICAgdmFsIGluaXRpYWwgPSBnZXRJbml0aWFsKGl0ZW0pLnVwcGVyY2FzZSgpDQogICAgICAgICAgICAgICAgaWYgKGluaXRpYWwgIT0gY3VycmVudEluaXRpYWwpIHsNCiAgICAgICAgICAgICAgICAgICAgc3RpY2t5SGVhZGVyIHsgRGVmYXVsdEFscGhhYmV0SGVhZGVyKGluaXRpYWwpIH0NCiAgICAgICAgICAgICAgICAgICAgY3VycmVudEluaXRpYWwgPSBpbml0aWFsDQogICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgICAgIGl0ZW0geyBpdGVtQ29udGVudChpdGVtKSB9DQogICAgICAgICAgICB9DQogICAgICAgIH0NCg0KICAgICAgICAvLyAtLS0g5Y+z5L6n77ya6YCa6K6v5b2V5qCH5YeG57Si5byV5p2hIC0tLQ0KICAgICAgICBpZiAoaW5pdGlhbHMuaXNOb3RFbXB0eSgpKSB7DQogICAgICAgICAgICB2YXIgYmFySGVpZ2h0IGJ5IHJlbWVtYmVyIHsgbXV0YWJsZUludFN0YXRlT2YoMCkgfQ0KDQogICAgICAgICAgICAvLyDlpITnkIbot7PovazpgLvovpHnmoTovoXliqnlh73mlbANCiAgICAgICAgICAgIHZhbCBoYW5kbGVTZWxlY3Rpb246IChGbG9hdCkgLT4gVW5pdCA9IHsgeVBvc2l0aW9uIC0+DQogICAgICAgICAgICAgICAgaWYgKGJhckhlaWdodCA+IDApIHsNCiAgICAgICAgICAgICAgICAgICAgLy8g6K6h566X5b2T5YmN5omL5oyH5Zyo5ZOq5Liq5a2X5q+N5Yy66Ze077ya5Z2Q5qCHIC8g5oC76auY5bqmICog5a2X5q+N5oC75pWwDQogICAgICAgICAgICAgICAgICAgIHZhbCBpbmRleCA9ICh5UG9zaXRpb24gLyBiYXJIZWlnaHQgKiBpbml0aWFscy5zaXplKQ0KICAgICAgICAgICAgICAgICAgICAgICAgLnRvSW50KCkNCiAgICAgICAgICAgICAgICAgICAgICAgIC5jb2VyY2VJbigwLCBpbml0aWFscy5sYXN0SW5kZXgpDQoNCiAgICAgICAgICAgICAgICAgICAgdmFsIHRhcmdldCA9IGluaXRpYWxzW2luZGV4XQ0KICAgICAgICAgICAgICAgICAgICBjb3JvdXRpbmVTY29wZS5sYXVuY2ggew0KICAgICAgICAgICAgICAgICAgICAgICAgaW5kZXhNYXBbdGFyZ2V0XT8ubGV0IHsgYWN0dWFsSW5kZXggLT4NCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAvLyDlv6vpgJ/ot7PovazliLDlr7nlupTkvY3nva4NCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBsYXp5TGlzdFN0YXRlLnNjcm9sbFRvSXRlbShhY3R1YWxJbmRleCkNCiAgICAgICAgICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgIH0NCg0KICAgICAgICAgICAgQm94KA0KICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXINCiAgICAgICAgICAgICAgICAgICAgLmZpbGxNYXhIZWlnaHQoKQ0KICAgICAgICAgICAgICAgICAgICAud2lkdGgoMzIuZHApDQogICAgICAgICAgICAgICAgICAgIC5wYWRkaW5nKHZlcnRpY2FsID0gMTYuZHApLA0KICAgICAgICAgICAgICAgIGNvbnRlbnRBbGlnbm1lbnQgPSBBbGlnbm1lbnQuQ2VudGVyIC8vIOi/memHjOaOp+WItue0ouW8leadoeWcqOWeguebtOaWueWQkeWxheS4rQ0KICAgICAgICAgICAgKSB7DQogICAgICAgICAgICAgICAgQ29sdW1uKA0KICAgICAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyDQogICAgICAgICAgICAgICAgICAgICAgICAud3JhcENvbnRlbnRIZWlnaHQoKSAvLyDlhbPplK7vvJrpq5jluqbmoLnmja7lhoXlrrnoh6rpgILlupTvvIzkuI3lho3lvLrliLbmkpHmu6ENCiAgICAgICAgICAgICAgICAgICAgICAgIC5vbkdsb2JhbGx5UG9zaXRpb25lZCB7IGNvb3JkaW5hdGVzIC0+DQogICAgICAgICAgICAgICAgICAgICAgICAgICAgYmFySGVpZ2h0ID0gY29vcmRpbmF0ZXMuc2l6ZS5oZWlnaHQgLy8g6I635Y+W6Ieq6YCC5bqU5ZCO55qE5a6e6ZmF6auY5bqmDQogICAgICAgICAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgICAgICAgICAucG9pbnRlcklucHV0KGluaXRpYWxzKSB7DQogICAgICAgICAgICAgICAgICAgICAgICAgICAgLy8g5pSv5oyB54K55Ye76Lez6L2sDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgZGV0ZWN0VGFwR2VzdHVyZXMgeyBvZmZzZXQgLT4gaGFuZGxlU2VsZWN0aW9uKG9mZnNldC55KSB9DQogICAgICAgICAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgICAgICAgICAucG9pbnRlcklucHV0KGluaXRpYWxzKSB7DQogICAgICAgICAgICAgICAgICAgICAgICAgICAgLy8g5pSv5oyB5ruR5Yqo6Lez6L2s77yI5qCH5YeG6YCa6K6v5b2V5pWI5p6c77yJDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgZGV0ZWN0RHJhZ0dlc3R1cmVzIHsgY2hhbmdlLCBfIC0+DQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGhhbmRsZVNlbGVjdGlvbihjaGFuZ2UucG9zaXRpb24ueSkNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgICAgICAgICB9LA0KICAgICAgICAgICAgICAgICAgICBob3Jpem9udGFsQWxpZ25tZW50ID0gQWxpZ25tZW50LkNlbnRlckhvcml6b250YWxseSwNCiAgICAgICAgICAgICAgICAgICAgdmVydGljYWxBcnJhbmdlbWVudCA9IEFycmFuZ2VtZW50LnNwYWNlZEJ5KDIuZHApIC8vIOWtl+avjemXtOeahOW+ruiwg+mXtOi3nQ0KICAgICAgICAgICAgICAgICkgew0KICAgICAgICAgICAgICAgICAgICBpbml0aWFscy5mb3JFYWNoIHsgaW5pdGlhbCAtPg0KICAgICAgICAgICAgICAgICAgICAgICAgVGV4dCgNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB0ZXh0ID0gaW5pdGlhbCwNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBzdHlsZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS5sYWJlbFNtYWxsLmNvcHkoDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGZvbnRTaXplID0gMTEuc3AsDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGZvbnRXZWlnaHQgPSBGb250V2VpZ2h0LkJvbGQNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICApLA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNvbG9yID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5wcmltYXJ5LA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIucGFkZGluZyhob3Jpem9udGFsID0gNC5kcCkNCiAgICAgICAgICAgICAgICAgICAgICAgICkNCiAgICAgICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KICAgIH0NCn0NCg0KQENvbXBvc2FibGUNCnByaXZhdGUgZnVuIERlZmF1bHRBbHBoYWJldEhlYWRlcihpbml0aWFsOiBTdHJpbmcpIHsNCiAgICBCb3goDQogICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXINCiAgICAgICAgICAgIC5maWxsTWF4V2lkdGgoKQ0KICAgICAgICAgICAgLmJhY2tncm91bmQoTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5zdXJmYWNlKQ0KICAgICAgICAgICAgLnBhZGRpbmcoaG9yaXpvbnRhbCA9IDE2LmRwLCB2ZXJ0aWNhbCA9IDQuZHApDQogICAgKSB7DQogICAgICAgIFRleHQoDQogICAgICAgICAgICB0ZXh0ID0gaW5pdGlhbCwNCiAgICAgICAgICAgIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LnRpdGxlTWVkaXVtLA0KICAgICAgICAgICAgZm9udFdlaWdodCA9IEZvbnRXZWlnaHQuQm9sZCwNCiAgICAgICAgICAgIGNvbG9yID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5wcmltYXJ5DQogICAgICAgICkNCiAgICB9DQp9
+package com.xingheyuzhuan.shiguangschedule.ui.components
+
+import androidx.compose.foundation.ExperimentalFoundationApi
+import androidx.compose.foundation.background
+import androidx.compose.foundation.gestures.detectDragGestures
+import androidx.compose.foundation.gestures.detectTapGestures
+import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.LazyItemScope
+import androidx.compose.foundation.lazy.LazyListState
+import androidx.compose.foundation.lazy.rememberLazyListState
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.runtime.*
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.input.pointer.pointerInput
+import androidx.compose.ui.layout.onGloballyPositioned
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import kotlinx.coroutines.launch
+
+@OptIn(ExperimentalFoundationApi::class)
+@Composable
+fun <T> AlphabetIndexerList(
+    data: List<T>,
+    getInitial: (T) -> String,
+    modifier: Modifier = Modifier,
+    lazyListState: LazyListState = rememberLazyListState(),
+    headerContent: (@Composable LazyItemScope.() -> Unit)? = null,
+    itemContent: @Composable (T) -> Unit
+) {
+    val coroutineScope = rememberCoroutineScope()
+
+    // 1. 提取去重后的首字母
+    val initials = remember(data) {
+        data.map { getInitial(it).uppercase() }.distinct().sorted()
+    }
+
+    // 2. 位置映射表：计算每个字母 Header 对应的 LazyColumn 索引
+    val indexMap = remember(data, initials, headerContent) {
+        val map = mutableMapOf<String, Int>()
+        var currentIndex = 0
+        if (headerContent != null) currentIndex++
+        var lastInitial = ""
+        data.forEach { item ->
+            val initial = getInitial(item).uppercase()
+            if (initial != lastInitial) {
+                map[initial] = currentIndex
+                lastInitial = initial
+                currentIndex++
+            }
+            currentIndex++
+        }
+        map
+    }
+
+    Row(modifier = modifier.fillMaxSize()) {
+        // --- 左侧：主列表 ---
+        LazyColumn(
+            state = lazyListState,
+            modifier = Modifier.weight(1f).fillMaxHeight(),
+            contentPadding = PaddingValues(vertical = 4.dp)
+        ) {
+            headerContent?.let { item { it() } }
+            var currentInitial = ""
+            data.forEach { item ->
+                val initial = getInitial(item).uppercase()
+                if (initial != currentInitial) {
+                    stickyHeader { DefaultAlphabetHeader(initial) }
+                    currentInitial = initial
+                }
+                item { itemContent(item) }
+            }
+        }
+
+        // --- 右侧：通讯录标准索引条 ---
+        if (initials.isNotEmpty()) {
+            var barHeight by remember { mutableIntStateOf(0) }
+
+            // 处理跳转逻辑的辅助函数
+            val handleSelection: (Float) -> Unit = { yPosition ->
+                if (barHeight > 0) {
+                    // 计算当前手指在哪个字母区间：坐标 / 总高度 * 字母总数
+                    val index = (yPosition / barHeight * initials.size)
+                        .toInt()
+                        .coerceIn(0, initials.lastIndex)
+
+                    val target = initials[index]
+                    coroutineScope.launch {
+                        indexMap[target]?.let { actualIndex ->
+                            // 快速跳转到对应位置
+                            lazyListState.scrollToItem(actualIndex)
+                        }
+                    }
+                }
+            }
+
+            Box(
+                modifier = Modifier
+                    .fillMaxHeight()
+                    .width(32.dp)
+                    .padding(vertical = 16.dp),
+                contentAlignment = Alignment.Center // 这里控制索引条在垂直方向居中
+            ) {
+                Column(
+                    modifier = Modifier
+                        .wrapContentHeight() // 关键：高度根据内容自适应，不再强制撑满
+                        .onGloballyPositioned { coordinates ->
+                            barHeight = coordinates.size.height // 获取自适应后的实际高度
+                        }
+                        .pointerInput(initials) {
+                            // 支持点击跳转
+                            detectTapGestures { offset -> handleSelection(offset.y) }
+                        }
+                        .pointerInput(initials) {
+                            // 支持滑动跳转（标准通讯录效果）
+                            detectDragGestures { change, _ ->
+                                handleSelection(change.position.y)
+                            }
+                        },
+                    horizontalAlignment = Alignment.CenterHorizontally,
+                    verticalArrangement = Arrangement.spacedBy(2.dp) // 字母间的微调间距
+                ) {
+                    initials.forEach { initial ->
+                        Text(
+                            text = initial,
+                            style = MaterialTheme.typography.labelSmall.copy(
+                                fontSize = 11.sp,
+                                fontWeight = FontWeight.Bold
+                            ),
+                            color = MaterialTheme.colorScheme.primary,
+                            modifier = Modifier.padding(horizontal = 4.dp)
+                        )
+                    }
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun DefaultAlphabetHeader(initial: String) {
+    Box(
+        modifier = Modifier
+            .fillMaxWidth()
+            .background(MaterialTheme.colorScheme.surface)
+            .padding(horizontal = 16.dp, vertical = 4.dp)
+    ) {
+        Text(
+            text = initial,
+            style = MaterialTheme.typography.titleMedium,
+            fontWeight = FontWeight.Bold,
+            color = MaterialTheme.colorScheme.primary
+        )
+    }
+}

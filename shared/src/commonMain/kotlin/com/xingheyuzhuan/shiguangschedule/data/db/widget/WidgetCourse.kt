@@ -1,1 +1,22 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEuZGIud2lkZ2V0DQoNCmltcG9ydCBhbmRyb2lkeC5yb29tMy5FbnRpdHkNCmltcG9ydCBhbmRyb2lkeC5yb29tMy5QcmltYXJ5S2V5DQoNCi8qKg0KICogUm9vbSDlrp7kvZPnsbvvvIzkuJPkuLrmoYzpnaIgV2lkZ2V0IOiuvuiuoeeahOivvueoi+aVsOaNruihqOOAgg0KICog5q2k6KGo5Y+q5YyF5ZCrIFdpZGdldCDmmL7npLrmiYDpnIDnmoTmnIDnsr7nroDkv6Hmga/vvIzmlbDmja7nlLHkuLvmlbDmja7lupPlkIzmraXlmajpooTlpITnkIbjgIINCiAqLw0KQEVudGl0eSh0YWJsZU5hbWUgPSAid2lkZ2V0X2NvdXJzZXMiKQ0KZGF0YSBjbGFzcyBXaWRnZXRDb3Vyc2UoDQogICAgQFByaW1hcnlLZXkNCiAgICB2YWwgaWQ6IFN0cmluZywgLy8g6K++56iL55qE5ZSv5LiA5qCH6K+G56ymDQogICAgdmFsIG5hbWU6IFN0cmluZywgLy8g6K++56iL5ZCN56ewDQogICAgdmFsIHRlYWNoZXI6IFN0cmluZywgLy8g6ICB5biI5aeT5ZCNDQogICAgdmFsIHBvc2l0aW9uOiBTdHJpbmcsIC8vIOS4iuivvuWcsOeCuQ0KICAgIHZhbCBzdGFydFRpbWU6IFN0cmluZywgLy8g6K++56iL5byA5aeL5pe26Ze077yM5L6L5aaCICIwODowMCINCiAgICB2YWwgZW5kVGltZTogU3RyaW5nLCAvLyDor77nqIvnu5PmnZ/ml7bpl7TvvIzkvovlpoIgIjA4OjQ1Ig0KICAgIHZhbCBpc1NraXBwZWQ6IEJvb2xlYW4gPSBmYWxzZSwgLy8g5piv5ZCm6Lez6L+H6K+l6K++56iLDQogICAgdmFsIGRhdGU6IFN0cmluZywgLy8g6K++56iL55qE55yf5a6e5LiK6K++5pel5pyf77yM5L6L5aaCICIyMDI1LTA5LTE1Ig0KICAgIHZhbCBjb2xvckludDogSW50IC8vIOaWsOWinuWtl+aute+8muivvueoi+WNoeeJh+eahOminOiJsue0ouW8lQ0KKQ==
+package com.xingheyuzhuan.shiguangschedule.data.db.widget
+
+import androidx.room3.Entity
+import androidx.room3.PrimaryKey
+
+/**
+ * Room 实体类，专为桌面 Widget 设计的课程数据表。
+ * 此表只包含 Widget 显示所需的最精简信息，数据由主数据库同步器预处理。
+ */
+@Entity(tableName = "widget_courses")
+data class WidgetCourse(
+    @PrimaryKey
+    val id: String, // 课程的唯一标识符
+    val name: String, // 课程名称
+    val teacher: String, // 老师姓名
+    val position: String, // 上课地点
+    val startTime: String, // 课程开始时间，例如 "08:00"
+    val endTime: String, // 课程结束时间，例如 "08:45"
+    val isSkipped: Boolean = false, // 是否跳过该课程
+    val date: String, // 课程的真实上课日期，例如 "2025-09-15"
+    val colorInt: Int // 新增字段：课程卡片的颜色索引
+)

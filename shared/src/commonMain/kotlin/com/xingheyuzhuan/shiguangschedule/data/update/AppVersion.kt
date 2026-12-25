@@ -1,1 +1,16 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEudXBkYXRlDQoNCi8qKiDlvZPliY3lronoo4XljIXnmoTniYjmnKzkv6Hmga/jgIIgKi8NCmludGVybmFsIGRhdGEgY2xhc3MgQXBwVmVyc2lvbih2YWwgY29kZTogSW50LCB2YWwgbmFtZTogU3RyaW5nKQ0KDQppbnRlcm5hbCBleHBlY3QgZnVuIGN1cnJlbnRBcHBWZXJzaW9uKCk6IEFwcFZlcnNpb24NCg0KLyoqIOacjeWKoeWZqOS4iueahOS4gOeJiOWPkeW4g+S/oeaBr+OAgiAqLw0KaW50ZXJuYWwgZGF0YSBjbGFzcyBSZWxlYXNlSW5mbygNCiAgICB2YWwgdmVyc2lvbkNvZGU6IEludCwNCiAgICB2YWwgdmVyc2lvbk5hbWU6IFN0cmluZywNCiAgICB2YWwgdXJsOiBTdHJpbmcsDQogICAgdmFsIHNpemVCeXRlczogTG9uZyA9IDAsDQogICAgdmFsIHNoYTI1NjogU3RyaW5nID0gIiIsDQogICAgdmFsIG5vdGVzOiBMaXN0PFN0cmluZz4gPSBlbXB0eUxpc3QoKSwNCikNCg==
+package com.xingheyuzhuan.shiguangschedule.data.update
+
+/** 当前安装包的版本信息。 */
+internal data class AppVersion(val code: Int, val name: String)
+
+internal expect fun currentAppVersion(): AppVersion
+
+/** 服务器上的一版发布信息。 */
+internal data class ReleaseInfo(
+    val versionCode: Int,
+    val versionName: String,
+    val url: String,
+    val sizeBytes: Long = 0,
+    val sha256: String = "",
+    val notes: List<String> = emptyList(),
+)

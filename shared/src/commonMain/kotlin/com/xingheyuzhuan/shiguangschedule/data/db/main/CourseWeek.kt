@@ -1,1 +1,32 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEuZGIubWFpbg0KDQppbXBvcnQgYW5kcm9pZHgucm9vbTMuRW50aXR5DQppbXBvcnQgYW5kcm9pZHgucm9vbTMuRm9yZWlnbktleQ0KaW1wb3J0IGFuZHJvaWR4LnJvb20zLkluZGV4DQppbXBvcnQga290bGlueC5zZXJpYWxpemF0aW9uLlNlcmlhbGl6YWJsZQ0KDQovKioNCiAqIFJvb20g5a6e5L2T57G777yM5Luj6KGo6K++56iL5ZKM5ZGo5pWw55qE5YWz6IGU5pWw5o2u6KGo44CCDQogKiDlroPop6PlhrPkuobor77nqIvlkozlkajmlbDkuYvpl7TnmoTlpJrlr7nlpJrlhbPns7vjgIINCiAqLw0KQFNlcmlhbGl6YWJsZQ0KQEVudGl0eSgNCiAgICB0YWJsZU5hbWUgPSAiY291cnNlX3dlZWtzIiwNCiAgICAvLyDogZTlkIjkuLvplK7vvIznoa7kv53mr4/lr7nlhbPogZTmmK/llK/kuIDnmoQNCiAgICBwcmltYXJ5S2V5cyA9IFsiY291cnNlSWQiLCAid2Vla051bWJlciJdLA0KICAgIC8vIOWklumUru+8jOW9k+ivvueoi+iiq+WIoOmZpOaXtu+8jOWFtuWvueW6lOeahOWRqOaVsOWFs+iBlOS5n+S4gOW5tuWIoOmZpA0KICAgIGZvcmVpZ25LZXlzID0gWw0KICAgICAgICBGb3JlaWduS2V5KA0KICAgICAgICAgICAgZW50aXR5ID0gQ291cnNlOjpjbGFzcywNCiAgICAgICAgICAgIHBhcmVudENvbHVtbnMgPSBbImlkIl0sDQogICAgICAgICAgICBjaGlsZENvbHVtbnMgPSBbImNvdXJzZUlkIl0sDQogICAgICAgICAgICBvbkRlbGV0ZSA9IEZvcmVpZ25LZXkuQ0FTQ0FERQ0KICAgICAgICApDQogICAgXSwNCiAgICAvLyDntKLlvJXvvIzku6Xmj5Dpq5jmn6Xor6LmgKfog70NCiAgICBpbmRpY2VzID0gW0luZGV4KHZhbHVlID0gWyJjb3Vyc2VJZCJdKSwgSW5kZXgodmFsdWUgPSBbIndlZWtOdW1iZXIiXSldDQopDQpkYXRhIGNsYXNzIENvdXJzZVdlZWsoDQogICAgdmFsIGNvdXJzZUlkOiBTdHJpbmcsIC8vIOivvueoi+eahOWUr+S4gOagh+ivhuespg0KICAgIHZhbCB3ZWVrTnVtYmVyOiBJbnQgICAvLyDor77nqIvmiYDlnKjnmoTlkajmlbANCik=
+package com.xingheyuzhuan.shiguangschedule.data.db.main
+
+import androidx.room3.Entity
+import androidx.room3.ForeignKey
+import androidx.room3.Index
+import kotlinx.serialization.Serializable
+
+/**
+ * Room 实体类，代表课程和周数的关联数据表。
+ * 它解决了课程和周数之间的多对多关系。
+ */
+@Serializable
+@Entity(
+    tableName = "course_weeks",
+    // 联合主键，确保每对关联是唯一的
+    primaryKeys = ["courseId", "weekNumber"],
+    // 外键，当课程被删除时，其对应的周数关联也一并删除
+    foreignKeys = [
+        ForeignKey(
+            entity = Course::class,
+            parentColumns = ["id"],
+            childColumns = ["courseId"],
+            onDelete = ForeignKey.CASCADE
+        )
+    ],
+    // 索引，以提高查询性能
+    indices = [Index(value = ["courseId"]), Index(value = ["weekNumber"])]
+)
+data class CourseWeek(
+    val courseId: String, // 课程的唯一标识符
+    val weekNumber: Int   // 课程所在的周数
+)

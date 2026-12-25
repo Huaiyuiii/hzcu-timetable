@@ -1,1 +1,38 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLmNvbXBvbmVudHMNCg0KaW1wb3J0IGFuZHJvaWQuY29udGVudC5JbnRlbnQNCmltcG9ydCBhbmRyb2lkeC5jb3JlLmNvbnRlbnQuRmlsZVByb3ZpZGVyDQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLnJ1bkJsb2NraW5nDQppbXBvcnQgb2tpby5QYXRoLkNvbXBhbmlvbi50b1BhdGgNCmltcG9ydCBvcmcuamV0YnJhaW5zLmNvbXBvc2UucmVzb3VyY2VzLmdldFN0cmluZw0KaW1wb3J0IG9yZy5rb2luLmNvcmUuY29udGV4dC5HbG9iYWxDb250ZXh0DQppbXBvcnQgc2hpZ3VhbmdzY2hlZHVsZS5zaGFyZWQuZ2VuZXJhdGVkLnJlc291cmNlcy5SZXMNCmltcG9ydCBzaGlndWFuZ3NjaGVkdWxlLnNoYXJlZC5nZW5lcmF0ZWQucmVzb3VyY2VzLmFjdGlvbl9zaGFyZQ0KDQphY3R1YWwgZnVuIHBsYXRmb3JtU2hhcmVGaWxlKGZpbGVQYXRoOiBTdHJpbmcsIG1pbWVUeXBlOiBTdHJpbmcpIHsNCiAgICB2YWwgY29udGV4dCA9IEdsb2JhbENvbnRleHQuZ2V0KCkuZ2V0PGFuZHJvaWQuY29udGVudC5Db250ZXh0PigpDQoNCiAgICB2YWwgZmlsZSA9IGZpbGVQYXRoLnRvUGF0aCgpLnRvRmlsZSgpDQogICAgaWYgKCFmaWxlLmV4aXN0cygpKSByZXR1cm4NCg0KICAgIHZhbCB1cmkgPSBGaWxlUHJvdmlkZXIuZ2V0VXJpRm9yRmlsZSgNCiAgICAgICAgY29udGV4dCwNCiAgICAgICAgIiR7Y29udGV4dC5wYWNrYWdlTmFtZX0uZmlsZXByb3ZpZGVyIiwNCiAgICAgICAgZmlsZQ0KICAgICkNCg0KICAgIHZhbCBzaGFyZUludGVudCA9IEludGVudCgpLmFwcGx5IHsNCiAgICAgICAgYWN0aW9uID0gSW50ZW50LkFDVElPTl9TRU5EDQogICAgICAgIHB1dEV4dHJhKEludGVudC5FWFRSQV9TVFJFQU0sIHVyaSkNCiAgICAgICAgdHlwZSA9IG1pbWVUeXBlDQogICAgICAgIGFkZEZsYWdzKEludGVudC5GTEFHX0dSQU5UX1JFQURfVVJJX1BFUk1JU1NJT04pDQogICAgICAgIGFkZEZsYWdzKEludGVudC5GTEFHX0FDVElWSVRZX05FV19UQVNLKQ0KICAgIH0NCg0KICAgIHZhbCBjaG9vc2VyVGl0bGUgPSBydW5CbG9ja2luZyB7IGdldFN0cmluZyhSZXMuc3RyaW5nLmFjdGlvbl9zaGFyZSkgfQ0KDQogICAgdmFsIGNob29zZXIgPSBJbnRlbnQuY3JlYXRlQ2hvb3NlcihzaGFyZUludGVudCwgY2hvb3NlclRpdGxlKS5hcHBseSB7DQogICAgICAgIGFkZEZsYWdzKEludGVudC5GTEFHX0FDVElWSVRZX05FV19UQVNLKQ0KICAgIH0NCiAgICBjb250ZXh0LnN0YXJ0QWN0aXZpdHkoY2hvb3NlcikNCn0=
+package com.xingheyuzhuan.shiguangschedule.ui.components
+
+import android.content.Intent
+import androidx.core.content.FileProvider
+import kotlinx.coroutines.runBlocking
+import okio.Path.Companion.toPath
+import org.jetbrains.compose.resources.getString
+import org.koin.core.context.GlobalContext
+import shiguangschedule.shared.generated.resources.Res
+import shiguangschedule.shared.generated.resources.action_share
+
+actual fun platformShareFile(filePath: String, mimeType: String) {
+    val context = GlobalContext.get().get<android.content.Context>()
+
+    val file = filePath.toPath().toFile()
+    if (!file.exists()) return
+
+    val uri = FileProvider.getUriForFile(
+        context,
+        "${context.packageName}.fileprovider",
+        file
+    )
+
+    val shareIntent = Intent().apply {
+        action = Intent.ACTION_SEND
+        putExtra(Intent.EXTRA_STREAM, uri)
+        type = mimeType
+        addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
+        addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+    }
+
+    val chooserTitle = runBlocking { getString(Res.string.action_share) }
+
+    val chooser = Intent.createChooser(shareIntent, chooserTitle).apply {
+        addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+    }
+    context.startActivity(chooser)
+}

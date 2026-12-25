@@ -1,1 +1,238 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLndpZGdldC50aW55DQoNCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ29udGV4dA0KaW1wb3J0IGFuZHJvaWQuY29udGVudC5yZXMuQ29sb3JTdGF0ZUxpc3QNCmltcG9ydCBhbmRyb2lkLm9zLkJ1aWxkDQppbXBvcnQgYW5kcm9pZC51dGlsLlR5cGVkVmFsdWUNCmltcG9ydCBhbmRyb2lkLnZpZXcuVmlldw0KaW1wb3J0IGFuZHJvaWQud2lkZ2V0LlJlbW90ZVZpZXdzDQppbXBvcnQgYW5kcm9pZHguYW5ub3RhdGlvbi5Db2xvckludA0KaW1wb3J0IGFuZHJvaWR4LmFubm90YXRpb24uRmxvYXRSYW5nZQ0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ3JhcGhpY3MuQ29sb3INCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdyYXBoaWNzLnRvQXJnYg0KaW1wb3J0IGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUuUg0KaW1wb3J0IGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUuZGF0YS5tb2RlbC5zY2hlZHVsZV9zdHlsZS5XaWRnZXRUaGVtZU1vZGVQcm90bw0KaW1wb3J0IGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUudG9vbC5jcmVhdGVNYXRlcmlhbEtvbG9yU2NoZW1lDQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS53aWRnZXQuV2lkZ2V0Q291cnNlUHJvdG8NCmltcG9ydCBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLndpZGdldC5XaWRnZXRTbmFwc2hvdA0KDQovKioNCiAqIOi/t+S9oOivvueoi+WNoeeJh+a4suafk+WZqO+8iOeUqOS6jiBTdGFja1ZpZXcg5a2Q6aG577yJDQogKi8NCm9iamVjdCBUaW55Q291cnNlQ2FyZFJlbmRlcmVyIHsNCg0KICAgIC8qKg0KICAgICAqIOaehOW7uuWNleW8oOivvueoi+WNoeeJhyBSZW1vdGVWaWV3cw0KICAgICAqLw0KICAgIGZ1biBidWlsZENvdXJzZUNhcmQoDQogICAgICAgIGNvbnRleHQ6IENvbnRleHQsDQogICAgICAgIHNuYXBzaG90OiBXaWRnZXRTbmFwc2hvdCwNCiAgICAgICAgY291cnNlOiBXaWRnZXRDb3Vyc2VQcm90bywNCiAgICAgICAgcmVtYWluaW5nQ291bnQ6IEludA0KICAgICk6IFJlbW90ZVZpZXdzIHsNCiAgICAgICAgdmFsIGNhcmRSdiA9IFJlbW90ZVZpZXdzKGNvbnRleHQucGFja2FnZU5hbWUsIFIubGF5b3V0LndpZGdldF90aW55X2l0ZW0pDQoNCiAgICAgICAgLy8gMS4g5bqU55So5bCP57uE5Lu25Li76aKY5qC35byP5LiO5a2X5L2T57yp5pS+DQogICAgICAgIGFwcGx5V2lkZ2V0U3R5bGUoY2FyZFJ2LCBzbmFwc2hvdCkNCg0KICAgICAgICAvLyAyLiDorr7nva7or77nqIvlkI3np7DkuI7ml7bpl7QNCiAgICAgICAgY2FyZFJ2LnNldFRleHRWaWV3VGV4dChSLmlkLnR2X2NvdXJzZV9uYW1lLCBjb3Vyc2UubmFtZSkNCiAgICAgICAgY2FyZFJ2LnNldFRleHRWaWV3VGV4dChSLmlkLnR2X2NvdXJzZV9uYW1lX2RhcmssIGNvdXJzZS5uYW1lKQ0KDQogICAgICAgIHZhbCB0aW1lVGV4dCA9ICIke2NvdXJzZS5zdGFydF90aW1lLnRha2UoNSl9IC0gJHtjb3Vyc2UuZW5kX3RpbWUudGFrZSg1KX0iDQogICAgICAgIGNhcmRSdi5zZXRUZXh0Vmlld1RleHQoUi5pZC50dl9jb3Vyc2VfdGltZSwgdGltZVRleHQpDQogICAgICAgIGNhcmRSdi5zZXRUZXh0Vmlld1RleHQoUi5pZC50dl9jb3Vyc2VfdGltZV9kYXJrLCB0aW1lVGV4dCkNCg0KICAgICAgICAvLyAzLiDorr7nva7or77nqIvlnLDngrnvvIjoi6XpmpDol4/miJbkuLrnqbrliJnpmpDol4/mjqfku7bvvIkNCiAgICAgICAgdmFsIGhpZGVMb2NhdGlvbiA9IHNuYXBzaG90LnN0eWxlPy53aWRnZXRfc3R5bGU/LmhpZGVfbG9jYXRpb24gPzogZmFsc2UNCiAgICAgICAgaWYgKGhpZGVMb2NhdGlvbiB8fCBjb3Vyc2UucG9zaXRpb24uaXNCbGFuaygpKSB7DQogICAgICAgICAgICBjYXJkUnYuc2V0Vmlld1Zpc2liaWxpdHkoUi5pZC50dl9jb3Vyc2VfcG9zaXRpb24sIFZpZXcuR09ORSkNCiAgICAgICAgICAgIGNhcmRSdi5zZXRWaWV3VmlzaWJpbGl0eShSLmlkLnR2X2NvdXJzZV9wb3NpdGlvbl9kYXJrLCBWaWV3LkdPTkUpDQogICAgICAgIH0gZWxzZSB7DQogICAgICAgICAgICBjYXJkUnYuc2V0VGV4dFZpZXdUZXh0KFIuaWQudHZfY291cnNlX3Bvc2l0aW9uLCBjb3Vyc2UucG9zaXRpb24pDQogICAgICAgICAgICBjYXJkUnYuc2V0Vmlld1Zpc2liaWxpdHkoUi5pZC50dl9jb3Vyc2VfcG9zaXRpb24sIFZpZXcuVklTSUJMRSkNCiAgICAgICAgICAgIGNhcmRSdi5zZXRUZXh0Vmlld1RleHQoUi5pZC50dl9jb3Vyc2VfcG9zaXRpb25fZGFyaywgY291cnNlLnBvc2l0aW9uKQ0KICAgICAgICAgICAgY2FyZFJ2LnNldFZpZXdWaXNpYmlsaXR5KFIuaWQudHZfY291cnNlX3Bvc2l0aW9uX2RhcmssIFZpZXcuVklTSUJMRSkNCiAgICAgICAgfQ0KDQogICAgICAgIC8vIDQuIOiuvue9ruWJqeS9meivvueoi+inkuagh+aVsOmHjw0KICAgICAgICB2YWwgcmVtYWluaW5nU3RyID0gcmVtYWluaW5nQ291bnQudG9TdHJpbmcoKQ0KICAgICAgICBjYXJkUnYuc2V0VGV4dFZpZXdUZXh0KFIuaWQudHZfcmVtYWluaW5nX2NvdW50LCByZW1haW5pbmdTdHIpDQogICAgICAgIGNhcmRSdi5zZXRUZXh0Vmlld1RleHQoUi5pZC50dl9yZW1haW5pbmdfY291bnRfZGFyaywgcmVtYWluaW5nU3RyKQ0KDQogICAgICAgIC8vIDUuIOiuvue9ruivvueoi+S4u+mimOawlOazoeminOiJsg0KICAgICAgICB2YWwgY29sb3JJbnQgPSBjb3Vyc2UuY29sb3JfaW50DQogICAgICAgIHZhbCBjb2xvclBhaXIgPSBzbmFwc2hvdC5zdHlsZT8uY291cnNlX2NvbG9yX21hcHM/LmdldE9yTnVsbChjb2xvckludCkNCg0KICAgICAgICBpZiAoY29sb3JQYWlyICE9IG51bGwpIHsNCiAgICAgICAgICAgIHZhbCB0aGVtZU1vZGUgPSBzbmFwc2hvdC5zdHlsZT8ud2lkZ2V0X3N0eWxlPy50aGVtZV9tb2RlDQoNCiAgICAgICAgICAgIHZhbCBpc0RhcmtGb3JMaWdodElkID0gd2hlbiAodGhlbWVNb2RlKSB7DQogICAgICAgICAgICAgICAgV2lkZ2V0VGhlbWVNb2RlUHJvdG8uV0lER0VUX1RIRU1FX0RBUksgLT4gdHJ1ZQ0KICAgICAgICAgICAgICAgIGVsc2UgLT4gZmFsc2UNCiAgICAgICAgICAgIH0NCiAgICAgICAgICAgIHZhbCBpc0RhcmtGb3JEYXJrSWQgPSB3aGVuICh0aGVtZU1vZGUpIHsNCiAgICAgICAgICAgICAgICBXaWRnZXRUaGVtZU1vZGVQcm90by5XSURHRVRfVEhFTUVfTElHSFQgLT4gZmFsc2UNCiAgICAgICAgICAgICAgICBlbHNlIC0+IHRydWUNCiAgICAgICAgICAgIH0NCg0KICAgICAgICAgICAgLy8g5bi46KeE6KeG5Zu+5rCU5rOh6aKc6Imy6K6+572uDQogICAgICAgICAgICB2YWwgdGFyZ2V0Q29sb3JMaWdodCA9IChpZiAoaXNEYXJrRm9yTGlnaHRJZCkgY29sb3JQYWlyLmRhcmtfY29sb3IgZWxzZSBjb2xvclBhaXIubGlnaHRfY29sb3IpLnRvSW50KCkNCiAgICAgICAgICAgIGNhcmRSdi5zZXRWaWV3VmlzaWJpbGl0eShSLmlkLmJ1YmJsZV9iZ19pbWFnZSwgVmlldy5WSVNJQkxFKQ0KICAgICAgICAgICAgc2V0QnViYmxlVGludChjYXJkUnYsIFIuaWQuYnViYmxlX2JnX2ltYWdlLCB0YXJnZXRDb2xvckxpZ2h0KQ0KDQogICAgICAgICAgICAvLyDmmpfoibLop4blm77msJTms6HpopzoibLorr7nva4NCiAgICAgICAgICAgIHZhbCB0YXJnZXRDb2xvckRhcmsgPSAoaWYgKGlzRGFya0ZvckRhcmtJZCkgY29sb3JQYWlyLmRhcmtfY29sb3IgZWxzZSBjb2xvclBhaXIubGlnaHRfY29sb3IpLnRvSW50KCkNCiAgICAgICAgICAgIGNhcmRSdi5zZXRWaWV3VmlzaWJpbGl0eShSLmlkLmJ1YmJsZV9iZ19pbWFnZV9kYXJrLCBWaWV3LlZJU0lCTEUpDQogICAgICAgICAgICBzZXRCdWJibGVUaW50KGNhcmRSdiwgUi5pZC5idWJibGVfYmdfaW1hZ2VfZGFyaywgdGFyZ2V0Q29sb3JEYXJrKQ0KICAgICAgICB9DQoNCiAgICAgICAgcmV0dXJuIGNhcmRSdg0KICAgIH0NCg0KICAgIC8qKg0KICAgICAqIOiuvue9ruawlOazoeedgOiJsg0KICAgICAqLw0KICAgIHByaXZhdGUgZnVuIHNldEJ1YmJsZVRpbnQocnY6IFJlbW90ZVZpZXdzLCB2aWV3SWQ6IEludCwgY29sb3JJbnQ6IEludCkgew0KICAgICAgICBpZiAoQnVpbGQuVkVSU0lPTi5TREtfSU5UID49IEJ1aWxkLlZFUlNJT05fQ09ERVMuUykgew0KICAgICAgICAgICAgcnYuc2V0Q29sb3JTdGF0ZUxpc3QoDQogICAgICAgICAgICAgICAgdmlld0lkLA0KICAgICAgICAgICAgICAgICJzZXRJbWFnZVRpbnRMaXN0IiwNCiAgICAgICAgICAgICAgICBDb2xvclN0YXRlTGlzdC52YWx1ZU9mKGNvbG9ySW50KQ0KICAgICAgICAgICAgKQ0KICAgICAgICB9IGVsc2Ugew0KICAgICAgICAgICAgcnYuc2V0SW50KHZpZXdJZCwgInNldENvbG9yRmlsdGVyIiwgY29sb3JJbnQpDQogICAgICAgIH0NCiAgICB9DQoNCiAgICAvKioNCiAgICAgKiDop6PmnpDkuLvpopjphY3nva7lubbliIbliKvlupTnlKjkuo7luLjop4TkuI7mmpfoibLop4blm77mjqfku7YNCiAgICAgKi8NCiAgICBwcml2YXRlIGZ1biBhcHBseVdpZGdldFN0eWxlKHJ2OiBSZW1vdGVWaWV3cywgc25hcHNob3Q6IFdpZGdldFNuYXBzaG90KSB7DQogICAgICAgIHZhbCB3aWRnZXRTdHlsZSA9IHNuYXBzaG90LnN0eWxlPy53aWRnZXRfc3R5bGUNCg0KICAgICAgICB2YWwgYWxwaGFQZXJjZW50OiBGbG9hdCA9IHdpZGdldFN0eWxlPy5iYWNrZ3JvdW5kX2FscGhhID86IDEuMGYNCiAgICAgICAgdmFsIGZvbnRTY2FsZTogRmxvYXQgPSB3aWRnZXRTdHlsZT8uZm9udF9zY2FsZSA/OiAxLjBmDQogICAgICAgIHZhbCB0aGVtZU1vZGUgPSB3aWRnZXRTdHlsZT8udGhlbWVfbW9kZQ0KDQogICAgICAgIC8vIOebtOaOpeaPkOWPluWPr+epuueahCBzZWVkX2NvbG9y77yI5pyq6YWN572u5pe25Li6IG51bGzvvIkNCiAgICAgICAgdmFsIHNlZWRDb2xvckxvbmcgPSB3aWRnZXRTdHlsZT8uc2VlZF9jb2xvcg0KDQogICAgICAgIHZhbCBpc0RhcmtGb3JMaWdodElkID0gd2hlbiAodGhlbWVNb2RlKSB7DQogICAgICAgICAgICBXaWRnZXRUaGVtZU1vZGVQcm90by5XSURHRVRfVEhFTUVfREFSSyAtPiB0cnVlDQogICAgICAgICAgICBlbHNlIC0+IGZhbHNlDQogICAgICAgIH0NCiAgICAgICAgdmFsIGlzRGFya0ZvckRhcmtJZCA9IHdoZW4gKHRoZW1lTW9kZSkgew0KICAgICAgICAgICAgV2lkZ2V0VGhlbWVNb2RlUHJvdG8uV0lER0VUX1RIRU1FX0xJR0hUIC0+IGZhbHNlDQogICAgICAgICAgICBlbHNlIC0+IHRydWUNCiAgICAgICAgfQ0KDQogICAgICAgIC8vIOW6lOeUqOW4uOinhOS6ruiJsuW4g+WxgOagt+W8jw0KICAgICAgICBhcHBseVN0eWxlRm9yR3JvdXAoDQogICAgICAgICAgICBydiA9IHJ2LA0KICAgICAgICAgICAgaXNEYXJrTW9kZSA9IGlzRGFya0ZvckxpZ2h0SWQsDQogICAgICAgICAgICBzZWVkQ29sb3JMb25nID0gc2VlZENvbG9yTG9uZywNCiAgICAgICAgICAgIGFscGhhUGVyY2VudCA9IGFscGhhUGVyY2VudCwNCiAgICAgICAgICAgIGZvbnRTY2FsZSA9IGZvbnRTY2FsZSwNCiAgICAgICAgICAgIGNhcmRCZ0lkID0gUi5pZC5jYXJkX2JnX2ltYWdlLA0KICAgICAgICAgICAgY291cnNlTmFtZUlkID0gUi5pZC50dl9jb3Vyc2VfbmFtZSwNCiAgICAgICAgICAgIHJlbWFpbmluZ0NvdW50SWQgPSBSLmlkLnR2X3JlbWFpbmluZ19jb3VudCwNCiAgICAgICAgICAgIGNvdXJzZVRpbWVJZCA9IFIuaWQudHZfY291cnNlX3RpbWUsDQogICAgICAgICAgICBjb3Vyc2VQb3NpdGlvbklkID0gUi5pZC50dl9jb3Vyc2VfcG9zaXRpb24NCiAgICAgICAgKQ0KDQogICAgICAgIC8vIOW6lOeUqOaal+iJsuW4g+WxgOagt+W8jw0KICAgICAgICBhcHBseVN0eWxlRm9yR3JvdXAoDQogICAgICAgICAgICBydiA9IHJ2LA0KICAgICAgICAgICAgaXNEYXJrTW9kZSA9IGlzRGFya0ZvckRhcmtJZCwNCiAgICAgICAgICAgIHNlZWRDb2xvckxvbmcgPSBzZWVkQ29sb3JMb25nLA0KICAgICAgICAgICAgYWxwaGFQZXJjZW50ID0gYWxwaGFQZXJjZW50LA0KICAgICAgICAgICAgZm9udFNjYWxlID0gZm9udFNjYWxlLA0KICAgICAgICAgICAgY2FyZEJnSWQgPSBSLmlkLmNhcmRfYmdfaW1hZ2VfZGFyaywNCiAgICAgICAgICAgIGNvdXJzZU5hbWVJZCA9IFIuaWQudHZfY291cnNlX25hbWVfZGFyaywNCiAgICAgICAgICAgIHJlbWFpbmluZ0NvdW50SWQgPSBSLmlkLnR2X3JlbWFpbmluZ19jb3VudF9kYXJrLA0KICAgICAgICAgICAgY291cnNlVGltZUlkID0gUi5pZC50dl9jb3Vyc2VfdGltZV9kYXJrLA0KICAgICAgICAgICAgY291cnNlUG9zaXRpb25JZCA9IFIuaWQudHZfY291cnNlX3Bvc2l0aW9uX2RhcmsNCiAgICAgICAgKQ0KICAgIH0NCg0KICAgIC8qKg0KICAgICAqIOiuvue9ruagt+W8j+e7hOeahOiDjOaZr+minOiJsuOAgeaWh+acrOminOiJsuS4juWtl+S9k+e8qeaUvg0KICAgICAqLw0KICAgIHByaXZhdGUgZnVuIGFwcGx5U3R5bGVGb3JHcm91cCgNCiAgICAgICAgcnY6IFJlbW90ZVZpZXdzLA0KICAgICAgICBpc0RhcmtNb2RlOiBCb29sZWFuLA0KICAgICAgICBzZWVkQ29sb3JMb25nOiBMb25nPywNCiAgICAgICAgYWxwaGFQZXJjZW50OiBGbG9hdCwNCiAgICAgICAgZm9udFNjYWxlOiBGbG9hdCwNCiAgICAgICAgY2FyZEJnSWQ6IEludCwNCiAgICAgICAgY291cnNlTmFtZUlkOiBJbnQsDQogICAgICAgIHJlbWFpbmluZ0NvdW50SWQ6IEludCwNCiAgICAgICAgY291cnNlVGltZUlkOiBJbnQsDQogICAgICAgIGNvdXJzZVBvc2l0aW9uSWQ6IEludA0KICAgICkgew0KICAgICAgICAvLyDmoLnmja4gc2VlZENvbG9yTG9uZyDmmK/lkKbkuLrnqbrpgInmi6nnlJ/miJAgU2NoZW1lIOeahOaWueW8j++8iOS4jeS8oCBzZWVkQ29sb3Ig5pe25L2/55So5Ye95pWw5YaF6YOo6buY6K6k5Y+C5pWw77yJDQogICAgICAgIHZhbCBzY2hlbWUgPSBpZiAoc2VlZENvbG9yTG9uZyAhPSBudWxsKSB7DQogICAgICAgICAgICBjcmVhdGVNYXRlcmlhbEtvbG9yU2NoZW1lKGRhcmtUaGVtZSA9IGlzRGFya01vZGUsIHNlZWRDb2xvciA9IENvbG9yKHNlZWRDb2xvckxvbmcpKQ0KICAgICAgICB9IGVsc2Ugew0KICAgICAgICAgICAgY3JlYXRlTWF0ZXJpYWxLb2xvclNjaGVtZShkYXJrVGhlbWUgPSBpc0RhcmtNb2RlKQ0KICAgICAgICB9DQoNCiAgICAgICAgdmFsIGJhc2VCZ0NvbG9yOiBJbnQNCiAgICAgICAgdmFsIHByaW1hcnlUZXh0Q29sb3I6IEludA0KICAgICAgICB2YWwgc2Vjb25kYXJ5VGV4dENvbG9yOiBJbnQNCg0KICAgICAgICBpZiAoc2VlZENvbG9yTG9uZyA9PSBudWxsKSB7DQogICAgICAgICAgICAvLyAxLiDpu5jorqTmnoHnroDmqKHlvI/vvJpTdXJmYWNlIOivreS5ie+8iOiDjOaZr+aegeeugOm7keeZveeBsO+8jOagh+mimOS4juWJr+agh+mimOmdoCBvblN1cmZhY2Ug5LiOIG9uU3VyZmFjZVZhcmlhbnQg5Yy65YiG77yJDQogICAgICAgICAgICBiYXNlQmdDb2xvciA9IHNjaGVtZS5zdXJmYWNlQ29udGFpbmVyLnRvQXJnYigpDQogICAgICAgICAgICBwcmltYXJ5VGV4dENvbG9yID0gc2NoZW1lLm9uU3VyZmFjZS50b0FyZ2IoKQ0KICAgICAgICAgICAgc2Vjb25kYXJ5VGV4dENvbG9yID0gc2NoZW1lLm9uU3VyZmFjZVZhcmlhbnQudG9BcmdiKCkNCiAgICAgICAgfSBlbHNlIHsNCiAgICAgICAgICAgIC8vIDIuIOS4quaAp+WumuWItuaooeW8j++8mkNvbnRhaW5lciDor63kuYnvvIjlvanoibLog4zmma/vvIzmlofmnKznu5/kuIDkvb/nlKjlr7nlupQgb25Db250YWluZXIg5L+d6K+B5Y+v6K+75oCn77yJDQogICAgICAgICAgICBiYXNlQmdDb2xvciA9IHNjaGVtZS5wcmltYXJ5Q29udGFpbmVyLnRvQXJnYigpDQogICAgICAgICAgICB2YWwgY29udGVudENvbG9yID0gc2NoZW1lLm9uUHJpbWFyeUNvbnRhaW5lci50b0FyZ2IoKQ0KICAgICAgICAgICAgcHJpbWFyeVRleHRDb2xvciA9IGNvbnRlbnRDb2xvcg0KICAgICAgICAgICAgc2Vjb25kYXJ5VGV4dENvbG9yID0gY29udGVudENvbG9yDQogICAgICAgIH0NCg0KICAgICAgICBydi5zZXRDYXJkQmFja2dyb3VuZChjYXJkQmdJZCwgYmFzZUJnQ29sb3IsIGFscGhhUGVyY2VudCkNCg0KICAgICAgICAvLyDorr7nva7mlofmnKzpopzoibINCiAgICAgICAgcnYuc2V0VGV4dENvbG9yKGNvdXJzZU5hbWVJZCwgcHJpbWFyeVRleHRDb2xvcikNCiAgICAgICAgcnYuc2V0VGV4dENvbG9yKHJlbWFpbmluZ0NvdW50SWQsIHByaW1hcnlUZXh0Q29sb3IpDQogICAgICAgIHJ2LnNldFRleHRDb2xvcihjb3Vyc2VUaW1lSWQsIHNlY29uZGFyeVRleHRDb2xvcikNCiAgICAgICAgcnYuc2V0VGV4dENvbG9yKGNvdXJzZVBvc2l0aW9uSWQsIHNlY29uZGFyeVRleHRDb2xvcikNCg0KICAgICAgICAvLyDln7rnoYDlrZfkvZPlpKflsI/lrprkuYkgKGRwKQ0KICAgICAgICB2YWwgYmFzZUNvdXJzZU5hbWVTaXplID0gMTRmDQogICAgICAgIHZhbCBiYXNlUmVtYWluaW5nQ291bnRTaXplID0gMTRmDQogICAgICAgIHZhbCBiYXNlQ291cnNlVGltZVNpemUgPSAxMmYNCiAgICAgICAgdmFsIGJhc2VDb3Vyc2VQb3NpdGlvblNpemUgPSAxMmYNCg0KICAgICAgICAvLyDlrrnplJnlpITnkIbvvJrnoa7kv53nvKnmlL7ns7vmlbDmnInmlYgNCiAgICAgICAgdmFsIHNjYWxlID0gaWYgKGZvbnRTY2FsZSA+IDBmKSBmb250U2NhbGUgZWxzZSAxLjBmDQoNCiAgICAgICAgcnYuc2V0VGV4dFZpZXdUZXh0U2l6ZShjb3Vyc2VOYW1lSWQsIFR5cGVkVmFsdWUuQ09NUExFWF9VTklUX0RJUCwgYmFzZUNvdXJzZU5hbWVTaXplICogc2NhbGUpDQogICAgICAgIHJ2LnNldFRleHRWaWV3VGV4dFNpemUocmVtYWluaW5nQ291bnRJZCwgVHlwZWRWYWx1ZS5DT01QTEVYX1VOSVRfRElQLCBiYXNlUmVtYWluaW5nQ291bnRTaXplICogc2NhbGUpDQogICAgICAgIHJ2LnNldFRleHRWaWV3VGV4dFNpemUoY291cnNlVGltZUlkLCBUeXBlZFZhbHVlLkNPTVBMRVhfVU5JVF9ESVAsIGJhc2VDb3Vyc2VUaW1lU2l6ZSAqIHNjYWxlKQ0KICAgICAgICBydi5zZXRUZXh0Vmlld1RleHRTaXplKGNvdXJzZVBvc2l0aW9uSWQsIFR5cGVkVmFsdWUuQ09NUExFWF9VTklUX0RJUCwgYmFzZUNvdXJzZVBvc2l0aW9uU2l6ZSAqIHNjYWxlKQ0KICAgIH0NCg0KICAgIC8qKg0KICAgICAqIOiuvue9ruWNoeeJh+iDjOaZr+iJsuWPiumAj+aYjuW6pg0KICAgICAqLw0KICAgIHByaXZhdGUgZnVuIFJlbW90ZVZpZXdzLnNldENhcmRCYWNrZ3JvdW5kKA0KICAgICAgICBiZ0ltYWdlVmlld0lkOiBJbnQsDQogICAgICAgIEBDb2xvckludCBiYXNlQ29sb3I6IEludCwNCiAgICAgICAgQEZsb2F0UmFuZ2UoZnJvbSA9IDAuMCwgdG8gPSAxLjApIGFscGhhUGVyY2VudDogRmxvYXQNCiAgICApIHsNCiAgICAgICAgaWYgKEJ1aWxkLlZFUlNJT04uU0RLX0lOVCA+PSBCdWlsZC5WRVJTSU9OX0NPREVTLlMpIHsNCiAgICAgICAgICAgIHRoaXMuc2V0Q29sb3JTdGF0ZUxpc3QoYmdJbWFnZVZpZXdJZCwgInNldEltYWdlVGludExpc3QiLCBDb2xvclN0YXRlTGlzdC52YWx1ZU9mKGJhc2VDb2xvcikpDQogICAgICAgIH0gZWxzZSB7DQogICAgICAgICAgICB0aGlzLnNldEludChiZ0ltYWdlVmlld0lkLCAic2V0Q29sb3JGaWx0ZXIiLCBiYXNlQ29sb3IpDQogICAgICAgIH0NCg0KICAgICAgICB2YWwgYWxwaGFJbnQgPSAoYWxwaGFQZXJjZW50ICogMjU1KS50b0ludCgpLmNvZXJjZUluKDAsIDI1NSkNCiAgICAgICAgdGhpcy5zZXRJbnQoYmdJbWFnZVZpZXdJZCwgInNldEltYWdlQWxwaGEiLCBhbHBoYUludCkNCiAgICB9DQp9
+package com.xingheyuzhuan.shiguangschedule.widget.tiny
+
+import android.content.Context
+import android.content.res.ColorStateList
+import android.os.Build
+import android.util.TypedValue
+import android.view.View
+import android.widget.RemoteViews
+import androidx.annotation.ColorInt
+import androidx.annotation.FloatRange
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.toArgb
+import com.xingheyuzhuan.shiguangschedule.R
+import com.xingheyuzhuan.shiguangschedule.data.model.schedule_style.WidgetThemeModeProto
+import com.xingheyuzhuan.shiguangschedule.tool.createMaterialKolorScheme
+import com.xingheyuzhuan.shiguangschedule.widget.WidgetCourseProto
+import com.xingheyuzhuan.shiguangschedule.widget.WidgetSnapshot
+
+/**
+ * 迷你课程卡片渲染器（用于 StackView 子项）
+ */
+object TinyCourseCardRenderer {
+
+    /**
+     * 构建单张课程卡片 RemoteViews
+     */
+    fun buildCourseCard(
+        context: Context,
+        snapshot: WidgetSnapshot,
+        course: WidgetCourseProto,
+        remainingCount: Int
+    ): RemoteViews {
+        val cardRv = RemoteViews(context.packageName, R.layout.widget_tiny_item)
+
+        // 1. 应用小组件主题样式与字体缩放
+        applyWidgetStyle(cardRv, snapshot)
+
+        // 2. 设置课程名称与时间
+        cardRv.setTextViewText(R.id.tv_course_name, course.name)
+        cardRv.setTextViewText(R.id.tv_course_name_dark, course.name)
+
+        val timeText = "${course.start_time.take(5)} - ${course.end_time.take(5)}"
+        cardRv.setTextViewText(R.id.tv_course_time, timeText)
+        cardRv.setTextViewText(R.id.tv_course_time_dark, timeText)
+
+        // 3. 设置课程地点（若隐藏或为空则隐藏控件）
+        val hideLocation = snapshot.style?.widget_style?.hide_location ?: false
+        if (hideLocation || course.position.isBlank()) {
+            cardRv.setViewVisibility(R.id.tv_course_position, View.GONE)
+            cardRv.setViewVisibility(R.id.tv_course_position_dark, View.GONE)
+        } else {
+            cardRv.setTextViewText(R.id.tv_course_position, course.position)
+            cardRv.setViewVisibility(R.id.tv_course_position, View.VISIBLE)
+            cardRv.setTextViewText(R.id.tv_course_position_dark, course.position)
+            cardRv.setViewVisibility(R.id.tv_course_position_dark, View.VISIBLE)
+        }
+
+        // 4. 设置剩余课程角标数量
+        val remainingStr = remainingCount.toString()
+        cardRv.setTextViewText(R.id.tv_remaining_count, remainingStr)
+        cardRv.setTextViewText(R.id.tv_remaining_count_dark, remainingStr)
+
+        // 5. 设置课程主题气泡颜色
+        val colorInt = course.color_int
+        val colorPair = snapshot.style?.course_color_maps?.getOrNull(colorInt)
+
+        if (colorPair != null) {
+            val themeMode = snapshot.style?.widget_style?.theme_mode
+
+            val isDarkForLightId = when (themeMode) {
+                WidgetThemeModeProto.WIDGET_THEME_DARK -> true
+                else -> false
+            }
+            val isDarkForDarkId = when (themeMode) {
+                WidgetThemeModeProto.WIDGET_THEME_LIGHT -> false
+                else -> true
+            }
+
+            // 常规视图气泡颜色设置
+            val targetColorLight = (if (isDarkForLightId) colorPair.dark_color else colorPair.light_color).toInt()
+            cardRv.setViewVisibility(R.id.bubble_bg_image, View.VISIBLE)
+            setBubbleTint(cardRv, R.id.bubble_bg_image, targetColorLight)
+
+            // 暗色视图气泡颜色设置
+            val targetColorDark = (if (isDarkForDarkId) colorPair.dark_color else colorPair.light_color).toInt()
+            cardRv.setViewVisibility(R.id.bubble_bg_image_dark, View.VISIBLE)
+            setBubbleTint(cardRv, R.id.bubble_bg_image_dark, targetColorDark)
+        }
+
+        return cardRv
+    }
+
+    /**
+     * 设置气泡着色
+     */
+    private fun setBubbleTint(rv: RemoteViews, viewId: Int, colorInt: Int) {
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
+            rv.setColorStateList(
+                viewId,
+                "setImageTintList",
+                ColorStateList.valueOf(colorInt)
+            )
+        } else {
+            rv.setInt(viewId, "setColorFilter", colorInt)
+        }
+    }
+
+    /**
+     * 解析主题配置并分别应用于常规与暗色视图控件
+     */
+    private fun applyWidgetStyle(rv: RemoteViews, snapshot: WidgetSnapshot) {
+        val widgetStyle = snapshot.style?.widget_style
+
+        val alphaPercent: Float = widgetStyle?.background_alpha ?: 1.0f
+        val fontScale: Float = widgetStyle?.font_scale ?: 1.0f
+        val themeMode = widgetStyle?.theme_mode
+
+        // 直接提取可空的 seed_color（未配置时为 null）
+        val seedColorLong = widgetStyle?.seed_color
+
+        val isDarkForLightId = when (themeMode) {
+            WidgetThemeModeProto.WIDGET_THEME_DARK -> true
+            else -> false
+        }
+        val isDarkForDarkId = when (themeMode) {
+            WidgetThemeModeProto.WIDGET_THEME_LIGHT -> false
+            else -> true
+        }
+
+        // 应用常规亮色布局样式
+        applyStyleForGroup(
+            rv = rv,
+            isDarkMode = isDarkForLightId,
+            seedColorLong = seedColorLong,
+            alphaPercent = alphaPercent,
+            fontScale = fontScale,
+            cardBgId = R.id.card_bg_image,
+            courseNameId = R.id.tv_course_name,
+            remainingCountId = R.id.tv_remaining_count,
+            courseTimeId = R.id.tv_course_time,
+            coursePositionId = R.id.tv_course_position
+        )
+
+        // 应用暗色布局样式
+        applyStyleForGroup(
+            rv = rv,
+            isDarkMode = isDarkForDarkId,
+            seedColorLong = seedColorLong,
+            alphaPercent = alphaPercent,
+            fontScale = fontScale,
+            cardBgId = R.id.card_bg_image_dark,
+            courseNameId = R.id.tv_course_name_dark,
+            remainingCountId = R.id.tv_remaining_count_dark,
+            courseTimeId = R.id.tv_course_time_dark,
+            coursePositionId = R.id.tv_course_position_dark
+        )
+    }
+
+    /**
+     * 设置样式组的背景颜色、文本颜色与字体缩放
+     */
+    private fun applyStyleForGroup(
+        rv: RemoteViews,
+        isDarkMode: Boolean,
+        seedColorLong: Long?,
+        alphaPercent: Float,
+        fontScale: Float,
+        cardBgId: Int,
+        courseNameId: Int,
+        remainingCountId: Int,
+        courseTimeId: Int,
+        coursePositionId: Int
+    ) {
+        // 根据 seedColorLong 是否为空选择生成 Scheme 的方式（不传 seedColor 时使用函数内部默认参数）
+        val scheme = if (seedColorLong != null) {
+            createMaterialKolorScheme(darkTheme = isDarkMode, seedColor = Color(seedColorLong))
+        } else {
+            createMaterialKolorScheme(darkTheme = isDarkMode)
+        }
+
+        val baseBgColor: Int
+        val primaryTextColor: Int
+        val secondaryTextColor: Int
+
+        if (seedColorLong == null) {
+            // 1. 默认极简模式：Surface 语义（背景极简黑白灰，标题与副标题靠 onSurface 与 onSurfaceVariant 区分）
+            baseBgColor = scheme.surfaceContainer.toArgb()
+            primaryTextColor = scheme.onSurface.toArgb()
+            secondaryTextColor = scheme.onSurfaceVariant.toArgb()
+        } else {
+            // 2. 个性定制模式：Container 语义（彩色背景，文本统一使用对应 onContainer 保证可读性）
+            baseBgColor = scheme.primaryContainer.toArgb()
+            val contentColor = scheme.onPrimaryContainer.toArgb()
+            primaryTextColor = contentColor
+            secondaryTextColor = contentColor
+        }
+
+        rv.setCardBackground(cardBgId, baseBgColor, alphaPercent)
+
+        // 设置文本颜色
+        rv.setTextColor(courseNameId, primaryTextColor)
+        rv.setTextColor(remainingCountId, primaryTextColor)
+        rv.setTextColor(courseTimeId, secondaryTextColor)
+        rv.setTextColor(coursePositionId, secondaryTextColor)
+
+        // 基础字体大小定义 (dp)
+        val baseCourseNameSize = 14f
+        val baseRemainingCountSize = 14f
+        val baseCourseTimeSize = 12f
+        val baseCoursePositionSize = 12f
+
+        // 容错处理：确保缩放系数有效
+        val scale = if (fontScale > 0f) fontScale else 1.0f
+
+        rv.setTextViewTextSize(courseNameId, TypedValue.COMPLEX_UNIT_DIP, baseCourseNameSize * scale)
+        rv.setTextViewTextSize(remainingCountId, TypedValue.COMPLEX_UNIT_DIP, baseRemainingCountSize * scale)
+        rv.setTextViewTextSize(courseTimeId, TypedValue.COMPLEX_UNIT_DIP, baseCourseTimeSize * scale)
+        rv.setTextViewTextSize(coursePositionId, TypedValue.COMPLEX_UNIT_DIP, baseCoursePositionSize * scale)
+    }
+
+    /**
+     * 设置卡片背景色及透明度
+     */
+    private fun RemoteViews.setCardBackground(
+        bgImageViewId: Int,
+        @ColorInt baseColor: Int,
+        @FloatRange(from = 0.0, to = 1.0) alphaPercent: Float
+    ) {
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
+            this.setColorStateList(bgImageViewId, "setImageTintList", ColorStateList.valueOf(baseColor))
+        } else {
+            this.setInt(bgImageViewId, "setColorFilter", baseColor)
+        }
+
+        val alphaInt = (alphaPercent * 255).toInt().coerceIn(0, 255)
+        this.setInt(bgImageViewId, "setImageAlpha", alphaInt)
+    }
+}

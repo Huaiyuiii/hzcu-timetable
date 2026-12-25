@@ -1,1 +1,4 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEudXBkYXRlDQoNCi8qKiDmoYzpnaIvaU9TIOeJiOayoeacieWuieijheWMheamguW/te+8jOi/lOWbnuWNoOS9jeeJiOacrOOAgiAqLw0KaW50ZXJuYWwgYWN0dWFsIGZ1biBjdXJyZW50QXBwVmVyc2lvbigpOiBBcHBWZXJzaW9uID0gQXBwVmVyc2lvbihjb2RlID0gMCwgbmFtZSA9ICJkZXYiKQ0K
+package com.xingheyuzhuan.shiguangschedule.data.update
+
+/** 桌面/iOS 版没有安装包概念，返回占位版本。 */
+internal actual fun currentAppVersion(): AppVersion = AppVersion(code = 0, name = "dev")

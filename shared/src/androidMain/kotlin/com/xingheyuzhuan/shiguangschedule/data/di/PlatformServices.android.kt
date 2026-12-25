@@ -1,1 +1,34 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEuZGkNCg0KaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0DQppbXBvcnQgb2tpby5QYXRoDQppbXBvcnQgb2tpby5QYXRoLkNvbXBhbmlvbi50b09raW9QYXRoDQppbXBvcnQgb3JnLmtvaW4uY29yZS5hbm5vdGF0aW9uLk5hbWVkDQppbXBvcnQgb3JnLmtvaW4uY29yZS5hbm5vdGF0aW9uLlNpbmdsZQ0KDQphY3R1YWwgb2JqZWN0IFBsYXRmb3JtRW52aXJvbm1lbnQgew0KICAgIGFjdHVhbCB2YWwgY3VycmVudFBsYXRmb3JtOiBUYXJnZXRQbGF0Zm9ybSA9IFRhcmdldFBsYXRmb3JtLkFORFJPSUQNCn0NCg0KQFNpbmdsZQ0KY2xhc3MgQW5kcm9pZEFwcFN0b3JhZ2UocHJpdmF0ZSB2YWwgY29udGV4dDogQ29udGV4dCkgOiBBcHBTdG9yYWdlIHsNCiAgICBvdmVycmlkZSB2YWwgZmlsZXNEaXI6IFBhdGgNCiAgICAgICAgZ2V0KCkgPSBjb250ZXh0LmZpbGVzRGlyLnRvT2tpb1BhdGgoKQ0KDQogICAgb3ZlcnJpZGUgdmFsIGNhY2hlRGlyOiBQYXRoDQogICAgICAgIGdldCgpID0gY29udGV4dC5jYWNoZURpci50b09raW9QYXRoKCkNCg0KICAgIG92ZXJyaWRlIGZ1biBnZXREYXRhYmFzZVBhdGgoZGJOYW1lOiBTdHJpbmcpOiBTdHJpbmcgew0KICAgICAgICByZXR1cm4gY29udGV4dC5nZXREYXRhYmFzZVBhdGgoZGJOYW1lKS5hYnNvbHV0ZVBhdGgNCiAgICB9DQp9DQoNCi8qKg0KICog5a6J5Y2T56uv5bqU55So54mI5pys5ZCN56ew5o+Q5L6bDQogKi8NCkBTaW5nbGUNCkBOYW1lZCgiQXBwVmVyc2lvbk5hbWUiKQ0KZnVuIHByb3ZpZGVBcHBWZXJzaW9uTmFtZShjb250ZXh0OiBDb250ZXh0KTogU3RyaW5nIHsNCiAgICB2YWwgcGFja2FnZUluZm8gPSBjb250ZXh0LnBhY2thZ2VNYW5hZ2VyLmdldFBhY2thZ2VJbmZvKGNvbnRleHQucGFja2FnZU5hbWUsIDApDQogICAgcmV0dXJuIHBhY2thZ2VJbmZvLnZlcnNpb25OYW1lID86ICIxLjAuMCINCn0=
+package com.xingheyuzhuan.shiguangschedule.data.di
+
+import android.content.Context
+import okio.Path
+import okio.Path.Companion.toOkioPath
+import org.koin.core.annotation.Named
+import org.koin.core.annotation.Single
+
+actual object PlatformEnvironment {
+    actual val currentPlatform: TargetPlatform = TargetPlatform.ANDROID
+}
+
+@Single
+class AndroidAppStorage(private val context: Context) : AppStorage {
+    override val filesDir: Path
+        get() = context.filesDir.toOkioPath()
+
+    override val cacheDir: Path
+        get() = context.cacheDir.toOkioPath()
+
+    override fun getDatabasePath(dbName: String): String {
+        return context.getDatabasePath(dbName).absolutePath
+    }
+}
+
+/**
+ * 安卓端应用版本名称提供
+ */
+@Single
+@Named("AppVersionName")
+fun provideAppVersionName(context: Context): String {
+    val packageInfo = context.packageManager.getPackageInfo(context.packageName, 0)
+    return packageInfo.versionName ?: "1.0.0"
+}

@@ -1,1 +1,75 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLnNjaG9vbHNlbGVjdGlvbi53ZWINCg0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuQm94DQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Db2x1bW4NCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LlNwYWNlcg0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuZmlsbE1heFNpemUNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LmhlaWdodA0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLk1hdGVyaWFsVGhlbWUNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5UZXh0DQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUucmVtZW1iZXINCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLkFsaWdubWVudA0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuTW9kaWZpZXINCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnRleHQuc3R5bGUuVGV4dEFsaWduDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS51bml0LmRwDQoNCkBDb21wb3NhYmxlDQphY3R1YWwgZnVuIFBsYXRmb3JtQmFja0hhbmRsZXIoZW5hYmxlZDogQm9vbGVhbiwgb25CYWNrOiAoKSAtPiBVbml0KSB7DQogICAgLy8gRGVza3RvcCDmoYzpnaLnq6/ml6Dnoazku7bov5Tlm57plK7vvIznqbrlrp7njrANCn0NCg0KLyoqDQogKiDmoYzpnaLnq6/ljaDkvY3mjqfliLblmajvvIzmiYDmnInmk43kvZzlnYfkuLrnqbrlrp7njrDjgIINCiAqLw0KY2xhc3MgRGVza3RvcFdlYlZpZXdDb250cm9sbGVyIDogV2ViVmlld0NvbnRyb2xsZXIgew0KICAgIG92ZXJyaWRlIHZhbCBjdXJyZW50VXJsOiBTdHJpbmcgPSAiIg0KDQogICAgb3ZlcnJpZGUgZnVuIHJlbG9hZCgpID0gVW5pdA0KICAgIG92ZXJyaWRlIGZ1biBnb0JhY2soKTogQm9vbGVhbiA9IGZhbHNlDQogICAgb3ZlcnJpZGUgZnVuIGNhbkdvQmFjaygpOiBCb29sZWFuID0gZmFsc2UNCiAgICBvdmVycmlkZSBmdW4gc2V0RGV2VG9vbHNFbmFibGVkKGVuYWJsZWQ6IEJvb2xlYW4pID0gVW5pdA0KICAgIG92ZXJyaWRlIGZ1biBleGVjdXRlU2NyaXB0KGpzQ29kZTogU3RyaW5nKSA9IFVuaXQNCiAgICBvdmVycmlkZSBmdW4gZXZhbHVhdGVKYXZhc2NyaXB0KHNjcmlwdDogU3RyaW5nLCBjYWxsYmFjazogKChTdHJpbmc/KSAtPiBVbml0KT8pIHsNCiAgICAgICAgY2FsbGJhY2s/Lmludm9rZShudWxsKQ0KICAgIH0NCn0NCg0KQENvbXBvc2FibGUNCmFjdHVhbCBmdW4gcmVtZW1iZXJXZWJWaWV3Q29udHJvbGxlcigpOiBXZWJWaWV3Q29udHJvbGxlciB7DQogICAgcmV0dXJuIHJlbWVtYmVyIHsgRGVza3RvcFdlYlZpZXdDb250cm9sbGVyKCkgfQ0KfQ0KDQpAQ29tcG9zYWJsZQ0KYWN0dWFsIGZ1biBQbGF0Zm9ybVdlYlZpZXcoDQogICAgbW9kaWZpZXI6IE1vZGlmaWVyLA0KICAgIHVybDogU3RyaW5nLA0KICAgIGlzRGVza3RvcE1vZGU6IEJvb2xlYW4sDQogICAgaXNEZXZUb29sc0VuYWJsZWQ6IEJvb2xlYW4sDQogICAgY29udHJvbGxlcjogV2ViVmlld0NvbnRyb2xsZXIsDQogICAgYnJpZGdlSGFuZGxlcjogV2ViQnJpZGdlSGFuZGxlciwNCiAgICBvblByb2dyZXNzQ2hhbmdlOiAoRmxvYXQpIC0+IFVuaXQsDQogICAgb25UaXRsZUNoYW5nZTogKFN0cmluZykgLT4gVW5pdCwNCiAgICBvbk5hdmlnYXRlVG9TY2hlZHVsZTogKCkgLT4gVW5pdCwNCiAgICBvblNzbEVycm9yOiAoaG9zdDogU3RyaW5nKSAtPiBVbml0DQopIHsNCiAgICBCb3goDQogICAgICAgIG1vZGlmaWVyID0gbW9kaWZpZXIuZmlsbE1heFNpemUoKSwNCiAgICAgICAgY29udGVudEFsaWdubWVudCA9IEFsaWdubWVudC5DZW50ZXINCiAgICApIHsNCiAgICAgICAgQ29sdW1uKGhvcml6b250YWxBbGlnbm1lbnQgPSBBbGlnbm1lbnQuQ2VudGVySG9yaXpvbnRhbGx5KSB7DQogICAgICAgICAgICBUZXh0KA0KICAgICAgICAgICAgICAgIHRleHQgPSAi5qGM6Z2i56uv572R6aG15Yqf6IO95pqC5pyq5a6e546wIiwNCiAgICAgICAgICAgICAgICBzdHlsZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS50aXRsZUxhcmdlLA0KICAgICAgICAgICAgICAgIHRleHRBbGlnbiA9IFRleHRBbGlnbi5DZW50ZXINCiAgICAgICAgICAgICkNCiAgICAgICAgICAgIFNwYWNlcihNb2RpZmllci5oZWlnaHQoOC5kcCkpDQogICAgICAgICAgICBUZXh0KA0KICAgICAgICAgICAgICAgIHRleHQgPSAi6K+35ZyoIEFuZHJvaWQg5oiWIGlPUyDorr7lpIfkuIrkvb/nlKjmraTlip/og70iLA0KICAgICAgICAgICAgICAgIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LmJvZHlNZWRpdW0sDQogICAgICAgICAgICAgICAgY29sb3IgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLm9uU3VyZmFjZVZhcmlhbnQsDQogICAgICAgICAgICAgICAgdGV4dEFsaWduID0gVGV4dEFsaWduLkNlbnRlcg0KICAgICAgICAgICAgKQ0KICAgICAgICB9DQogICAgfQ0KfQ0K
+package com.xingheyuzhuan.shiguangschedule.ui.schoolselection.web
+
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.height
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.remember
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.unit.dp
+
+@Composable
+actual fun PlatformBackHandler(enabled: Boolean, onBack: () -> Unit) {
+    // Desktop 桌面端无硬件返回键，空实现
+}
+
+/**
+ * 桌面端占位控制器，所有操作均为空实现。
+ */
+class DesktopWebViewController : WebViewController {
+    override val currentUrl: String = ""
+
+    override fun reload() = Unit
+    override fun goBack(): Boolean = false
+    override fun canGoBack(): Boolean = false
+    override fun setDevToolsEnabled(enabled: Boolean) = Unit
+    override fun executeScript(jsCode: String) = Unit
+    override fun evaluateJavascript(script: String, callback: ((String?) -> Unit)?) {
+        callback?.invoke(null)
+    }
+}
+
+@Composable
+actual fun rememberWebViewController(): WebViewController {
+    return remember { DesktopWebViewController() }
+}
+
+@Composable
+actual fun PlatformWebView(
+    modifier: Modifier,
+    url: String,
+    isDesktopMode: Boolean,
+    isDevToolsEnabled: Boolean,
+    controller: WebViewController,
+    bridgeHandler: WebBridgeHandler,
+    onProgressChange: (Float) -> Unit,
+    onTitleChange: (String) -> Unit,
+    onNavigateToSchedule: () -> Unit,
+    onSslError: (host: String) -> Unit
+) {
+    Box(
+        modifier = modifier.fillMaxSize(),
+        contentAlignment = Alignment.Center
+    ) {
+        Column(horizontalAlignment = Alignment.CenterHorizontally) {
+            Text(
+                text = "桌面端网页功能暂未实现",
+                style = MaterialTheme.typography.titleLarge,
+                textAlign = TextAlign.Center
+            )
+            Spacer(Modifier.height(8.dp))
+            Text(
+                text = "请在 Android 或 iOS 设备上使用此功能",
+                style = MaterialTheme.typography.bodyMedium,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                textAlign = TextAlign.Center
+            )
+        }
+    }
+}

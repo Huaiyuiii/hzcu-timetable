@@ -1,1 +1,12 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4NCjxhcHB3aWRnZXQtcHJvdmlkZXIgeG1sbnM6YW5kcm9pZD0iaHR0cDovL3NjaGVtYXMuYW5kcm9pZC5jb20vYXBrL3Jlcy9hbmRyb2lkIg0KICAgIGFuZHJvaWQ6bWluV2lkdGg9IjI1MGRwIg0KICAgIGFuZHJvaWQ6bWluSGVpZ2h0PSIxMTBkcCINCiAgICBhbmRyb2lkOnRhcmdldENlbGxXaWR0aD0iNCINCiAgICBhbmRyb2lkOnRhcmdldENlbGxIZWlnaHQ9IjIiDQogICAgYW5kcm9pZDp1cGRhdGVQZXJpb2RNaWxsaXM9IjAiDQogICAgYW5kcm9pZDppbml0aWFsTGF5b3V0PSJAbGF5b3V0L3dpZGdldF9sb2FkaW5nX3BsYWNlaG9sZGVyIg0KICAgIGFuZHJvaWQ6cHJldmlld0ltYWdlPSJAZHJhd2FibGUvd2lkZ2V0X3ByZXZpZXdfZG91YmxlX2RheXMiDQogICAgYW5kcm9pZDpyZXNpemVNb2RlPSJob3Jpem9udGFsfHZlcnRpY2FsIg0KICAgIGFuZHJvaWQ6d2lkZ2V0Q2F0ZWdvcnk9ImhvbWVfc2NyZWVuIj4NCjwvYXBwd2lkZ2V0LXByb3ZpZGVyPg==
+<?xml version="1.0" encoding="utf-8"?>
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    android:minWidth="250dp"
+    android:minHeight="110dp"
+    android:targetCellWidth="4"
+    android:targetCellHeight="2"
+    android:updatePeriodMillis="0"
+    android:initialLayout="@layout/widget_loading_placeholder"
+    android:previewImage="@drawable/widget_preview_double_days"
+    android:resizeMode="horizontal|vertical"
+    android:widgetCategory="home_screen">
+</appwidget-provider>

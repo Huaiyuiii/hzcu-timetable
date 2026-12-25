@@ -1,1 +1,42 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLmNvbXBvbmVudHMNCg0KaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuQml0bWFwDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5ncmFwaGljcy5JbWFnZUJpdG1hcA0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ3JhcGhpY3MuYXNBbmRyb2lkQml0bWFwDQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkRpc3BhdGNoZXJzDQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLndpdGhDb250ZXh0DQppbXBvcnQgamF2YS5pby5CeXRlQXJyYXlPdXRwdXRTdHJlYW0NCg0KLyoqDQogKiBBbmRyb2lkIOW5s+WPsOWunueOsO+8muWIqeeUqOezu+e7n+W6leWxgumpseWKqOi/m+ihjOeJqeeQhuijgeWJquW5tuebtOaOpeWOi+e8qeS4uiBCeXRlQXJyYXkg5a2X6IqC5rWBDQogKi8NCmFjdHVhbCBzdXNwZW5kIGZ1biBjcm9wSW1hZ2VCaXRtYXBOYXRpdmUoDQogICAgc291cmNlOiBJbWFnZUJpdG1hcCwNCiAgICBzcmNMZWZ0OiBJbnQsDQogICAgc3JjVG9wOiBJbnQsDQogICAgY3JvcFdpZHRoOiBJbnQsDQogICAgY3JvcEhlaWdodDogSW50DQopOiBCeXRlQXJyYXkgPSB3aXRoQ29udGV4dChEaXNwYXRjaGVycy5EZWZhdWx0KSB7DQogICAgdmFsIGFuZHJvaWRCaXRtYXAgPSBzb3VyY2UuYXNBbmRyb2lkQml0bWFwKCkNCg0KICAgIC8vIOi+ueeVjOWuieWFqOWkhOeQhu+8jOmYsuatouWdkOagh+WHuueVjOW8leWPkeW0qea6gw0KICAgIHZhbCBzYWZlTGVmdCA9IHNyY0xlZnQuY29lcmNlSW4oMCwgYW5kcm9pZEJpdG1hcC53aWR0aCAtIDEpDQogICAgdmFsIHNhZmVUb3AgPSBzcmNUb3AuY29lcmNlSW4oMCwgYW5kcm9pZEJpdG1hcC5oZWlnaHQgLSAxKQ0KICAgIHZhbCBzYWZlV2lkdGggPSBjcm9wV2lkdGguY29lcmNlQXRMZWFzdCgxKS5jb2VyY2VBdE1vc3QoYW5kcm9pZEJpdG1hcC53aWR0aCAtIHNhZmVMZWZ0KQ0KICAgIHZhbCBzYWZlSGVpZ2h0ID0gY3JvcEhlaWdodC5jb2VyY2VBdExlYXN0KDEpLmNvZXJjZUF0TW9zdChhbmRyb2lkQml0bWFwLmhlaWdodCAtIHNhZmVUb3ApDQoNCiAgICAvLyAxLiDoo4HliaogQml0bWFwDQogICAgdmFsIGNyb3BwZWRCaXRtYXAgPSBCaXRtYXAuY3JlYXRlQml0bWFwKA0KICAgICAgICBhbmRyb2lkQml0bWFwLA0KICAgICAgICBzYWZlTGVmdCwNCiAgICAgICAgc2FmZVRvcCwNCiAgICAgICAgc2FmZVdpZHRoLA0KICAgICAgICBzYWZlSGVpZ2h0DQogICAgKQ0KDQogICAgLy8gMi4g5bCG6KOB5Ymq5ZCO55qEIEJpdG1hcCDljovnvKnkuLogSlBFRyDlrZfoioLmlbDnu4Tnm7TmjqXovpPlh7rnu5kgQ29tbW9uL1ZpZXdNb2RlbA0KICAgIEJ5dGVBcnJheU91dHB1dFN0cmVhbSgpLnVzZSB7IHN0cmVhbSAtPg0KICAgICAgICBjcm9wcGVkQml0bWFwLmNvbXByZXNzKEJpdG1hcC5Db21wcmVzc0Zvcm1hdC5KUEVHLCA5MCwgc3RyZWFtKQ0KICAgICAgICBzdHJlYW0udG9CeXRlQXJyYXkoKQ0KICAgIH0NCn0=
+package com.xingheyuzhuan.shiguangschedule.ui.components
+
+import android.graphics.Bitmap
+import androidx.compose.ui.graphics.ImageBitmap
+import androidx.compose.ui.graphics.asAndroidBitmap
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
+import java.io.ByteArrayOutputStream
+
+/**
+ * Android 平台实现：利用系统底层驱动进行物理裁剪并直接压缩为 ByteArray 字节流
+ */
+actual suspend fun cropImageBitmapNative(
+    source: ImageBitmap,
+    srcLeft: Int,
+    srcTop: Int,
+    cropWidth: Int,
+    cropHeight: Int
+): ByteArray = withContext(Dispatchers.Default) {
+    val androidBitmap = source.asAndroidBitmap()
+
+    // 边界安全处理，防止坐标出界引发崩溃
+    val safeLeft = srcLeft.coerceIn(0, androidBitmap.width - 1)
+    val safeTop = srcTop.coerceIn(0, androidBitmap.height - 1)
+    val safeWidth = cropWidth.coerceAtLeast(1).coerceAtMost(androidBitmap.width - safeLeft)
+    val safeHeight = cropHeight.coerceAtLeast(1).coerceAtMost(androidBitmap.height - safeTop)
+
+    // 1. 裁剪 Bitmap
+    val croppedBitmap = Bitmap.createBitmap(
+        androidBitmap,
+        safeLeft,
+        safeTop,
+        safeWidth,
+        safeHeight
+    )
+
+    // 2. 将裁剪后的 Bitmap 压缩为 JPEG 字节数组直接输出给 Common/ViewModel
+    ByteArrayOutputStream().use { stream ->
+        croppedBitmap.compress(Bitmap.CompressFormat.JPEG, 90, stream)
+        stream.toByteArray()
+    }
+}

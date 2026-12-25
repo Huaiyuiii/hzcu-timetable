@@ -1,1 +1,310 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLmNvbXBvbmVudHMNCg0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuYW5pbWF0aW9uLkFuaW1hdGVkVmlzaWJpbGl0eQ0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuYW5pbWF0aW9uLmNvcmUudHdlZW4NCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmFuaW1hdGlvbi5mYWRlSW4NCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmFuaW1hdGlvbi5mYWRlT3V0DQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5hbmltYXRpb24uc2xpZGVJbkhvcml6b250YWxseQ0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuYW5pbWF0aW9uLnNsaWRlT3V0SG9yaXpvbnRhbGx5DQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmJhY2tncm91bmQNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkFycmFuZ2VtZW50DQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Cb3gNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkNvbHVtbg0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuZmlsbE1heFdpZHRoDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC53aWR0aEluDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLnNlbGVjdGlvbi5zZWxlY3RhYmxlDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLnNlbGVjdGlvbi5zZWxlY3RhYmxlR3JvdXANCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnNlbWFudGljcy5Sb2xlDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5QYWRkaW5nVmFsdWVzDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Sb3cNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LldpbmRvd0luc2V0cw0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuYXNQYWRkaW5nVmFsdWVzDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5maWxsTWF4SGVpZ2h0DQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5maWxsTWF4U2l6ZQ0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuaGVpZ2h0DQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5uYXZpZ2F0aW9uQmFycw0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQucGFkZGluZw0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuc2l6ZQ0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuc3RhdHVzQmFycw0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQud2luZG93SW5zZXRzUGFkZGluZw0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQud3JhcENvbnRlbnRTaXplDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLnNoYXBlLkNpcmNsZVNoYXBlDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuSWNvbg0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLk1hdGVyaWFsVGhlbWUNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5OYXZpZ2F0aW9uQmFyRGVmYXVsdHMNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5OYXZpZ2F0aW9uUmFpbA0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLk5hdmlnYXRpb25SYWlsSXRlbQ0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlN1cmZhY2UNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5UZXh0DQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuYWRhcHRpdmUuY3VycmVudFdpbmRvd0FkYXB0aXZlSW5mb1YyDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuYWRhcHRpdmUubmF2aWdhdGlvbnN1aXRlLk5hdmlnYXRpb25TdWl0ZVNjYWZmb2xkRGVmYXVsdHMNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5hZGFwdGl2ZS5uYXZpZ2F0aW9uc3VpdGUuTmF2aWdhdGlvblN1aXRlVHlwZQ0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5Db21wb3NhYmxlDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkltbXV0YWJsZQ0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5jb21wb3NpdGlvbkxvY2FsT2YNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuZ2V0VmFsdWUNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUua2V5DQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnJlbWVtYmVyDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5BbGlnbm1lbnQNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLk1vZGlmaWVyDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5kcmF3LmNsaXANCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdyYXBoaWNzLmdyYXBoaWNzTGF5ZXINCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdyYXBoaWNzLnZlY3Rvci5JbWFnZVZlY3Rvcg0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkucGxhdGZvcm0uTG9jYWxEZW5zaXR5DQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS50ZXh0LmZvbnQuRm9udFdlaWdodA0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5kcA0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5zcA0KaW1wb3J0IGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUuRGVzdGluYXRpb24NCmltcG9ydCBvcmcuamV0YnJhaW5zLmNvbXBvc2UucmVzb3VyY2VzLnN0cmluZ1Jlc291cmNlDQppbXBvcnQgb3JnLmpldGJyYWlucy5jb21wb3NlLnJlc291cmNlcy52ZWN0b3JSZXNvdXJjZQ0KaW1wb3J0IHNoaWd1YW5nc2NoZWR1bGUuc2hhcmVkLmdlbmVyYXRlZC5yZXNvdXJjZXMuUmVzDQppbXBvcnQgc2hpZ3VhbmdzY2hlZHVsZS5zaGFyZWQuZ2VuZXJhdGVkLnJlc291cmNlcy5uYXZfZXhhbXMNCmltcG9ydCBzaGlndWFuZ3NjaGVkdWxlLnNoYXJlZC5nZW5lcmF0ZWQucmVzb3VyY2VzLm5hdl9jYW1wdXNfbGlmZQ0KaW1wb3J0IHNoaWd1YW5nc2NoZWR1bGUuc2hhcmVkLmdlbmVyYXRlZC5yZXNvdXJjZXMuaG9tZV8yNHB4DQppbXBvcnQgc2hpZ3VhbmdzY2hlZHVsZS5zaGFyZWQuZ2VuZXJhdGVkLnJlc291cmNlcy5jYWxlbmRhcl90b2RheV8yNHB4DQppbXBvcnQgc2hpZ3VhbmdzY2hlZHVsZS5zaGFyZWQuZ2VuZXJhdGVkLnJlc291cmNlcy5hY2NvdW50X2NpcmNsZV8yNHB4DQppbXBvcnQgc2hpZ3VhbmdzY2hlZHVsZS5zaGFyZWQuZ2VuZXJhdGVkLnJlc291cmNlcy5hY2NvdW50X2NpcmNsZV9maWxsZWRfMjRweA0KaW1wb3J0IHNoaWd1YW5nc2NoZWR1bGUuc2hhcmVkLmdlbmVyYXRlZC5yZXNvdXJjZXMubmF2X2NvdXJzZV9zY2hlZHVsZQ0KaW1wb3J0IHNoaWd1YW5nc2NoZWR1bGUuc2hhcmVkLmdlbmVyYXRlZC5yZXNvdXJjZXMubmF2X3NldHRpbmdzDQppbXBvcnQgc2hpZ3VhbmdzY2hlZHVsZS5zaGFyZWQuZ2VuZXJhdGVkLnJlc291cmNlcy5uYXZfdG9kYXlfc2NoZWR1bGUNCmltcG9ydCBzaGlndWFuZ3NjaGVkdWxlLnNoYXJlZC5nZW5lcmF0ZWQucmVzb3VyY2VzLnZpZXdfYWdlbmRhXzI0cHgNCmltcG9ydCBzaGlndWFuZ3NjaGVkdWxlLnNoYXJlZC5nZW5lcmF0ZWQucmVzb3VyY2VzLnZpZXdfYWdlbmRhX2ZpbGxlZF8yNHB4DQppbXBvcnQgc2hpZ3VhbmdzY2hlZHVsZS5zaGFyZWQuZ2VuZXJhdGVkLnJlc291cmNlcy52aWV3X3dlZWtfMjRweA0KaW1wb3J0IHNoaWd1YW5nc2NoZWR1bGUuc2hhcmVkLmdlbmVyYXRlZC5yZXNvdXJjZXMudmlld193ZWVrX2ZpbGxlZF8yNHB4DQoNCkBJbW11dGFibGUNCnByaXZhdGUgZGF0YSBjbGFzcyBOYXZJdGVtRGF0YSgNCiAgICB2YWwgbGFiZWw6IFN0cmluZywNCiAgICB2YWwgZGVzdGluYXRpb246IERlc3RpbmF0aW9uLA0KICAgIHZhbCBzZWxlY3RlZEljb246IEltYWdlVmVjdG9yLA0KICAgIHZhbCB1bnNlbGVjdGVkSWNvbjogSW1hZ2VWZWN0b3INCikNCg0KLyoqDQogKiDlrprkuYnkuIDkuKogTG9jYWwg55So5LqO5Zyo57uE5Lu25qCR5Lit6ZqQ5byP5Lyg6YCSIFNjYWZmb2xkIOeahCBQYWRkaW5nVmFsdWVz77yMDQogKi8NCnZhbCBMb2NhbFNjYWZmb2xkUGFkZGluZyA9IGNvbXBvc2l0aW9uTG9jYWxPZiB7IFBhZGRpbmdWYWx1ZXMoMC5kcCkgfQ0KDQovKioNCiAqIOW6lemDqOaCrOa1ruWvvOiIquagj+iHqui6q+WbuuWumueahOWGheWuuemrmOW6pg0KICovDQp2YWwgQm90dG9tTmF2Q29udGVudEhlaWdodCA9IDY0LmRwDQoNCi8qKg0KICog6Ieq6YCC5bqU5a+86Iiq5qCP57uE5Lu2DQogKi8NCkBDb21wb3NhYmxlDQpmdW4gQWRhcHRpdmVOYXZpZ2F0aW9uU2NhZmZvbGQoDQogICAgY3VycmVudERlc3RpbmF0aW9uOiBEZXN0aW5hdGlvbiwNCiAgICBvblRhYlNlbGVjdGVkOiAoRGVzdGluYXRpb24pIC0+IFVuaXQsDQogICAgbW9kaWZpZXI6IE1vZGlmaWVyID0gTW9kaWZpZXIsDQogICAgc2hvd05hdmlnYXRpb246IEJvb2xlYW4gPSB0cnVlLA0KICAgIG5hdkhpZGVGcmFjdGlvblByb3ZpZGVyOiAoKSAtPiBGbG9hdCA9IHsgMGYgfSwNCiAgICBuYXZpZ2F0aW9uTW9kaWZpZXI6IE1vZGlmaWVyID0gTW9kaWZpZXIsDQogICAgY29udGVudDogQENvbXBvc2FibGUgKFBhZGRpbmdWYWx1ZXMpIC0+IFVuaXQNCikgew0KICAgIHZhbCB0b2RheUxhYmVsID0gc3RyaW5nUmVzb3VyY2UoUmVzLnN0cmluZy5uYXZfdG9kYXlfc2NoZWR1bGUpDQogICAgdmFsIGNvdXJzZUxhYmVsID0gc3RyaW5nUmVzb3VyY2UoUmVzLnN0cmluZy5uYXZfY291cnNlX3NjaGVkdWxlKQ0KICAgIHZhbCBleGFtc0xhYmVsID0gc3RyaW5nUmVzb3VyY2UoUmVzLnN0cmluZy5uYXZfZXhhbXMpDQogICAgdmFsIGV4YW1zSWNvbiA9IHZlY3RvclJlc291cmNlKFJlcy5kcmF3YWJsZS5jYWxlbmRhcl90b2RheV8yNHB4KQ0KICAgIHZhbCBjYW1wdXNMYWJlbCA9IHN0cmluZ1Jlc291cmNlKFJlcy5zdHJpbmcubmF2X2NhbXB1c19saWZlKQ0KICAgIHZhbCBjYW1wdXNJY29uID0gdmVjdG9yUmVzb3VyY2UoUmVzLmRyYXdhYmxlLmhvbWVfMjRweCkNCiAgICB2YWwgc2V0dGluZ3NMYWJlbCA9IHN0cmluZ1Jlc291cmNlKFJlcy5zdHJpbmcubmF2X3NldHRpbmdzKQ0KDQogICAgdmFsIHRvZGF5U2VsZWN0ZWRJY29uID0gdmVjdG9yUmVzb3VyY2UoUmVzLmRyYXdhYmxlLnZpZXdfYWdlbmRhX2ZpbGxlZF8yNHB4KQ0KICAgIHZhbCB0b2RheVVuc2VsZWN0ZWRJY29uID0gdmVjdG9yUmVzb3VyY2UoUmVzLmRyYXdhYmxlLnZpZXdfYWdlbmRhXzI0cHgpDQogICAgdmFsIGNvdXJzZVNlbGVjdGVkSWNvbiA9IHZlY3RvclJlc291cmNlKFJlcy5kcmF3YWJsZS52aWV3X3dlZWtfZmlsbGVkXzI0cHgpDQogICAgdmFsIGNvdXJzZVVuc2VsZWN0ZWRJY29uID0gdmVjdG9yUmVzb3VyY2UoUmVzLmRyYXdhYmxlLnZpZXdfd2Vla18yNHB4KQ0KICAgIHZhbCBzZXR0aW5nc1NlbGVjdGVkSWNvbiA9IHZlY3RvclJlc291cmNlKFJlcy5kcmF3YWJsZS5hY2NvdW50X2NpcmNsZV9maWxsZWRfMjRweCkNCiAgICB2YWwgc2V0dGluZ3NVbnNlbGVjdGVkSWNvbiA9IHZlY3RvclJlc291cmNlKFJlcy5kcmF3YWJsZS5hY2NvdW50X2NpcmNsZV8yNHB4KQ0KDQogICAgdmFsIG5hdkl0ZW1zID0gcmVtZW1iZXIoDQogICAgICAgIHRvZGF5TGFiZWwsIGNvdXJzZUxhYmVsLCBzZXR0aW5nc0xhYmVsLA0KICAgICAgICB0b2RheVNlbGVjdGVkSWNvbiwgdG9kYXlVbnNlbGVjdGVkSWNvbiwNCiAgICAgICAgY291cnNlU2VsZWN0ZWRJY29uLCBjb3Vyc2VVbnNlbGVjdGVkSWNvbiwNCiAgICAgICAgc2V0dGluZ3NTZWxlY3RlZEljb24sIHNldHRpbmdzVW5zZWxlY3RlZEljb24sIGV4YW1zTGFiZWwsIGV4YW1zSWNvbiwgY2FtcHVzTGFiZWwsIGNhbXB1c0ljb24NCiAgICApIHsNCiAgICAgICAgbGlzdE9mKA0KICAgICAgICAgICAgTmF2SXRlbURhdGEoDQogICAgICAgICAgICAgICAgbGFiZWwgPSB0b2RheUxhYmVsLA0KICAgICAgICAgICAgICAgIGRlc3RpbmF0aW9uID0gRGVzdGluYXRpb24uVG9kYXlTY2hlZHVsZSwNCiAgICAgICAgICAgICAgICBzZWxlY3RlZEljb24gPSB0b2RheVNlbGVjdGVkSWNvbiwNCiAgICAgICAgICAgICAgICB1bnNlbGVjdGVkSWNvbiA9IHRvZGF5VW5zZWxlY3RlZEljb24NCiAgICAgICAgICAgICksDQogICAgICAgICAgICBOYXZJdGVtRGF0YSgNCiAgICAgICAgICAgICAgICBsYWJlbCA9IGNvdXJzZUxhYmVsLA0KICAgICAgICAgICAgICAgIGRlc3RpbmF0aW9uID0gRGVzdGluYXRpb24uQ291cnNlU2NoZWR1bGUsDQogICAgICAgICAgICAgICAgc2VsZWN0ZWRJY29uID0gY291cnNlU2VsZWN0ZWRJY29uLA0KICAgICAgICAgICAgICAgIHVuc2VsZWN0ZWRJY29uID0gY291cnNlVW5zZWxlY3RlZEljb24NCiAgICAgICAgICAgICksDQogICAgICAgICAgICBOYXZJdGVtRGF0YShleGFtc0xhYmVsLCBEZXN0aW5hdGlvbi5NeUV4YW1zLCBleGFtc0ljb24sIGV4YW1zSWNvbiksDQogICAgICAgICAgICBOYXZJdGVtRGF0YShjYW1wdXNMYWJlbCwgRGVzdGluYXRpb24uQ2FtcHVzTGlmZSwgY2FtcHVzSWNvbiwgY2FtcHVzSWNvbiksDQogICAgICAgICAgICBOYXZJdGVtRGF0YSgNCiAgICAgICAgICAgICAgICBsYWJlbCA9IHNldHRpbmdzTGFiZWwsDQogICAgICAgICAgICAgICAgZGVzdGluYXRpb24gPSBEZXN0aW5hdGlvbi5TZXR0aW5ncywNCiAgICAgICAgICAgICAgICBzZWxlY3RlZEljb24gPSBzZXR0aW5nc1NlbGVjdGVkSWNvbiwNCiAgICAgICAgICAgICAgICB1bnNlbGVjdGVkSWNvbiA9IHNldHRpbmdzVW5zZWxlY3RlZEljb24NCiAgICAgICAgICAgICkNCiAgICAgICAgKQ0KICAgIH0NCg0KICAgIHZhbCBsYXlvdXRUeXBlID0gTmF2aWdhdGlvblN1aXRlU2NhZmZvbGREZWZhdWx0cy5jYWxjdWxhdGVGcm9tQWRhcHRpdmVJbmZvKGN1cnJlbnRXaW5kb3dBZGFwdGl2ZUluZm9WMigpKQ0KDQogICAgLy8g6I635Y+W57O757uf55qE5a6J5YWo5Yy66auY5bqmDQogICAgdmFsIHN5c3RlbUJvdHRvbUluc2V0ID0gV2luZG93SW5zZXRzLm5hdmlnYXRpb25CYXJzLmFzUGFkZGluZ1ZhbHVlcygpLmNhbGN1bGF0ZUJvdHRvbVBhZGRpbmcoKQ0KICAgIHZhbCBzdGF0dXNCYXJUb3AgPSBXaW5kb3dJbnNldHMuc3RhdHVzQmFycy5hc1BhZGRpbmdWYWx1ZXMoKS5jYWxjdWxhdGVUb3BQYWRkaW5nKCkNCg0KICAgIEJveChtb2RpZmllciA9IG1vZGlmaWVyLmZpbGxNYXhTaXplKCkpIHsNCiAgICAgICAgd2hlbiAobGF5b3V0VHlwZSkgew0KICAgICAgICAgICAgTmF2aWdhdGlvblN1aXRlVHlwZS5OYXZpZ2F0aW9uUmFpbCAtPiB7DQogICAgICAgICAgICAgICAgUm93KG1vZGlmaWVyID0gTW9kaWZpZXIuZmlsbE1heFNpemUoKSkgew0KICAgICAgICAgICAgICAgICAgICBBbmltYXRlZFZpc2liaWxpdHkoDQogICAgICAgICAgICAgICAgICAgICAgICB2aXNpYmxlID0gc2hvd05hdmlnYXRpb24sDQogICAgICAgICAgICAgICAgICAgICAgICBlbnRlciA9IHNsaWRlSW5Ib3Jpem9udGFsbHkoaW5pdGlhbE9mZnNldFggPSB7IC1pdCB9KSArIGZhZGVJbih0d2VlbigzMDApKSwNCiAgICAgICAgICAgICAgICAgICAgICAgIGV4aXQgPSBzbGlkZU91dEhvcml6b250YWxseSh0YXJnZXRPZmZzZXRYID0geyAtaXQgfSkgKyBmYWRlT3V0KHR3ZWVuKDMwMCkpDQogICAgICAgICAgICAgICAgICAgICkgew0KICAgICAgICAgICAgICAgICAgICAgICAgTmF2aWdhdGlvblJhaWwoDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgY29udGFpbmVyQ29sb3IgPSBOYXZpZ2F0aW9uQmFyRGVmYXVsdHMuY29udGFpbmVyQ29sb3IsDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci5maWxsTWF4SGVpZ2h0KCkNCiAgICAgICAgICAgICAgICAgICAgICAgICkgew0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIG5hdkl0ZW1zLmZvckVhY2ggeyBpdGVtIC0+DQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGtleShpdGVtLmRlc3RpbmF0aW9uKSB7DQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB2YWwgaXNTZWxlY3RlZCA9IGN1cnJlbnREZXN0aW5hdGlvbjo6Y2xhc3MgPT0gaXRlbS5kZXN0aW5hdGlvbjo6Y2xhc3MNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIE5hdmlnYXRpb25SYWlsSXRlbSgNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBzZWxlY3RlZCA9IGlzU2VsZWN0ZWQsDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgb25DbGljayA9IHsgaWYgKCFpc1NlbGVjdGVkKSBvblRhYlNlbGVjdGVkKGl0ZW0uZGVzdGluYXRpb24pIH0sDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgaWNvbiA9IHsNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgSWNvbigNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGltYWdlVmVjdG9yID0gaWYgKGlzU2VsZWN0ZWQpIGl0ZW0uc2VsZWN0ZWRJY29uIGVsc2UgaXRlbS51bnNlbGVjdGVkSWNvbiwNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNvbnRlbnREZXNjcmlwdGlvbiA9IGl0ZW0ubGFiZWwsDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLnNpemUoMjQuZHApDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICkNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB9LA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGxhYmVsID0geyBUZXh0KGl0ZW0ubGFiZWwsIGZvbnRTaXplID0gMTIuc3ApIH0NCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICkNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgICAgICAgICBCb3gobW9kaWZpZXIgPSBNb2RpZmllci53ZWlnaHQoMWYpKSB7DQogICAgICAgICAgICAgICAgICAgICAgICBjb250ZW50KA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIFBhZGRpbmdWYWx1ZXMoDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHRvcCA9IHN0YXR1c0JhclRvcCwNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgYm90dG9tID0gc3lzdGVtQm90dG9tSW5zZXQNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICApDQogICAgICAgICAgICAgICAgICAgICAgICApDQogICAgICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICB9DQoNCiAgICAgICAgICAgIE5hdmlnYXRpb25TdWl0ZVR5cGUuTmF2aWdhdGlvbkJhciAtPiB7DQogICAgICAgICAgICAgICAgdmFsIGRlbnNpdHkgPSBMb2NhbERlbnNpdHkuY3VycmVudA0KDQogICAgICAgICAgICAgICAgdmFsIHZlcnRpY2FsUGFkZGluZyA9IDI0LmRwDQogICAgICAgICAgICAgICAgdmFsIHRvdGFsTmF2QmFySGVpZ2h0ID0gQm90dG9tTmF2Q29udGVudEhlaWdodCArIHZlcnRpY2FsUGFkZGluZyArIHN5c3RlbUJvdHRvbUluc2V0DQogICAgICAgICAgICAgICAgdmFsIG5hdkJhclRvdGFsSGVpZ2h0UHggPSB3aXRoKGRlbnNpdHkpIHsgdG90YWxOYXZCYXJIZWlnaHQudG9QeCgpIH0NCg0KICAgICAgICAgICAgICAgIEJveChtb2RpZmllciA9IE1vZGlmaWVyLmZpbGxNYXhTaXplKCkpIHsNCiAgICAgICAgICAgICAgICAgICAgdmFsIGNhbGN1bGF0ZWRQYWRkaW5nID0gUGFkZGluZ1ZhbHVlcygNCiAgICAgICAgICAgICAgICAgICAgICAgIHRvcCA9IHN0YXR1c0JhclRvcCwNCiAgICAgICAgICAgICAgICAgICAgICAgIGJvdHRvbSA9IHRvdGFsTmF2QmFySGVpZ2h0DQogICAgICAgICAgICAgICAgICAgICkNCg0KICAgICAgICAgICAgICAgICAgICBjb250ZW50KGNhbGN1bGF0ZWRQYWRkaW5nKQ0KDQogICAgICAgICAgICAgICAgICAgIEFuaW1hdGVkVmlzaWJpbGl0eSgNCiAgICAgICAgICAgICAgICAgICAgICAgIHZpc2libGUgPSBzaG93TmF2aWdhdGlvbiwNCiAgICAgICAgICAgICAgICAgICAgICAgIGVudGVyID0gc2xpZGVJbkhvcml6b250YWxseShpbml0aWFsT2Zmc2V0WCA9IHsgLWl0IC8gMyB9LCBhbmltYXRpb25TcGVjID0gdHdlZW4oMzAwKSkgKyBmYWRlSW4odHdlZW4oMzAwKSksDQogICAgICAgICAgICAgICAgICAgICAgICBleGl0ID0gc2xpZGVPdXRIb3Jpem9udGFsbHkodGFyZ2V0T2Zmc2V0WCA9IHsgLWl0IC8gMyB9LCBhbmltYXRpb25TcGVjID0gdHdlZW4oMzAwKSkgKyBmYWRlT3V0KHR3ZWVuKDMwMCkpLA0KICAgICAgICAgICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci5hbGlnbihBbGlnbm1lbnQuQm90dG9tQ2VudGVyKQ0KICAgICAgICAgICAgICAgICAgICApIHsNCiAgICAgICAgICAgICAgICAgICAgICAgIEJveCgNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIC53cmFwQ29udGVudFNpemUoKQ0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAudGhlbihuYXZpZ2F0aW9uTW9kaWZpZXIpDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIC5ncmFwaGljc0xheWVyIHsNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZhbCBmcmFjdGlvbiA9IG5hdkhpZGVGcmFjdGlvblByb3ZpZGVyKCkNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHRyYW5zbGF0aW9uWSA9IG5hdkJhclRvdGFsSGVpZ2h0UHggKiBmcmFjdGlvbg0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgYWxwaGEgPSAoMWYgLSBmcmFjdGlvbikuY29lcmNlSW4oMGYsIDFmKQ0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIC53aW5kb3dJbnNldHNQYWRkaW5nKFdpbmRvd0luc2V0cy5uYXZpZ2F0aW9uQmFycykNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgLnBhZGRpbmcoaG9yaXpvbnRhbCA9IDEyLmRwLCB2ZXJ0aWNhbCA9IDEyLmRwKSwNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBjb250ZW50QWxpZ25tZW50ID0gQWxpZ25tZW50LkNlbnRlcg0KICAgICAgICAgICAgICAgICAgICAgICAgKSB7DQogICAgICAgICAgICAgICAgICAgICAgICAgICAgU3VyZmFjZSgNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgc2hhcGUgPSBDaXJjbGVTaGFwZSwNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgY29sb3IgPSBOYXZpZ2F0aW9uQmFyRGVmYXVsdHMuY29udGFpbmVyQ29sb3IsDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHNoYWRvd0VsZXZhdGlvbiA9IDAuZHAsDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHRvbmFsRWxldmF0aW9uID0gMy5kcA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICkgew0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBSb3coDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLndpZHRoSW4obWF4ID0gNDIwLmRwKS5maWxsTWF4V2lkdGgoKQ0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIC5wYWRkaW5nKGhvcml6b250YWwgPSA2LmRwLCB2ZXJ0aWNhbCA9IDUuZHApLnNlbGVjdGFibGVHcm91cCgpLA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgaG9yaXpvbnRhbEFycmFuZ2VtZW50ID0gQXJyYW5nZW1lbnQuc3BhY2VkQnkoMi5kcCkNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgKSB7DQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBuYXZJdGVtcy5mb3JFYWNoIHsgaXRlbSAtPg0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGtleShpdGVtLmRlc3RpbmF0aW9uKSB7DQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIEJvdHRvbU5hdlRhYigNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGl0ZW0gPSBpdGVtLA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgaXNTZWxlY3RlZCA9IGN1cnJlbnREZXN0aW5hdGlvbiA9PSBpdGVtLmRlc3RpbmF0aW9uLA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgb25TZWxlY3QgPSB7IG9uVGFiU2VsZWN0ZWQoaXRlbS5kZXN0aW5hdGlvbikgfSwNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIud2VpZ2h0KDFmKQ0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICApDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgfQ0KDQogICAgICAgICAgICBlbHNlIC0+IHsNCiAgICAgICAgICAgICAgICBjb250ZW50KA0KICAgICAgICAgICAgICAgICAgICBQYWRkaW5nVmFsdWVzKA0KICAgICAgICAgICAgICAgICAgICAgICAgdG9wID0gc3RhdHVzQmFyVG9wLA0KICAgICAgICAgICAgICAgICAgICAgICAgYm90dG9tID0gc3lzdGVtQm90dG9tSW5zZXQNCiAgICAgICAgICAgICAgICAgICAgKQ0KICAgICAgICAgICAgICAgICkNCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KICAgIH0NCn0NCg0KQENvbXBvc2FibGUNCnByaXZhdGUgZnVuIEJvdHRvbU5hdlRhYigNCiAgICBpdGVtOiBOYXZJdGVtRGF0YSwNCiAgICBpc1NlbGVjdGVkOiBCb29sZWFuLA0KICAgIG9uU2VsZWN0OiAoKSAtPiBVbml0LA0KICAgIG1vZGlmaWVyOiBNb2RpZmllciA9IE1vZGlmaWVyDQopIHsNCiAgICB2YWwgY29sb3JzID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZQ0KICAgIHZhbCBjb250ZW50Q29sb3IgPSBpZiAoaXNTZWxlY3RlZCkgY29sb3JzLm9uU2Vjb25kYXJ5Q29udGFpbmVyIGVsc2UgY29sb3JzLm9uU3VyZmFjZVZhcmlhbnQNCiAgICBDb2x1bW4oDQogICAgICAgIG1vZGlmaWVyID0gbW9kaWZpZXIuaGVpZ2h0KDU0LmRwKS5jbGlwKENpcmNsZVNoYXBlKQ0KICAgICAgICAgICAgLnNlbGVjdGFibGUoc2VsZWN0ZWQgPSBpc1NlbGVjdGVkLCBvbkNsaWNrID0gb25TZWxlY3QsIHJvbGUgPSBSb2xlLlRhYiksDQogICAgICAgIGhvcml6b250YWxBbGlnbm1lbnQgPSBBbGlnbm1lbnQuQ2VudGVySG9yaXpvbnRhbGx5LA0KICAgICAgICB2ZXJ0aWNhbEFycmFuZ2VtZW50ID0gQXJyYW5nZW1lbnQuQ2VudGVyDQogICAgKSB7DQogICAgICAgIEJveCgNCiAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIuc2l6ZSh3aWR0aCA9IDQyLmRwLCBoZWlnaHQgPSAyOC5kcCkNCiAgICAgICAgICAgICAgICAuYmFja2dyb3VuZChpZiAoaXNTZWxlY3RlZCkgY29sb3JzLnNlY29uZGFyeUNvbnRhaW5lciBlbHNlIGNvbG9ycy5zdXJmYWNlLmNvcHkoYWxwaGEgPSAwZiksIENpcmNsZVNoYXBlKSwNCiAgICAgICAgICAgIGNvbnRlbnRBbGlnbm1lbnQgPSBBbGlnbm1lbnQuQ2VudGVyDQogICAgICAgICkgew0KICAgICAgICAgICAgSWNvbigNCiAgICAgICAgICAgICAgICBpbWFnZVZlY3RvciA9IGlmIChpc1NlbGVjdGVkKSBpdGVtLnNlbGVjdGVkSWNvbiBlbHNlIGl0ZW0udW5zZWxlY3RlZEljb24sDQogICAgICAgICAgICAgICAgY29udGVudERlc2NyaXB0aW9uID0gbnVsbCwNCiAgICAgICAgICAgICAgICB0aW50ID0gY29udGVudENvbG9yLA0KICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIuc2l6ZSgyMC5kcCkNCiAgICAgICAgICAgICkNCiAgICAgICAgfQ0KICAgICAgICBUZXh0KA0KICAgICAgICAgICAgdGV4dCA9IGl0ZW0ubGFiZWwsDQogICAgICAgICAgICBjb2xvciA9IGNvbnRlbnRDb2xvciwNCiAgICAgICAgICAgIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LmxhYmVsU21hbGwsDQogICAgICAgICAgICBmb250V2VpZ2h0ID0gaWYgKGlzU2VsZWN0ZWQpIEZvbnRXZWlnaHQuU2VtaUJvbGQgZWxzZSBGb250V2VpZ2h0Lk5vcm1hbCwNCiAgICAgICAgICAgIG1heExpbmVzID0gMSwNCiAgICAgICAgICAgIHNvZnRXcmFwID0gZmFsc2UNCiAgICAgICAgKQ0KICAgIH0NCn0NCg==
+package com.xingheyuzhuan.shiguangschedule.ui.components
+
+import androidx.compose.animation.AnimatedVisibility
+import androidx.compose.animation.core.tween
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
+import androidx.compose.animation.slideInHorizontally
+import androidx.compose.animation.slideOutHorizontally
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.widthIn
+import androidx.compose.foundation.selection.selectable
+import androidx.compose.foundation.selection.selectableGroup
+import androidx.compose.ui.semantics.Role
+import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.WindowInsets
+import androidx.compose.foundation.layout.asPaddingValues
+import androidx.compose.foundation.layout.fillMaxHeight
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.navigationBars
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.statusBars
+import androidx.compose.foundation.layout.windowInsetsPadding
+import androidx.compose.foundation.layout.wrapContentSize
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.material3.Icon
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.NavigationBarDefaults
+import androidx.compose.material3.NavigationRail
+import androidx.compose.material3.NavigationRailItem
+import androidx.compose.material3.Surface
+import androidx.compose.material3.Text
+import androidx.compose.material3.adaptive.currentWindowAdaptiveInfoV2
+import androidx.compose.material3.adaptive.navigationsuite.NavigationSuiteScaffoldDefaults
+import androidx.compose.material3.adaptive.navigationsuite.NavigationSuiteType
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.Immutable
+import androidx.compose.runtime.compositionLocalOf
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.key
+import androidx.compose.runtime.remember
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import com.xingheyuzhuan.shiguangschedule.Destination
+import org.jetbrains.compose.resources.stringResource
+import org.jetbrains.compose.resources.vectorResource
+import shiguangschedule.shared.generated.resources.Res
+import shiguangschedule.shared.generated.resources.nav_exams
+import shiguangschedule.shared.generated.resources.nav_campus_life
+import shiguangschedule.shared.generated.resources.home_24px
+import shiguangschedule.shared.generated.resources.calendar_today_24px
+import shiguangschedule.shared.generated.resources.account_circle_24px
+import shiguangschedule.shared.generated.resources.account_circle_filled_24px
+import shiguangschedule.shared.generated.resources.nav_course_schedule
+import shiguangschedule.shared.generated.resources.nav_settings
+import shiguangschedule.shared.generated.resources.nav_today_schedule
+import shiguangschedule.shared.generated.resources.view_agenda_24px
+import shiguangschedule.shared.generated.resources.view_agenda_filled_24px
+import shiguangschedule.shared.generated.resources.view_week_24px
+import shiguangschedule.shared.generated.resources.view_week_filled_24px
+
+@Immutable
+private data class NavItemData(
+    val label: String,
+    val destination: Destination,
+    val selectedIcon: ImageVector,
+    val unselectedIcon: ImageVector
+)
+
+/**
+ * 定义一个 Local 用于在组件树中隐式传递 Scaffold 的 PaddingValues，
+ */
+val LocalScaffoldPadding = compositionLocalOf { PaddingValues(0.dp) }
+
+/**
+ * 底部悬浮导航栏自身固定的内容高度
+ */
+val BottomNavContentHeight = 64.dp
+
+/**
+ * 自适应导航栏组件
+ */
+@Composable
+fun AdaptiveNavigationScaffold(
+    currentDestination: Destination,
+    onTabSelected: (Destination) -> Unit,
+    modifier: Modifier = Modifier,
+    showNavigation: Boolean = true,
+    navHideFractionProvider: () -> Float = { 0f },
+    navigationModifier: Modifier = Modifier,
+    content: @Composable (PaddingValues) -> Unit
+) {
+    val todayLabel = stringResource(Res.string.nav_today_schedule)
+    val courseLabel = stringResource(Res.string.nav_course_schedule)
+    val examsLabel = stringResource(Res.string.nav_exams)
+    val examsIcon = vectorResource(Res.drawable.calendar_today_24px)
+    val campusLabel = stringResource(Res.string.nav_campus_life)
+    val campusIcon = vectorResource(Res.drawable.home_24px)
+    val settingsLabel = stringResource(Res.string.nav_settings)
+
+    val todaySelectedIcon = vectorResource(Res.drawable.view_agenda_filled_24px)
+    val todayUnselectedIcon = vectorResource(Res.drawable.view_agenda_24px)
+    val courseSelectedIcon = vectorResource(Res.drawable.view_week_filled_24px)
+    val courseUnselectedIcon = vectorResource(Res.drawable.view_week_24px)
+    val settingsSelectedIcon = vectorResource(Res.drawable.account_circle_filled_24px)
+    val settingsUnselectedIcon = vectorResource(Res.drawable.account_circle_24px)
+
+    val navItems = remember(
+        todayLabel, courseLabel, settingsLabel,
+        todaySelectedIcon, todayUnselectedIcon,
+        courseSelectedIcon, courseUnselectedIcon,
+        settingsSelectedIcon, settingsUnselectedIcon, examsLabel, examsIcon, campusLabel, campusIcon
+    ) {
+        listOf(
+            NavItemData(
+                label = todayLabel,
+                destination = Destination.TodaySchedule,
+                selectedIcon = todaySelectedIcon,
+                unselectedIcon = todayUnselectedIcon
+            ),
+            NavItemData(
+                label = courseLabel,
+                destination = Destination.CourseSchedule,
+                selectedIcon = courseSelectedIcon,
+                unselectedIcon = courseUnselectedIcon
+            ),
+            NavItemData(examsLabel, Destination.MyExams, examsIcon, examsIcon),
+            NavItemData(campusLabel, Destination.CampusLife, campusIcon, campusIcon),
+            NavItemData(
+                label = settingsLabel,
+                destination = Destination.Settings,
+                selectedIcon = settingsSelectedIcon,
+                unselectedIcon = settingsUnselectedIcon
+            )
+        )
+    }
+
+    val layoutType = NavigationSuiteScaffoldDefaults.calculateFromAdaptiveInfo(currentWindowAdaptiveInfoV2())
+
+    // 获取系统的安全区高度
+    val systemBottomInset = WindowInsets.navigationBars.asPaddingValues().calculateBottomPadding()
+    val statusBarTop = WindowInsets.statusBars.asPaddingValues().calculateTopPadding()
+
+    Box(modifier = modifier.fillMaxSize()) {
+        when (layoutType) {
+            NavigationSuiteType.NavigationRail -> {
+                Row(modifier = Modifier.fillMaxSize()) {
+                    AnimatedVisibility(
+                        visible = showNavigation,
+                        enter = slideInHorizontally(initialOffsetX = { -it }) + fadeIn(tween(300)),
+                        exit = slideOutHorizontally(targetOffsetX = { -it }) + fadeOut(tween(300))
+                    ) {
+                        NavigationRail(
+                            containerColor = NavigationBarDefaults.containerColor,
+                            modifier = Modifier.fillMaxHeight()
+                        ) {
+                            navItems.forEach { item ->
+                                key(item.destination) {
+                                    val isSelected = currentDestination::class == item.destination::class
+                                    NavigationRailItem(
+                                        selected = isSelected,
+                                        onClick = { if (!isSelected) onTabSelected(item.destination) },
+                                        icon = {
+                                            Icon(
+                                                imageVector = if (isSelected) item.selectedIcon else item.unselectedIcon,
+                                                contentDescription = item.label,
+                                                modifier = Modifier.size(24.dp)
+                                            )
+                                        },
+                                        label = { Text(item.label, fontSize = 12.sp) }
+                                    )
+                                }
+                            }
+                        }
+                    }
+                    Box(modifier = Modifier.weight(1f)) {
+                        content(
+                            PaddingValues(
+                                top = statusBarTop,
+                                bottom = systemBottomInset
+                            )
+                        )
+                    }
+                }
+            }
+
+            NavigationSuiteType.NavigationBar -> {
+                val density = LocalDensity.current
+
+                val verticalPadding = 24.dp
+                val totalNavBarHeight = BottomNavContentHeight + verticalPadding + systemBottomInset
+                val navBarTotalHeightPx = with(density) { totalNavBarHeight.toPx() }
+
+                Box(modifier = Modifier.fillMaxSize()) {
+                    val calculatedPadding = PaddingValues(
+                        top = statusBarTop,
+                        bottom = totalNavBarHeight
+                    )
+
+                    content(calculatedPadding)
+
+                    AnimatedVisibility(
+                        visible = showNavigation,
+                        enter = slideInHorizontally(initialOffsetX = { -it / 3 }, animationSpec = tween(300)) + fadeIn(tween(300)),
+                        exit = slideOutHorizontally(targetOffsetX = { -it / 3 }, animationSpec = tween(300)) + fadeOut(tween(300)),
+                        modifier = Modifier.align(Alignment.BottomCenter)
+                    ) {
+                        Box(
+                            modifier = Modifier
+                                .wrapContentSize()
+                                .then(navigationModifier)
+                                .graphicsLayer {
+                                    val fraction = navHideFractionProvider()
+                                    translationY = navBarTotalHeightPx * fraction
+                                    alpha = (1f - fraction).coerceIn(0f, 1f)
+                                }
+                                .windowInsetsPadding(WindowInsets.navigationBars)
+                                .padding(horizontal = 12.dp, vertical = 12.dp),
+                            contentAlignment = Alignment.Center
+                        ) {
+                            Surface(
+                                shape = CircleShape,
+                                color = NavigationBarDefaults.containerColor,
+                                shadowElevation = 0.dp,
+                                tonalElevation = 3.dp
+                            ) {
+                                Row(
+                                    modifier = Modifier.widthIn(max = 420.dp).fillMaxWidth()
+                                        .padding(horizontal = 6.dp, vertical = 5.dp).selectableGroup(),
+                                    horizontalArrangement = Arrangement.spacedBy(2.dp)
+                                ) {
+                                    navItems.forEach { item ->
+                                        key(item.destination) {
+                                            BottomNavTab(
+                                                item = item,
+                                                isSelected = currentDestination == item.destination,
+                                                onSelect = { onTabSelected(item.destination) },
+                                                modifier = Modifier.weight(1f)
+                                            )
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+
+            else -> {
+                content(
+                    PaddingValues(
+                        top = statusBarTop,
+                        bottom = systemBottomInset
+                    )
+                )
+            }
+        }
+    }
+}
+
+@Composable
+private fun BottomNavTab(
+    item: NavItemData,
+    isSelected: Boolean,
+    onSelect: () -> Unit,
+    modifier: Modifier = Modifier
+) {
+    val colors = MaterialTheme.colorScheme
+    val contentColor = if (isSelected) colors.onSecondaryContainer else colors.onSurfaceVariant
+    Column(
+        modifier = modifier.height(54.dp).clip(CircleShape)
+            .selectable(selected = isSelected, onClick = onSelect, role = Role.Tab),
+        horizontalAlignment = Alignment.CenterHorizontally,
+        verticalArrangement = Arrangement.Center
+    ) {
+        Box(
+            modifier = Modifier.size(width = 42.dp, height = 28.dp)
+                .background(if (isSelected) colors.secondaryContainer else colors.surface.copy(alpha = 0f), CircleShape),
+            contentAlignment = Alignment.Center
+        ) {
+            Icon(
+                imageVector = if (isSelected) item.selectedIcon else item.unselectedIcon,
+                contentDescription = null,
+                tint = contentColor,
+                modifier = Modifier.size(20.dp)
+            )
+        }
+        Text(
+            text = item.label,
+            color = contentColor,
+            style = MaterialTheme.typography.labelSmall,
+            fontWeight = if (isSelected) FontWeight.SemiBold else FontWeight.Normal,
+            maxLines = 1,
+            softWrap = false
+        )
+    }
+}

@@ -1,1 +1,190 @@
-ew0KICAgICJyZWZsZWN0aW9uIjogWw0KICAgICAgICB7DQogICAgICAgICAgICAidHlwZSI6ICJhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5Ub29sdGlwU3RhdGVJbXBsJHNob3ckY2FuY2VsbGFibGVTaG93JDEiLA0KICAgICAgICAgICAgImZpZWxkcyI6IFsNCiAgICAgICAgICAgICAgICB7DQogICAgICAgICAgICAgICAgICAgICJuYW1lIjogImxhYmVsIg0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgIF0NCiAgICAgICAgfSwNCiAgICAgICAgew0KICAgICAgICAgICAgInR5cGUiOiAiYW5kcm9pZHguY29tcG9zZS51aS5wbGF0Zm9ybS5HbG9iYWxTbmFwc2hvdE1hbmFnZXIkUmVnaXN0cmF0aW9uIg0KICAgICAgICB9LA0KICAgICAgICB7DQogICAgICAgICAgICAidHlwZSI6ICJhbmRyb2lkeC5kYXRhc3RvcmUucHJlZmVyZW5jZXMuUHJlZmVyZW5jZXNQcm90byRQcmVmZXJlbmNlTWFwIiwNCiAgICAgICAgICAgICJmaWVsZHMiOiBbDQogICAgICAgICAgICAgICAgew0KICAgICAgICAgICAgICAgICAgICAibmFtZSI6ICJwcmVmZXJlbmNlc18iDQogICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgXQ0KICAgICAgICB9LA0KICAgICAgICB7DQogICAgICAgICAgICAidHlwZSI6ICJhbmRyb2lkeC5kYXRhc3RvcmUucHJlZmVyZW5jZXMuUHJlZmVyZW5jZXNQcm90byRWYWx1ZSIsDQogICAgICAgICAgICAiZmllbGRzIjogWw0KICAgICAgICAgICAgICAgIHsNCiAgICAgICAgICAgICAgICAgICAgIm5hbWUiOiAidmFsdWVDYXNlXyINCiAgICAgICAgICAgICAgICB9LA0KICAgICAgICAgICAgICAgIHsNCiAgICAgICAgICAgICAgICAgICAgIm5hbWUiOiAidmFsdWVfIg0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgIF0NCiAgICAgICAgfSwNCiAgICAgICAgew0KICAgICAgICAgICAgInR5cGUiOiAiZGV2Lm51Y2xldXNmcmFtZXdvcmsud2luZG93LnRhby5ldmVudC5UYW9TeW50aGV0aWNNb3VzZVdoZWVsRXZlbnQkc291cmNlJDEiDQogICAgICAgIH0sDQogICAgICAgIHsNCiAgICAgICAgICAgICJ0eXBlIjogImphdmEubGFuZy5Nb2R1bGUiLA0KICAgICAgICAgICAgIm1ldGhvZHMiOiBbDQogICAgICAgICAgICAgICAgew0KICAgICAgICAgICAgICAgICAgICAibmFtZSI6ICJnZXREZXNjcmlwdG9yIiwNCiAgICAgICAgICAgICAgICAgICAgInBhcmFtZXRlclR5cGVzIjogWw0KICAgICAgICAgICAgICAgICAgICAgICAgDQogICAgICAgICAgICAgICAgICAgIF0NCiAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICBdDQogICAgICAgIH0sDQogICAgICAgIHsNCiAgICAgICAgICAgICJ0eXBlIjogImphdmEubmlvLkJ1ZmZlciIsDQogICAgICAgICAgICAiam5pQWNjZXNzaWJsZSI6IHRydWUsDQogICAgICAgICAgICAiZmllbGRzIjogWw0KICAgICAgICAgICAgICAgIHsNCiAgICAgICAgICAgICAgICAgICAgIm5hbWUiOiAiYWRkcmVzcyINCiAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICBdLA0KICAgICAgICAgICAgIm1ldGhvZHMiOiBbDQogICAgICAgICAgICAgICAgew0KICAgICAgICAgICAgICAgICAgICAibmFtZSI6ICJwb3NpdGlvbiIsDQogICAgICAgICAgICAgICAgICAgICJwYXJhbWV0ZXJUeXBlcyI6IFsNCiAgICAgICAgICAgICAgICAgICAgICAgIA0KICAgICAgICAgICAgICAgICAgICBdDQogICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgXQ0KICAgICAgICB9LA0KICAgICAgICB7DQogICAgICAgICAgICAidHlwZSI6ICJsaWJjb3JlLmlvLk1lbW9yeSINCiAgICAgICAgfSwNCiAgICAgICAgew0KICAgICAgICAgICAgInR5cGUiOiAib3JnLnJvYm9sZWN0cmljLlJvYm9sZWN0cmljIg0KICAgICAgICB9LA0KICAgICAgICB7DQogICAgICAgICAgICAidHlwZSI6ICJzdW4udGV4dC5yZXNvdXJjZXMuRm9ybWF0RGF0YV9lbiINCiAgICAgICAgfSwNCiAgICAgICAgew0KICAgICAgICAgICAgInR5cGUiOiAic3VuLnRleHQucmVzb3VyY2VzLmNsZHIuRm9ybWF0RGF0YV9lbiINCiAgICAgICAgfSwNCiAgICAgICAgew0KICAgICAgICAgICAgInR5cGUiOiAiY29tLnN1bi5jcnlwdG8ucHJvdmlkZXIuQUVTS2V5R2VuZXJhdG9yIiwNCiAgICAgICAgICAgICJtZXRob2RzIjogWw0KICAgICAgICAgICAgICAgIHsNCiAgICAgICAgICAgICAgICAgICAgIm5hbWUiOiAiPGluaXQ+IiwNCiAgICAgICAgICAgICAgICAgICAgInBhcmFtZXRlclR5cGVzIjogWw0KICAgICAgICAgICAgICAgICAgICAgICAgDQogICAgICAgICAgICAgICAgICAgIF0NCiAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICBdDQogICAgICAgIH0sDQogICAgICAgIHsNCiAgICAgICAgICAgICJ0eXBlIjogImNvbS5zdW4uY3J5cHRvLnByb3ZpZGVyLkhtYWNQS0NTMTJQQkVDb3JlJEhtYWNQS0NTMTJQQkVfU0hBMjU2IiwNCiAgICAgICAgICAgICJtZXRob2RzIjogWw0KICAgICAgICAgICAgICAgIHsNCiAgICAgICAgICAgICAgICAgICAgIm5hbWUiOiAiPGluaXQ+IiwNCiAgICAgICAgICAgICAgICAgICAgInBhcmFtZXRlclR5cGVzIjogWw0KICAgICAgICAgICAgICAgICAgICAgICAgDQogICAgICAgICAgICAgICAgICAgIF0NCiAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICBdDQogICAgICAgIH0sDQogICAgICAgIHsNCiAgICAgICAgICAgICJ0eXBlIjogImNvbS5zdW4uY3J5cHRvLnByb3ZpZGVyLlBCRUtleUZhY3RvcnkkUEJFV2l0aE1ENUFuZERFUyIsDQogICAgICAgICAgICAibWV0aG9kcyI6IFsNCiAgICAgICAgICAgICAgICB7DQogICAgICAgICAgICAgICAgICAgICJuYW1lIjogIjxpbml0PiIsDQogICAgICAgICAgICAgICAgICAgICJwYXJhbWV0ZXJUeXBlcyI6IFsNCiAgICAgICAgICAgICAgICAgICAgICAgIA0KICAgICAgICAgICAgICAgICAgICBdDQogICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgXQ0KICAgICAgICB9LA0KICAgICAgICB7DQogICAgICAgICAgICAidHlwZSI6ICJjb20uc3VuLmNyeXB0by5wcm92aWRlci5QQkVTMkNvcmUkSG1hY1NIQTI1NkFuZEFFU18yNTYiLA0KICAgICAgICAgICAgIm1ldGhvZHMiOiBbDQogICAgICAgICAgICAgICAgew0KICAgICAgICAgICAgICAgICAgICAibmFtZSI6ICI8aW5pdD4iLA0KICAgICAgICAgICAgICAgICAgICAicGFyYW1ldGVyVHlwZXMiOiBbDQogICAgICAgICAgICAgICAgICAgICAgICANCiAgICAgICAgICAgICAgICAgICAgXQ0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgIF0NCiAgICAgICAgfSwNCiAgICAgICAgew0KICAgICAgICAgICAgInR5cGUiOiAiY29tLnN1bi5jcnlwdG8ucHJvdmlkZXIuUEJFUzJQYXJhbWV0ZXJzJEhtYWNTSEEyNTZBbmRBRVNfMjU2IiwNCiAgICAgICAgICAgICJtZXRob2RzIjogWw0KICAgICAgICAgICAgICAgIHsNCiAgICAgICAgICAgICAgICAgICAgIm5hbWUiOiAiPGluaXQ+IiwNCiAgICAgICAgICAgICAgICAgICAgInBhcmFtZXRlclR5cGVzIjogWw0KICAgICAgICAgICAgICAgICAgICAgICAgDQogICAgICAgICAgICAgICAgICAgIF0NCiAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICBdDQogICAgICAgIH0sDQogICAgICAgIHsNCiAgICAgICAgICAgICJ0eXBlIjogImRldi5udWNsZXVzZnJhbWV3b3JrLndpbmRvdy50YW8uZG5kLlRhb1N5bnRoZXRpY0Ryb3BDb250ZXh0JHNoYWRvd0NvbXBvbmVudCQxIg0KICAgICAgICB9LA0KICAgICAgICB7DQogICAgICAgICAgICAidHlwZSI6ICJqYXZhLnV0aWwubG9nZ2luZy5GaWxlSGFuZGxlciIsDQogICAgICAgICAgICAibWV0aG9kcyI6IFsNCiAgICAgICAgICAgICAgICB7DQogICAgICAgICAgICAgICAgICAgICJuYW1lIjogIjxpbml0PiIsDQogICAgICAgICAgICAgICAgICAgICJwYXJhbWV0ZXJUeXBlcyI6IFsNCiAgICAgICAgICAgICAgICAgICAgICAgIA0KICAgICAgICAgICAgICAgICAgICBdDQogICAgICAgICAgICAgICAgfSwNCiAgICAgICAgICAgICAgICB7DQogICAgICAgICAgICAgICAgICAgICJuYW1lIjogIjxpbml0PiIsDQogICAgICAgICAgICAgICAgICAgICJwYXJhbWV0ZXJUeXBlcyI6IFsNCiAgICAgICAgICAgICAgICAgICAgICAgICJqYXZhLmxhbmcuU3RyaW5nIg0KICAgICAgICAgICAgICAgICAgICBdDQogICAgICAgICAgICAgICAgfSwNCiAgICAgICAgICAgICAgICB7DQogICAgICAgICAgICAgICAgICAgICJuYW1lIjogIjxpbml0PiIsDQogICAgICAgICAgICAgICAgICAgICJwYXJhbWV0ZXJUeXBlcyI6IFsNCiAgICAgICAgICAgICAgICAgICAgICAgICJqYXZhLmxhbmcuU3RyaW5nIiwNCiAgICAgICAgICAgICAgICAgICAgICAgICJib29sZWFuIg0KICAgICAgICAgICAgICAgICAgICBdDQogICAgICAgICAgICAgICAgfSwNCiAgICAgICAgICAgICAgICB7DQogICAgICAgICAgICAgICAgICAgICJuYW1lIjogIjxpbml0PiIsDQogICAgICAgICAgICAgICAgICAgICJwYXJhbWV0ZXJUeXBlcyI6IFsNCiAgICAgICAgICAgICAgICAgICAgICAgICJqYXZhLmxhbmcuU3RyaW5nIiwNCiAgICAgICAgICAgICAgICAgICAgICAgICJpbnQiLA0KICAgICAgICAgICAgICAgICAgICAgICAgImludCINCiAgICAgICAgICAgICAgICAgICAgXQ0KICAgICAgICAgICAgICAgIH0sDQogICAgICAgICAgICAgICAgew0KICAgICAgICAgICAgICAgICAgICAibmFtZSI6ICI8aW5pdD4iLA0KICAgICAgICAgICAgICAgICAgICAicGFyYW1ldGVyVHlwZXMiOiBbDQogICAgICAgICAgICAgICAgICAgICAgICAiamF2YS5sYW5nLlN0cmluZyIsDQogICAgICAgICAgICAgICAgICAgICAgICAiaW50IiwNCiAgICAgICAgICAgICAgICAgICAgICAgICJpbnQiLA0KICAgICAgICAgICAgICAgICAgICAgICAgImJvb2xlYW4iDQogICAgICAgICAgICAgICAgICAgIF0NCiAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICBdDQogICAgICAgIH0NCiAgICBdLA0KICAgICJyZXNvdXJjZXMiOiBbDQogICAgICAgIHsNCiAgICAgICAgICAgICJidW5kbGUiOiAic3VuLnRleHQucmVzb3VyY2VzLkZvcm1hdERhdGEiDQogICAgICAgIH0sDQogICAgICAgIHsNCiAgICAgICAgICAgICJidW5kbGUiOiAic3VuLnRleHQucmVzb3VyY2VzLmNsZHIuRm9ybWF0RGF0YSINCiAgICAgICAgfSwNCiAgICAgICAgew0KICAgICAgICAgICAgImdsb2IiOiAic3VuL3RleHQvcmVzb3VyY2VzL2NsZHIvZXh0L0Zvcm1hdERhdGFfKi5jbGFzcyINCiAgICAgICAgfSwNCiAgICAgICAgew0KICAgICAgICAgICAgImdsb2IiOiAic3VuL3RleHQvcmVzb3VyY2VzL2V4dC9Gb3JtYXREYXRhXyouY2xhc3MiDQogICAgICAgIH0NCiAgICBdDQp9DQo=
+{
+    "reflection": [
+        {
+            "type": "androidx.compose.material3.TooltipStateImpl$show$cancellableShow$1",
+            "fields": [
+                {
+                    "name": "label"
+                }
+            ]
+        },
+        {
+            "type": "androidx.compose.ui.platform.GlobalSnapshotManager$Registration"
+        },
+        {
+            "type": "androidx.datastore.preferences.PreferencesProto$PreferenceMap",
+            "fields": [
+                {
+                    "name": "preferences_"
+                }
+            ]
+        },
+        {
+            "type": "androidx.datastore.preferences.PreferencesProto$Value",
+            "fields": [
+                {
+                    "name": "valueCase_"
+                },
+                {
+                    "name": "value_"
+                }
+            ]
+        },
+        {
+            "type": "dev.nucleusframework.window.tao.event.TaoSyntheticMouseWheelEvent$source$1"
+        },
+        {
+            "type": "java.lang.Module",
+            "methods": [
+                {
+                    "name": "getDescriptor",
+                    "parameterTypes": [
+                        
+                    ]
+                }
+            ]
+        },
+        {
+            "type": "java.nio.Buffer",
+            "jniAccessible": true,
+            "fields": [
+                {
+                    "name": "address"
+                }
+            ],
+            "methods": [
+                {
+                    "name": "position",
+                    "parameterTypes": [
+                        
+                    ]
+                }
+            ]
+        },
+        {
+            "type": "libcore.io.Memory"
+        },
+        {
+            "type": "org.robolectric.Robolectric"
+        },
+        {
+            "type": "sun.text.resources.FormatData_en"
+        },
+        {
+            "type": "sun.text.resources.cldr.FormatData_en"
+        },
+        {
+            "type": "com.sun.crypto.provider.AESKeyGenerator",
+            "methods": [
+                {
+                    "name": "<init>",
+                    "parameterTypes": [
+                        
+                    ]
+                }
+            ]
+        },
+        {
+            "type": "com.sun.crypto.provider.HmacPKCS12PBECore$HmacPKCS12PBE_SHA256",
+            "methods": [
+                {
+                    "name": "<init>",
+                    "parameterTypes": [
+                        
+                    ]
+                }
+            ]
+        },
+        {
+            "type": "com.sun.crypto.provider.PBEKeyFactory$PBEWithMD5AndDES",
+            "methods": [
+                {
+                    "name": "<init>",
+                    "parameterTypes": [
+                        
+                    ]
+                }
+            ]
+        },
+        {
+            "type": "com.sun.crypto.provider.PBES2Core$HmacSHA256AndAES_256",
+            "methods": [
+                {
+                    "name": "<init>",
+                    "parameterTypes": [
+                        
+                    ]
+                }
+            ]
+        },
+        {
+            "type": "com.sun.crypto.provider.PBES2Parameters$HmacSHA256AndAES_256",
+            "methods": [
+                {
+                    "name": "<init>",
+                    "parameterTypes": [
+                        
+                    ]
+                }
+            ]
+        },
+        {
+            "type": "dev.nucleusframework.window.tao.dnd.TaoSyntheticDropContext$shadowComponent$1"
+        },
+        {
+            "type": "java.util.logging.FileHandler",
+            "methods": [
+                {
+                    "name": "<init>",
+                    "parameterTypes": [
+                        
+                    ]
+                },
+                {
+                    "name": "<init>",
+                    "parameterTypes": [
+                        "java.lang.String"
+                    ]
+                },
+                {
+                    "name": "<init>",
+                    "parameterTypes": [
+                        "java.lang.String",
+                        "boolean"
+                    ]
+                },
+                {
+                    "name": "<init>",
+                    "parameterTypes": [
+                        "java.lang.String",
+                        "int",
+                        "int"
+                    ]
+                },
+                {
+                    "name": "<init>",
+                    "parameterTypes": [
+                        "java.lang.String",
+                        "int",
+                        "int",
+                        "boolean"
+                    ]
+                }
+            ]
+        }
+    ],
+    "resources": [
+        {
+            "bundle": "sun.text.resources.FormatData"
+        },
+        {
+            "bundle": "sun.text.resources.cldr.FormatData"
+        },
+        {
+            "glob": "sun/text/resources/cldr/ext/FormatData_*.class"
+        },
+        {
+            "glob": "sun/text/resources/ext/FormatData_*.class"
+        }
+    ]
+}

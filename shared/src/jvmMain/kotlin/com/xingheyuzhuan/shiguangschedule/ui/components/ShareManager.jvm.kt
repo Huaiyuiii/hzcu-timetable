@@ -1,1 +1,5 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLmNvbXBvbmVudHMNCg0KYWN0dWFsIGZ1biBwbGF0Zm9ybVNoYXJlRmlsZShmaWxlUGF0aDogU3RyaW5nLCBtaW1lVHlwZTogU3RyaW5nKSB7DQogICAgLy8g5qGM6Z2i56uv5LiN5pSv5oyB5oiW5LiN5ZCv55So77yM56m65a6e546wDQp9
+package com.xingheyuzhuan.shiguangschedule.ui.components
+
+actual fun platformShareFile(filePath: String, mimeType: String) {
+    // 桌面端不支持或不启用，空实现
+}

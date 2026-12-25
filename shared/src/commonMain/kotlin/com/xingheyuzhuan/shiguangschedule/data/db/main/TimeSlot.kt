@@ -1,1 +1,32 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEuZGIubWFpbg0KDQppbXBvcnQgYW5kcm9pZHgucm9vbTMuRW50aXR5DQppbXBvcnQgYW5kcm9pZHgucm9vbTMuRm9yZWlnbktleQ0KaW1wb3J0IGFuZHJvaWR4LnJvb20zLkluZGV4DQppbXBvcnQga290bGlueC5zZXJpYWxpemF0aW9uLlNlcmlhbGl6YWJsZQ0KDQovKioNCiAqIFJvb20g5a6e5L2T57G777yM5Luj6KGo4oCc6IqC5qyh5pe26Ze05q614oCd5pWw5o2u6KGo44CCDQogKiDnuq/nsrnlrZjlgqjml7bpl7ToioLngrnvvIzkuI7lhbfkvZPnmoQgVGltZVRhYmxlIOe7keWumuOAgg0KICovDQpAU2VyaWFsaXphYmxlDQpARW50aXR5KA0KICAgIHRhYmxlTmFtZSA9ICJ0aW1lX3Nsb3RzIiwNCiAgICBmb3JlaWduS2V5cyA9IFsNCiAgICAgICAgRm9yZWlnbktleSgNCiAgICAgICAgICAgIGVudGl0eSA9IFRpbWVUYWJsZTo6Y2xhc3MsDQogICAgICAgICAgICBwYXJlbnRDb2x1bW5zID0gWyJpZCJdLA0KICAgICAgICAgICAgY2hpbGRDb2x1bW5zID0gWyJ0aW1lVGFibGVJZCJdLA0KICAgICAgICAgICAgb25EZWxldGUgPSBGb3JlaWduS2V5LkNBU0NBREUNCiAgICAgICAgKQ0KICAgIF0sDQogICAgaW5kaWNlcyA9IFtJbmRleCh2YWx1ZSA9IFsidGltZVRhYmxlSWQiXSldLA0KICAgIHByaW1hcnlLZXlzID0gWyJ0aW1lVGFibGVJZCIsICJudW1iZXIiXQ0KKQ0KZGF0YSBjbGFzcyBUaW1lU2xvdCgNCiAgICB2YWwgdGltZVRhYmxlSWQ6IFN0cmluZywgLy8g5a+55bqU55qEIFRpbWVUYWJsZSBJRO+8iOS4k+WxnuS9nOaBr+WNs+S4uiBjb3Vyc2VUYWJsZUlk77yJDQogICAgdmFsIG51bWJlcjogSW50LCAgICAgICAgIC8vIOesrOWHoOiKguivviAoMSwgMiwgMy4uLikNCiAgICB2YWwgc3RhcnRUaW1lOiBTdHJpbmcsICAgLy8g5byA5aeL5pe26Ze0ICIwODowMCINCiAgICB2YWwgZW5kVGltZTogU3RyaW5nLCAgICAgLy8g57uT5p2f5pe26Ze0ICIwODo0NSINCiAgICB2YWwgYWxpYXM6IFN0cmluZz8gPSBudWxsIC8vIOaXtumXtOauteWIq+WQje+8iOWPr+mAie+8jOWmgiAi5pep6Ieq5LmgIu+8iQ0KKQ==
+package com.xingheyuzhuan.shiguangschedule.data.db.main
+
+import androidx.room3.Entity
+import androidx.room3.ForeignKey
+import androidx.room3.Index
+import kotlinx.serialization.Serializable
+
+/**
+ * Room 实体类，代表“节次时间段”数据表。
+ * 纯粹存储时间节点，与具体的 TimeTable 绑定。
+ */
+@Serializable
+@Entity(
+    tableName = "time_slots",
+    foreignKeys = [
+        ForeignKey(
+            entity = TimeTable::class,
+            parentColumns = ["id"],
+            childColumns = ["timeTableId"],
+            onDelete = ForeignKey.CASCADE
+        )
+    ],
+    indices = [Index(value = ["timeTableId"])],
+    primaryKeys = ["timeTableId", "number"]
+)
+data class TimeSlot(
+    val timeTableId: String, // 对应的 TimeTable ID（专属作息即为 courseTableId）
+    val number: Int,         // 第几节课 (1, 2, 3...)
+    val startTime: String,   // 开始时间 "08:00"
+    val endTime: String,     // 结束时间 "08:45"
+    val alias: String? = null // 时间段别名（可选，如 "早自习"）
+)

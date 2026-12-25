@@ -1,1 +1,161 @@
-aW1wb3J0IGNvbS5hbmRyb2lkLmJ1aWxkLmFwaS52YXJpYW50LkZpbHRlckNvbmZpZ3VyYXRpb24NCmltcG9ydCBncm9vdnkuanNvbi5Kc29uU2x1cnBlcg0KaW1wb3J0IGphdmEudXRpbC5Qcm9wZXJ0aWVzDQoNCnBsdWdpbnMgew0KICAgIGFsaWFzKGxpYnMucGx1Z2lucy5hbmRyb2lkLmFwcGxpY2F0aW9uKQ0KICAgIGFsaWFzKGxpYnMucGx1Z2lucy5rb3RsaW4uY29tcG9zZSkNCiAgICBhbGlhcyhsaWJzLnBsdWdpbnMua290bGluLnNlcmlhbGl6YXRpb24pDQogICAgYWxpYXMobGlicy5wbHVnaW5zLmtvaW4uY29tcGlsZXIpDQp9DQoNCmtvdGxpbiB7DQogICAganZtVG9vbGNoYWluKDIxKQ0KfQ0KDQovLyDku47moLnnm67lvZUgc2Nob29sLmpzb24g6K+75Y+W5pys5qCh5a6a5Yi26YWN572u77yI5LuF5pS56L+Z5LiA5Liq5paH5Lu25Y2z5Y+v5a6a5Yi25LiT5bGe5YyF5ZCN44CB5qGM6Z2i5Zu+5qCH5ZCN5LiO6buY6K6k5a2m5qCh77yJDQp2YWwgc2Nob29sSnNvblRleHQgPSBwcm92aWRlcnMuZmlsZUNvbnRlbnRzKHJvb3RQcm9qZWN0LmxheW91dC5wcm9qZWN0RGlyZWN0b3J5LmZpbGUoInNjaG9vbC5qc29uIikpLmFzVGV4dC5vck51bGwNCkBTdXBwcmVzcygiVU5DSEVDS0VEX0NBU1QiKQ0KdmFsIHNjaG9vbENvbmZpZ01hcDogTWFwPFN0cmluZywgQW55Pz4gPSB0cnkgew0KICAgIGlmICghc2Nob29sSnNvblRleHQuaXNOdWxsT3JCbGFuaygpKSBKc29uU2x1cnBlcigpLnBhcnNlVGV4dChzY2hvb2xKc29uVGV4dCkgYXM/IE1hcDxTdHJpbmcsIEFueT8+ID86IGVtcHR5TWFwKCkNCiAgICBlbHNlIGVtcHR5TWFwKCkNCn0gY2F0Y2ggKF86IEV4Y2VwdGlvbikgew0KICAgIGVtcHR5TWFwKCkNCn0NCnZhbCByYXdTY2hvb2xJZCA9IChzY2hvb2xDb25maWdNYXBbImlkIl0gYXM/IFN0cmluZykub3JFbXB0eSgpLnRyaW0oKS5sb3dlcmNhc2UoKQ0KICAgIC5yZXBsYWNlKFJlZ2V4KCJbXmEtejAtOV0iKSwgIiIpDQp2YWwgc2FmZVNjaG9vbElkID0gd2hlbiB7DQogICAgcmF3U2Nob29sSWQuaXNFbXB0eSgpIC0+ICJ1bml2ZXJzYWwiDQogICAgIXJhd1NjaG9vbElkLmZpcnN0KCkuaXNMZXR0ZXIoKSAtPiAicyRyYXdTY2hvb2xJZCIudGFrZSgyNCkNCiAgICBlbHNlIC0+IHJhd1NjaG9vbElkLnRha2UoMjQpDQp9DQp2YWwgY29uZmlndXJlZEFwcE5hbWUgPSAoc2Nob29sQ29uZmlnTWFwWyJhcHBOYW1lIl0gYXM/IFN0cmluZykub3JFbXB0eSgpLnRyaW0oKQ0KICAgIC5pZkVtcHR5IHsgImJyYXZl6K++6KGo6YCa55So54mIIiB9DQoNCi8vIOWbuuWumuWPkeW4g+etvuWQjeaUr+aMge+8muS8mOWFiOivu+WPlueOr+Wig+WPmOmHj++8jOWFtuasoeacrOWcsCBrZXlzdG9yZS5wcm9wZXJ0aWVz77yI5LiN5YWl5bqT77yJDQp2YWwga2V5c3RvcmVQcm9wc0ZpbGUgPSByb290UHJvamVjdC5maWxlKCJrZXlzdG9yZS5wcm9wZXJ0aWVzIikNCnZhbCBrZXlzdG9yZVByb3BzID0gUHJvcGVydGllcygpLmFwcGx5IHsNCiAgICBpZiAoa2V5c3RvcmVQcm9wc0ZpbGUuZXhpc3RzKCkpIHsNCiAgICAgICAga2V5c3RvcmVQcm9wc0ZpbGUuaW5wdXRTdHJlYW0oKS51c2UgeyBsb2FkKGl0KSB9DQogICAgfQ0KfQ0KdmFsIHJlbGVhc2VTdG9yZVBhdGggPSBTeXN0ZW0uZ2V0ZW52KCJBTkRST0lEX0tFWVNUT1JFX1BBVEgiKQ0KICAgID86IGtleXN0b3JlUHJvcHMuZ2V0UHJvcGVydHkoInN0b3JlRmlsZSIpDQp2YWwgcmVsZWFzZVN0b3JlUGFzc3dvcmQgPSBTeXN0ZW0uZ2V0ZW52KCJBTkRST0lEX0tFWVNUT1JFX1BBU1NXT1JEIikNCiAgICA/OiBrZXlzdG9yZVByb3BzLmdldFByb3BlcnR5KCJzdG9yZVBhc3N3b3JkIikNCnZhbCByZWxlYXNlS2V5QWxpYXMgPSBTeXN0ZW0uZ2V0ZW52KCJBTkRST0lEX0tFWV9BTElBUyIpDQogICAgPzoga2V5c3RvcmVQcm9wcy5nZXRQcm9wZXJ0eSgia2V5QWxpYXMiKQ0KdmFsIHJlbGVhc2VLZXlQYXNzd29yZCA9IFN5c3RlbS5nZXRlbnYoIkFORFJPSURfS0VZX1BBU1NXT1JEIikNCiAgICA/OiBrZXlzdG9yZVByb3BzLmdldFByb3BlcnR5KCJrZXlQYXNzd29yZCIpDQp2YWwgaGFzUmVsZWFzZVNpZ25pbmcgPSAhcmVsZWFzZVN0b3JlUGF0aC5pc051bGxPckJsYW5rKCkgJiYNCiAgICAhcmVsZWFzZVN0b3JlUGFzc3dvcmQuaXNOdWxsT3JCbGFuaygpICYmDQogICAgIXJlbGVhc2VLZXlBbGlhcy5pc051bGxPckJsYW5rKCkgJiYNCiAgICAhcmVsZWFzZUtleVBhc3N3b3JkLmlzTnVsbE9yQmxhbmsoKQ0KDQphbmRyb2lkIHsNCiAgICBuYW1lc3BhY2UgPSAiY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZSINCiAgICBjb21waWxlU2RrID0gbGlicy52ZXJzaW9ucy5hbmRyb2lkLmNvbXBpbGVTZGsuZ2V0KCkudG9JbnQoKQ0KDQogICAgZGVmYXVsdENvbmZpZyB7DQogICAgICAgIGFwcGxpY2F0aW9uSWQgPSAiY29tLmJyYXZlLnRpbWV0YWJsZS4kc2FmZVNjaG9vbElkIg0KICAgICAgICBtaW5TZGsgPSBsaWJzLnZlcnNpb25zLmFuZHJvaWQubWluU2RrLmdldCgpLnRvSW50KCkNCiAgICAgICAgdGFyZ2V0U2RrID0gbGlicy52ZXJzaW9ucy5hbmRyb2lkLnRhcmdldFNkay5nZXQoKS50b0ludCgpDQogICAgICAgIHZlcnNpb25Db2RlID0gNjMNCiAgICAgICAgdmVyc2lvbk5hbWUgPSAiMC44LjktJHNhZmVTY2hvb2xJZCINCg0KICAgICAgICByZXNWYWx1ZSgic3RyaW5nIiwgImFwcF9uYW1lIiwgY29uZmlndXJlZEFwcE5hbWUpDQoNCiAgICAgICAgdGVzdEluc3RydW1lbnRhdGlvblJ1bm5lciA9ICJhbmRyb2lkeC50ZXN0LnJ1bm5lci5BbmRyb2lkSlVuaXRSdW5uZXIiDQogICAgfQ0KDQogICAgc2lnbmluZ0NvbmZpZ3Mgew0KICAgICAgICBpZiAoaGFzUmVsZWFzZVNpZ25pbmcpIHsNCiAgICAgICAgICAgIGNyZWF0ZSgicmVsZWFzZSIpIHsNCiAgICAgICAgICAgICAgICBzdG9yZUZpbGUgPSByb290UHJvamVjdC5maWxlKHJlbGVhc2VTdG9yZVBhdGghISkNCiAgICAgICAgICAgICAgICBzdG9yZVBhc3N3b3JkID0gcmVsZWFzZVN0b3JlUGFzc3dvcmQNCiAgICAgICAgICAgICAgICBrZXlBbGlhcyA9IHJlbGVhc2VLZXlBbGlhcw0KICAgICAgICAgICAgICAgIGtleVBhc3N3b3JkID0gcmVsZWFzZUtleVBhc3N3b3JkDQogICAgICAgICAgICB9DQogICAgICAgIH0NCiAgICB9DQoNCiAgICBidWlsZFR5cGVzIHsNCiAgICAgICAgLy8gZGVidWcg5YyF5YqgIC5kZXYg5ZCO57yA77ya5ZKM5q2j5byP562+5ZCN54mI5YWx5a2Y77yM5LiN5Yqo546w5Zy65pWw5o2uDQogICAgICAgIGRlYnVnIHsNCiAgICAgICAgICAgIGFwcGxpY2F0aW9uSWRTdWZmaXggPSAiLmRldiINCiAgICAgICAgfQ0KICAgICAgICByZWxlYXNlIHsNCiAgICAgICAgICAgIGlmIChoYXNSZWxlYXNlU2lnbmluZykgew0KICAgICAgICAgICAgICAgIHNpZ25pbmdDb25maWcgPSBzaWduaW5nQ29uZmlncy5nZXRCeU5hbWUoInJlbGVhc2UiKQ0KICAgICAgICAgICAgfQ0KICAgICAgICAgICAgb3B0aW1pemF0aW9uIHsNCiAgICAgICAgICAgICAgICBlbmFibGUgPSB0cnVlDQogICAgICAgICAgICB9DQogICAgICAgIH0NCiAgICB9DQoNCiAgICBjb21waWxlT3B0aW9ucyB7DQogICAgICAgIHNvdXJjZUNvbXBhdGliaWxpdHkgPSBKYXZhVmVyc2lvbi5WRVJTSU9OXzIxDQogICAgICAgIHRhcmdldENvbXBhdGliaWxpdHkgPSBKYXZhVmVyc2lvbi5WRVJTSU9OXzIxDQogICAgfQ0KDQogICAgc3BsaXRzIHsNCiAgICAgICAgYWJpIHsNCiAgICAgICAgICAgIGlzRW5hYmxlID0gdHJ1ZQ0KICAgICAgICAgICAgZXhjbHVkZSgibWlwcyIsICJtaXBzNjQiLCAiYXJtZWFiaSIsICJyaXNjdjY0IiwgIng4NiIpDQogICAgICAgICAgICBpc1VuaXZlcnNhbEFwayA9IGZhbHNlDQogICAgICAgICAgICBpbmNsdWRlKCJhcm1lYWJpLXY3YSIsICJhcm02NC12OGEiLCAieDg2XzY0IikNCiAgICAgICAgfQ0KICAgIH0NCg0KICAgIGJ1aWxkRmVhdHVyZXMgew0KICAgICAgICBjb21wb3NlID0gdHJ1ZQ0KICAgICAgICBidWlsZENvbmZpZyA9IHRydWUNCiAgICAgICAgcmVzVmFsdWVzID0gdHJ1ZQ0KICAgIH0NCg0KICAgIGFuZHJvaWRSZXNvdXJjZXMgew0KICAgICAgICBnZW5lcmF0ZUxvY2FsZUNvbmZpZyA9IHRydWUNCiAgICAgICAgbG9jYWxlRmlsdGVycyArPSBsaXN0T2YoInpoIiwgInpoLXJDTiIsICJ6aC1yVFciLCAiZW4iKQ0KICAgIH0NCn0NCg0KZGVwZW5kZW5jaWVzIHsNCiAgICBpbXBsZW1lbnRhdGlvbihwcm9qZWN0KCI6c2hhcmVkIikpDQogICAgaW1wbGVtZW50YXRpb24obGlicy5hbmRyb2lkeC5jb3JlLmt0eCkNCiAgICBpbXBsZW1lbnRhdGlvbihsaWJzLmFuZHJvaWR4LmFwcGNvbXBhdCkNCiAgICBpbXBsZW1lbnRhdGlvbihsaWJzLmFuZHJvaWR4LmFjdGl2aXR5LmNvbXBvc2UpDQogICAgaW1wbGVtZW50YXRpb24obGlicy5hbmRyb2lkeC5saWZlY3ljbGUucnVudGltZS5rdHgpDQogICAgaW1wbGVtZW50YXRpb24obGlicy5hbmRyb2lkeC53b3JrLnJ1bnRpbWUua3R4KQ0KICAgIGltcGxlbWVudGF0aW9uKGxpYnMuYW5kcm9pZHguY29yZS5yZW1vdGV2aWV3cykNCiAgICBpbXBsZW1lbnRhdGlvbihsaWJzLmNvbXBvc2UudWkpDQogICAgaW1wbGVtZW50YXRpb24obGlicy5jb21wb3NlLmZvdW5kYXRpb24pDQogICAgaW1wbGVtZW50YXRpb24obGlicy5jb21wb3NlLm1hdGVyaWFsMykNCiAgICBpbXBsZW1lbnRhdGlvbihsaWJzLmNvbXBvc2UuYW5pbWF0aW9uKQ0KICAgIGltcGxlbWVudGF0aW9uKGxpYnMuYW5kcm9pZHguZGF0YXN0b3JlLmNvcmUpDQogICAgaW1wbGVtZW50YXRpb24obGlicy5rb3RsaW54LnNlcmlhbGl6YXRpb24uanNvbikNCiAgICBpbXBsZW1lbnRhdGlvbihsaWJzLmtvdGxpbnguZGF0ZXRpbWUpDQogICAgaW1wbGVtZW50YXRpb24ocGxhdGZvcm0obGlicy5rb2luLmJvbSkpDQogICAgaW1wbGVtZW50YXRpb24obGlicy5rb2luLmNvcmUpDQogICAgaW1wbGVtZW50YXRpb24obGlicy5rb2luLmFuZHJvaWQpDQogICAgaW1wbGVtZW50YXRpb24obGlicy5rb2luLmFuZHJvaWR4LndvcmttYW5hZ2VyKQ0KICAgIGltcGxlbWVudGF0aW9uKGxpYnMua29pbi5jb21wb3NlKQ0KICAgIGltcGxlbWVudGF0aW9uKGxpYnMua29pbi5jb21wb3NlLnZpZXdtb2RlbCkNCiAgICBpbXBsZW1lbnRhdGlvbihsaWJzLmtvaW4uYW5ub3RhdGlvbnMpDQogICAgZGVidWdJbXBsZW1lbnRhdGlvbihsaWJzLmNvbXBvc2UudWkudG9vbGluZykNCn0NCg0KYW5kcm9pZENvbXBvbmVudHMgew0KICAgIG9uVmFyaWFudHMgeyB2YXJpYW50IC0+DQogICAgICAgIHZhbCBidWlsZFR5cGUgPSB2YXJpYW50LmJ1aWxkVHlwZSA/OiAiIg0KICAgICAgICB2YWwgdmVyc2lvbk5hbWUgPSBhbmRyb2lkLmRlZmF1bHRDb25maWcudmVyc2lvbk5hbWUgPzogIiINCg0KICAgICAgICB2YXJpYW50Lm91dHB1dHMuZm9yRWFjaCB7IG91dHB1dCAtPg0KICAgICAgICAgICAgdmFsIGFiaUZpbHRlciA9IG91dHB1dC5maWx0ZXJzLmZpbmQgew0KICAgICAgICAgICAgICAgIGl0LmZpbHRlclR5cGUgPT0gRmlsdGVyQ29uZmlndXJhdGlvbi5GaWx0ZXJUeXBlLkFCSQ0KICAgICAgICAgICAgfT8uaWRlbnRpZmllciA/OiAidW5pdmVyc2FsIg0KDQogICAgICAgICAgICBvdXRwdXQub3V0cHV0RmlsZU5hbWUuc2V0KCJicmF2ZS10aW1ldGFibGUtJHtzYWZlU2Nob29sSWR9LXYke3ZlcnNpb25OYW1lfS0ke2FiaUZpbHRlcn0tJHtidWlsZFR5cGV9LmFwayIpDQogICAgICAgIH0NCiAgICB9DQp9DQo=
+import com.android.build.api.variant.FilterConfiguration
+import groovy.json.JsonSlurper
+import java.util.Properties
+
+plugins {
+    alias(libs.plugins.android.application)
+    alias(libs.plugins.kotlin.compose)
+    alias(libs.plugins.kotlin.serialization)
+    alias(libs.plugins.koin.compiler)
+}
+
+kotlin {
+    jvmToolchain(21)
+}
+
+// 从根目录 school.json 读取本校定制配置（仅改这一个文件即可定制专属包名、桌面图标名与默认学校）
+val schoolJsonText = providers.fileContents(rootProject.layout.projectDirectory.file("school.json")).asText.orNull
+@Suppress("UNCHECKED_CAST")
+val schoolConfigMap: Map<String, Any?> = try {
+    if (!schoolJsonText.isNullOrBlank()) JsonSlurper().parseText(schoolJsonText) as? Map<String, Any?> ?: emptyMap()
+    else emptyMap()
+} catch (_: Exception) {
+    emptyMap()
+}
+val rawSchoolId = (schoolConfigMap["id"] as? String).orEmpty().trim().lowercase()
+    .replace(Regex("[^a-z0-9]"), "")
+val safeSchoolId = when {
+    rawSchoolId.isEmpty() -> "universal"
+    !rawSchoolId.first().isLetter() -> "s$rawSchoolId".take(24)
+    else -> rawSchoolId.take(24)
+}
+val configuredAppName = (schoolConfigMap["appName"] as? String).orEmpty().trim()
+    .ifEmpty { "brave课表通用版" }
+
+// 固定发布签名支持：优先读取环境变量，其次本地 keystore.properties（不入库）
+val keystorePropsFile = rootProject.file("keystore.properties")
+val keystoreProps = Properties().apply {
+    if (keystorePropsFile.exists()) {
+        keystorePropsFile.inputStream().use { load(it) }
+    }
+}
+val releaseStorePath = System.getenv("ANDROID_KEYSTORE_PATH")
+    ?: keystoreProps.getProperty("storeFile")
+val releaseStorePassword = System.getenv("ANDROID_KEYSTORE_PASSWORD")
+    ?: keystoreProps.getProperty("storePassword")
+val releaseKeyAlias = System.getenv("ANDROID_KEY_ALIAS")
+    ?: keystoreProps.getProperty("keyAlias")
+val releaseKeyPassword = System.getenv("ANDROID_KEY_PASSWORD")
+    ?: keystoreProps.getProperty("keyPassword")
+val hasReleaseSigning = !releaseStorePath.isNullOrBlank() &&
+    !releaseStorePassword.isNullOrBlank() &&
+    !releaseKeyAlias.isNullOrBlank() &&
+    !releaseKeyPassword.isNullOrBlank()
+
+android {
+    namespace = "com.xingheyuzhuan.shiguangschedule"
+    compileSdk = libs.versions.android.compileSdk.get().toInt()
+
+    defaultConfig {
+        applicationId = "com.brave.timetable.$safeSchoolId"
+        minSdk = libs.versions.android.minSdk.get().toInt()
+        targetSdk = libs.versions.android.targetSdk.get().toInt()
+        versionCode = 63
+        versionName = "0.8.9-$safeSchoolId"
+
+        resValue("string", "app_name", configuredAppName)
+
+        testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
+    }
+
+    signingConfigs {
+        if (hasReleaseSigning) {
+            create("release") {
+                storeFile = rootProject.file(releaseStorePath!!)
+                storePassword = releaseStorePassword
+                keyAlias = releaseKeyAlias
+                keyPassword = releaseKeyPassword
+            }
+        }
+    }
+
+    buildTypes {
+        // debug 包加 .dev 后缀：和正式签名版共存，不动现场数据
+        debug {
+            applicationIdSuffix = ".dev"
+        }
+        release {
+            if (hasReleaseSigning) {
+                signingConfig = signingConfigs.getByName("release")
+            }
+            optimization {
+                enable = true
+            }
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_21
+        targetCompatibility = JavaVersion.VERSION_21
+    }
+
+    splits {
+        abi {
+            isEnable = true
+            exclude("mips", "mips64", "armeabi", "riscv64", "x86")
+            isUniversalApk = false
+            include("armeabi-v7a", "arm64-v8a", "x86_64")
+        }
+    }
+
+    buildFeatures {
+        compose = true
+        buildConfig = true
+        resValues = true
+    }
+
+    androidResources {
+        generateLocaleConfig = true
+        localeFilters += listOf("zh", "zh-rCN", "zh-rTW", "en")
+    }
+}
+
+dependencies {
+    implementation(project(":shared"))
+    implementation(libs.androidx.core.ktx)
+    implementation(libs.androidx.appcompat)
+    implementation(libs.androidx.activity.compose)
+    implementation(libs.androidx.lifecycle.runtime.ktx)
+    implementation(libs.androidx.work.runtime.ktx)
+    implementation(libs.androidx.core.remoteviews)
+    implementation(libs.compose.ui)
+    implementation(libs.compose.foundation)
+    implementation(libs.compose.material3)
+    implementation(libs.compose.animation)
+    implementation(libs.androidx.datastore.core)
+    implementation(libs.kotlinx.serialization.json)
+    implementation(libs.kotlinx.datetime)
+    implementation(platform(libs.koin.bom))
+    implementation(libs.koin.core)
+    implementation(libs.koin.android)
+    implementation(libs.koin.androidx.workmanager)
+    implementation(libs.koin.compose)
+    implementation(libs.koin.compose.viewmodel)
+    implementation(libs.koin.annotations)
+    debugImplementation(libs.compose.ui.tooling)
+}
+
+androidComponents {
+    onVariants { variant ->
+        val buildType = variant.buildType ?: ""
+        val versionName = android.defaultConfig.versionName ?: ""
+
+        variant.outputs.forEach { output ->
+            val abiFilter = output.filters.find {
+                it.filterType == FilterConfiguration.FilterType.ABI
+            }?.identifier ?: "universal"
+
+            output.outputFileName.set("brave-timetable-${safeSchoolId}-v${versionName}-${abiFilter}-${buildType}.apk")
+        }
+    }
+}

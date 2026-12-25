@@ -1,1 +1,5 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEudXBkYXRlDQoNCmludGVybmFsIGFjdHVhbCBmdW4gZGV2aWNlTmFtZSgpOiBTdHJpbmcgPSBydW5DYXRjaGluZyB7DQogICAgYW5kcm9pZC5vcy5CdWlsZC5NT0RFTC5vckVtcHR5KCkNCn0uZ2V0T3JEZWZhdWx0KCIiKQ0K
+package com.xingheyuzhuan.shiguangschedule.data.update
+
+internal actual fun deviceName(): String = runCatching {
+    android.os.Build.MODEL.orEmpty()
+}.getOrDefault("")

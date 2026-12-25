@@ -1,1 +1,46 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnRvb2wNCg0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLkNvbG9yU2NoZW1lDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5ncmFwaGljcy5Db2xvcg0KaW1wb3J0IGNvbS5tYXRlcmlhbGtvbG9yLlBhbGV0dGVTdHlsZQ0KaW1wb3J0IGNvbS5tYXRlcmlhbGtvbG9yLm1hdGVyaWFsMy5keW5hbWljQ29sb3JTY2hlbWUNCg0KLy8gTTMg5Z+657q/57Sr6buY6K6k56eN5a2Q6ImyDQp2YWwgREVGQVVMVF9TRUVEX0NPTE9SID0gQ29sb3IoMHhGRjY3NTBBNCkNCg0KLyoqDQogKiDnuq8gS290bGluIOWKqOaAgemFjeiJsueUn+aIkOWHveaVsA0KICog5L6b5bCP57uE5Lu25b+r54Wn5p6E5bu644CB5ZCO5Y+wIFdvcmtlcuOAgWlPUyDlhbHkuqvlsYLnrYnml6AgQ29tcG9zZSDkuIrkuIvmlofnmoTmqKHlnZfnm7TmjqXosIPnlKgNCiAqLw0KZnVuIGNyZWF0ZU1hdGVyaWFsS29sb3JTY2hlbWUoDQogICAgZGFya1RoZW1lOiBCb29sZWFuLA0KICAgIHNlZWRDb2xvcjogQ29sb3I/ID0gbnVsbCwNCiAgICBzdHlsZTogUGFsZXR0ZVN0eWxlID0gUGFsZXR0ZVN0eWxlLlRvbmFsU3BvdA0KKTogQ29sb3JTY2hlbWUgew0KICAgIHJldHVybiBkeW5hbWljQ29sb3JTY2hlbWUoDQogICAgICAgIHNlZWRDb2xvciA9IHNlZWRDb2xvciA/OiBERUZBVUxUX1NFRURfQ09MT1IsDQogICAgICAgIGlzRGFyayA9IGRhcmtUaGVtZSwNCiAgICAgICAgc3R5bGUgPSBzdHlsZQ0KICAgICkNCn0NCg0KLyoqDQogKiDkuq7oibIv5pqX6Imy6YWN6Imy5a+555qE5pWw5o2u57G7DQogKi8NCmRhdGEgY2xhc3MgV2lkZ2V0Q29sb3JTY2hlbWVQYWlyKA0KICAgIHZhbCBsaWdodDogQ29sb3JTY2hlbWUsDQogICAgdmFsIGRhcms6IENvbG9yU2NoZW1lDQopDQoNCi8qKg0KICog5LiA5qyh5oCn6K6h566X55Sf5oiQ5Lqu6Imy5LiO5pqX6Imy5Lik5aWXIENvbG9yU2NoZW1lDQogKi8NCmZ1biBnZW5lcmF0ZVdpZGdldENvbG9yU2NoZW1lUGFpcigNCiAgICBzZWVkQ29sb3I6IENvbG9yPyA9IG51bGwsDQogICAgc3R5bGU6IFBhbGV0dGVTdHlsZSA9IFBhbGV0dGVTdHlsZS5Ub25hbFNwb3QNCik6IFdpZGdldENvbG9yU2NoZW1lUGFpciB7DQogICAgcmV0dXJuIFdpZGdldENvbG9yU2NoZW1lUGFpcigNCiAgICAgICAgbGlnaHQgPSBjcmVhdGVNYXRlcmlhbEtvbG9yU2NoZW1lKGRhcmtUaGVtZSA9IGZhbHNlLCBzZWVkQ29sb3IgPSBzZWVkQ29sb3IsIHN0eWxlID0gc3R5bGUpLA0KICAgICAgICBkYXJrID0gY3JlYXRlTWF0ZXJpYWxLb2xvclNjaGVtZShkYXJrVGhlbWUgPSB0cnVlLCBzZWVkQ29sb3IgPSBzZWVkQ29sb3IsIHN0eWxlID0gc3R5bGUpDQogICAgKQ0KfQ==
+package com.xingheyuzhuan.shiguangschedule.tool
+
+import androidx.compose.material3.ColorScheme
+import androidx.compose.ui.graphics.Color
+import com.materialkolor.PaletteStyle
+import com.materialkolor.material3.dynamicColorScheme
+
+// M3 基线紫默认种子色
+val DEFAULT_SEED_COLOR = Color(0xFF6750A4)
+
+/**
+ * 纯 Kotlin 动态配色生成函数
+ * 供小组件快照构建、后台 Worker、iOS 共享层等无 Compose 上下文的模块直接调用
+ */
+fun createMaterialKolorScheme(
+    darkTheme: Boolean,
+    seedColor: Color? = null,
+    style: PaletteStyle = PaletteStyle.TonalSpot
+): ColorScheme {
+    return dynamicColorScheme(
+        seedColor = seedColor ?: DEFAULT_SEED_COLOR,
+        isDark = darkTheme,
+        style = style
+    )
+}
+
+/**
+ * 亮色/暗色配色对的数据类
+ */
+data class WidgetColorSchemePair(
+    val light: ColorScheme,
+    val dark: ColorScheme
+)
+
+/**
+ * 一次性计算生成亮色与暗色两套 ColorScheme
+ */
+fun generateWidgetColorSchemePair(
+    seedColor: Color? = null,
+    style: PaletteStyle = PaletteStyle.TonalSpot
+): WidgetColorSchemePair {
+    return WidgetColorSchemePair(
+        light = createMaterialKolorScheme(darkTheme = false, seedColor = seedColor, style = style),
+        dark = createMaterialKolorScheme(darkTheme = true, seedColor = seedColor, style = style)
+    )
+}

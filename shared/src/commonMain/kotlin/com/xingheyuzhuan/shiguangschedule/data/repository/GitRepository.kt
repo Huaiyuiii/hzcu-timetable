@@ -1,1 +1,30 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEucmVwb3NpdG9yeQ0KDQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS5kYXRhLm1vZGVsLlJlcG9zaXRvcnlJbmZvDQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS50b29sLkdpdFVwZGF0ZXINCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuRGlzcGF0Y2hlcnMNCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuSU8NCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMud2l0aENvbnRleHQNCmltcG9ydCBvcmcua29pbi5jb3JlLmFubm90YXRpb24uU2luZ2xlDQoNCi8qKg0KICog5LuT5bqT5pyN5Yqh5o6l5Y+j77yM5a6a5LmJ5LqG5LiOIEdpdCDku5PlupPkuqTkupLnmoTlpZHnuqbjgIINCiAqLw0KaW50ZXJmYWNlIEdpdFJlcG9zaXRvcnkgew0KICAgIHN1c3BlbmQgZnVuIHVwZGF0ZVJlcG9zaXRvcnkocmVwb0luZm86IFJlcG9zaXRvcnlJbmZvLCBvbkxvZzogKFN0cmluZykgLT4gVW5pdCkNCn0NCg0KLyoqDQogKiBHaXRSZXBvc2l0b3J5IOeahOWFt+S9k+WunueOsOexu+OAgg0KICovDQpAU2luZ2xlDQpjbGFzcyBHaXRSZXBvc2l0b3J5SW1wbCgNCiAgICBwcml2YXRlIHZhbCBnaXRVcGRhdGVyOiBHaXRVcGRhdGVyDQopIDogR2l0UmVwb3NpdG9yeSB7DQoNCiAgICBvdmVycmlkZSBzdXNwZW5kIGZ1biB1cGRhdGVSZXBvc2l0b3J5KHJlcG9JbmZvOiBSZXBvc2l0b3J5SW5mbywgb25Mb2c6IChTdHJpbmcpIC0+IFVuaXQpIHsNCiAgICAgICAgd2l0aENvbnRleHQoRGlzcGF0Y2hlcnMuSU8pIHsNCiAgICAgICAgICAgIGdpdFVwZGF0ZXIudXBkYXRlUmVwb3NpdG9yeShyZXBvSW5mbywgb25Mb2cpDQogICAgICAgIH0NCiAgICB9DQp9
+package com.xingheyuzhuan.shiguangschedule.data.repository
+
+import com.xingheyuzhuan.shiguangschedule.data.model.RepositoryInfo
+import com.xingheyuzhuan.shiguangschedule.tool.GitUpdater
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.IO
+import kotlinx.coroutines.withContext
+import org.koin.core.annotation.Single
+
+/**
+ * 仓库服务接口，定义了与 Git 仓库交互的契约。
+ */
+interface GitRepository {
+    suspend fun updateRepository(repoInfo: RepositoryInfo, onLog: (String) -> Unit)
+}
+
+/**
+ * GitRepository 的具体实现类。
+ */
+@Single
+class GitRepositoryImpl(
+    private val gitUpdater: GitUpdater
+) : GitRepository {
+
+    override suspend fun updateRepository(repoInfo: RepositoryInfo, onLog: (String) -> Unit) {
+        withContext(Dispatchers.IO) {
+            gitUpdater.updateRepository(repoInfo, onLog)
+        }
+    }
+}

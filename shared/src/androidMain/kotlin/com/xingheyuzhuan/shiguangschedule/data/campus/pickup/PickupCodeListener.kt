@@ -1,1 +1,74 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEuY2FtcHVzLnBpY2t1cA0KDQppbXBvcnQgYW5kcm9pZC5hcHAuTm90aWZpY2F0aW9uDQppbXBvcnQgYW5kcm9pZC5zZXJ2aWNlLm5vdGlmaWNhdGlvbi5Ob3RpZmljYXRpb25MaXN0ZW5lclNlcnZpY2UNCmltcG9ydCBhbmRyb2lkLnNlcnZpY2Uubm90aWZpY2F0aW9uLlN0YXR1c0Jhck5vdGlmaWNhdGlvbg0KDQovKioNCiAqIOWPluS7tueggeiHquWKqOaKk+WPluOAgg0KICoNCiAqIOebkeWQrOiPnOm4nyAvIOaLvOWkmuWkmiAvIOa3mOWunSAvIOaKlumfsyAvIOS6rOS4nOeahOWPluS7tuexu+mAmuefpe+8jA0KICog6Kej5p6Q5Ye65Y+W5Lu256CB5ZCO5YaZ6L+bIFtQaWNrdXBDb2RlQm9hcmRd77yM5qCh5Zut6aG155u05o6l5pi+56S677yM5LiN55So5YaN6LezIEFwcOOAgg0KICoNCiAqIOWPquivu+WPlumAmuefpeaWh+acrO+8jOS4jeivu+WFtuS7luWGheWuue+8jOS4jeiBlOe9keOAgg0KICovDQpjbGFzcyBQaWNrdXBDb2RlTGlzdGVuZXIgOiBOb3RpZmljYXRpb25MaXN0ZW5lclNlcnZpY2UoKSB7DQoNCiAgICBwcml2YXRlIGNvbXBhbmlvbiBvYmplY3Qgew0KICAgICAgICB2YWwgV0FUQ0hFRCA9IHNldE9mKA0KICAgICAgICAgICAgImNvbS5jYWluaWFvLndpcmVsZXNzIiwgICAgICAgICAgLy8g6I+c6bifDQogICAgICAgICAgICAiY29tLnh1bm1lbmcucGluZHVvZHVvIiwgICAgICAgICAvLyDmi7zlpJrlpJoNCiAgICAgICAgICAgICJjb20udGFvYmFvLnRhb2JhbyIsICAgICAgICAgICAgIC8vIOa3mOWunQ0KICAgICAgICAgICAgImNvbS5zcy5hbmRyb2lkLnVnYy5hd2VtZSIsICAgICAgLy8g5oqW6Z+zDQogICAgICAgICAgICAiY29tLmppbmdkb25nLmFwcC5tYWxsIiwgICAgICAgICAvLyDkuqzkuJwNCiAgICAgICAgKQ0KICAgIH0NCg0KICAgIG92ZXJyaWRlIGZ1biBvbk5vdGlmaWNhdGlvblBvc3RlZChzYm46IFN0YXR1c0Jhck5vdGlmaWNhdGlvbj8pIHsNCiAgICAgICAgdmFsIG5vdGlmaWNhdGlvbiA9IHNibiA/OiByZXR1cm4NCiAgICAgICAgdmFsIHBrZyA9IG5vdGlmaWNhdGlvbi5wYWNrYWdlTmFtZSA/OiByZXR1cm4NCiAgICAgICAgaWYgKHBrZyAhaW4gV0FUQ0hFRCkgcmV0dXJuDQoNCiAgICAgICAgdmFsIHRleHQgPSBjb2xsZWN0VGV4dChub3RpZmljYXRpb24ubm90aWZpY2F0aW9uKSA/OiByZXR1cm4NCg0KICAgICAgICAvLyDlt7Llj5bku7bvvJrmiorlr7nlupTnoIHku47nnIvmnb/np7vpmaTvvIzpgb/lhY3loIbnp68NCiAgICAgICAgaWYgKFBpY2t1cENvZGVQYXJzZXIuaXNQaWNrZWRVcCh0ZXh0KSkgew0KICAgICAgICAgICAgUGlja3VwQ29kZVBhcnNlci5wYXJzZSh0ZXh0KT8ubGV0IHsgcnVuQ2F0Y2hpbmcgeyBQaWNrdXBDb2RlQm9hcmQucmVtb3ZlKGl0KSB9IH0NCiAgICAgICAgICAgIHJldHVybg0KICAgICAgICB9DQoNCiAgICAgICAgdmFsIGNvZGUgPSBQaWNrdXBDb2RlUGFyc2VyLnBhcnNlKHRleHQpID86IHJldHVybg0KDQogICAgICAgIHJ1bkNhdGNoaW5nIHsNCiAgICAgICAgICAgIFBpY2t1cENvZGVCb2FyZC5wdXNoKA0KICAgICAgICAgICAgICAgIFBpY2t1cENvZGUoDQogICAgICAgICAgICAgICAgICAgIGNvZGUgPSBjb2RlLA0KICAgICAgICAgICAgICAgICAgICBwbGF0Zm9ybSA9IHBsYXRmb3JtTmFtZShwa2cpLA0KICAgICAgICAgICAgICAgICAgICBzdGF0aW9uID0gUGlja3VwQ29kZVBhcnNlci5zdGF0aW9uKHRleHQpLA0KICAgICAgICAgICAgICAgICAgICBhdCA9IFN5c3RlbS5jdXJyZW50VGltZU1pbGxpcygpLA0KICAgICAgICAgICAgICAgICkNCiAgICAgICAgICAgICkNCiAgICAgICAgfQ0KICAgIH0NCg0KICAgIHByaXZhdGUgZnVuIGNvbGxlY3RUZXh0KG5vdGlmaWNhdGlvbjogTm90aWZpY2F0aW9uKTogU3RyaW5nPyB7DQogICAgICAgIHZhbCBleHRyYXMgPSBub3RpZmljYXRpb24uZXh0cmFzID86IHJldHVybiBudWxsDQogICAgICAgIHZhbCBwaWVjZXMgPSBidWlsZExpc3Qgew0KICAgICAgICAgICAgZXh0cmFzLmdldENoYXJTZXF1ZW5jZShOb3RpZmljYXRpb24uRVhUUkFfVElUTEUpPy5sZXQgeyBhZGQoaXQudG9TdHJpbmcoKSkgfQ0KICAgICAgICAgICAgZXh0cmFzLmdldENoYXJTZXF1ZW5jZShOb3RpZmljYXRpb24uRVhUUkFfVEVYVCk/LmxldCB7IGFkZChpdC50b1N0cmluZygpKSB9DQogICAgICAgICAgICBleHRyYXMuZ2V0Q2hhclNlcXVlbmNlKE5vdGlmaWNhdGlvbi5FWFRSQV9CSUdfVEVYVCk/LmxldCB7IGFkZChpdC50b1N0cmluZygpKSB9DQogICAgICAgICAgICBleHRyYXMuZ2V0Q2hhclNlcXVlbmNlKE5vdGlmaWNhdGlvbi5FWFRSQV9TVUJfVEVYVCk/LmxldCB7IGFkZChpdC50b1N0cmluZygpKSB9DQogICAgICAgICAgICBleHRyYXMuZ2V0Q2hhclNlcXVlbmNlKE5vdGlmaWNhdGlvbi5FWFRSQV9JTkZPX1RFWFQpPy5sZXQgeyBhZGQoaXQudG9TdHJpbmcoKSkgfQ0KICAgICAgICB9DQogICAgICAgIHJldHVybiBwaWVjZXMuam9pblRvU3RyaW5nKCIgIikuaWZCbGFuayB7IG51bGwgfQ0KICAgIH0NCg0KICAgIHByaXZhdGUgZnVuIHBsYXRmb3JtTmFtZShwa2c6IFN0cmluZyk6IFN0cmluZyA9IHdoZW4gKHBrZykgew0KICAgICAgICAiY29tLmNhaW5pYW8ud2lyZWxlc3MiIC0+ICLoj5zpuJ8iDQogICAgICAgICJjb20ueHVubWVuZy5waW5kdW9kdW8iIC0+ICLmi7zlpJrlpJoiDQogICAgICAgICJjb20udGFvYmFvLnRhb2JhbyIgLT4gIua3mOWunSINCiAgICAgICAgImNvbS5zcy5hbmRyb2lkLnVnYy5hd2VtZSIgLT4gIuaKlumfsyINCiAgICAgICAgImNvbS5qaW5nZG9uZy5hcHAubWFsbCIgLT4gIuS6rOS4nCINCiAgICAgICAgZWxzZSAtPiAi5b+r6YCSIg0KICAgIH0NCn0NCg==
+package com.xingheyuzhuan.shiguangschedule.data.campus.pickup
+
+import android.app.Notification
+import android.service.notification.NotificationListenerService
+import android.service.notification.StatusBarNotification
+
+/**
+ * 取件码自动抓取。
+ *
+ * 监听菜鸟 / 拼多多 / 淘宝 / 抖音 / 京东的取件类通知，
+ * 解析出取件码后写进 [PickupCodeBoard]，校园页直接显示，不用再跳 App。
+ *
+ * 只读取通知文本，不读其他内容，不联网。
+ */
+class PickupCodeListener : NotificationListenerService() {
+
+    private companion object {
+        val WATCHED = setOf(
+            "com.cainiao.wireless",          // 菜鸟
+            "com.xunmeng.pinduoduo",         // 拼多多
+            "com.taobao.taobao",             // 淘宝
+            "com.ss.android.ugc.aweme",      // 抖音
+            "com.jingdong.app.mall",         // 京东
+        )
+    }
+
+    override fun onNotificationPosted(sbn: StatusBarNotification?) {
+        val notification = sbn ?: return
+        val pkg = notification.packageName ?: return
+        if (pkg !in WATCHED) return
+
+        val text = collectText(notification.notification) ?: return
+
+        // 已取件：把对应码从看板移除，避免堆积
+        if (PickupCodeParser.isPickedUp(text)) {
+            PickupCodeParser.parse(text)?.let { runCatching { PickupCodeBoard.remove(it) } }
+            return
+        }
+
+        val code = PickupCodeParser.parse(text) ?: return
+
+        runCatching {
+            PickupCodeBoard.push(
+                PickupCode(
+                    code = code,
+                    platform = platformName(pkg),
+                    station = PickupCodeParser.station(text),
+                    at = System.currentTimeMillis(),
+                )
+            )
+        }
+    }
+
+    private fun collectText(notification: Notification): String? {
+        val extras = notification.extras ?: return null
+        val pieces = buildList {
+            extras.getCharSequence(Notification.EXTRA_TITLE)?.let { add(it.toString()) }
+            extras.getCharSequence(Notification.EXTRA_TEXT)?.let { add(it.toString()) }
+            extras.getCharSequence(Notification.EXTRA_BIG_TEXT)?.let { add(it.toString()) }
+            extras.getCharSequence(Notification.EXTRA_SUB_TEXT)?.let { add(it.toString()) }
+            extras.getCharSequence(Notification.EXTRA_INFO_TEXT)?.let { add(it.toString()) }
+        }
+        return pieces.joinToString(" ").ifBlank { null }
+    }
+
+    private fun platformName(pkg: String): String = when (pkg) {
+        "com.cainiao.wireless" -> "菜鸟"
+        "com.xunmeng.pinduoduo" -> "拼多多"
+        "com.taobao.taobao" -> "淘宝"
+        "com.ss.android.ugc.aweme" -> "抖音"
+        "com.jingdong.app.mall" -> "京东"
+        else -> "快递"
+    }
+}

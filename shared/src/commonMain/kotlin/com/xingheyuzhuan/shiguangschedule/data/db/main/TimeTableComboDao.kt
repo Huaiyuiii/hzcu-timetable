@@ -1,1 +1,110 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEuZGIubWFpbg0KDQppbXBvcnQgYW5kcm9pZHgucm9vbTMuRGFvDQppbXBvcnQgYW5kcm9pZHgucm9vbTMuSW5zZXJ0DQppbXBvcnQgYW5kcm9pZHgucm9vbTMuT25Db25mbGljdFN0cmF0ZWd5DQppbXBvcnQgYW5kcm9pZHgucm9vbTMuUXVlcnkNCmltcG9ydCBhbmRyb2lkeC5yb29tMy5UcmFuc2FjdGlvbg0KaW1wb3J0IGFuZHJvaWR4LnJvb20zLlVwZGF0ZQ0KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LkZsb3cNCg0KLyoqDQogKiBSb29tIOaVsOaNruiuv+mXruWvueixoSAoREFPKe+8jOeUqOS6juaTjeS9nOe7hOWQiOS9nOaBr+WPiuWFtuiwg+W6puinhOWImeOAgg0KICovDQpARGFvDQppbnRlcmZhY2UgVGltZVRhYmxlQ29tYm9EYW8gew0KDQogICAgLy8gLS0tIOWFqOmHj+Wkh+S7veS4juaBouWkjeaWueazlSAtLS0NCg0KICAgIC8qKg0KICAgICAqIOiOt+WPluaJgOaciee7hOWQiOS9nOaBr+WFg+aVsOaNru+8iOeUqOS6juWFqOmHj+Wkh+S7ve+8iQ0KICAgICAqLw0KICAgIEBRdWVyeSgiU0VMRUNUICogRlJPTSB0aW1lX3RhYmxlX2NvbWJvcyIpDQogICAgc3VzcGVuZCBmdW4gZ2V0QWxsKCk6IExpc3Q8VGltZVRhYmxlQ29tYm8+DQoNCiAgICAvKioNCiAgICAgKiDmuIXnqbrmiYDmnInnu4TlkIjkvZzmga/lhYPmlbDmja7vvIjnlKjkuo7lhajph4/mgaLlpI3vvIkNCiAgICAgKi8NCiAgICBAUXVlcnkoIkRFTEVURSBGUk9NIHRpbWVfdGFibGVfY29tYm9zIikNCiAgICBzdXNwZW5kIGZ1biBjbGVhckFsbCgpDQoNCiAgICAvKioNCiAgICAgKiDojrflj5bmiYDmnInnu4TlkIjkvZzmga/osIPluqbop4TliJnvvIjnlKjkuo7lhajph4/lpIfku73vvIkNCiAgICAgKi8NCiAgICBAUXVlcnkoIlNFTEVDVCAqIEZST00gdGltZV90YWJsZV9jb21ib19ydWxlcyIpDQogICAgc3VzcGVuZCBmdW4gZ2V0QWxsUnVsZXMoKTogTGlzdDxUaW1lVGFibGVDb21ib1J1bGU+DQoNCiAgICAvKioNCiAgICAgKiDmuIXnqbrmiYDmnInnu4TlkIjkvZzmga/osIPluqbop4TliJnvvIjnlKjkuo7lhajph4/mgaLlpI3vvIkNCiAgICAgKi8NCiAgICBAUXVlcnkoIkRFTEVURSBGUk9NIHRpbWVfdGFibGVfY29tYm9fcnVsZXMiKQ0KICAgIHN1c3BlbmQgZnVuIGNsZWFyQWxsUnVsZXMoKQ0KDQogICAgLy8gLS0tIFRpbWVUYWJsZUNvbWJvIOWfuuehgOaTjeS9nCAtLS0NCg0KICAgIEBRdWVyeSgiU0VMRUNUICogRlJPTSB0aW1lX3RhYmxlX2NvbWJvcyBXSEVSRSBpZCA9IDppZCBMSU1JVCAxIikNCiAgICBzdXNwZW5kIGZ1biBnZXRDb21ib0J5SWQoaWQ6IFN0cmluZyk6IFRpbWVUYWJsZUNvbWJvPw0KDQogICAgLyoqDQogICAgICog5ZON5bqU5byP55uR5ZCs5Y2V5Liq57uE5ZCI5L2c5oGv5YWD5pWw5o2u77yI5b2T5Z+65YeG5L2c5oGvIGJhc2VUaW1lVGFibGVJZCDlj5jmm7Tml7bog73lrp7ml7bmjqjpgIHvvIkNCiAgICAgKi8NCiAgICBAUXVlcnkoIlNFTEVDVCAqIEZST00gdGltZV90YWJsZV9jb21ib3MgV0hFUkUgaWQgPSA6aWQgTElNSVQgMSIpDQogICAgZnVuIGdldENvbWJvQnlJZEZsb3coaWQ6IFN0cmluZyk6IEZsb3c8VGltZVRhYmxlQ29tYm8/Pg0KDQogICAgQFF1ZXJ5KCJTRUxFQ1QgKiBGUk9NIHRpbWVfdGFibGVfY29tYm9zIE9SREVSIEJZIGNyZWF0ZWRBdCBERVNDIikNCiAgICBmdW4gZ2V0QWxsQ29tYm9zKCk6IEZsb3c8TGlzdDxUaW1lVGFibGVDb21ibz4+DQoNCiAgICBASW5zZXJ0KG9uQ29uZmxpY3QgPSBPbkNvbmZsaWN0U3RyYXRlZ3kuUkVQTEFDRSkNCiAgICBzdXNwZW5kIGZ1biBpbnNlcnRDb21ibyhjb21ibzogVGltZVRhYmxlQ29tYm8pDQoNCiAgICBAVXBkYXRlDQogICAgc3VzcGVuZCBmdW4gdXBkYXRlQ29tYm8oY29tYm86IFRpbWVUYWJsZUNvbWJvKQ0KDQogICAgQFF1ZXJ5KCJERUxFVEUgRlJPTSB0aW1lX3RhYmxlX2NvbWJvcyBXSEVSRSBpZCA9IDppZCIpDQogICAgc3VzcGVuZCBmdW4gZGVsZXRlQ29tYm9CeUlkKGlkOiBTdHJpbmcpDQoNCiAgICAvLyAtLS0gVGltZVRhYmxlQ29tYm9SdWxlIOinhOWImeaTjeS9nCAtLS0NCg0KICAgIEBRdWVyeSgiU0VMRUNUICogRlJPTSB0aW1lX3RhYmxlX2NvbWJvX3J1bGVzIFdIRVJFIGNvbWJvSWQgPSA6Y29tYm9JZCIpDQogICAgZnVuIGdldFJ1bGVzQnlDb21ib0lkKGNvbWJvSWQ6IFN0cmluZyk6IEZsb3c8TGlzdDxUaW1lVGFibGVDb21ib1J1bGU+Pg0KDQogICAgQFF1ZXJ5KCJTRUxFQ1QgKiBGUk9NIHRpbWVfdGFibGVfY29tYm9fcnVsZXMgV0hFUkUgY29tYm9JZCA9IDpjb21ib0lkIikNCiAgICBzdXNwZW5kIGZ1biBnZXRSdWxlTGlzdEJ5Q29tYm9JZChjb21ib0lkOiBTdHJpbmcpOiBMaXN0PFRpbWVUYWJsZUNvbWJvUnVsZT4NCg0KICAgIEBJbnNlcnQob25Db25mbGljdCA9IE9uQ29uZmxpY3RTdHJhdGVneS5SRVBMQUNFKQ0KICAgIHN1c3BlbmQgZnVuIGluc2VydFJ1bGVzKHJ1bGVzOiBMaXN0PFRpbWVUYWJsZUNvbWJvUnVsZT4pDQoNCiAgICBAUXVlcnkoIkRFTEVURSBGUk9NIHRpbWVfdGFibGVfY29tYm9fcnVsZXMgV0hFUkUgY29tYm9JZCA9IDpjb21ib0lkIikNCiAgICBzdXNwZW5kIGZ1biBkZWxldGVSdWxlc0J5Q29tYm9JZChjb21ib0lkOiBTdHJpbmcpDQoNCiAgICAvKioNCiAgICAgKiDkuovliqHmk43kvZzvvJrlhajph4/mm7TmlrDmn5DkuKrnu4TlkIjmlrnmoYjnmoTlhoXpg6jop4TliJnvvIjlhYjmuIXnqbrlho3ph43mlrDmj5LlhaXvvIkNCiAgICAgKi8NCiAgICBAVHJhbnNhY3Rpb24NCiAgICBzdXNwZW5kIGZ1biByZXBsYWNlQ29tYm9SdWxlcyhjb21ib0lkOiBTdHJpbmcsIHJ1bGVzOiBMaXN0PFRpbWVUYWJsZUNvbWJvUnVsZT4pIHsNCiAgICAgICAgZGVsZXRlUnVsZXNCeUNvbWJvSWQoY29tYm9JZCkNCiAgICAgICAgaWYgKHJ1bGVzLmlzTm90RW1wdHkoKSkgew0KICAgICAgICAgICAgaW5zZXJ0UnVsZXMocnVsZXMpDQogICAgICAgIH0NCiAgICB9DQoNCiAgICAvLyAtLS0g5riF55CGL+mHjee9ruaXoOaViOW8leeUqCAtLS0NCg0KICAgIC8qKg0KICAgICAqIOagueaNruWfuuWHhuS9nOaBryBJRCDmn6Xor6LmiYDmnInlhbPogZTnmoTnu4TlkIjkvZzmga8NCiAgICAgKi8NCiAgICBAUXVlcnkoIlNFTEVDVCAqIEZST00gdGltZV90YWJsZV9jb21ib3MgV0hFUkUgYmFzZVRpbWVUYWJsZUlkID0gOmJhc2VUaW1lVGFibGVJZCIpDQogICAgc3VzcGVuZCBmdW4gZ2V0Q29tYm9zQnlCYXNlVGltZVRhYmxlSWQoYmFzZVRpbWVUYWJsZUlkOiBTdHJpbmcpOiBMaXN0PFRpbWVUYWJsZUNvbWJvPg0KDQogICAgLyoqDQogICAgICog5bCG5byV55So5LqG5oyH5a6aIGJhc2VUaW1lVGFibGVJZCDnmoTnu4TlkIjkvZzmga/lhajpg6jlsIYgYmFzZVRpbWVUYWJsZUlkIOe9ruS4uiBOVUxMDQogICAgICovDQogICAgQFF1ZXJ5KCJVUERBVEUgdGltZV90YWJsZV9jb21ib3MgU0VUIGJhc2VUaW1lVGFibGVJZCA9IE5VTEwgV0hFUkUgYmFzZVRpbWVUYWJsZUlkID0gOmJhc2VUaW1lVGFibGVJZCIpDQogICAgc3VzcGVuZCBmdW4gY2xlYXJCYXNlVGltZVRhYmxlSWQoYmFzZVRpbWVUYWJsZUlkOiBTdHJpbmcpDQoNCiAgICAvKioNCiAgICAgKiDmuIXpmaTop4TliJnooajkuK3lvJXnlKjkuoblt7LooqvliKDpmaTnmoTkvZzmga/mlrnmoYjvvIh0YXJnZXRUaW1lVGFibGVJZO+8ieeahOinhOWImQ0KICAgICAqLw0KICAgIEBRdWVyeSgiREVMRVRFIEZST00gdGltZV90YWJsZV9jb21ib19ydWxlcyBXSEVSRSB0YXJnZXRUaW1lVGFibGVJZCA9IDp0YXJnZXRUaW1lVGFibGVJZCIpDQogICAgc3VzcGVuZCBmdW4gZGVsZXRlUnVsZXNCeVRhcmdldFRpbWVUYWJsZUlkKHRhcmdldFRpbWVUYWJsZUlkOiBTdHJpbmcpDQp9
+package com.xingheyuzhuan.shiguangschedule.data.db.main
+
+import androidx.room3.Dao
+import androidx.room3.Insert
+import androidx.room3.OnConflictStrategy
+import androidx.room3.Query
+import androidx.room3.Transaction
+import androidx.room3.Update
+import kotlinx.coroutines.flow.Flow
+
+/**
+ * Room 数据访问对象 (DAO)，用于操作组合作息及其调度规则。
+ */
+@Dao
+interface TimeTableComboDao {
+
+    // --- 全量备份与恢复方法 ---
+
+    /**
+     * 获取所有组合作息元数据（用于全量备份）
+     */
+    @Query("SELECT * FROM time_table_combos")
+    suspend fun getAll(): List<TimeTableCombo>
+
+    /**
+     * 清空所有组合作息元数据（用于全量恢复）
+     */
+    @Query("DELETE FROM time_table_combos")
+    suspend fun clearAll()
+
+    /**
+     * 获取所有组合作息调度规则（用于全量备份）
+     */
+    @Query("SELECT * FROM time_table_combo_rules")
+    suspend fun getAllRules(): List<TimeTableComboRule>
+
+    /**
+     * 清空所有组合作息调度规则（用于全量恢复）
+     */
+    @Query("DELETE FROM time_table_combo_rules")
+    suspend fun clearAllRules()
+
+    // --- TimeTableCombo 基础操作 ---
+
+    @Query("SELECT * FROM time_table_combos WHERE id = :id LIMIT 1")
+    suspend fun getComboById(id: String): TimeTableCombo?
+
+    /**
+     * 响应式监听单个组合作息元数据（当基准作息 baseTimeTableId 变更时能实时推送）
+     */
+    @Query("SELECT * FROM time_table_combos WHERE id = :id LIMIT 1")
+    fun getComboByIdFlow(id: String): Flow<TimeTableCombo?>
+
+    @Query("SELECT * FROM time_table_combos ORDER BY createdAt DESC")
+    fun getAllCombos(): Flow<List<TimeTableCombo>>
+
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    suspend fun insertCombo(combo: TimeTableCombo)
+
+    @Update
+    suspend fun updateCombo(combo: TimeTableCombo)
+
+    @Query("DELETE FROM time_table_combos WHERE id = :id")
+    suspend fun deleteComboById(id: String)
+
+    // --- TimeTableComboRule 规则操作 ---
+
+    @Query("SELECT * FROM time_table_combo_rules WHERE comboId = :comboId")
+    fun getRulesByComboId(comboId: String): Flow<List<TimeTableComboRule>>
+
+    @Query("SELECT * FROM time_table_combo_rules WHERE comboId = :comboId")
+    suspend fun getRuleListByComboId(comboId: String): List<TimeTableComboRule>
+
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    suspend fun insertRules(rules: List<TimeTableComboRule>)
+
+    @Query("DELETE FROM time_table_combo_rules WHERE comboId = :comboId")
+    suspend fun deleteRulesByComboId(comboId: String)
+
+    /**
+     * 事务操作：全量更新某个组合方案的内部规则（先清空再重新插入）
+     */
+    @Transaction
+    suspend fun replaceComboRules(comboId: String, rules: List<TimeTableComboRule>) {
+        deleteRulesByComboId(comboId)
+        if (rules.isNotEmpty()) {
+            insertRules(rules)
+        }
+    }
+
+    // --- 清理/重置无效引用 ---
+
+    /**
+     * 根据基准作息 ID 查询所有关联的组合作息
+     */
+    @Query("SELECT * FROM time_table_combos WHERE baseTimeTableId = :baseTimeTableId")
+    suspend fun getCombosByBaseTimeTableId(baseTimeTableId: String): List<TimeTableCombo>
+
+    /**
+     * 将引用了指定 baseTimeTableId 的组合作息全部将 baseTimeTableId 置为 NULL
+     */
+    @Query("UPDATE time_table_combos SET baseTimeTableId = NULL WHERE baseTimeTableId = :baseTimeTableId")
+    suspend fun clearBaseTimeTableId(baseTimeTableId: String)
+
+    /**
+     * 清除规则表中引用了已被删除的作息方案（targetTimeTableId）的规则
+     */
+    @Query("DELETE FROM time_table_combo_rules WHERE targetTimeTableId = :targetTimeTableId")
+    suspend fun deleteRulesByTargetTimeTableId(targetTimeTableId: String)
+}

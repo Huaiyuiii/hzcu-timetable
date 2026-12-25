@@ -1,1 +1,4 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEudXBkYXRlDQoNCi8qKiDorr7lpIflnovlj7fvvIzlj6rnlKjkuo7lj43ppojph4zmoIfms6jvvIzkuI3lr7nlpJblj5HpgIHlhbblroPkv6Hmga/jgIIgKi8NCmludGVybmFsIGV4cGVjdCBmdW4gZGV2aWNlTmFtZSgpOiBTdHJpbmcNCg==
+package com.xingheyuzhuan.shiguangschedule.data.update
+
+/** 设备型号，只用于反馈里标注，不对外发送其它信息。 */
+internal expect fun deviceName(): String

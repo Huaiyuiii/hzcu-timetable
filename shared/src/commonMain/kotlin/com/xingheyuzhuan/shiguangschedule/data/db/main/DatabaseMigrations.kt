@@ -1,1 +1,330 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEuZGIubWFpbg0KDQppbXBvcnQgYW5kcm9pZHgucm9vbTMubWlncmF0aW9uLk1pZ3JhdGlvbg0KaW1wb3J0IGFuZHJvaWR4LnNxbGl0ZS5TUUxpdGVDb25uZWN0aW9uDQppbXBvcnQgYW5kcm9pZHguc3FsaXRlLmV4ZWNTUUwNCg0KLyoqDQogKiDmlbDmja7lupPniYjmnKwgMSDov4Hnp7vliLAg54mI5pysIDIg55qE6L+B56e75Luj56CB44CCDQogKiDmoLjlv4Pku7vliqHvvJoNCiAqIDEuIOWIm+W7uiBjb3Vyc2VfdGFibGVfY29uZmlnIOihqOOAgg0KICogMi4g5bCG6ICB54mI5pysIGFwcF9zZXR0aW5ncyDkuK3nmoTlhajlsYDorr7nva7mlbDmja7ov4Hnp7vliLDmlrDooajkuK3jgIINCiAqIDMuIOWIoOmZpCBhcHBfc2V0dGluZ3Mg6KGo5Lit5bey6L+B56e755qE5a2X5q6144CCDQogKi8NCnZhbCBNSUdSQVRJT05fMV8yID0gb2JqZWN0IDogTWlncmF0aW9uKDEsIDIpIHsNCiAgICBvdmVycmlkZSBzdXNwZW5kIGZ1biBtaWdyYXRlKGNvbm5lY3Rpb246IFNRTGl0ZUNvbm5lY3Rpb24pIHsNCiAgICAgICAgLy8gLS0tIOatpemqpCAxOiDliJvlu7rmlrDnmoQgY291cnNlX3RhYmxlX2NvbmZpZyDooaggLS0tDQogICAgICAgIGNvbm5lY3Rpb24uZXhlY1NRTCgNCiAgICAgICAgICAgICIiIg0KICAgICAgICAgICAgQ1JFQVRFIFRBQkxFIElGIE5PVCBFWElTVFMgYGNvdXJzZV90YWJsZV9jb25maWdgICgNCiAgICAgICAgICAgICAgICBgY291cnNlVGFibGVJZGAgVEVYVCBOT1QgTlVMTCwNCiAgICAgICAgICAgICAgICBgc2hvd1dlZWtlbmRzYCBJTlRFR0VSIE5PVCBOVUxMIERFRkFVTFQgMCwNCiAgICAgICAgICAgICAgICBgc2VtZXN0ZXJTdGFydERhdGVgIFRFWFQsDQogICAgICAgICAgICAgICAgYHNlbWVzdGVyVG90YWxXZWVrc2AgSU5URUdFUiBOT1QgTlVMTCBERUZBVUxUIDIwLA0KICAgICAgICAgICAgICAgIGBkZWZhdWx0Q2xhc3NEdXJhdGlvbmAgSU5URUdFUiBOT1QgTlVMTCBERUZBVUxUIDQ1LA0KICAgICAgICAgICAgICAgIGBkZWZhdWx0QnJlYWtEdXJhdGlvbmAgSU5URUdFUiBOT1QgTlVMTCBERUZBVUxUIDEwLA0KICAgICAgICAgICAgICAgIGBmaXJzdERheU9mV2Vla2AgSU5URUdFUiBOT1QgTlVMTCBERUZBVUxUIDEsIA0KICAgICAgICAgICAgICAgIFBSSU1BUlkgS0VZKGBjb3Vyc2VUYWJsZUlkYCksDQogICAgICAgICAgICAgICAgRk9SRUlHTiBLRVkoYGNvdXJzZVRhYmxlSWRgKSBSRUZFUkVOQ0VTIGBjb3Vyc2VfdGFibGVzYChgaWRgKSBPTiBVUERBVEUgTk8gQUNUSU9OIE9OIERFTEVURSBDQVNDQURFDQogICAgICAgICAgICApDQogICAgICAgICAgICAiIiINCiAgICAgICAgKQ0KICAgICAgICAvLyDmt7vliqDntKLlvJUNCiAgICAgICAgY29ubmVjdGlvbi5leGVjU1FMKCJDUkVBVEUgVU5JUVVFIElOREVYIElGIE5PVCBFWElTVFMgYGluZGV4X2NvdXJzZV90YWJsZV9jb25maWdfY291cnNlVGFibGVJZGAgT04gYGNvdXJzZV90YWJsZV9jb25maWdgIChgY291cnNlVGFibGVJZGApIikNCg0KICAgICAgICAvLyAtLS0g5q2l6aqkIDIgJiAzOiDor7vlj5bogIHmlbDmja7lubbmj5LlhaXmlrDooaggLS0tDQoNCiAgICAgICAgdmFyIGN1cnJlbnRDb3Vyc2VUYWJsZUlkOiBTdHJpbmc/ID0gbnVsbA0KICAgICAgICB2YXIgc2hvd1dlZWtlbmRzID0gMA0KICAgICAgICB2YXIgc2VtZXN0ZXJTdGFydERhdGU6IFN0cmluZz8gPSBudWxsDQogICAgICAgIHZhciBzZW1lc3RlclRvdGFsV2Vla3MgPSAyMA0KICAgICAgICB2YXIgZGVmYXVsdENsYXNzRHVyYXRpb24gPSA0NQ0KICAgICAgICB2YXIgZGVmYXVsdEJyZWFrRHVyYXRpb24gPSAxMA0KDQogICAgICAgIC8vIDEuIOivu+WPluaXp+aVsOaNrg0KICAgICAgICBjb25uZWN0aW9uLnByZXBhcmUoDQogICAgICAgICAgICAiU0VMRUNUIGN1cnJlbnRDb3Vyc2VUYWJsZUlkLCBzaG93V2Vla2VuZHMsIHNlbWVzdGVyU3RhcnREYXRlLCBzZW1lc3RlclRvdGFsV2Vla3MsIGRlZmF1bHRDbGFzc0R1cmF0aW9uLCBkZWZhdWx0QnJlYWtEdXJhdGlvbiBGUk9NIGFwcF9zZXR0aW5ncyBXSEVSRSBpZCA9IDEgTElNSVQgMSINCiAgICAgICAgKS51c2UgeyBzdG10IC0+DQogICAgICAgICAgICBpZiAoc3RtdC5zdGVwKCkpIHsNCiAgICAgICAgICAgICAgICBjdXJyZW50Q291cnNlVGFibGVJZCA9IGlmICghc3RtdC5pc051bGwoMCkpIHN0bXQuZ2V0VGV4dCgwKSBlbHNlIG51bGwNCiAgICAgICAgICAgICAgICBzaG93V2Vla2VuZHMgPSBzdG10LmdldExvbmcoMSkudG9JbnQoKQ0KICAgICAgICAgICAgICAgIHNlbWVzdGVyU3RhcnREYXRlID0gaWYgKCFzdG10LmlzTnVsbCgyKSkgc3RtdC5nZXRUZXh0KDIpIGVsc2UgbnVsbA0KICAgICAgICAgICAgICAgIHNlbWVzdGVyVG90YWxXZWVrcyA9IHN0bXQuZ2V0TG9uZygzKS50b0ludCgpDQogICAgICAgICAgICAgICAgZGVmYXVsdENsYXNzRHVyYXRpb24gPSBzdG10LmdldExvbmcoNCkudG9JbnQoKQ0KICAgICAgICAgICAgICAgIGRlZmF1bHRCcmVha0R1cmF0aW9uID0gc3RtdC5nZXRMb25nKDUpLnRvSW50KCkNCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KDQogICAgICAgIC8vIDIuIOWwhuaVsOaNruaPkuWFpeaWsOihqA0KICAgICAgICBpZiAoY3VycmVudENvdXJzZVRhYmxlSWQgIT0gbnVsbCkgew0KICAgICAgICAgICAgY29ubmVjdGlvbi5wcmVwYXJlKA0KICAgICAgICAgICAgICAgICIiIg0KICAgICAgICAgICAgICAgIElOU0VSVCBJTlRPIGBjb3Vyc2VfdGFibGVfY29uZmlnYCAoY291cnNlVGFibGVJZCwgc2hvd1dlZWtlbmRzLCBzZW1lc3RlclN0YXJ0RGF0ZSwgc2VtZXN0ZXJUb3RhbFdlZWtzLCBkZWZhdWx0Q2xhc3NEdXJhdGlvbiwgZGVmYXVsdEJyZWFrRHVyYXRpb24sIGZpcnN0RGF5T2ZXZWVrKQ0KICAgICAgICAgICAgICAgIFZBTFVFUyAoPywgPywgPywgPywgPywgPywgPykNCiAgICAgICAgICAgICAgICAiIiINCiAgICAgICAgICAgICkudXNlIHsgc3RtdCAtPg0KICAgICAgICAgICAgICAgIHN0bXQuYmluZFRleHQoMSwgY3VycmVudENvdXJzZVRhYmxlSWQpDQogICAgICAgICAgICAgICAgc3RtdC5iaW5kTG9uZygyLCBzaG93V2Vla2VuZHMudG9Mb25nKCkpDQogICAgICAgICAgICAgICAgaWYgKHNlbWVzdGVyU3RhcnREYXRlICE9IG51bGwpIHsNCiAgICAgICAgICAgICAgICAgICAgc3RtdC5iaW5kVGV4dCgzLCBzZW1lc3RlclN0YXJ0RGF0ZSkNCiAgICAgICAgICAgICAgICB9IGVsc2Ugew0KICAgICAgICAgICAgICAgICAgICBzdG10LmJpbmROdWxsKDMpDQogICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgICAgIHN0bXQuYmluZExvbmcoNCwgc2VtZXN0ZXJUb3RhbFdlZWtzLnRvTG9uZygpKQ0KICAgICAgICAgICAgICAgIHN0bXQuYmluZExvbmcoNSwgZGVmYXVsdENsYXNzRHVyYXRpb24udG9Mb25nKCkpDQogICAgICAgICAgICAgICAgc3RtdC5iaW5kTG9uZyg2LCBkZWZhdWx0QnJlYWtEdXJhdGlvbi50b0xvbmcoKSkNCiAgICAgICAgICAgICAgICBzdG10LmJpbmRMb25nKDcsIDFMKQ0KICAgICAgICAgICAgICAgIHN0bXQuc3RlcCgpDQogICAgICAgICAgICB9DQogICAgICAgIH0NCg0KICAgICAgICAvLyAtLS0g5q2l6aqkIDQ6IOabtOaWsCBhcHBfc2V0dGluZ3Mg6KGo57uT5p6EICjliKDpmaTlrZfmrrUpIC0tLQ0KICAgICAgICAvLyAxLiDph43lkb3lkI3ml6fooagNCiAgICAgICAgY29ubmVjdGlvbi5leGVjU1FMKCJBTFRFUiBUQUJMRSBhcHBfc2V0dGluZ3MgUkVOQU1FIFRPIGFwcF9zZXR0aW5nc19vbGQiKQ0KDQogICAgICAgIC8vIDIuIOWIm+W7uuaWsOeahCBhcHBfc2V0dGluZ3Mg6KGoDQogICAgICAgIGNvbm5lY3Rpb24uZXhlY1NRTCgNCiAgICAgICAgICAgICIiIg0KICAgICAgICAgICAgQ1JFQVRFIFRBQkxFIGBhcHBfc2V0dGluZ3NgICgNCiAgICAgICAgICAgICAgICBgaWRgIElOVEVHRVIgTk9UIE5VTEwsDQogICAgICAgICAgICAgICAgYGN1cnJlbnRDb3Vyc2VUYWJsZUlkYCBURVhULA0KICAgICAgICAgICAgICAgIGByZW1pbmRlckVuYWJsZWRgIElOVEVHRVIgTk9UIE5VTEwgREVGQVVMVCAwLA0KICAgICAgICAgICAgICAgIGByZW1pbmRCZWZvcmVNaW51dGVzYCBJTlRFR0VSIE5PVCBOVUxMIERFRkFVTFQgMTUsDQogICAgICAgICAgICAgICAgYHNraXBwZWREYXRlc2AgVEVYVCwNCiAgICAgICAgICAgICAgICBgYXV0b01vZGVFbmFibGVkYCBJTlRFR0VSIE5PVCBOVUxMIERFRkFVTFQgMCwNCiAgICAgICAgICAgICAgICBgYXV0b0NvbnRyb2xNb2RlYCBURVhUIE5PVCBOVUxMIERFRkFVTFQgJ0RORCcsDQogICAgICAgICAgICAgICAgUFJJTUFSWSBLRVkoYGlkYCkNCiAgICAgICAgICAgICkNCiAgICAgICAgICAgICIiIg0KICAgICAgICApDQoNCiAgICAgICAgLy8gMy4g5bCG5pen6KGo5Lit5L+d55WZ55qE5a2X5q615pWw5o2u5aSN5Yi25Yiw5paw6KGoDQogICAgICAgIGNvbm5lY3Rpb24uZXhlY1NRTCgNCiAgICAgICAgICAgICIiIg0KICAgICAgICAgICAgSU5TRVJUIElOVE8gYXBwX3NldHRpbmdzIChpZCwgY3VycmVudENvdXJzZVRhYmxlSWQsIHJlbWluZGVyRW5hYmxlZCwgcmVtaW5kQmVmb3JlTWludXRlcywgc2tpcHBlZERhdGVzLCBhdXRvTW9kZUVuYWJsZWQsIGF1dG9Db250cm9sTW9kZSkNCiAgICAgICAgICAgIFNFTEVDVCBpZCwgY3VycmVudENvdXJzZVRhYmxlSWQsIHJlbWluZGVyRW5hYmxlZCwgcmVtaW5kQmVmb3JlTWludXRlcywgc2tpcHBlZERhdGVzLCAwLCAnRE5EJyBGUk9NIGFwcF9zZXR0aW5nc19vbGQNCiAgICAgICAgICAgICIiIg0KICAgICAgICApDQoNCiAgICAgICAgLy8gNC4g5Yig6Zmk5pen6KGoDQogICAgICAgIGNvbm5lY3Rpb24uZXhlY1NRTCgiRFJPUCBUQUJMRSBhcHBfc2V0dGluZ3Nfb2xkIikNCiAgICB9DQp9DQoNCi8qKg0KICog5pWw5o2u5bqT54mI5pysIDIg6L+B56e75YiwIOeJiOacrCAzIOeahOi/geenu+S7o+eggeOAgg0KICog5L+u5pS5IGNvdXJzZXMg6KGo77yM5re75Yqg6Ieq5a6a5LmJ5pe26Ze05a2X5q6144CCDQogKi8NCnZhbCBNSUdSQVRJT05fMl8zID0gb2JqZWN0IDogTWlncmF0aW9uKDIsIDMpIHsNCiAgICBvdmVycmlkZSBzdXNwZW5kIGZ1biBtaWdyYXRlKGNvbm5lY3Rpb246IFNRTGl0ZUNvbm5lY3Rpb24pIHsNCg0KICAgICAgICAvLyDliJvlu7rlhbfmnInmlrDnu5PmnoTlkoznuqbmnZ/nmoTkuLTml7booaggYGNvdXJzZXNfbmV3YA0KICAgICAgICBjb25uZWN0aW9uLmV4ZWNTUUwoDQogICAgICAgICAgICAiIiINCiAgICAgICAgICAgIENSRUFURSBUQUJMRSBgY291cnNlc19uZXdgICgNCiAgICAgICAgICAgICAgICBgaWRgIFRFWFQgTk9UIE5VTEwsDQogICAgICAgICAgICAgICAgYGNvdXJzZVRhYmxlSWRgIFRFWFQgTk9UIE5VTEwsDQogICAgICAgICAgICAgICAgYG5hbWVgIFRFWFQgTk9UIE5VTEwsDQogICAgICAgICAgICAgICAgYHRlYWNoZXJgIFRFWFQgTk9UIE5VTEwsDQogICAgICAgICAgICAgICAgYHBvc2l0aW9uYCBURVhUIE5PVCBOVUxMLA0KICAgICAgICAgICAgICAgIGBkYXlgIElOVEVHRVIgTk9UIE5VTEwsDQogICAgICAgICAgICAgICAgYHN0YXJ0U2VjdGlvbmAgSU5URUdFUiwgIC0tIOWPmOS4uuWPr+epuiAoSW50PykNCiAgICAgICAgICAgICAgICBgZW5kU2VjdGlvbmAgSU5URUdFUiwgICAgLS0g5Y+Y5Li65Y+v56m6IChJbnQ/KQ0KICAgICAgICAgICAgICAgIGBpc0N1c3RvbVRpbWVgIElOVEVHRVIgTk9UIE5VTEwgREVGQVVMVCAwLCAtLSDmlrDlop7lrZfmrrXvvIzpu5jorqQgRkFMU0UNCiAgICAgICAgICAgICAgICBgY3VzdG9tU3RhcnRUaW1lYCBURVhULCAgLS0g5paw5aKe5a2X5q61DQogICAgICAgICAgICAgICAgYGN1c3RvbUVuZFRpbWVgIFRFWFQsICAgIC0tIOaWsOWinuWtl+autQ0KICAgICAgICAgICAgICAgIGBjb2xvckludGAgSU5URUdFUiBOT1QgTlVMTCwNCiAgICAgICAgICAgICAgICBQUklNQVJZIEtFWShgaWRgKSwNCiAgICAgICAgICAgICAgICBGT1JFSUdOIEtFWShgY291cnNlVGFibGVJZGApIFJFRkVSRU5DRVMgYGNvdXJzZV90YWJsZXNgKGBpZGApIE9OIFVQREFURSBOTyBBQ1RJT04gT04gREVMRVRFIENBU0NBREUNCiAgICAgICAgICAgICkNCiAgICAgICAgICAgICIiIg0KICAgICAgICApDQoNCiAgICAgICAgLy8g5bCG5Y6f6KGo5pWw5o2u5aSN5Yi25Yiw5paw6KGoDQogICAgICAgIGNvbm5lY3Rpb24uZXhlY1NRTCgNCiAgICAgICAgICAgICIiIg0KICAgICAgICAgICAgSU5TRVJUIElOVE8gY291cnNlc19uZXcgKGlkLCBjb3Vyc2VUYWJsZUlkLCBuYW1lLCB0ZWFjaGVyLCBwb3NpdGlvbiwgZGF5LCBzdGFydFNlY3Rpb24sIGVuZFNlY3Rpb24sIGNvbG9ySW50LCBpc0N1c3RvbVRpbWUsIGN1c3RvbVN0YXJ0VGltZSwgY3VzdG9tRW5kVGltZSkNCiAgICAgICAgICAgIFNFTEVDVCBpZCwgY291cnNlVGFibGVJZCwgbmFtZSwgdGVhY2hlciwgcG9zaXRpb24sIGRheSwgc3RhcnRTZWN0aW9uLCBlbmRTZWN0aW9uLCBjb2xvckludCwgMCwgTlVMTCwgTlVMTA0KICAgICAgICAgICAgRlJPTSBjb3Vyc2VzDQogICAgICAgICAgICAiIiINCiAgICAgICAgKQ0KDQogICAgICAgIC8vIOenu+mZpOWOn+ihqOW5tumHjeWRveWQjeaWsOihqA0KICAgICAgICBjb25uZWN0aW9uLmV4ZWNTUUwoIkRST1AgVEFCTEUgY291cnNlcyIpDQogICAgICAgIGNvbm5lY3Rpb24uZXhlY1NRTCgiQUxURVIgVEFCTEUgY291cnNlc19uZXcgUkVOQU1FIFRPIGNvdXJzZXMiKQ0KDQogICAgICAgIC8vIOmHjeaWsOWIm+W7uuW/heimgeeahOe0ouW8leWSjOWklumUrue0ouW8lQ0KICAgICAgICBjb25uZWN0aW9uLmV4ZWNTUUwoIkNSRUFURSBJTkRFWCBJRiBOT1QgRVhJU1RTIGBpbmRleF9jb3Vyc2VzX2NvdXJzZVRhYmxlSWRgIE9OIGBjb3Vyc2VzYCAoYGNvdXJzZVRhYmxlSWRgKSIpDQogICAgfQ0KfQ0KDQovKioNCiAqIOaVsOaNruW6k+eJiOacrCA1IOi/geenu+WIsCDniYjmnKwgNiDnmoTov4Hnp7vku6PnoIHjgIINCiAqIOaguOW/g+S7u+WKoe+8mg0KICogMS4g5Yib5bu6IHRpbWVfdGFibGVzIOWunuS9k+ihqO+8iOWMheWQqyBkZWZhdWx0Q2xhc3NEdXJhdGlvbiDlkowgZGVmYXVsdEJyZWFrRHVyYXRpb24g5a2X5q6177yJ44CCDQogKiAyLiDku44gY291cnNlX3RhYmxlX2NvbmZpZyDor7vlj5bljp/mnInpu5jorqTml7bplb/vvIzlubbliJ3lp4vljJbmiYDmnInnjrDmnInor77ooajnmoTkuJPlsZ7kvZzmga/orrDlvZUgKFRpbWVUYWJsZSnjgIINCiAqIDMuIOmHjeaehCBjb3Vyc2VfdGFibGVfY29uZmlnIOihqO+8jOenu+mZpOW3sui9rOenu+WIsCB0aW1lX3RhYmxlcyDkuK3nmoQgZGVmYXVsdENsYXNzRHVyYXRpb24g5ZKMIGRlZmF1bHRCcmVha0R1cmF0aW9uIOWtl+auteOAgg0KICogNC4g5Yib5bu6IGNvdXJzZV90aW1lX2JpbmRpbmdzIOihqO+8jOW5tuWwhueOsOacieeahOaJgOaciSBjb3Vyc2VfdGFibGVzIOaVsOaNruW5s+a7kei/geenu+e7keWumuOAgg0KICogNS4g6L+B56e7IHRpbWVfc2xvdHMg6KGo77yI5bCGIGNvdXJzZVRhYmxlSWQg5a2X5q615Y2H57qn5Li6IHRpbWVUYWJsZUlk77yM5bm26YeN5bu65aSW6ZSu57qm5p2f5LiO5aSN5ZCI5Li76ZSu77yJ44CCDQogKiA2LiDliJvlu7ogdGltZV90YWJsZV9jb21ib3MgKOWMheWQqyBiYXNlVGltZVRhYmxlSWQg5Z+65YeG5L2c5oGv5a2X5q61KSDkuI4gdGltZV90YWJsZV9jb21ib19ydWxlcyDooajjgIINCiAqLw0KdmFsIE1JR1JBVElPTl81XzYgPSBvYmplY3QgOiBNaWdyYXRpb24oNSwgNikgew0KICAgIG92ZXJyaWRlIHN1c3BlbmQgZnVuIG1pZ3JhdGUoY29ubmVjdGlvbjogU1FMaXRlQ29ubmVjdGlvbikgew0KICAgICAgICAvLyAtLS0g5q2l6aqkIDE6IOWIm+W7uuWFqOaWsOeahCB0aW1lX3RhYmxlcyDooajvvIjljIXlkKvpu5jorqTml7bplb/lrZfmrrXvvIkgLS0tDQogICAgICAgIGNvbm5lY3Rpb24uZXhlY1NRTCgNCiAgICAgICAgICAgICIiIg0KICAgICAgICAgICAgQ1JFQVRFIFRBQkxFIElGIE5PVCBFWElTVFMgYHRpbWVfdGFibGVzYCAoDQogICAgICAgICAgICAgICAgYGlkYCBURVhUIE5PVCBOVUxMLA0KICAgICAgICAgICAgICAgIGBuYW1lYCBURVhULA0KICAgICAgICAgICAgICAgIGBjcmVhdGVkQXRgIElOVEVHRVIgTk9UIE5VTEwsDQogICAgICAgICAgICAgICAgYGRlZmF1bHRDbGFzc0R1cmF0aW9uYCBJTlRFR0VSIE5PVCBOVUxMIERFRkFVTFQgNDUsDQogICAgICAgICAgICAgICAgYGRlZmF1bHRCcmVha0R1cmF0aW9uYCBJTlRFR0VSIE5PVCBOVUxMIERFRkFVTFQgMTAsDQogICAgICAgICAgICAgICAgUFJJTUFSWSBLRVkoYGlkYCkNCiAgICAgICAgICAgICkNCiAgICAgICAgICAgICIiIg0KICAgICAgICApDQoNCiAgICAgICAgLy8gLS0tIOatpemqpCAyOiDkuLrnjrDmnInmiYDmnInor77ooajliJ3lp4vljJbkuJPlsZ7kvZzmga/mlbDmja4gLS0tDQogICAgICAgIC8vIOS7jiBjb3Vyc2VfdGFibGVzIOeUn+aIkOS4k+WxniBUaW1lVGFibGUgKGlk55u45ZCMLCBuYW1l5Li6bnVsbCnvvIwNCiAgICAgICAgLy8g5bm26IGU5ZCIIGNvdXJzZV90YWJsZV9jb25maWcg6K+75Y+W5Y6f5pyJ55qEIGRlZmF1bHRDbGFzc0R1cmF0aW9uIOWSjCBkZWZhdWx0QnJlYWtEdXJhdGlvbg0KICAgICAgICBjb25uZWN0aW9uLmV4ZWNTUUwoDQogICAgICAgICAgICAiIiINCiAgICAgICAgICAgIElOU0VSVCBJTlRPIGB0aW1lX3RhYmxlc2AgKGBpZGAsIGBuYW1lYCwgYGNyZWF0ZWRBdGAsIGBkZWZhdWx0Q2xhc3NEdXJhdGlvbmAsIGBkZWZhdWx0QnJlYWtEdXJhdGlvbmApDQogICAgICAgICAgICBTRUxFQ1QgDQogICAgICAgICAgICAgICAgY3QuYGlkYCwgDQogICAgICAgICAgICAgICAgTlVMTCwgDQogICAgICAgICAgICAgICAgc3RyZnRpbWUoJyVzJywgJ25vdycpICogMTAwMCwNCiAgICAgICAgICAgICAgICBDT0FMRVNDRShjZmcuYGRlZmF1bHRDbGFzc0R1cmF0aW9uYCwgNDUpLA0KICAgICAgICAgICAgICAgIENPQUxFU0NFKGNmZy5gZGVmYXVsdEJyZWFrRHVyYXRpb25gLCAxMCkNCiAgICAgICAgICAgIEZST00gYGNvdXJzZV90YWJsZXNgIGN0DQogICAgICAgICAgICBMRUZUIEpPSU4gYGNvdXJzZV90YWJsZV9jb25maWdgIGNmZyBPTiBjdC5gaWRgID0gY2ZnLmBjb3Vyc2VUYWJsZUlkYA0KICAgICAgICAgICAgIiIiDQogICAgICAgICkNCg0KICAgICAgICAvLyAtLS0g5q2l6aqkIDM6IOmHjeaehCBjb3Vyc2VfdGFibGVfY29uZmlnIOihqO+8iOenu+mZpCBkZWZhdWx0Q2xhc3NEdXJhdGlvbiDlkowgZGVmYXVsdEJyZWFrRHVyYXRpb27vvIkgLS0tDQogICAgICAgIC8vIDMuMSDliJvlu7rmlrDnu5PmnoTnmoTkuLTml7booagNCiAgICAgICAgY29ubmVjdGlvbi5leGVjU1FMKA0KICAgICAgICAgICAgIiIiDQogICAgICAgICAgICBDUkVBVEUgVEFCTEUgSUYgTk9UIEVYSVNUUyBgY291cnNlX3RhYmxlX2NvbmZpZ19uZXdgICgNCiAgICAgICAgICAgICAgICBgY291cnNlVGFibGVJZGAgVEVYVCBOT1QgTlVMTCwNCiAgICAgICAgICAgICAgICBgc2hvd1dlZWtlbmRzYCBJTlRFR0VSIE5PVCBOVUxMIERFRkFVTFQgMCwNCiAgICAgICAgICAgICAgICBgc2VtZXN0ZXJTdGFydERhdGVgIFRFWFQsDQogICAgICAgICAgICAgICAgYHNlbWVzdGVyVG90YWxXZWVrc2AgSU5URUdFUiBOT1QgTlVMTCBERUZBVUxUIDIwLA0KICAgICAgICAgICAgICAgIGBmaXJzdERheU9mV2Vla2AgSU5URUdFUiBOT1QgTlVMTCBERUZBVUxUIDEsDQogICAgICAgICAgICAgICAgUFJJTUFSWSBLRVkoYGNvdXJzZVRhYmxlSWRgKSwNCiAgICAgICAgICAgICAgICBGT1JFSUdOIEtFWShgY291cnNlVGFibGVJZGApIFJFRkVSRU5DRVMgYGNvdXJzZV90YWJsZXNgKGBpZGApIE9OIFVQREFURSBOTyBBQ1RJT04gT04gREVMRVRFIENBU0NBREUNCiAgICAgICAgICAgICkNCiAgICAgICAgICAgICIiIg0KICAgICAgICApDQoNCiAgICAgICAgLy8gMy4yIOWkjeWItuWJqeS9meWtl+auteeahOaVsOaNruWIsOaWsOihqA0KICAgICAgICBjb25uZWN0aW9uLmV4ZWNTUUwoDQogICAgICAgICAgICAiIiINCiAgICAgICAgICAgIElOU0VSVCBJTlRPIGBjb3Vyc2VfdGFibGVfY29uZmlnX25ld2AgKGBjb3Vyc2VUYWJsZUlkYCwgYHNob3dXZWVrZW5kc2AsIGBzZW1lc3RlclN0YXJ0RGF0ZWAsIGBzZW1lc3RlclRvdGFsV2Vla3NgLCBgZmlyc3REYXlPZldlZWtgKQ0KICAgICAgICAgICAgU0VMRUNUIGBjb3Vyc2VUYWJsZUlkYCwgYHNob3dXZWVrZW5kc2AsIGBzZW1lc3RlclN0YXJ0RGF0ZWAsIGBzZW1lc3RlclRvdGFsV2Vla3NgLCBgZmlyc3REYXlPZldlZWtgIA0KICAgICAgICAgICAgRlJPTSBgY291cnNlX3RhYmxlX2NvbmZpZ2ANCiAgICAgICAgICAgICIiIg0KICAgICAgICApDQoNCiAgICAgICAgLy8gMy4zIOabv+aNouaXp+ihqOW5tumHjeW7uue0ouW8lQ0KICAgICAgICBjb25uZWN0aW9uLmV4ZWNTUUwoIkRST1AgVEFCTEUgYGNvdXJzZV90YWJsZV9jb25maWdgICIpDQogICAgICAgIGNvbm5lY3Rpb24uZXhlY1NRTCgiQUxURVIgVEFCTEUgYGNvdXJzZV90YWJsZV9jb25maWdfbmV3YCBSRU5BTUUgVE8gYGNvdXJzZV90YWJsZV9jb25maWdgICIpDQogICAgICAgIGNvbm5lY3Rpb24uZXhlY1NRTCgiQ1JFQVRFIFVOSVFVRSBJTkRFWCBJRiBOT1QgRVhJU1RTIGBpbmRleF9jb3Vyc2VfdGFibGVfY29uZmlnX2NvdXJzZVRhYmxlSWRgIE9OIGBjb3Vyc2VfdGFibGVfY29uZmlnYCAoYGNvdXJzZVRhYmxlSWRgKSIpDQoNCiAgICAgICAgLy8gLS0tIOatpemqpCA0OiDliJvlu7ogY291cnNlX3RpbWVfYmluZGluZ3Mg6KGo5bm26L+B56e75pig5bCE5pWw5o2uIC0tLQ0KICAgICAgICBjb25uZWN0aW9uLmV4ZWNTUUwoDQogICAgICAgICAgICAiIiINCiAgICAgICAgICAgIENSRUFURSBUQUJMRSBJRiBOT1QgRVhJU1RTIGBjb3Vyc2VfdGltZV9iaW5kaW5nc2AgKA0KICAgICAgICAgICAgICAgIGBjb3Vyc2VUYWJsZUlkYCBURVhUIE5PVCBOVUxMLA0KICAgICAgICAgICAgICAgIGB0YXJnZXRUeXBlYCBURVhUIE5PVCBOVUxMLA0KICAgICAgICAgICAgICAgIGB0YXJnZXRJZGAgVEVYVCBOT1QgTlVMTCwNCiAgICAgICAgICAgICAgICBQUklNQVJZIEtFWShgY291cnNlVGFibGVJZGApLA0KICAgICAgICAgICAgICAgIEZPUkVJR04gS0VZKGBjb3Vyc2VUYWJsZUlkYCkgUkVGRVJFTkNFUyBgY291cnNlX3RhYmxlc2AoYGlkYCkgT04gVVBEQVRFIE5PIEFDVElPTiBPTiBERUxFVEUgQ0FTQ0FERQ0KICAgICAgICAgICAgKQ0KICAgICAgICAgICAgIiIiDQogICAgICAgICkNCg0KICAgICAgICAvLyDlsIbmiYDmnInnjrDmnInor77ooajkuI7lhbbkuJPlsZ7kvZzmga/ov5vooYzkuIDlr7nkuIDnu5HlrpogKHRhcmdldFR5cGUg6buY6K6k5Li6ICdTSU5HTEUnKQ0KICAgICAgICBjb25uZWN0aW9uLmV4ZWNTUUwoDQogICAgICAgICAgICAiIiINCiAgICAgICAgICAgIElOU0VSVCBJTlRPIGBjb3Vyc2VfdGltZV9iaW5kaW5nc2AgKGBjb3Vyc2VUYWJsZUlkYCwgYHRhcmdldFR5cGVgLCBgdGFyZ2V0SWRgKQ0KICAgICAgICAgICAgU0VMRUNUIGBpZGAsICdTSU5HTEUnLCBgaWRgIEZST00gYGNvdXJzZV90YWJsZXNgDQogICAgICAgICAgICAiIiINCiAgICAgICAgKQ0KDQogICAgICAgIC8vIC0tLSDmraXpqqQgNTog6YeN5p6EIHRpbWVfc2xvdHMg6KGoICjov4Hnp7sgY291cnNlVGFibGVJZCAtPiB0aW1lVGFibGVJZCkgLS0tDQogICAgICAgIC8vIDUuMSDliJvlu7rmlrDnu5PmnoTooaggYHRpbWVfc2xvdHNfbmV3YA0KICAgICAgICBjb25uZWN0aW9uLmV4ZWNTUUwoDQogICAgICAgICAgICAiIiINCiAgICAgICAgICAgIENSRUFURSBUQUJMRSBJRiBOT1QgRVhJU1RTIGB0aW1lX3Nsb3RzX25ld2AgKA0KICAgICAgICAgICAgICAgIGB0aW1lVGFibGVJZGAgVEVYVCBOT1QgTlVMTCwNCiAgICAgICAgICAgICAgICBgbnVtYmVyYCBJTlRFR0VSIE5PVCBOVUxMLA0KICAgICAgICAgICAgICAgIGBzdGFydFRpbWVgIFRFWFQgTk9UIE5VTEwsDQogICAgICAgICAgICAgICAgYGVuZFRpbWVgIFRFWFQgTk9UIE5VTEwsDQogICAgICAgICAgICAgICAgYGFsaWFzYCBURVhULA0KICAgICAgICAgICAgICAgIFBSSU1BUlkgS0VZKGB0aW1lVGFibGVJZGAsIGBudW1iZXJgKSwNCiAgICAgICAgICAgICAgICBGT1JFSUdOIEtFWShgdGltZVRhYmxlSWRgKSBSRUZFUkVOQ0VTIGB0aW1lX3RhYmxlc2AoYGlkYCkgT04gVVBEQVRFIE5PIEFDVElPTiBPTiBERUxFVEUgQ0FTQ0FERQ0KICAgICAgICAgICAgKQ0KICAgICAgICAgICAgIiIiDQogICAgICAgICkNCg0KICAgICAgICAvLyA1LjIg6L+B56e75Y6f5pyJ5pWw5o2u77yI5Y6fIGNvdXJzZVRhYmxlSWQg5a+55bqU546w5Zyo55qE5LiT5bGeIHRpbWVUYWJsZUlk77yJDQogICAgICAgIGNvbm5lY3Rpb24uZXhlY1NRTCgNCiAgICAgICAgICAgICIiIg0KICAgICAgICAgICAgSU5TRVJUIElOVE8gYHRpbWVfc2xvdHNfbmV3YCAoYHRpbWVUYWJsZUlkYCwgYG51bWJlcmAsIGBzdGFydFRpbWVgLCBgZW5kVGltZWAsIGBhbGlhc2ApDQogICAgICAgICAgICBTRUxFQ1QgdHMuYGNvdXJzZVRhYmxlSWRgLCB0cy5gbnVtYmVyYCwgdHMuYHN0YXJ0VGltZWAsIHRzLmBlbmRUaW1lYCwgdHMuYGFsaWFzYCANCiAgICAgICAgICAgIEZST00gYHRpbWVfc2xvdHNgIHRzDQogICAgICAgICAgICBJTk5FUiBKT0lOIGB0aW1lX3RhYmxlc2AgdHQgT04gdHMuYGNvdXJzZVRhYmxlSWRgID0gdHQuYGlkYA0KICAgICAgICAgICAgIiIiDQogICAgICAgICkNCg0KICAgICAgICAvLyA1LjMg5pu/5o2i6ICB6KGo5bm26YeN5bu657Si5byVDQogICAgICAgIGNvbm5lY3Rpb24uZXhlY1NRTCgiRFJPUCBUQUJMRSBgdGltZV9zbG90c2AgIikNCiAgICAgICAgY29ubmVjdGlvbi5leGVjU1FMKCJBTFRFUiBUQUJMRSBgdGltZV9zbG90c19uZXdgIFJFTkFNRSBUTyBgdGltZV9zbG90c2AgIikNCiAgICAgICAgY29ubmVjdGlvbi5leGVjU1FMKCJDUkVBVEUgSU5ERVggSUYgTk9UIEVYSVNUUyBgaW5kZXhfdGltZV9zbG90c190aW1lVGFibGVJZGAgT04gYHRpbWVfc2xvdHNgIChgdGltZVRhYmxlSWRgKSIpDQoNCiAgICAgICAgLy8gLS0tIOatpemqpCA2OiDliJvlu7rnu4TlkIjkvZzmga/nm7jlhbPmlbDmja7ooaggLS0tDQogICAgICAgIC8vIDYuMSDliJvlu7ogdGltZV90YWJsZV9jb21ib3Mg6KGoICjljIXlkKsgYmFzZVRpbWVUYWJsZUlkIOWPiuWFtuWklumUrumFjee9rikNCiAgICAgICAgY29ubmVjdGlvbi5leGVjU1FMKA0KICAgICAgICAgICAgIiIiDQogICAgICAgICAgICBDUkVBVEUgVEFCTEUgSUYgTk9UIEVYSVNUUyBgdGltZV90YWJsZV9jb21ib3NgICgNCiAgICAgICAgICAgICAgICBgaWRgIFRFWFQgTk9UIE5VTEwsDQogICAgICAgICAgICAgICAgYG5hbWVgIFRFWFQgTk9UIE5VTEwsDQogICAgICAgICAgICAgICAgYGJhc2VUaW1lVGFibGVJZGAgVEVYVCwNCiAgICAgICAgICAgICAgICBgY3JlYXRlZEF0YCBJTlRFR0VSIE5PVCBOVUxMLA0KICAgICAgICAgICAgICAgIFBSSU1BUlkgS0VZKGBpZGApLA0KICAgICAgICAgICAgICAgIEZPUkVJR04gS0VZKGBiYXNlVGltZVRhYmxlSWRgKSBSRUZFUkVOQ0VTIGB0aW1lX3RhYmxlc2AoYGlkYCkgT04gVVBEQVRFIE5PIEFDVElPTiBPTiBERUxFVEUgU0VUIE5VTEwNCiAgICAgICAgICAgICkNCiAgICAgICAgICAgICIiIg0KICAgICAgICApDQogICAgICAgIC8vIDYuMiDkuLogYmFzZVRpbWVUYWJsZUlkIOWIm+W7uuWklumUrue0ouW8lQ0KICAgICAgICBjb25uZWN0aW9uLmV4ZWNTUUwoIkNSRUFURSBJTkRFWCBJRiBOT1QgRVhJU1RTIGBpbmRleF90aW1lX3RhYmxlX2NvbWJvc19iYXNlVGltZVRhYmxlSWRgIE9OIGB0aW1lX3RhYmxlX2NvbWJvc2AgKGBiYXNlVGltZVRhYmxlSWRgKSIpDQoNCiAgICAgICAgLy8gNi4zIOWIm+W7uiB0aW1lX3RhYmxlX2NvbWJvX3J1bGVzIOihqA0KICAgICAgICBjb25uZWN0aW9uLmV4ZWNTUUwoDQogICAgICAgICAgICAiIiINCiAgICAgICAgICAgIENSRUFURSBUQUJMRSBJRiBOT1QgRVhJU1RTIGB0aW1lX3RhYmxlX2NvbWJvX3J1bGVzYCAoDQogICAgICAgICAgICAgICAgYGlkYCBURVhUIE5PVCBOVUxMLA0KICAgICAgICAgICAgICAgIGBjb21ib0lkYCBURVhUIE5PVCBOVUxMLA0KICAgICAgICAgICAgICAgIGB0YXJnZXRUaW1lVGFibGVJZGAgVEVYVCBOT1QgTlVMTCwNCiAgICAgICAgICAgICAgICBgc3RhcnREYXRlYCBURVhUIE5PVCBOVUxMLA0KICAgICAgICAgICAgICAgIGBlbmREYXRlYCBURVhUIE5PVCBOVUxMLA0KICAgICAgICAgICAgICAgIFBSSU1BUlkgS0VZKGBpZGApLA0KICAgICAgICAgICAgICAgIEZPUkVJR04gS0VZKGBjb21ib0lkYCkgUkVGRVJFTkNFUyBgdGltZV90YWJsZV9jb21ib3NgKGBpZGApIE9OIFVQREFURSBOTyBBQ1RJT04gT04gREVMRVRFIENBU0NBREUsDQogICAgICAgICAgICAgICAgRk9SRUlHTiBLRVkoYHRhcmdldFRpbWVUYWJsZUlkYCkgUkVGRVJFTkNFUyBgdGltZV90YWJsZXNgKGBpZGApIE9OIFVQREFURSBOTyBBQ1RJT04gT04gREVMRVRFIFJFU1RSSUNUDQogICAgICAgICAgICApDQogICAgICAgICAgICAiIiINCiAgICAgICAgKQ0KDQogICAgICAgIC8vIDYuNCDliJvlu7rlpJbplK7ntKLlvJUNCiAgICAgICAgY29ubmVjdGlvbi5leGVjU1FMKCJDUkVBVEUgSU5ERVggSUYgTk9UIEVYSVNUUyBgaW5kZXhfdGltZV90YWJsZV9jb21ib19ydWxlc19jb21ib0lkYCBPTiBgdGltZV90YWJsZV9jb21ib19ydWxlc2AgKGBjb21ib0lkYCkiKQ0KICAgICAgICBjb25uZWN0aW9uLmV4ZWNTUUwoIkNSRUFURSBJTkRFWCBJRiBOT1QgRVhJU1RTIGBpbmRleF90aW1lX3RhYmxlX2NvbWJvX3J1bGVzX3RhcmdldFRpbWVUYWJsZUlkYCBPTiBgdGltZV90YWJsZV9jb21ib19ydWxlc2AgKGB0YXJnZXRUaW1lVGFibGVJZGApIikNCiAgICB9DQp9DQoNCi8vIOOAkOmbhuS4reeuoeeQhuaJgOaciei/geenu+WvueixoeOAkQ0KdmFsIEFMTF9NSUdSQVRJT05TID0gYXJyYXlPZigNCiAgICBNSUdSQVRJT05fMV8yLA0KICAgIE1JR1JBVElPTl8yXzMsDQogICAgTUlHUkFUSU9OXzVfNg0KKQ==
+package com.xingheyuzhuan.shiguangschedule.data.db.main
+
+import androidx.room3.migration.Migration
+import androidx.sqlite.SQLiteConnection
+import androidx.sqlite.execSQL
+
+/**
+ * 数据库版本 1 迁移到 版本 2 的迁移代码。
+ * 核心任务：
+ * 1. 创建 course_table_config 表。
+ * 2. 将老版本 app_settings 中的全局设置数据迁移到新表中。
+ * 3. 删除 app_settings 表中已迁移的字段。
+ */
+val MIGRATION_1_2 = object : Migration(1, 2) {
+    override suspend fun migrate(connection: SQLiteConnection) {
+        // --- 步骤 1: 创建新的 course_table_config 表 ---
+        connection.execSQL(
+            """
+            CREATE TABLE IF NOT EXISTS `course_table_config` (
+                `courseTableId` TEXT NOT NULL,
+                `showWeekends` INTEGER NOT NULL DEFAULT 0,
+                `semesterStartDate` TEXT,
+                `semesterTotalWeeks` INTEGER NOT NULL DEFAULT 20,
+                `defaultClassDuration` INTEGER NOT NULL DEFAULT 45,
+                `defaultBreakDuration` INTEGER NOT NULL DEFAULT 10,
+                `firstDayOfWeek` INTEGER NOT NULL DEFAULT 1, 
+                PRIMARY KEY(`courseTableId`),
+                FOREIGN KEY(`courseTableId`) REFERENCES `course_tables`(`id`) ON UPDATE NO ACTION ON DELETE CASCADE
+            )
+            """
+        )
+        // 添加索引
+        connection.execSQL("CREATE UNIQUE INDEX IF NOT EXISTS `index_course_table_config_courseTableId` ON `course_table_config` (`courseTableId`)")
+
+        // --- 步骤 2 & 3: 读取老数据并插入新表 ---
+
+        var currentCourseTableId: String? = null
+        var showWeekends = 0
+        var semesterStartDate: String? = null
+        var semesterTotalWeeks = 20
+        var defaultClassDuration = 45
+        var defaultBreakDuration = 10
+
+        // 1. 读取旧数据
+        connection.prepare(
+            "SELECT currentCourseTableId, showWeekends, semesterStartDate, semesterTotalWeeks, defaultClassDuration, defaultBreakDuration FROM app_settings WHERE id = 1 LIMIT 1"
+        ).use { stmt ->
+            if (stmt.step()) {
+                currentCourseTableId = if (!stmt.isNull(0)) stmt.getText(0) else null
+                showWeekends = stmt.getLong(1).toInt()
+                semesterStartDate = if (!stmt.isNull(2)) stmt.getText(2) else null
+                semesterTotalWeeks = stmt.getLong(3).toInt()
+                defaultClassDuration = stmt.getLong(4).toInt()
+                defaultBreakDuration = stmt.getLong(5).toInt()
+            }
+        }
+
+        // 2. 将数据插入新表
+        if (currentCourseTableId != null) {
+            connection.prepare(
+                """
+                INSERT INTO `course_table_config` (courseTableId, showWeekends, semesterStartDate, semesterTotalWeeks, defaultClassDuration, defaultBreakDuration, firstDayOfWeek)
+                VALUES (?, ?, ?, ?, ?, ?, ?)
+                """
+            ).use { stmt ->
+                stmt.bindText(1, currentCourseTableId)
+                stmt.bindLong(2, showWeekends.toLong())
+                if (semesterStartDate != null) {
+                    stmt.bindText(3, semesterStartDate)
+                } else {
+                    stmt.bindNull(3)
+                }
+                stmt.bindLong(4, semesterTotalWeeks.toLong())
+                stmt.bindLong(5, defaultClassDuration.toLong())
+                stmt.bindLong(6, defaultBreakDuration.toLong())
+                stmt.bindLong(7, 1L)
+                stmt.step()
+            }
+        }
+
+        // --- 步骤 4: 更新 app_settings 表结构 (删除字段) ---
+        // 1. 重命名旧表
+        connection.execSQL("ALTER TABLE app_settings RENAME TO app_settings_old")
+
+        // 2. 创建新的 app_settings 表
+        connection.execSQL(
+            """
+            CREATE TABLE `app_settings` (
+                `id` INTEGER NOT NULL,
+                `currentCourseTableId` TEXT,
+                `reminderEnabled` INTEGER NOT NULL DEFAULT 0,
+                `remindBeforeMinutes` INTEGER NOT NULL DEFAULT 15,
+                `skippedDates` TEXT,
+                `autoModeEnabled` INTEGER NOT NULL DEFAULT 0,
+                `autoControlMode` TEXT NOT NULL DEFAULT 'DND',
+                PRIMARY KEY(`id`)
+            )
+            """
+        )
+
+        // 3. 将旧表中保留的字段数据复制到新表
+        connection.execSQL(
+            """
+            INSERT INTO app_settings (id, currentCourseTableId, reminderEnabled, remindBeforeMinutes, skippedDates, autoModeEnabled, autoControlMode)
+            SELECT id, currentCourseTableId, reminderEnabled, remindBeforeMinutes, skippedDates, 0, 'DND' FROM app_settings_old
+            """
+        )
+
+        // 4. 删除旧表
+        connection.execSQL("DROP TABLE app_settings_old")
+    }
+}
+
+/**
+ * 数据库版本 2 迁移到 版本 3 的迁移代码。
+ * 修改 courses 表，添加自定义时间字段。
+ */
+val MIGRATION_2_3 = object : Migration(2, 3) {
+    override suspend fun migrate(connection: SQLiteConnection) {
+
+        // 创建具有新结构和约束的临时表 `courses_new`
+        connection.execSQL(
+            """
+            CREATE TABLE `courses_new` (
+                `id` TEXT NOT NULL,
+                `courseTableId` TEXT NOT NULL,
+                `name` TEXT NOT NULL,
+                `teacher` TEXT NOT NULL,
+                `position` TEXT NOT NULL,
+                `day` INTEGER NOT NULL,
+                `startSection` INTEGER,  -- 变为可空 (Int?)
+                `endSection` INTEGER,    -- 变为可空 (Int?)
+                `isCustomTime` INTEGER NOT NULL DEFAULT 0, -- 新增字段，默认 FALSE
+                `customStartTime` TEXT,  -- 新增字段
+                `customEndTime` TEXT,    -- 新增字段
+                `colorInt` INTEGER NOT NULL,
+                PRIMARY KEY(`id`),
+                FOREIGN KEY(`courseTableId`) REFERENCES `course_tables`(`id`) ON UPDATE NO ACTION ON DELETE CASCADE
+            )
+            """
+        )
+
+        // 将原表数据复制到新表
+        connection.execSQL(
+            """
+            INSERT INTO courses_new (id, courseTableId, name, teacher, position, day, startSection, endSection, colorInt, isCustomTime, customStartTime, customEndTime)
+            SELECT id, courseTableId, name, teacher, position, day, startSection, endSection, colorInt, 0, NULL, NULL
+            FROM courses
+            """
+        )
+
+        // 移除原表并重命名新表
+        connection.execSQL("DROP TABLE courses")
+        connection.execSQL("ALTER TABLE courses_new RENAME TO courses")
+
+        // 重新创建必要的索引和外键索引
+        connection.execSQL("CREATE INDEX IF NOT EXISTS `index_courses_courseTableId` ON `courses` (`courseTableId`)")
+    }
+}
+
+/**
+ * 数据库版本 5 迁移到 版本 6 的迁移代码。
+ * 核心任务：
+ * 1. 创建 time_tables 实体表（包含 defaultClassDuration 和 defaultBreakDuration 字段）。
+ * 2. 从 course_table_config 读取原有默认时长，并初始化所有现有课表的专属作息记录 (TimeTable)。
+ * 3. 重构 course_table_config 表，移除已转移到 time_tables 中的 defaultClassDuration 和 defaultBreakDuration 字段。
+ * 4. 创建 course_time_bindings 表，并将现有的所有 course_tables 数据平滑迁移绑定。
+ * 5. 迁移 time_slots 表（将 courseTableId 字段升级为 timeTableId，并重建外键约束与复合主键）。
+ * 6. 创建 time_table_combos (包含 baseTimeTableId 基准作息字段) 与 time_table_combo_rules 表。
+ */
+val MIGRATION_5_6 = object : Migration(5, 6) {
+    override suspend fun migrate(connection: SQLiteConnection) {
+        // --- 步骤 1: 创建全新的 time_tables 表（包含默认时长字段） ---
+        connection.execSQL(
+            """
+            CREATE TABLE IF NOT EXISTS `time_tables` (
+                `id` TEXT NOT NULL,
+                `name` TEXT,
+                `createdAt` INTEGER NOT NULL,
+                `defaultClassDuration` INTEGER NOT NULL DEFAULT 45,
+                `defaultBreakDuration` INTEGER NOT NULL DEFAULT 10,
+                PRIMARY KEY(`id`)
+            )
+            """
+        )
+
+        // --- 步骤 2: 为现有所有课表初始化专属作息数据 ---
+        // 从 course_tables 生成专属 TimeTable (id相同, name为null)，
+        // 并联合 course_table_config 读取原有的 defaultClassDuration 和 defaultBreakDuration
+        connection.execSQL(
+            """
+            INSERT INTO `time_tables` (`id`, `name`, `createdAt`, `defaultClassDuration`, `defaultBreakDuration`)
+            SELECT 
+                ct.`id`, 
+                NULL, 
+                strftime('%s', 'now') * 1000,
+                COALESCE(cfg.`defaultClassDuration`, 45),
+                COALESCE(cfg.`defaultBreakDuration`, 10)
+            FROM `course_tables` ct
+            LEFT JOIN `course_table_config` cfg ON ct.`id` = cfg.`courseTableId`
+            """
+        )
+
+        // --- 步骤 3: 重构 course_table_config 表（移除 defaultClassDuration 和 defaultBreakDuration） ---
+        // 3.1 创建新结构的临时表
+        connection.execSQL(
+            """
+            CREATE TABLE IF NOT EXISTS `course_table_config_new` (
+                `courseTableId` TEXT NOT NULL,
+                `showWeekends` INTEGER NOT NULL DEFAULT 0,
+                `semesterStartDate` TEXT,
+                `semesterTotalWeeks` INTEGER NOT NULL DEFAULT 20,
+                `firstDayOfWeek` INTEGER NOT NULL DEFAULT 1,
+                PRIMARY KEY(`courseTableId`),
+                FOREIGN KEY(`courseTableId`) REFERENCES `course_tables`(`id`) ON UPDATE NO ACTION ON DELETE CASCADE
+            )
+            """
+        )
+
+        // 3.2 复制剩余字段的数据到新表
+        connection.execSQL(
+            """
+            INSERT INTO `course_table_config_new` (`courseTableId`, `showWeekends`, `semesterStartDate`, `semesterTotalWeeks`, `firstDayOfWeek`)
+            SELECT `courseTableId`, `showWeekends`, `semesterStartDate`, `semesterTotalWeeks`, `firstDayOfWeek` 
+            FROM `course_table_config`
+            """
+        )
+
+        // 3.3 替换旧表并重建索引
+        connection.execSQL("DROP TABLE `course_table_config` ")
+        connection.execSQL("ALTER TABLE `course_table_config_new` RENAME TO `course_table_config` ")
+        connection.execSQL("CREATE UNIQUE INDEX IF NOT EXISTS `index_course_table_config_courseTableId` ON `course_table_config` (`courseTableId`)")
+
+        // --- 步骤 4: 创建 course_time_bindings 表并迁移映射数据 ---
+        connection.execSQL(
+            """
+            CREATE TABLE IF NOT EXISTS `course_time_bindings` (
+                `courseTableId` TEXT NOT NULL,
+                `targetType` TEXT NOT NULL,
+                `targetId` TEXT NOT NULL,
+                PRIMARY KEY(`courseTableId`),
+                FOREIGN KEY(`courseTableId`) REFERENCES `course_tables`(`id`) ON UPDATE NO ACTION ON DELETE CASCADE
+            )
+            """
+        )
+
+        // 将所有现有课表与其专属作息进行一对一绑定 (targetType 默认为 'SINGLE')
+        connection.execSQL(
+            """
+            INSERT INTO `course_time_bindings` (`courseTableId`, `targetType`, `targetId`)
+            SELECT `id`, 'SINGLE', `id` FROM `course_tables`
+            """
+        )
+
+        // --- 步骤 5: 重构 time_slots 表 (迁移 courseTableId -> timeTableId) ---
+        // 5.1 创建新结构表 `time_slots_new`
+        connection.execSQL(
+            """
+            CREATE TABLE IF NOT EXISTS `time_slots_new` (
+                `timeTableId` TEXT NOT NULL,
+                `number` INTEGER NOT NULL,
+                `startTime` TEXT NOT NULL,
+                `endTime` TEXT NOT NULL,
+                `alias` TEXT,
+                PRIMARY KEY(`timeTableId`, `number`),
+                FOREIGN KEY(`timeTableId`) REFERENCES `time_tables`(`id`) ON UPDATE NO ACTION ON DELETE CASCADE
+            )
+            """
+        )
+
+        // 5.2 迁移原有数据（原 courseTableId 对应现在的专属 timeTableId）
+        connection.execSQL(
+            """
+            INSERT INTO `time_slots_new` (`timeTableId`, `number`, `startTime`, `endTime`, `alias`)
+            SELECT ts.`courseTableId`, ts.`number`, ts.`startTime`, ts.`endTime`, ts.`alias` 
+            FROM `time_slots` ts
+            INNER JOIN `time_tables` tt ON ts.`courseTableId` = tt.`id`
+            """
+        )
+
+        // 5.3 替换老表并重建索引
+        connection.execSQL("DROP TABLE `time_slots` ")
+        connection.execSQL("ALTER TABLE `time_slots_new` RENAME TO `time_slots` ")
+        connection.execSQL("CREATE INDEX IF NOT EXISTS `index_time_slots_timeTableId` ON `time_slots` (`timeTableId`)")
+
+        // --- 步骤 6: 创建组合作息相关数据表 ---
+        // 6.1 创建 time_table_combos 表 (包含 baseTimeTableId 及其外键配置)
+        connection.execSQL(
+            """
+            CREATE TABLE IF NOT EXISTS `time_table_combos` (
+                `id` TEXT NOT NULL,
+                `name` TEXT NOT NULL,
+                `baseTimeTableId` TEXT,
+                `createdAt` INTEGER NOT NULL,
+                PRIMARY KEY(`id`),
+                FOREIGN KEY(`baseTimeTableId`) REFERENCES `time_tables`(`id`) ON UPDATE NO ACTION ON DELETE SET NULL
+            )
+            """
+        )
+        // 6.2 为 baseTimeTableId 创建外键索引
+        connection.execSQL("CREATE INDEX IF NOT EXISTS `index_time_table_combos_baseTimeTableId` ON `time_table_combos` (`baseTimeTableId`)")
+
+        // 6.3 创建 time_table_combo_rules 表
+        connection.execSQL(
+            """
+            CREATE TABLE IF NOT EXISTS `time_table_combo_rules` (
+                `id` TEXT NOT NULL,
+                `comboId` TEXT NOT NULL,
+                `targetTimeTableId` TEXT NOT NULL,
+                `startDate` TEXT NOT NULL,
+                `endDate` TEXT NOT NULL,
+                PRIMARY KEY(`id`),
+                FOREIGN KEY(`comboId`) REFERENCES `time_table_combos`(`id`) ON UPDATE NO ACTION ON DELETE CASCADE,
+                FOREIGN KEY(`targetTimeTableId`) REFERENCES `time_tables`(`id`) ON UPDATE NO ACTION ON DELETE RESTRICT
+            )
+            """
+        )
+
+        // 6.4 创建外键索引
+        connection.execSQL("CREATE INDEX IF NOT EXISTS `index_time_table_combo_rules_comboId` ON `time_table_combo_rules` (`comboId`)")
+        connection.execSQL("CREATE INDEX IF NOT EXISTS `index_time_table_combo_rules_targetTimeTableId` ON `time_table_combo_rules` (`targetTimeTableId`)")
+    }
+}
+
+// 【集中管理所有迁移对象】
+val ALL_MIGRATIONS = arrayOf(
+    MIGRATION_1_2,
+    MIGRATION_2_3,
+    MIGRATION_5_6
+)

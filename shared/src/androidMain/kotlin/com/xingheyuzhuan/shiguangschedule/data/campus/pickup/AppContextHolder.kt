@@ -1,1 +1,22 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEuY2FtcHVzLnBpY2t1cA0KDQppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQNCg0KLyoqDQogKiDlhajlsYDlupTnlKjkuIrkuIvmlofmjIHmnInogIXjgIINCiAqDQogKiDpgJrnn6Xnm5HlkKzmnI3liqHkuI3mmK8gQ29tcG9zYWJsZe+8jOaLv+S4jeWIsCBMb2NhbENvbnRleHTvvIwNCiAqIOaJgOS7peeUsSBNeUFwcGxpY2F0aW9uIOWcqCBvbkNyZWF0ZSDml7bms6jlhaXkuIDmrKHjgIINCiAqLw0Kb2JqZWN0IEFwcENvbnRleHRIb2xkZXIgew0KDQogICAgQFZvbGF0aWxlDQogICAgcHJpdmF0ZSB2YXIgYXBwQ29udGV4dDogQ29udGV4dD8gPSBudWxsDQoNCiAgICBmdW4gaW5pdChjb250ZXh0OiBDb250ZXh0KSB7DQogICAgICAgIGFwcENvbnRleHQgPSBjb250ZXh0LmFwcGxpY2F0aW9uQ29udGV4dA0KICAgIH0NCg0KICAgIGZ1biByZXF1aXJlKCk6IENvbnRleHQgPSBhcHBDb250ZXh0DQogICAgICAgID86IGVycm9yKCJBcHBDb250ZXh0SG9sZGVyIOacquWIneWni+WMlu+8jOivt+WcqCBNeUFwcGxpY2F0aW9uLm9uQ3JlYXRlIOS4reiwg+eUqCBpbml0KCkiKQ0KfQ0K
+package com.xingheyuzhuan.shiguangschedule.data.campus.pickup
+
+import android.content.Context
+
+/**
+ * 全局应用上下文持有者。
+ *
+ * 通知监听服务不是 Composable，拿不到 LocalContext，
+ * 所以由 MyApplication 在 onCreate 时注入一次。
+ */
+object AppContextHolder {
+
+    @Volatile
+    private var appContext: Context? = null
+
+    fun init(context: Context) {
+        appContext = context.applicationContext
+    }
+
+    fun require(): Context = appContext
+        ?: error("AppContextHolder 未初始化，请在 MyApplication.onCreate 中调用 init()")
+}

@@ -1,1 +1,73 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEuZGIubWFpbg0KDQppbXBvcnQgYW5kcm9pZHgucm9vbTMuRGFvDQppbXBvcnQgYW5kcm9pZHgucm9vbTMuSW5zZXJ0DQppbXBvcnQgYW5kcm9pZHgucm9vbTMuT25Db25mbGljdFN0cmF0ZWd5DQppbXBvcnQgYW5kcm9pZHgucm9vbTMuUXVlcnkNCmltcG9ydCBhbmRyb2lkeC5yb29tMy5VcGRhdGUNCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5GbG93DQoNCi8qKg0KICog5L2c5oGv6KGoIChUaW1lVGFibGUpIOaVsOaNruiuv+mXruWvueixoQ0KICovDQpARGFvDQppbnRlcmZhY2UgVGltZVRhYmxlRGFvIHsNCg0KICAgIC8qKg0KICAgICAqIOiOt+WPluaJgOacieS9nOaBr+ihqO+8iOeUqOS6juWFqOmHj+Wkh+S7ve+8iQ0KICAgICAqLw0KICAgIEBRdWVyeSgiU0VMRUNUICogRlJPTSB0aW1lX3RhYmxlcyIpDQogICAgc3VzcGVuZCBmdW4gZ2V0QWxsKCk6IExpc3Q8VGltZVRhYmxlPg0KDQogICAgLyoqDQogICAgICog5riF56m65omA5pyJ5L2c5oGv6KGo5pWw5o2u77yI55So5LqO5YWo6YeP5oGi5aSN77yJDQogICAgICovDQogICAgQFF1ZXJ5KCJERUxFVEUgRlJPTSB0aW1lX3RhYmxlcyIpDQogICAgc3VzcGVuZCBmdW4gY2xlYXJBbGwoKQ0KDQogICAgLyoqDQogICAgICog5qC55o2uIElEIOiOt+WPluS9nOaBr+ihqA0KICAgICAqLw0KICAgIEBRdWVyeSgiU0VMRUNUICogRlJPTSB0aW1lX3RhYmxlcyBXSEVSRSBpZCA9IDppZCBMSU1JVCAxIikNCiAgICBzdXNwZW5kIGZ1biBnZXRUaW1lVGFibGVCeUlkKGlkOiBTdHJpbmcpOiBUaW1lVGFibGU/DQoNCiAgICAvKioNCiAgICAgKiDlrp7ml7bop4Llr5/mjIflrpogSUQg55qE5L2c5oGv6KGoDQogICAgICovDQogICAgQFF1ZXJ5KCJTRUxFQ1QgKiBGUk9NIHRpbWVfdGFibGVzIFdIRVJFIGlkID0gOmlkIExJTUlUIDEiKQ0KICAgIGZ1biBvYnNlcnZlVGltZVRhYmxlQnlJZChpZDogU3RyaW5nKTogRmxvdzxUaW1lVGFibGU/Pg0KDQogICAgLyoqDQogICAgICog6I635Y+W5omA5pyJ5YWs5YWx5L2c5oGv6KGo5YiX6KGoDQogICAgICovDQogICAgQFF1ZXJ5KCJTRUxFQ1QgKiBGUk9NIHRpbWVfdGFibGVzIFdIRVJFIG5hbWUgSVMgTk9UIE5VTEwgQU5EIGxlbmd0aCh0cmltKG5hbWUpKSA+IDAgT1JERVIgQlkgY3JlYXRlZEF0IERFU0MiKQ0KICAgIGZ1biBnZXRBbGxQdWJsaWNUaW1lVGFibGVzKCk6IEZsb3c8TGlzdDxUaW1lVGFibGU+Pg0KDQogICAgLyoqDQogICAgICog5o+S5YWl5paw5L2c5oGv6KGoDQogICAgICovDQogICAgQEluc2VydChvbkNvbmZsaWN0ID0gT25Db25mbGljdFN0cmF0ZWd5LklHTk9SRSkNCiAgICBzdXNwZW5kIGZ1biBpbnNlcnQodGltZVRhYmxlOiBUaW1lVGFibGUpOiBMb25nDQoNCiAgICAvKioNCiAgICAgKiDmm7TmlrDkvZzmga/ooagNCiAgICAgKi8NCiAgICBAVXBkYXRlDQogICAgc3VzcGVuZCBmdW4gdXBkYXRlKHRpbWVUYWJsZTogVGltZVRhYmxlKTogSW50DQoNCiAgICAvKioNCiAgICAgKiDmj5LlhaXmiJbmm7TmlrDkvZzmga/ooajmlbDmja7vvIjlhYjmm7TmlrDvvIzlpLHotKXliJnmj5LlhaXvvIzpgb/lhY0gVFJJR0dFUiDlvILluLjvvIkNCiAgICAgKi8NCiAgICBzdXNwZW5kIGZ1biBpbnNlcnRPclVwZGF0ZSh0aW1lVGFibGU6IFRpbWVUYWJsZSkgew0KICAgICAgICB2YWwgdXBkYXRlZFJvd3MgPSB1cGRhdGUodGltZVRhYmxlKQ0KICAgICAgICBpZiAodXBkYXRlZFJvd3MgPT0gMCkgew0KICAgICAgICAgICAgaW5zZXJ0KHRpbWVUYWJsZSkNCiAgICAgICAgfQ0KICAgIH0NCg0KICAgIC8qKg0KICAgICAqIOagueaNriBJRCDliKDpmaTkvZzmga/ooagNCiAgICAgKi8NCiAgICBAUXVlcnkoIkRFTEVURSBGUk9NIHRpbWVfdGFibGVzIFdIRVJFIGlkID0gOmlkIikNCiAgICBzdXNwZW5kIGZ1biBkZWxldGVUaW1lVGFibGVCeUlkKGlkOiBTdHJpbmcpDQp9
+package com.xingheyuzhuan.shiguangschedule.data.db.main
+
+import androidx.room3.Dao
+import androidx.room3.Insert
+import androidx.room3.OnConflictStrategy
+import androidx.room3.Query
+import androidx.room3.Update
+import kotlinx.coroutines.flow.Flow
+
+/**
+ * 作息表 (TimeTable) 数据访问对象
+ */
+@Dao
+interface TimeTableDao {
+
+    /**
+     * 获取所有作息表（用于全量备份）
+     */
+    @Query("SELECT * FROM time_tables")
+    suspend fun getAll(): List<TimeTable>
+
+    /**
+     * 清空所有作息表数据（用于全量恢复）
+     */
+    @Query("DELETE FROM time_tables")
+    suspend fun clearAll()
+
+    /**
+     * 根据 ID 获取作息表
+     */
+    @Query("SELECT * FROM time_tables WHERE id = :id LIMIT 1")
+    suspend fun getTimeTableById(id: String): TimeTable?
+
+    /**
+     * 实时观察指定 ID 的作息表
+     */
+    @Query("SELECT * FROM time_tables WHERE id = :id LIMIT 1")
+    fun observeTimeTableById(id: String): Flow<TimeTable?>
+
+    /**
+     * 获取所有公共作息表列表
+     */
+    @Query("SELECT * FROM time_tables WHERE name IS NOT NULL AND length(trim(name)) > 0 ORDER BY createdAt DESC")
+    fun getAllPublicTimeTables(): Flow<List<TimeTable>>
+
+    /**
+     * 插入新作息表
+     */
+    @Insert(onConflict = OnConflictStrategy.IGNORE)
+    suspend fun insert(timeTable: TimeTable): Long
+
+    /**
+     * 更新作息表
+     */
+    @Update
+    suspend fun update(timeTable: TimeTable): Int
+
+    /**
+     * 插入或更新作息表数据（先更新，失败则插入，避免 TRIGGER 异常）
+     */
+    suspend fun insertOrUpdate(timeTable: TimeTable) {
+        val updatedRows = update(timeTable)
+        if (updatedRows == 0) {
+            insert(timeTable)
+        }
+    }
+
+    /**
+     * 根据 ID 删除作息表
+     */
+    @Query("DELETE FROM time_tables WHERE id = :id")
+    suspend fun deleteTimeTableById(id: String)
+}

@@ -1,1 +1,272 @@
-Ly8g6ZOc5LuB5a2m6ZmiIChnenRyYy5lZHUuY24pIOaLvuWFieivvueoi+ihqOmAgumFjeiEmuacrA0KLy8g6IGU5aWV56eR5oqA5pWZ5Yqh57O757ufDQoNCi8qKg0KICog6Kej5p6Q5ZGo5qyh5a2X56ym5Liy5Li65ZGo5qyh5pWw57uEDQogKiDmlK/mjIHmoLzlvI86ICIyLTEyOzE0LTE4IiwgIjItMTYg5Y+MIiwgIjMtMTcg5Y2VIiwgIjk7MTEtMTIiDQogKi8NCmZ1bmN0aW9uIHBhcnNlV2Vla3Mod2Vla3NTdHIpIHsNCiAgICBjb25zdCByZXN1bHQgPSBbXTsNCiAgICAvLyDlhYjmjInliIblj7fliIblibINCiAgICBjb25zdCBwYXJ0cyA9IHdlZWtzU3RyLnNwbGl0KCI7Iik7DQogICAgZm9yIChsZXQgcGFydCBvZiBwYXJ0cykgew0KICAgICAgICBwYXJ0ID0gcGFydC50cmltKCk7DQogICAgICAgIGlmICghcGFydCkgY29udGludWU7DQogICAgICAgIC8vIOajgOafpeaYr+WQpuS4uuWNleWPjOWRqOagvOW8jw0KICAgICAgICBjb25zdCBkb3VibGVNYXRjaCA9IHBhcnQubWF0Y2goL14oXGQrKS0oXGQrKVxzKuWPjCQvKTsNCiAgICAgICAgY29uc3Qgc2luZ2xlTWF0Y2ggPSBwYXJ0Lm1hdGNoKC9eKFxkKyktKFxkKylccyrljZUkLyk7DQogICAgICAgIGNvbnN0IHJhbmdlTWF0Y2ggPSBwYXJ0Lm1hdGNoKC9eKFxkKyktKFxkKykkLyk7DQogICAgICAgIGNvbnN0IHNpbmdsZVdlZWtNYXRjaCA9IHBhcnQubWF0Y2goL14oXGQrKSQvKTsNCiAgICAgICAgDQogICAgICAgIGlmIChkb3VibGVNYXRjaCkgew0KICAgICAgICAgICAgY29uc3Qgc3RhcnQgPSBwYXJzZUludChkb3VibGVNYXRjaFsxXSk7DQogICAgICAgICAgICBjb25zdCBlbmQgPSBwYXJzZUludChkb3VibGVNYXRjaFsyXSk7DQogICAgICAgICAgICBmb3IgKGxldCB3ID0gc3RhcnQ7IHcgPD0gZW5kOyB3KyspIHsNCiAgICAgICAgICAgICAgICBpZiAodyAlIDIgPT09IDApIHJlc3VsdC5wdXNoKHcpOw0KICAgICAgICAgICAgfQ0KICAgICAgICB9IGVsc2UgaWYgKHNpbmdsZU1hdGNoKSB7DQogICAgICAgICAgICBjb25zdCBzdGFydCA9IHBhcnNlSW50KHNpbmdsZU1hdGNoWzFdKTsNCiAgICAgICAgICAgIGNvbnN0IGVuZCA9IHBhcnNlSW50KHNpbmdsZU1hdGNoWzJdKTsNCiAgICAgICAgICAgIGZvciAobGV0IHcgPSBzdGFydDsgdyA8PSBlbmQ7IHcrKykgew0KICAgICAgICAgICAgICAgIGlmICh3ICUgMiA9PT0gMSkgcmVzdWx0LnB1c2godyk7DQogICAgICAgICAgICB9DQogICAgICAgIH0gZWxzZSBpZiAocmFuZ2VNYXRjaCkgew0KICAgICAgICAgICAgY29uc3Qgc3RhcnQgPSBwYXJzZUludChyYW5nZU1hdGNoWzFdKTsNCiAgICAgICAgICAgIGNvbnN0IGVuZCA9IHBhcnNlSW50KHJhbmdlTWF0Y2hbMl0pOw0KICAgICAgICAgICAgZm9yIChsZXQgdyA9IHN0YXJ0OyB3IDw9IGVuZDsgdysrKSB7DQogICAgICAgICAgICAgICAgcmVzdWx0LnB1c2godyk7DQogICAgICAgICAgICB9DQogICAgICAgIH0gZWxzZSBpZiAoc2luZ2xlV2Vla01hdGNoKSB7DQogICAgICAgICAgICByZXN1bHQucHVzaChwYXJzZUludChzaW5nbGVXZWVrTWF0Y2hbMV0pKTsNCiAgICAgICAgfQ0KICAgIH0NCiAgICByZXR1cm4gcmVzdWx0Ow0KfQ0KDQovKioNCiAqIOino+aekOiKguasoeWtl+espuS4su+8iOWmgiAiMSwyIu+8ieS4uiBbc3RhcnRTZWN0aW9uLCBlbmRTZWN0aW9uXQ0KICovDQpmdW5jdGlvbiBwYXJzZVNlY3Rpb24oc2VjdGlvblN0cikgew0KICAgIGNvbnN0IHBhcnRzID0gc2VjdGlvblN0ci5zcGxpdCgiLCIpLm1hcChOdW1iZXIpLnNvcnQoKGEsIGIpID0+IGEgLSBiKTsNCiAgICByZXR1cm4gew0KICAgICAgICBzdGFydFNlY3Rpb246IHBhcnRzWzBdLA0KICAgICAgICBlbmRTZWN0aW9uOiBwYXJ0c1twYXJ0cy5sZW5ndGggLSAxXQ0KICAgIH07DQp9DQoNCi8qKg0KICog5LuOIENvb2tpZSDkuK3op6PmnpDnlKjmiLfkv6Hmga8NCiAqLw0KZnVuY3Rpb24gcGFyc2VVc2VyRnJvbUNvb2tpZSgpIHsNCiAgICB0cnkgew0KICAgICAgICBjb25zdCBjb29raWVzID0gZG9jdW1lbnQuY29va2llLnNwbGl0KCI7Iik7DQogICAgICAgIGZvciAobGV0IGNvb2tpZSBvZiBjb29raWVzKSB7DQogICAgICAgICAgICBjb29raWUgPSBjb29raWUudHJpbSgpOw0KICAgICAgICAgICAgaWYgKGNvb2tpZS5zdGFydHNXaXRoKCJ1c2VyPSIpKSB7DQogICAgICAgICAgICAgICAgY29uc3QgdXNlckpzb24gPSBkZWNvZGVVUklDb21wb25lbnQoY29va2llLnN1YnN0cmluZyg1KSk7DQogICAgICAgICAgICAgICAgcmV0dXJuIEpTT04ucGFyc2UodXNlckpzb24pOw0KICAgICAgICAgICAgfQ0KICAgICAgICB9DQogICAgICAgIHJldHVybiBudWxsOw0KICAgIH0gY2F0Y2ggKGUpIHsNCiAgICAgICAgcmV0dXJuIG51bGw7DQogICAgfQ0KfQ0KDQovKioNCiAqIOino+aekOivvuihqCBBUEkg6L+U5Zue55qEIEpTT04g5pWw5o2uDQogKi8NCmZ1bmN0aW9uIHBhcnNlQ291cnNlRGF0YShqc29uRGF0YSkgew0KICAgIGNvbnN0IGNvdXJzZXMgPSBbXTsNCiAgICANCiAgICBmb3IgKGxldCBpdGVtIG9mIGpzb25EYXRhLmRhdGEpIHsNCiAgICAgICAgY29uc3Qgd2Vla0luZm8gPSBpdGVtLndlZWs7DQogICAgICAgIGNvbnN0IHRpbWVJbmZvID0gaXRlbS50aW1lOw0KICAgICAgICBjb25zdCBjb3Vyc2VMaXN0ID0gaXRlbS5jb3Vyc2VMaXN0IHx8IFtdOw0KICAgICAgICANCiAgICAgICAgLy8g5pWZ5Yqhd2Vla0NvZGU6IDE95ZGo5pelLDI95ZGo5LiALDM95ZGo5LqMLDQ95ZGo5LiJLDU95ZGo5ZubLDY95ZGo5LqULDc95ZGo5YWtDQogICAgICAgIC8vIOinhOiMg2RheTogMT3lkajkuIAsMj3lkajkuowsMz3lkajkuIksND3lkajlm5ssNT3lkajkupQsNj3lkajlha0sNz3lkajml6UNCiAgICAgICAgY29uc3Qgd2Vla0NvZGVNYXAgPSB7ICIxIjogNywgIjIiOiAxLCAiMyI6IDIsICI0IjogMywgIjUiOiA0LCAiNiI6IDUsICI3IjogNiB9Ow0KICAgICAgICBjb25zdCBkYXkgPSB3ZWVrQ29kZU1hcFt3ZWVrSW5mby53ZWVrQ29kZV07DQogICAgICAgIA0KICAgICAgICBmb3IgKGxldCBjb3Vyc2Ugb2YgY291cnNlTGlzdCkgew0KICAgICAgICAgICAgY29uc3QgeyBzdGFydFNlY3Rpb24sIGVuZFNlY3Rpb24gfSA9IHBhcnNlU2VjdGlvbihjb3Vyc2UudGltZSk7DQogICAgICAgICAgICBjb25zdCB3ZWVrcyA9IHBhcnNlV2Vla3MoY291cnNlLndlZWtzKTsNCiAgICAgICAgICAgIA0KICAgICAgICAgICAgY291cnNlcy5wdXNoKHsNCiAgICAgICAgICAgICAgICBuYW1lOiBjb3Vyc2UuY291cnNlTmFtZSwNCiAgICAgICAgICAgICAgICB0ZWFjaGVyOiBjb3Vyc2UudGVhY2hlck5hbWUsDQogICAgICAgICAgICAgICAgcG9zaXRpb246IGNvdXJzZS5jbGFzc3Jvb21OYW1lIHx8ICLmnKrnn6XlnLDngrkiLA0KICAgICAgICAgICAgICAgIGRheTogZGF5LA0KICAgICAgICAgICAgICAgIHN0YXJ0U2VjdGlvbjogc3RhcnRTZWN0aW9uLA0KICAgICAgICAgICAgICAgIGVuZFNlY3Rpb246IGVuZFNlY3Rpb24sDQogICAgICAgICAgICAgICAgd2Vla3M6IHdlZWtzDQogICAgICAgICAgICB9KTsNCiAgICAgICAgfQ0KICAgIH0NCiAgICANCiAgICByZXR1cm4gY291cnNlczsNCn0NCg0KLyoqDQogKiDpooTorr7ml7bpl7TmrrXmlbDmja4NCiAqLw0KZnVuY3Rpb24gZ2V0VGltZVNsb3RzKCkgew0KICAgIHJldHVybiBbDQogICAgICAgIHsgbnVtYmVyOiAxLCAgc3RhcnRUaW1lOiAiMDg6MDAiLCBlbmRUaW1lOiAiMDg6NDUiIH0sDQogICAgICAgIHsgbnVtYmVyOiAyLCAgc3RhcnRUaW1lOiAiMDg6NTUiLCBlbmRUaW1lOiAiMDk6NDAiIH0sDQogICAgICAgIHsgbnVtYmVyOiAzLCAgc3RhcnRUaW1lOiAiMTA6MDAiLCBlbmRUaW1lOiAiMTA6NDUiIH0sDQogICAgICAgIHsgbnVtYmVyOiA0LCAgc3RhcnRUaW1lOiAiMTA6NTUiLCBlbmRUaW1lOiAiMTE6NDAiIH0sDQogICAgICAgIHsgbnVtYmVyOiA1LCAgc3RhcnRUaW1lOiAiMTQ6MDAiLCBlbmRUaW1lOiAiMTQ6NDUiIH0sDQogICAgICAgIHsgbnVtYmVyOiA2LCAgc3RhcnRUaW1lOiAiMTQ6NTUiLCBlbmRUaW1lOiAiMTU6NDAiIH0sDQogICAgICAgIHsgbnVtYmVyOiA3LCAgc3RhcnRUaW1lOiAiMTY6MDAiLCBlbmRUaW1lOiAiMTY6NDUiIH0sDQogICAgICAgIHsgbnVtYmVyOiA4LCAgc3RhcnRUaW1lOiAiMTY6NTUiLCBlbmRUaW1lOiAiMTc6NDAiIH0sDQogICAgICAgIHsgbnVtYmVyOiA5LCAgc3RhcnRUaW1lOiAiMTk6MDAiLCBlbmRUaW1lOiAiMTk6NDUiIH0sDQogICAgICAgIHsgbnVtYmVyOiAxMCwgc3RhcnRUaW1lOiAiMTk6NTUiLCBlbmRUaW1lOiAiMjA6NDAiIH0NCiAgICBdOw0KfQ0KDQovKioNCiAqIOiOt+WPluWtpuacn+WIl+ihqA0KICovDQphc3luYyBmdW5jdGlvbiBmZXRjaFNlbWVzdGVyTGlzdCgpIHsNCiAgICBjb25zdCByZXMgPSBhd2FpdCBmZXRjaCgiL2FwaS9iYXNlSW5mby9zZW1lc3Rlci9zZWxlY3RYblhxTGlzdFR5Iiwgew0KICAgICAgICBtZXRob2Q6ICJHRVQiLA0KICAgICAgICBjcmVkZW50aWFsczogImluY2x1ZGUiDQogICAgfSk7DQogICAgaWYgKCFyZXMub2spIHRocm93IG5ldyBFcnJvcigi6I635Y+W5a2m5pyf5YiX6KGo5aSx6LSlIik7DQogICAgY29uc3QganNvbiA9IGF3YWl0IHJlcy5qc29uKCk7DQogICAgaWYgKGpzb24uY29kZSAhPT0gMjAwKSB0aHJvdyBuZXcgRXJyb3IoIuiOt+WPluWtpuacn+WIl+ihqOWksei0pTogIiArIChqc29uLm1lc3NhZ2UgfHwgIuacquefpemUmeivryIpKTsNCiAgICANCiAgICAvLyDov4fmu6Tmjonml6DmlYjlrabmnJ/vvIjlpoIgIi0yIiwgIi0xIu+8iQ0KICAgIHJldHVybiBqc29uLmRhdGEuZmlsdGVyKHMgPT4gL15cZHs0fS1cZHs0fS1cZCQvLnRlc3QocykpOw0KfQ0KDQovKioNCiAqIOiOt+WPluW9k+WJjeWtpuacn+S/oeaBrw0KICovDQphc3luYyBmdW5jdGlvbiBmZXRjaEN1cnJlbnRTZW1lc3RlcigpIHsNCiAgICBjb25zdCByZXMgPSBhd2FpdCBmZXRjaCgiL2FwaS9iYXNlSW5mby9zZW1lc3Rlci9zZWxlY3RDdXJyZW50WG5YcSIsIHsNCiAgICAgICAgbWV0aG9kOiAiR0VUIiwNCiAgICAgICAgY3JlZGVudGlhbHM6ICJpbmNsdWRlIg0KICAgIH0pOw0KICAgIGlmICghcmVzLm9rKSB0aHJvdyBuZXcgRXJyb3IoIuiOt+WPluW9k+WJjeWtpuacn+Wksei0pSIpOw0KICAgIGNvbnN0IGpzb24gPSBhd2FpdCByZXMuanNvbigpOw0KICAgIGlmIChqc29uLmNvZGUgIT09IDIwMCkgcmV0dXJuIG51bGw7DQogICAgcmV0dXJuIGpzb24uZGF0YTsNCn0NCg0KLyoqDQogKiDojrflj5bor77ooajmlbDmja4NCiAqLw0KYXN5bmMgZnVuY3Rpb24gZmV0Y2hDb3Vyc2VTY2hlZHVsZShzZW1lc3Rlciwgc3R1ZGVudElkKSB7DQogICAgY29uc3QgYm9keSA9IHsNCiAgICAgICAgc2VtZXN0ZXI6IHNlbWVzdGVyLA0KICAgICAgICB3ZWVrczogQXJyYXkuZnJvbSh7IGxlbmd0aDogMjUgfSwgKF8sIGkpID0+IGkgKyAxKSwNCiAgICAgICAgc3R1ZGVudElkOiBzdHVkZW50SWQsDQogICAgICAgIHF1ZXJ5U291cmNlOiAic2luZ2xlIiwNCiAgICAgICAgb2RkT3JEb3VibGU6IDEsDQogICAgICAgIHN0YXJ0V2VlazogIjEiLA0KICAgICAgICBzdG9wV2VlazogIjI1Ig0KICAgIH07DQogICAgDQogICAgY29uc3QgcmVzID0gYXdhaXQgZmV0Y2goIi9hcGkvYXJyYW5nZS9Db3Vyc2VTY2hlZHVsZUFsbFF1ZXJ5L3N0dWRlbnRDb3Vyc2VTY2hlZHVsZSIsIHsNCiAgICAgICAgbWV0aG9kOiAiUE9TVCIsDQogICAgICAgIGhlYWRlcnM6IHsgIkNvbnRlbnQtVHlwZSI6ICJhcHBsaWNhdGlvbi9qc29uIiB9LA0KICAgICAgICBjcmVkZW50aWFsczogImluY2x1ZGUiLA0KICAgICAgICBib2R5OiBKU09OLnN0cmluZ2lmeShib2R5KQ0KICAgIH0pOw0KICAgIGlmICghcmVzLm9rKSB0aHJvdyBuZXcgRXJyb3IoIuiOt+WPluivvuihqOaVsOaNruWksei0pSIpOw0KICAgIGNvbnN0IGpzb24gPSBhd2FpdCByZXMuanNvbigpOw0KICAgIGlmIChqc29uLmNvZGUgIT09IDIwMCkgdGhyb3cgbmV3IEVycm9yKCLojrflj5bor77ooajmlbDmja7lpLHotKU6ICIgKyAoanNvbi5tZXNzYWdlIHx8ICLmnKrnn6XplJnor68iKSk7DQogICAgcmV0dXJuIGpzb247DQp9DQoNCi8qKg0KICog5Li75a+85YWl5rWB56iLDQogKi8NCmFzeW5jIGZ1bmN0aW9uIHJ1bkltcG9ydEZsb3coKSB7DQogICAgdHJ5IHsNCiAgICAgICAgd2luZG93LnNoaWd1YW5nQnJpZGdlLnNob3dUb2FzdCgi5byA5aeL5a+85YWl6K++6KGoLi4uIik7DQogICAgICAgIA0KICAgICAgICAvLyAxLiDop6PmnpDnlKjmiLfkv6Hmga8NCiAgICAgICAgY29uc3QgdXNlckluZm8gPSBwYXJzZVVzZXJGcm9tQ29va2llKCk7DQogICAgICAgIGlmICghdXNlckluZm8gfHwgIXVzZXJJbmZvLnVzZXJOYW1lKSB7DQogICAgICAgICAgICB0aHJvdyBuZXcgRXJyb3IoIuivt+WFiOWcqOaVmeWKoeezu+e7n+S4reeZu+W9le+8jOWGjeeCueWHu+WvvOWFpeaMiemSruOAgiIpOw0KICAgICAgICB9DQogICAgICAgIGNvbnN0IHN0dWRlbnRJZCA9IHVzZXJJbmZvLnVzZXJOYW1lOw0KICAgICAgICANCiAgICAgICAgLy8gMi4g6I635Y+W5a2m5pyf5YiX6KGoDQogICAgICAgIHdpbmRvdy5zaGlndWFuZ0JyaWRnZS5zaG93VG9hc3QoIuato+WcqOiOt+WPluWtpuacn+WIl+ihqC4uLiIpOw0KICAgICAgICBjb25zdCBzZW1lc3RlcnMgPSBhd2FpdCBmZXRjaFNlbWVzdGVyTGlzdCgpOw0KICAgICAgICBpZiAoIXNlbWVzdGVycyB8fCBzZW1lc3RlcnMubGVuZ3RoID09PSAwKSB7DQogICAgICAgICAgICB0aHJvdyBuZXcgRXJyb3IoIuacquiDveiOt+WPluWtpuacn+WIl+ihqO+8jOivt+ehruiupOW3sueZu+W9leaVmeWKoeezu+e7n+OAgiIpOw0KICAgICAgICB9DQogICAgICAgIA0KICAgICAgICAvLyAzLiDojrflj5blvZPliY3lrabmnJ/vvIznoa7lrprpu5jorqTpgInkuK3pobkNCiAgICAgICAgbGV0IGRlZmF1bHRJbmRleCA9IDA7DQogICAgICAgIGNvbnN0IGN1cnJlbnRTZW1lc3RlciA9IGF3YWl0IGZldGNoQ3VycmVudFNlbWVzdGVyKCk7DQogICAgICAgIGlmIChjdXJyZW50U2VtZXN0ZXIgJiYgY3VycmVudFNlbWVzdGVyLnNlbWVzdGVyKSB7DQogICAgICAgICAgICBjb25zdCBpZHggPSBzZW1lc3RlcnMuaW5kZXhPZihjdXJyZW50U2VtZXN0ZXIuc2VtZXN0ZXIpOw0KICAgICAgICAgICAgaWYgKGlkeCAhPT0gLTEpIGRlZmF1bHRJbmRleCA9IGlkeDsNCiAgICAgICAgfQ0KICAgICAgICANCiAgICAgICAgLy8gNC4g6K6p55So5oi36YCJ5oup5a2m5pyfDQogICAgICAgIGNvbnN0IHNlbWVzdGVySW5kZXggPSBhd2FpdCB3aW5kb3cuc2hpZ3VhbmdCcmlkZ2VQcm9taXNlLnNob3dTaW5nbGVTZWxlY3Rpb24oDQogICAgICAgICAgICAi6YCJ5oup5a2m5pyfIiwNCiAgICAgICAgICAgIEpTT04uc3RyaW5naWZ5KHNlbWVzdGVycyksDQogICAgICAgICAgICBkZWZhdWx0SW5kZXgNCiAgICAgICAgKTsNCiAgICAgICAgaWYgKHNlbWVzdGVySW5kZXggPT09IG51bGwpIHsNCiAgICAgICAgICAgIHdpbmRvdy5zaGlndWFuZ0JyaWRnZS5zaG93VG9hc3QoIuWvvOWFpeW3suWPlua2iOOAgiIpOw0KICAgICAgICAgICAgcmV0dXJuOw0KICAgICAgICB9DQogICAgICAgIGNvbnN0IHNlbGVjdGVkU2VtZXN0ZXIgPSBzZW1lc3RlcnNbc2VtZXN0ZXJJbmRleF07DQogICAgICAgIA0KICAgICAgICAvLyA1LiDojrflj5bor77ooajmlbDmja4NCiAgICAgICAgd2luZG93LnNoaWd1YW5nQnJpZGdlLnNob3dUb2FzdCgi5q2j5Zyo6I635Y+W6K++6KGo5pWw5o2uLi4uIik7DQogICAgICAgIGNvbnN0IGNvdXJzZURhdGEgPSBhd2FpdCBmZXRjaENvdXJzZVNjaGVkdWxlKHNlbGVjdGVkU2VtZXN0ZXIsIHN0dWRlbnRJZCk7DQogICAgICAgIA0KICAgICAgICAvLyA2LiDop6PmnpDor77nqIvmlbDmja4NCiAgICAgICAgY29uc3QgY291cnNlcyA9IHBhcnNlQ291cnNlRGF0YShjb3Vyc2VEYXRhKTsNCiAgICAgICAgaWYgKCFjb3Vyc2VzIHx8IGNvdXJzZXMubGVuZ3RoID09PSAwKSB7DQogICAgICAgICAgICB0aHJvdyBuZXcgRXJyb3IoIuacquino+aekOWIsOivvueoi+aVsOaNru+8jOWPr+iDveivpeWtpuacn+aaguaXoOivvuihqOOAgiIpOw0KICAgICAgICB9DQogICAgICAgIA0KICAgICAgICAvLyA3LiDkv53lrZjlrabmnJ/lvIDlp4vml6XmnJ/phY3nva4NCiAgICAgICAgaWYgKGN1cnJlbnRTZW1lc3RlciAmJiBjdXJyZW50U2VtZXN0ZXIua3NycSkgew0KICAgICAgICAgICAgdHJ5IHsNCiAgICAgICAgICAgICAgICBjb25zdCBjb25maWcgPSB7DQogICAgICAgICAgICAgICAgICAgIHNlbWVzdGVyU3RhcnREYXRlOiBjdXJyZW50U2VtZXN0ZXIua3NycSwNCiAgICAgICAgICAgICAgICAgICAgZGVmYXVsdENsYXNzRHVyYXRpb246IDUwLA0KICAgICAgICAgICAgICAgICAgICBkZWZhdWx0QnJlYWtEdXJhdGlvbjogMTANCiAgICAgICAgICAgICAgICB9Ow0KICAgICAgICAgICAgICAgIGF3YWl0IHdpbmRvdy5zaGlndWFuZ0JyaWRnZVByb21pc2Uuc2F2ZUNvdXJzZUNvbmZpZyhKU09OLnN0cmluZ2lmeShjb25maWcpKTsNCiAgICAgICAgICAgIH0gY2F0Y2ggKGUpIHsNCiAgICAgICAgICAgICAgICAvLyDlv73nlaXphY3nva7kv53lrZjlpLHotKUNCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KICAgICAgICANCiAgICAgICAgLy8gOC4g5L+d5a2Y6aKE6K6+5pe26Ze05q61DQogICAgICAgIGNvbnN0IHRpbWVTbG90cyA9IGdldFRpbWVTbG90cygpOw0KICAgICAgICB0cnkgew0KICAgICAgICAgICAgYXdhaXQgd2luZG93LnNoaWd1YW5nQnJpZGdlUHJvbWlzZS5zYXZlUHJlc2V0VGltZVNsb3RzKEpTT04uc3RyaW5naWZ5KHRpbWVTbG90cykpOw0KICAgICAgICB9IGNhdGNoIChlKSB7DQogICAgICAgICAgICB3aW5kb3cuc2hpZ3VhbmdCcmlkZ2Uuc2hvd1RvYXN0KCLml7bpl7TmrrXlr7zlhaXlpLHotKXvvIzkvYbor77nqIvlsIbnu6fnu63lr7zlhaXjgIIiKTsNCiAgICAgICAgfQ0KICAgICAgICANCiAgICAgICAgLy8gOS4g5L+d5a2Y6K++56iL5pWw5o2uDQogICAgICAgIGNvbnN0IHNhdmVSZXN1bHQgPSBhd2FpdCB3aW5kb3cuc2hpZ3VhbmdCcmlkZ2VQcm9taXNlLnNhdmVJbXBvcnRlZENvdXJzZXMoSlNPTi5zdHJpbmdpZnkoY291cnNlcykpOw0KICAgICAgICBpZiAoc2F2ZVJlc3VsdCkgew0KICAgICAgICAgICAgd2luZG93LnNoaWd1YW5nQnJpZGdlLnNob3dUb2FzdCgi5oiQ5Yqf5a+85YWlICIgKyBjb3Vyc2VzLmxlbmd0aCArICIg5p2h6K++56iL6K6w5b2V77yBIik7DQogICAgICAgICAgICB3aW5kb3cuc2hpZ3VhbmdCcmlkZ2Uubm90aWZ5VGFza0NvbXBsZXRpb24oKTsNCiAgICAgICAgfQ0KICAgICAgICANCiAgICB9IGNhdGNoIChlKSB7DQogICAgICAgIGNvbnNvbGUuZXJyb3IoIlvpgILphY3ohJrmnKzplJnor69dICIgKyBlLm1lc3NhZ2UpOw0KICAgICAgICB3aW5kb3cuc2hpZ3VhbmdCcmlkZ2Uuc2hvd1RvYXN0KCLlr7zlhaXlpLHotKU6ICIgKyBlLm1lc3NhZ2UpOw0KICAgIH0NCn0NCg0KLy8g5ZCv5Yqo5a+85YWl5rWB56iLDQpydW5JbXBvcnRGbG93KCk7DQo=
+// 铜仁学院 (gztrc.edu.cn) 拾光课程表适配脚本
+// 联奕科技教务系统
+
+/**
+ * 解析周次字符串为周次数组
+ * 支持格式: "2-12;14-18", "2-16 双", "3-17 单", "9;11-12"
+ */
+function parseWeeks(weeksStr) {
+    const result = [];
+    // 先按分号分割
+    const parts = weeksStr.split(";");
+    for (let part of parts) {
+        part = part.trim();
+        if (!part) continue;
+        // 检查是否为单双周格式
+        const doubleMatch = part.match(/^(\d+)-(\d+)\s*双$/);
+        const singleMatch = part.match(/^(\d+)-(\d+)\s*单$/);
+        const rangeMatch = part.match(/^(\d+)-(\d+)$/);
+        const singleWeekMatch = part.match(/^(\d+)$/);
+        
+        if (doubleMatch) {
+            const start = parseInt(doubleMatch[1]);
+            const end = parseInt(doubleMatch[2]);
+            for (let w = start; w <= end; w++) {
+                if (w % 2 === 0) result.push(w);
+            }
+        } else if (singleMatch) {
+            const start = parseInt(singleMatch[1]);
+            const end = parseInt(singleMatch[2]);
+            for (let w = start; w <= end; w++) {
+                if (w % 2 === 1) result.push(w);
+            }
+        } else if (rangeMatch) {
+            const start = parseInt(rangeMatch[1]);
+            const end = parseInt(rangeMatch[2]);
+            for (let w = start; w <= end; w++) {
+                result.push(w);
+            }
+        } else if (singleWeekMatch) {
+            result.push(parseInt(singleWeekMatch[1]));
+        }
+    }
+    return result;
+}
+
+/**
+ * 解析节次字符串（如 "1,2"）为 [startSection, endSection]
+ */
+function parseSection(sectionStr) {
+    const parts = sectionStr.split(",").map(Number).sort((a, b) => a - b);
+    return {
+        startSection: parts[0],
+        endSection: parts[parts.length - 1]
+    };
+}
+
+/**
+ * 从 Cookie 中解析用户信息
+ */
+function parseUserFromCookie() {
+    try {
+        const cookies = document.cookie.split(";");
+        for (let cookie of cookies) {
+            cookie = cookie.trim();
+            if (cookie.startsWith("user=")) {
+                const userJson = decodeURIComponent(cookie.substring(5));
+                return JSON.parse(userJson);
+            }
+        }
+        return null;
+    } catch (e) {
+        return null;
+    }
+}
+
+/**
+ * 解析课表 API 返回的 JSON 数据
+ */
+function parseCourseData(jsonData) {
+    const courses = [];
+    
+    for (let item of jsonData.data) {
+        const weekInfo = item.week;
+        const timeInfo = item.time;
+        const courseList = item.courseList || [];
+        
+        // 教务weekCode: 1=周日,2=周一,3=周二,4=周三,5=周四,6=周五,7=周六
+        // 规范day: 1=周一,2=周二,3=周三,4=周四,5=周五,6=周六,7=周日
+        const weekCodeMap = { "1": 7, "2": 1, "3": 2, "4": 3, "5": 4, "6": 5, "7": 6 };
+        const day = weekCodeMap[weekInfo.weekCode];
+        
+        for (let course of courseList) {
+            const { startSection, endSection } = parseSection(course.time);
+            const weeks = parseWeeks(course.weeks);
+            
+            courses.push({
+                name: course.courseName,
+                teacher: course.teacherName,
+                position: course.classroomName || "未知地点",
+                day: day,
+                startSection: startSection,
+                endSection: endSection,
+                weeks: weeks
+            });
+        }
+    }
+    
+    return courses;
+}
+
+/**
+ * 预设时间段数据
+ */
+function getTimeSlots() {
+    return [
+        { number: 1,  startTime: "08:00", endTime: "08:45" },
+        { number: 2,  startTime: "08:55", endTime: "09:40" },
+        { number: 3,  startTime: "10:00", endTime: "10:45" },
+        { number: 4,  startTime: "10:55", endTime: "11:40" },
+        { number: 5,  startTime: "14:00", endTime: "14:45" },
+        { number: 6,  startTime: "14:55", endTime: "15:40" },
+        { number: 7,  startTime: "16:00", endTime: "16:45" },
+        { number: 8,  startTime: "16:55", endTime: "17:40" },
+        { number: 9,  startTime: "19:00", endTime: "19:45" },
+        { number: 10, startTime: "19:55", endTime: "20:40" }
+    ];
+}
+
+/**
+ * 获取学期列表
+ */
+async function fetchSemesterList() {
+    const res = await fetch("/api/baseInfo/semester/selectXnXqListTy", {
+        method: "GET",
+        credentials: "include"
+    });
+    if (!res.ok) throw new Error("获取学期列表失败");
+    const json = await res.json();
+    if (json.code !== 200) throw new Error("获取学期列表失败: " + (json.message || "未知错误"));
+    
+    // 过滤掉无效学期（如 "-2", "-1"）
+    return json.data.filter(s => /^\d{4}-\d{4}-\d$/.test(s));
+}
+
+/**
+ * 获取当前学期信息
+ */
+async function fetchCurrentSemester() {
+    const res = await fetch("/api/baseInfo/semester/selectCurrentXnXq", {
+        method: "GET",
+        credentials: "include"
+    });
+    if (!res.ok) throw new Error("获取当前学期失败");
+    const json = await res.json();
+    if (json.code !== 200) return null;
+    return json.data;
+}
+
+/**
+ * 获取课表数据
+ */
+async function fetchCourseSchedule(semester, studentId) {
+    const body = {
+        semester: semester,
+        weeks: Array.from({ length: 25 }, (_, i) => i + 1),
+        studentId: studentId,
+        querySource: "single",
+        oddOrDouble: 1,
+        startWeek: "1",
+        stopWeek: "25"
+    };
+    
+    const res = await fetch("/api/arrange/CourseScheduleAllQuery/studentCourseSchedule", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        credentials: "include",
+        body: JSON.stringify(body)
+    });
+    if (!res.ok) throw new Error("获取课表数据失败");
+    const json = await res.json();
+    if (json.code !== 200) throw new Error("获取课表数据失败: " + (json.message || "未知错误"));
+    return json;
+}
+
+/**
+ * 主导入流程
+ */
+async function runImportFlow() {
+    try {
+        window.shiguangBridge.showToast("开始导入课表...");
+        
+        // 1. 解析用户信息
+        const userInfo = parseUserFromCookie();
+        if (!userInfo || !userInfo.userName) {
+            throw new Error("请先在教务系统中登录，再点击导入按钮。");
+        }
+        const studentId = userInfo.userName;
+        
+        // 2. 获取学期列表
+        window.shiguangBridge.showToast("正在获取学期列表...");
+        const semesters = await fetchSemesterList();
+        if (!semesters || semesters.length === 0) {
+            throw new Error("未能获取学期列表，请确认已登录教务系统。");
+        }
+        
+        // 3. 获取当前学期，确定默认选中项
+        let defaultIndex = 0;
+        const currentSemester = await fetchCurrentSemester();
+        if (currentSemester && currentSemester.semester) {
+            const idx = semesters.indexOf(currentSemester.semester);
+            if (idx !== -1) defaultIndex = idx;
+        }
+        
+        // 4. 让用户选择学期
+        const semesterIndex = await window.shiguangBridgePromise.showSingleSelection(
+            "选择学期",
+            JSON.stringify(semesters),
+            defaultIndex
+        );
+        if (semesterIndex === null) {
+            window.shiguangBridge.showToast("导入已取消。");
+            return;
+        }
+        const selectedSemester = semesters[semesterIndex];
+        
+        // 5. 获取课表数据
+        window.shiguangBridge.showToast("正在获取课表数据...");
+        const courseData = await fetchCourseSchedule(selectedSemester, studentId);
+        
+        // 6. 解析课程数据
+        const courses = parseCourseData(courseData);
+        if (!courses || courses.length === 0) {
+            throw new Error("未解析到课程数据，可能该学期暂无课表。");
+        }
+        
+        // 7. 保存学期开始日期配置
+        if (currentSemester && currentSemester.ksrq) {
+            try {
+                const config = {
+                    semesterStartDate: currentSemester.ksrq,
+                    defaultClassDuration: 50,
+                    defaultBreakDuration: 10
+                };
+                await window.shiguangBridgePromise.saveCourseConfig(JSON.stringify(config));
+            } catch (e) {
+                // 忽略配置保存失败
+            }
+        }
+        
+        // 8. 保存预设时间段
+        const timeSlots = getTimeSlots();
+        try {
+            await window.shiguangBridgePromise.savePresetTimeSlots(JSON.stringify(timeSlots));
+        } catch (e) {
+            window.shiguangBridge.showToast("时间段导入失败，但课程将继续导入。");
+        }
+        
+        // 9. 保存课程数据
+        const saveResult = await window.shiguangBridgePromise.saveImportedCourses(JSON.stringify(courses));
+        if (saveResult) {
+            window.shiguangBridge.showToast("成功导入 " + courses.length + " 条课程记录！");
+            window.shiguangBridge.notifyTaskCompletion();
+        }
+        
+    } catch (e) {
+        console.error("[适配脚本错误] " + e.message);
+        window.shiguangBridge.showToast("导入失败: " + e.message);
+    }
+}
+
+// 启动导入流程
+runImportFlow();

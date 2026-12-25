@@ -1,1 +1,18 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLmNhbXB1cy5kZWFkbGluZQ0KDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUNCg0KLyoqDQogKiDlhoXnva7mtY/op4jlmajvvJrnlKjmnaXnmbvlvZXlrabkuaDpgJov5pm65oWn5qCR5bm244CM5oqT5Y+W5pys6aG15paH5a2X44CN44CCDQogKg0KICog5oqT5Yiw55qE57qv5paH5pys5Lqk57uZ6LCD55So5pa56Kej5p6Q77yMQXBwIOS4jeS/neWtmOS7u+S9lei0puWPt+Wvhuegge+8jOWPquS+nei1lue9kemhteiHquW3seeahOeZu+W9leaAgeOAgg0KICovDQpAQ29tcG9zYWJsZQ0KaW50ZXJuYWwgZXhwZWN0IGZ1biBEZWFkbGluZVdlYlNjcmFwZURpYWxvZygNCiAgICB1cmw6IFN0cmluZywNCiAgICBvbkRpc21pc3M6ICgpIC0+IFVuaXQsDQogICAgb25TY3JhcGVkOiAoU3RyaW5nKSAtPiBVbml0LA0KICAgIGV4dHJhY3Rpb25TY3JpcHQ6IFN0cmluZz8gPSBudWxsLA0KICAgIGluc3RydWN0aW9uOiBTdHJpbmcgPSAi5YWI55m75b2V77yM5YaN5omT5byA44CM5b6F5YqeIC8g5L2c5Lia44CN6aG1IiwNCiAgICBvblNjcmFwZUNvbnRleHQ6ICgocGFnZVVybDogU3RyaW5nLCBlcnJvckNvZGU6IEludD8sIGRlc2t0b3BNb2RlOiBCb29sZWFuKSAtPiBVbml0KT8gPSBudWxsLA0KKQ0K
+package com.xingheyuzhuan.shiguangschedule.ui.campus.deadline
+
+import androidx.compose.runtime.Composable
+
+/**
+ * 内置浏览器：用来登录学习通/智慧树并「抓取本页文字」。
+ *
+ * 抓到的纯文本交给调用方解析，App 不保存任何账号密码，只依赖网页自己的登录态。
+ */
+@Composable
+internal expect fun DeadlineWebScrapeDialog(
+    url: String,
+    onDismiss: () -> Unit,
+    onScraped: (String) -> Unit,
+    extractionScript: String? = null,
+    instruction: String = "先登录，再打开「待办 / 作业」页",
+    onScrapeContext: ((pageUrl: String, errorCode: Int?, desktopMode: Boolean) -> Unit)? = null,
+)

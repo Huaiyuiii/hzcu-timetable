@@ -1,1 +1,122 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLnNldHRpbmdzDQoNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkFycmFuZ2VtZW50DQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Db2x1bW4NCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LmZpbGxNYXhXaWR0aA0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLkFsZXJ0RGlhbG9nDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuTWF0ZXJpYWxUaGVtZQ0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlRleHQNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5UZXh0QnV0dG9uDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuZ2V0VmFsdWUNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUubXV0YWJsZVN0YXRlT2YNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUucmVtZW1iZXINCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUucmVtZW1iZXJDb3JvdXRpbmVTY29wZQ0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5zZXRWYWx1ZQ0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuTW9kaWZpZXINCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnBsYXRmb3JtLkxvY2FsVXJpSGFuZGxlcg0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5kcA0KaW1wb3J0IGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUuZGF0YS51cGRhdGUuUmVsZWFzZUluZm8NCmltcG9ydCBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEudXBkYXRlLlVwZGF0ZUNoZWNrZXINCmltcG9ydCBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEudXBkYXRlLmN1cnJlbnRBcHBWZXJzaW9uDQppbXBvcnQgaW8ua3Rvci5jbGllbnQuSHR0cENsaWVudA0KaW1wb3J0IGlvLmt0b3IuY2xpZW50LmVuZ2luZS5va2h0dHAuT2tIdHRwDQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmxhdW5jaA0KDQovKioNCiAqIOajgOafpeabtOaWsOeahOaMiemSriArIOe7k+aenOW8ueeql+OAgg0KICoNCiAqIOWPquivt+axguS4gOS4qiB2ZXJzaW9uLmpzb27vvIzmr5TovoMgdmVyc2lvbkNvZGXvvJvmnInmlrDniYjlsLHnu5nlh7rkuIvovb3lhaXlj6PjgIINCiAqLw0KQENvbXBvc2FibGUNCmludGVybmFsIGZ1biBVcGRhdGVDaGVja0J1dHRvbigNCiAgICBtb2RpZmllcjogTW9kaWZpZXIgPSBNb2RpZmllciwNCikgew0KICAgIHZhbCBzY29wZSA9IHJlbWVtYmVyQ29yb3V0aW5lU2NvcGUoKQ0KICAgIHZhbCB1cmlIYW5kbGVyID0gTG9jYWxVcmlIYW5kbGVyLmN1cnJlbnQNCiAgICB2YXIgcmVtb3RlIGJ5IHJlbWVtYmVyIHsgbXV0YWJsZVN0YXRlT2Y8UmVsZWFzZUluZm8/PihudWxsKSB9DQogICAgdmFyIG1lc3NhZ2UgYnkgcmVtZW1iZXIgeyBtdXRhYmxlU3RhdGVPZjxTdHJpbmc/PihudWxsKSB9DQogICAgdmFyIGNoZWNraW5nIGJ5IHJlbWVtYmVyIHsgbXV0YWJsZVN0YXRlT2YoZmFsc2UpIH0NCiAgICB2YXIgYnVzeSBieSByZW1lbWJlciB7IG11dGFibGVTdGF0ZU9mKGZhbHNlKSB9DQoNCiAgICB2YWwgbG9jYWwgPSByZW1lbWJlciB7IGN1cnJlbnRBcHBWZXJzaW9uKCkgfQ0KDQogICAgZnVuIGNoZWNrKCkgew0KICAgICAgICBpZiAoY2hlY2tpbmcpIHJldHVybg0KICAgICAgICBjaGVja2luZyA9IHRydWUNCiAgICAgICAgc2NvcGUubGF1bmNoIHsNCiAgICAgICAgICAgIHZhbCBjbGllbnQgPSBIdHRwQ2xpZW50KE9rSHR0cCkNCiAgICAgICAgICAgIHZhbCBpbmZvID0gcnVuQ2F0Y2hpbmcgeyBVcGRhdGVDaGVja2VyLmNoZWNrKGNsaWVudCkgfS5nZXRPck51bGwoKQ0KICAgICAgICAgICAgcnVuQ2F0Y2hpbmcgeyBjbGllbnQuY2xvc2UoKSB9DQogICAgICAgICAgICBjaGVja2luZyA9IGZhbHNlDQogICAgICAgICAgICB3aGVuIHsNCiAgICAgICAgICAgICAgICBpbmZvID09IG51bGwgLT4gbWVzc2FnZSA9ICLmo4Dmn6XlpLHotKXvvIznvZHnu5zmiJbmnI3liqHlmajmmoLml7bkuI3lj6/nlKgiDQogICAgICAgICAgICAgICAgVXBkYXRlQ2hlY2tlci5oYXNVcGRhdGUobG9jYWwsIGluZm8pIC0+IHJlbW90ZSA9IGluZm8NCiAgICAgICAgICAgICAgICBlbHNlIC0+IG1lc3NhZ2UgPSAi5bey57uP5piv5pyA5paw54mI77yIJHtsb2NhbC5uYW1lfe+8iSINCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KICAgIH0NCg0KICAgIENvbHVtbigNCiAgICAgICAgbW9kaWZpZXIgPSBtb2RpZmllci5maWxsTWF4V2lkdGgoKSwNCiAgICAgICAgdmVydGljYWxBcnJhbmdlbWVudCA9IEFycmFuZ2VtZW50LnNwYWNlZEJ5KDQuZHApDQogICAgKSB7DQogICAgICAgIFRleHRCdXR0b24ob25DbGljayA9IHsgY2hlY2soKSB9KSB7DQogICAgICAgICAgICBUZXh0KGlmIChjaGVja2luZykgIuato+WcqOajgOafpeKApiIgZWxzZSAi5qOA5p+l5pu05pawIiwgc3R5bGUgPSBNYXRlcmlhbFRoZW1lLnR5cG9ncmFwaHkuYm9keU1lZGl1bSkNCiAgICAgICAgfQ0KICAgICAgICBtZXNzYWdlPy5sZXQgew0KICAgICAgICAgICAgVGV4dChpdCwgc3R5bGUgPSBNYXRlcmlhbFRoZW1lLnR5cG9ncmFwaHkuYm9keVNtYWxsLCBjb2xvciA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUucHJpbWFyeSkNCiAgICAgICAgfQ0KICAgIH0NCg0KICAgIHJlbW90ZT8ubGV0IHsgaW5mbyAtPg0KICAgICAgICBBbGVydERpYWxvZygNCiAgICAgICAgICAgIG9uRGlzbWlzc1JlcXVlc3QgPSB7IHJlbW90ZSA9IG51bGwgfSwNCiAgICAgICAgICAgIHRpdGxlID0geyBUZXh0KCLlj5HnjrDmlrDniYjmnKwgJHtpbmZvLnZlcnNpb25OYW1lfSIpIH0sDQogICAgICAgICAgICB0ZXh0ID0gew0KICAgICAgICAgICAgICAgIENvbHVtbih2ZXJ0aWNhbEFycmFuZ2VtZW50ID0gQXJyYW5nZW1lbnQuc3BhY2VkQnkoNi5kcCkpIHsNCiAgICAgICAgICAgICAgICAgICAgVGV4dCgNCiAgICAgICAgICAgICAgICAgICAgICAgICLlvZPliY0gJHtsb2NhbC5uYW1lfSDihpIg5pyA5pawICR7aW5mby52ZXJzaW9uTmFtZX0iLA0KICAgICAgICAgICAgICAgICAgICAgICAgc3R5bGUgPSBNYXRlcmlhbFRoZW1lLnR5cG9ncmFwaHkuYm9keVNtYWxsDQogICAgICAgICAgICAgICAgICAgICkNCiAgICAgICAgICAgICAgICAgICAgaWYgKGluZm8ubm90ZXMuaXNOb3RFbXB0eSgpKSB7DQogICAgICAgICAgICAgICAgICAgICAgICBpbmZvLm5vdGVzLmZvckVhY2ggeyBsaW5lIC0+DQogICAgICAgICAgICAgICAgICAgICAgICAgICAgVGV4dCgiwrcgJGxpbmUiLCBzdHlsZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS5ib2R5U21hbGwpDQogICAgICAgICAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICAgICAgaWYgKGluZm8uc2hhMjU2LmlzTm90QmxhbmsoKSkgew0KICAgICAgICAgICAgICAgICAgICAgICAgVGV4dCgNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAiU0hBLTI1Nu+8miR7aW5mby5zaGEyNTYudGFrZSgxNil94oCmIiwNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBzdHlsZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS5ib2R5U21hbGwsDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgY29sb3IgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLm9uU3VyZmFjZVZhcmlhbnQNCiAgICAgICAgICAgICAgICAgICAgICAgICkNCiAgICAgICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgIH0sDQogICAgICAgICAgICBjb25maXJtQnV0dG9uID0gew0KICAgICAgICAgICAgICAgIFRleHRCdXR0b24ob25DbGljayA9IHsNCiAgICAgICAgICAgICAgICAgICAgdmFsIHRhcmdldCA9IGluZm8udXJsDQogICAgICAgICAgICAgICAgICAgIHJlbW90ZSA9IG51bGwNCiAgICAgICAgICAgICAgICAgICAgaWYgKHRhcmdldC5pc0JsYW5rKCkpIHJldHVybkBUZXh0QnV0dG9uDQogICAgICAgICAgICAgICAgICAgIHNjb3BlLmxhdW5jaCB7DQogICAgICAgICAgICAgICAgICAgICAgICBidXN5ID0gdHJ1ZQ0KICAgICAgICAgICAgICAgICAgICAgICAgbWVzc2FnZSA9ICLmraPlnKjkuIvovb3mlrDniYjmnKzigKYiDQogICAgICAgICAgICAgICAgICAgICAgICB2YWwgb2sgPSBydW5DYXRjaGluZyB7DQogICAgICAgICAgICAgICAgICAgICAgICAgICAgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS5kYXRhLnVwZGF0ZQ0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAuZG93bmxvYWRBbmRJbnN0YWxsVXBkYXRlKHRhcmdldCkNCiAgICAgICAgICAgICAgICAgICAgICAgIH0uZ2V0T3JEZWZhdWx0KGZhbHNlKQ0KICAgICAgICAgICAgICAgICAgICAgICAgYnVzeSA9IGZhbHNlDQogICAgICAgICAgICAgICAgICAgICAgICBtZXNzYWdlID0gaWYgKG9rKSAi5bey5byA5aeL5a6J6KOF77yM5oyJ57O757uf5o+Q56S654K544CM5a6J6KOF44CN5Y2z5Y+vIg0KICAgICAgICAgICAgICAgICAgICAgICAgZWxzZSAi5LiL6L295aSx6LSl77yM5Y+v5Lul54K55LiL6Z2i55So5rWP6KeI5Zmo5omT5byA5LiL6L296aG1Ig0KICAgICAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgfSkgeyBUZXh0KGlmIChidXN5KSAi5LiL6L295Lit4oCmIiBlbHNlICLkuIvovb3lubblronoo4UiKSB9DQogICAgICAgICAgICB9LA0KICAgICAgICAgICAgZGlzbWlzc0J1dHRvbiA9IHsNCiAgICAgICAgICAgICAgICBUZXh0QnV0dG9uKG9uQ2xpY2sgPSB7DQogICAgICAgICAgICAgICAgICAgIGlmIChpbmZvLnVybC5pc05vdEJsYW5rKCkpIHJ1bkNhdGNoaW5nIHsgdXJpSGFuZGxlci5vcGVuVXJpKGluZm8udXJsKSB9DQogICAgICAgICAgICAgICAgICAgIHJlbW90ZSA9IG51bGwNCiAgICAgICAgICAgICAgICB9KSB7IFRleHQoIua1j+iniOWZqOaJk+W8gCIpIH0NCiAgICAgICAgICAgIH0NCiAgICAgICAgKQ0KICAgIH0NCn0NCg==
+package com.xingheyuzhuan.shiguangschedule.ui.settings
+
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalUriHandler
+import androidx.compose.ui.unit.dp
+import com.xingheyuzhuan.shiguangschedule.data.update.ReleaseInfo
+import com.xingheyuzhuan.shiguangschedule.data.update.UpdateChecker
+import com.xingheyuzhuan.shiguangschedule.data.update.currentAppVersion
+import io.ktor.client.HttpClient
+import io.ktor.client.engine.okhttp.OkHttp
+import kotlinx.coroutines.launch
+
+/**
+ * 检查更新的按钮 + 结果弹窗。
+ *
+ * 只请求一个 version.json，比较 versionCode；有新版就给出下载入口。
+ */
+@Composable
+internal fun UpdateCheckButton(
+    modifier: Modifier = Modifier,
+) {
+    val scope = rememberCoroutineScope()
+    val uriHandler = LocalUriHandler.current
+    var remote by remember { mutableStateOf<ReleaseInfo?>(null) }
+    var message by remember { mutableStateOf<String?>(null) }
+    var checking by remember { mutableStateOf(false) }
+    var busy by remember { mutableStateOf(false) }
+
+    val local = remember { currentAppVersion() }
+
+    fun check() {
+        if (checking) return
+        checking = true
+        scope.launch {
+            val client = HttpClient(OkHttp)
+            val info = runCatching { UpdateChecker.check(client) }.getOrNull()
+            runCatching { client.close() }
+            checking = false
+            when {
+                info == null -> message = "检查失败，网络或服务器暂时不可用"
+                UpdateChecker.hasUpdate(local, info) -> remote = info
+                else -> message = "已经是最新版（${local.name}）"
+            }
+        }
+    }
+
+    Column(
+        modifier = modifier.fillMaxWidth(),
+        verticalArrangement = Arrangement.spacedBy(4.dp)
+    ) {
+        TextButton(onClick = { check() }) {
+            Text(if (checking) "正在检查…" else "检查更新", style = MaterialTheme.typography.bodyMedium)
+        }
+        message?.let {
+            Text(it, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.primary)
+        }
+    }
+
+    remote?.let { info ->
+        AlertDialog(
+            onDismissRequest = { remote = null },
+            title = { Text("发现新版本 ${info.versionName}") },
+            text = {
+                Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                    Text(
+                        "当前 ${local.name} → 最新 ${info.versionName}",
+                        style = MaterialTheme.typography.bodySmall
+                    )
+                    if (info.notes.isNotEmpty()) {
+                        info.notes.forEach { line ->
+                            Text("· $line", style = MaterialTheme.typography.bodySmall)
+                        }
+                    }
+                    if (info.sha256.isNotBlank()) {
+                        Text(
+                            "SHA-256：${info.sha256.take(16)}…",
+                            style = MaterialTheme.typography.bodySmall,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant
+                        )
+                    }
+                }
+            },
+            confirmButton = {
+                TextButton(onClick = {
+                    val target = info.url
+                    remote = null
+                    if (target.isBlank()) return@TextButton
+                    scope.launch {
+                        busy = true
+                        message = "正在下载新版本…"
+                        val ok = runCatching {
+                            com.xingheyuzhuan.shiguangschedule.data.update
+                                .downloadAndInstallUpdate(target)
+                        }.getOrDefault(false)
+                        busy = false
+                        message = if (ok) "已开始安装，按系统提示点「安装」即可"
+                        else "下载失败，可以点下面用浏览器打开下载页"
+                    }
+                }) { Text(if (busy) "下载中…" else "下载并安装") }
+            },
+            dismissButton = {
+                TextButton(onClick = {
+                    if (info.url.isNotBlank()) runCatching { uriHandler.openUri(info.url) }
+                    remote = null
+                }) { Text("浏览器打开") }
+            }
+        )
+    }
+}

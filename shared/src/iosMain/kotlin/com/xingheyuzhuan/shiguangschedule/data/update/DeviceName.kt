@@ -1,1 +1,3 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEudXBkYXRlDQoNCmludGVybmFsIGFjdHVhbCBmdW4gZGV2aWNlTmFtZSgpOiBTdHJpbmcgPSAiIg0K
+package com.xingheyuzhuan.shiguangschedule.data.update
+
+internal actual fun deviceName(): String = ""

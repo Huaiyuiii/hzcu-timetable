@@ -1,1 +1,35 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLndpZGdldC5jb21wYWN0DQoNCmltcG9ydCBhbmRyb2lkLmFwcHdpZGdldC5BcHBXaWRnZXRNYW5hZ2VyDQppbXBvcnQgYW5kcm9pZC5hcHB3aWRnZXQuQXBwV2lkZ2V0UHJvdmlkZXINCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ29udGV4dA0KaW1wb3J0IGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUud2lkZ2V0LldvcmtNYW5hZ2VySGVscGVyDQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS53aWRnZXQudXBkYXRlQWxsV2lkZ2V0cw0KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5NYWluU2NvcGUNCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMubGF1bmNoDQoNCi8qKg0KICog5LuK5pel6K++56iL77yI57Sn5YeR54mI77yJ5Y6f55Sf5bCP57uE5Lu25o6l5pS25ZmoDQogKi8NCmNsYXNzIENvbXBhY3ROYXRpdmVQcm92aWRlciA6IEFwcFdpZGdldFByb3ZpZGVyKCkgew0KICAgIHByaXZhdGUgdmFsIHNjb3BlID0gTWFpblNjb3BlKCkNCg0KICAgIG92ZXJyaWRlIGZ1biBvblVwZGF0ZShjb250ZXh0OiBDb250ZXh0LCBhcHBXaWRnZXRNYW5hZ2VyOiBBcHBXaWRnZXRNYW5hZ2VyLCBhcHBXaWRnZXRJZHM6IEludEFycmF5KSB7DQogICAgICAgIHNjb3BlLmxhdW5jaCB7DQogICAgICAgICAgICAvLyDop6blj5HlhajlsYDliLfmlrDpgLvovpENCiAgICAgICAgICAgIHVwZGF0ZUFsbFdpZGdldHMoY29udGV4dCkNCiAgICAgICAgfQ0KICAgIH0NCg0KICAgIG92ZXJyaWRlIGZ1biBvbkVuYWJsZWQoY29udGV4dDogQ29udGV4dCkgew0KICAgICAgICBzdXBlci5vbkVuYWJsZWQoY29udGV4dCkNCiAgICAgICAgLy8g5ZCv5Yqo5a6a5pe25Lu75Yqh77yIMTXliIbpkp8gVUkg5Yi35pawICsgMjTlsI/ml7bmlbDmja7lkIzmraXvvIkNCiAgICAgICAgV29ya01hbmFnZXJIZWxwZXIuc2NoZWR1bGVQZXJpb2RpY1dvcmsoY29udGV4dCkNCiAgICB9DQoNCiAgICBvdmVycmlkZSBmdW4gb25EaXNhYmxlZChjb250ZXh0OiBDb250ZXh0KSB7DQogICAgICAgIHN1cGVyLm9uRGlzYWJsZWQoY29udGV4dCkNCiAgICAgICAgLy8g5Y+q5pyJ5Zyo56Gu5a6a5LiN5YaN6ZyA6KaB5ZCO5Y+w5pu05paw5pe25omN5Y+W5raIDQogICAgICAgIFdvcmtNYW5hZ2VySGVscGVyLmNhbmNlbEFsbFdvcmsoY29udGV4dCkNCiAgICB9DQp9
+package com.xingheyuzhuan.shiguangschedule.widget.compact
+
+import android.appwidget.AppWidgetManager
+import android.appwidget.AppWidgetProvider
+import android.content.Context
+import com.xingheyuzhuan.shiguangschedule.widget.WorkManagerHelper
+import com.xingheyuzhuan.shiguangschedule.widget.updateAllWidgets
+import kotlinx.coroutines.MainScope
+import kotlinx.coroutines.launch
+
+/**
+ * 今日课程（紧凑版）原生小组件接收器
+ */
+class CompactNativeProvider : AppWidgetProvider() {
+    private val scope = MainScope()
+
+    override fun onUpdate(context: Context, appWidgetManager: AppWidgetManager, appWidgetIds: IntArray) {
+        scope.launch {
+            // 触发全局刷新逻辑
+            updateAllWidgets(context)
+        }
+    }
+
+    override fun onEnabled(context: Context) {
+        super.onEnabled(context)
+        // 启动定时任务（15分钟 UI 刷新 + 24小时数据同步）
+        WorkManagerHelper.schedulePeriodicWork(context)
+    }
+
+    override fun onDisabled(context: Context) {
+        super.onDisabled(context)
+        // 只有在确定不再需要后台更新时才取消
+        WorkManagerHelper.cancelAllWork(context)
+    }
+}

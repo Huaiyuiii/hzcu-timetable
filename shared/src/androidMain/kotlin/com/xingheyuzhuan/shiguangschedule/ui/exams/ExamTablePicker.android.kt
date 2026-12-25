@@ -1,1 +1,150 @@
-Ly8g5LqM5qyh5byA5Y+R5paw5aKe77ya5rWZ5aSn5Z+O5biC5a2m6Zmi44CM5Z+O6Zmi6K++6KGo44CN5a6a5Yi277yM6K+m6KeB6aG555uu5qC555uu5b2VIE5PVElDRS5tZOOAgg0KLy8g5Z+65LqOIGNyaDIwMDc1MzAvYnJhdmUtdGltZXRhYmxlLXVuaXZlcnNhbO+8iEFwYWNoZS0yLjDvvIxDb3B5cmlnaHQgMjAyNSBYaW5nSGVZdVpodWFu77yJ44CCDQpwYWNrYWdlIGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUudWkuZXhhbXMNCg0KaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0DQppbXBvcnQgYW5kcm9pZC5uZXQuVXJpDQppbXBvcnQgYW5kcm9pZC5wcm92aWRlci5PcGVuYWJsZUNvbHVtbnMNCmltcG9ydCBhbmRyb2lkeC5hY3Rpdml0eS5jb21wb3NlLnJlbWVtYmVyTGF1bmNoZXJGb3JBY3Rpdml0eVJlc3VsdA0KaW1wb3J0IGFuZHJvaWR4LmFjdGl2aXR5LnJlc3VsdC5jb250cmFjdC5BY3Rpdml0eVJlc3VsdENvbnRyYWN0cw0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5Db21wb3NhYmxlDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnJlbWVtYmVyDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5wbGF0Zm9ybS5Mb2NhbENvbnRleHQNCmltcG9ydCBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEucmVwb3NpdG9yeS5wYXJzZUNzdlJvd3MNCmltcG9ydCBvcmcudzNjLmRvbS5FbGVtZW50DQppbXBvcnQgb3JnLnhtbC5zYXguSW5wdXRTb3VyY2UNCmltcG9ydCBqYXZhLmlvLkJ5dGVBcnJheUlucHV0U3RyZWFtDQppbXBvcnQgamF2YS5pby5TdHJpbmdSZWFkZXINCmltcG9ydCBqYXZhLnV0aWwuemlwLlppcElucHV0U3RyZWFtDQppbXBvcnQgamF2YXgueG1sLnBhcnNlcnMuRG9jdW1lbnRCdWlsZGVyRmFjdG9yeQ0KDQpAQ29tcG9zYWJsZQ0KaW50ZXJuYWwgYWN0dWFsIGZ1biByZW1lbWJlckV4YW1UYWJsZVBpY2tlcigNCiAgICBvblBpY2tlZDogKGZpbGVOYW1lOiBTdHJpbmcsIHJvd3M6IExpc3Q8TGlzdDxTdHJpbmc+Pj8pIC0+IFVuaXQNCik6ICgoKSAtPiBVbml0KT8gew0KICAgIHZhbCBjb250ZXh0ID0gTG9jYWxDb250ZXh0LmN1cnJlbnQNCiAgICB2YWwgbGF1bmNoZXIgPSByZW1lbWJlckxhdW5jaGVyRm9yQWN0aXZpdHlSZXN1bHQoQWN0aXZpdHlSZXN1bHRDb250cmFjdHMuT3BlbkRvY3VtZW50KCkpIHsgdXJpIC0+DQogICAgICAgIGlmICh1cmkgPT0gbnVsbCkgew0KICAgICAgICAgICAgb25QaWNrZWQoIiIsIG51bGwpDQogICAgICAgICAgICByZXR1cm5AcmVtZW1iZXJMYXVuY2hlckZvckFjdGl2aXR5UmVzdWx0DQogICAgICAgIH0NCiAgICAgICAgdmFsIG5hbWUgPSBxdWVyeURpc3BsYXlOYW1lKGNvbnRleHQsIHVyaSkgPzogIuiAg+ivleihqOagvCINCiAgICAgICAgdmFsIHJvd3MgPSBydW5DYXRjaGluZyB7DQogICAgICAgICAgICB2YWwgYnl0ZXMgPSBjb250ZXh0LmNvbnRlbnRSZXNvbHZlci5vcGVuSW5wdXRTdHJlYW0odXJpKT8udXNlIHsgaXQucmVhZEJ5dGVzKCkgfQ0KICAgICAgICAgICAgaWYgKGJ5dGVzID09IG51bGwgfHwgYnl0ZXMuaXNFbXB0eSgpKSBudWxsIGVsc2UgcGFyc2VFeGFtVGFibGVCeXRlcyhieXRlcykNCiAgICAgICAgfS5nZXRPck51bGwoKQ0KICAgICAgICBvblBpY2tlZChuYW1lLCByb3dzKQ0KICAgIH0NCiAgICByZXR1cm4gcmVtZW1iZXIobGF1bmNoZXIpIHsNCiAgICAgICAgew0KICAgICAgICAgICAgbGF1bmNoZXIubGF1bmNoKA0KICAgICAgICAgICAgICAgIGFycmF5T2YoDQogICAgICAgICAgICAgICAgICAgICJhcHBsaWNhdGlvbi92bmQub3BlbnhtbGZvcm1hdHMtb2ZmaWNlZG9jdW1lbnQuc3ByZWFkc2hlZXRtbC5zaGVldCIsDQogICAgICAgICAgICAgICAgICAgICJhcHBsaWNhdGlvbi92bmQubXMtZXhjZWwiLA0KICAgICAgICAgICAgICAgICAgICAidGV4dC9jc3YiLA0KICAgICAgICAgICAgICAgICAgICAidGV4dC9jb21tYS1zZXBhcmF0ZWQtdmFsdWVzIiwNCiAgICAgICAgICAgICAgICAgICAgInRleHQvcGxhaW4iLA0KICAgICAgICAgICAgICAgICAgICAiKi8qIiwNCiAgICAgICAgICAgICAgICApDQogICAgICAgICAgICApDQogICAgICAgIH0NCiAgICB9DQp9DQoNCnByaXZhdGUgZnVuIHF1ZXJ5RGlzcGxheU5hbWUoY29udGV4dDogQ29udGV4dCwgdXJpOiBVcmkpOiBTdHJpbmc/ID0gcnVuQ2F0Y2hpbmcgew0KICAgIGNvbnRleHQuY29udGVudFJlc29sdmVyLnF1ZXJ5KHVyaSwgYXJyYXlPZihPcGVuYWJsZUNvbHVtbnMuRElTUExBWV9OQU1FKSwgbnVsbCwgbnVsbCwgbnVsbCk/LnVzZSB7IGMgLT4NCiAgICAgICAgaWYgKGMubW92ZVRvRmlyc3QoKSkgYy5nZXRTdHJpbmcoMCkgZWxzZSBudWxsDQogICAgfQ0KfS5nZXRPck51bGwoKQ0KDQovKiog5Yik5pat5paH5Lu257G75Z6L77yaeGxzeCDmmK8gemlw77yI6aaW5a2X6IqCIFBL77yJ77yM5YW25L2Z5oyJIENTVi/mlofmnKzop6PmnpDjgIIgKi8NCnByaXZhdGUgZnVuIHBhcnNlRXhhbVRhYmxlQnl0ZXMoYnl0ZXM6IEJ5dGVBcnJheSk6IExpc3Q8TGlzdDxTdHJpbmc+Pj8gew0KICAgIGlmIChieXRlcy5zaXplID4gNCAmJiBieXRlc1swXSA9PSAnUCcuY29kZS50b0J5dGUoKSAmJiBieXRlc1sxXSA9PSAnSycuY29kZS50b0J5dGUoKSkgew0KICAgICAgICByZXR1cm4gcGFyc2VYbHN4KGJ5dGVzKQ0KICAgIH0NCiAgICByZXR1cm4gcGFyc2VDc3ZSb3dzKFN0cmluZyhieXRlcywgQ2hhcnNldHMuVVRGXzgpKS50YWtlSWYgeyBpdC5pc05vdEVtcHR5KCkgfQ0KfQ0KDQpwcml2YXRlIGZ1biBwYXJzZVhsc3goYnl0ZXM6IEJ5dGVBcnJheSk6IExpc3Q8TGlzdDxTdHJpbmc+Pj8gew0KICAgIHZhbCBlbnRyaWVzID0gbXV0YWJsZU1hcE9mPFN0cmluZywgQnl0ZUFycmF5PigpDQogICAgWmlwSW5wdXRTdHJlYW0oQnl0ZUFycmF5SW5wdXRTdHJlYW0oYnl0ZXMpKS51c2UgeyB6aXMgLT4NCiAgICAgICAgd2hpbGUgKHRydWUpIHsNCiAgICAgICAgICAgIHZhbCBlbnRyeSA9IHppcy5uZXh0RW50cnkgPzogYnJlYWsNCiAgICAgICAgICAgIGlmIChlbnRyeS5pc0RpcmVjdG9yeSkgY29udGludWUNCiAgICAgICAgICAgIHZhbCBuYW1lID0gZW50cnkubmFtZQ0KICAgICAgICAgICAgaWYgKG5hbWUuc3RhcnRzV2l0aCgieGwvIikpIGVudHJpZXNbbmFtZV0gPSB6aXMucmVhZEJ5dGVzKCkNCiAgICAgICAgfQ0KICAgIH0NCiAgICB2YWwgc2hhcmVkID0gZW50cmllc1sieGwvc2hhcmVkU3RyaW5ncy54bWwiXQ0KICAgICAgICA/LmxldCB7IHBhcnNlU2hhcmVkU3RyaW5ncyhTdHJpbmcoaXQsIENoYXJzZXRzLlVURl84KSkgfS5vckVtcHR5KCkNCiAgICB2YWwgc2hlZXRLZXkgPSBlbnRyaWVzLmtleXMuZmlyc3RPck51bGwgeyBpdC5zdGFydHNXaXRoKCJ4bC93b3Jrc2hlZXRzL3NoZWV0IikgfSA/OiByZXR1cm4gbnVsbA0KICAgIHJldHVybiBwYXJzZVNoZWV0WG1sKFN0cmluZyhlbnRyaWVzLmdldFZhbHVlKHNoZWV0S2V5KSwgQ2hhcnNldHMuVVRGXzgpLCBzaGFyZWQpDQp9DQoNCnByaXZhdGUgZnVuIHhtbERvY3VtZW50KHRleHQ6IFN0cmluZyk6IG9yZy53M2MuZG9tLkRvY3VtZW50PyA9IHJ1bkNhdGNoaW5nIHsNCiAgICB2YWwgZmFjdG9yeSA9IERvY3VtZW50QnVpbGRlckZhY3RvcnkubmV3SW5zdGFuY2UoKQ0KICAgIGZhY3RvcnkuaXNOYW1lc3BhY2VBd2FyZSA9IGZhbHNlDQogICAgZmFjdG9yeS5uZXdEb2N1bWVudEJ1aWxkZXIoKS5wYXJzZShJbnB1dFNvdXJjZShTdHJpbmdSZWFkZXIodGV4dCkpKQ0KfS5nZXRPck51bGwoKQ0KDQpwcml2YXRlIGZ1biBwYXJzZVNoYXJlZFN0cmluZ3MoeG1sOiBTdHJpbmcpOiBMaXN0PFN0cmluZz4gew0KICAgIHZhbCBkb2MgPSB4bWxEb2N1bWVudCh4bWwpID86IHJldHVybiBlbXB0eUxpc3QoKQ0KICAgIHZhbCBzaXMgPSBkb2MuZ2V0RWxlbWVudHNCeVRhZ05hbWUoInNpIikNCiAgICB2YWwgb3V0ID0gQXJyYXlMaXN0PFN0cmluZz4oc2lzLmxlbmd0aCkNCiAgICBmb3IgKGkgaW4gMCB1bnRpbCBzaXMubGVuZ3RoKSB7DQogICAgICAgIHZhbCBzaSA9IHNpcy5pdGVtKGkpIGFzPyBFbGVtZW50ID86IGNvbnRpbnVlDQogICAgICAgIHZhbCB0cyA9IHNpLmdldEVsZW1lbnRzQnlUYWdOYW1lKCJ0IikNCiAgICAgICAgdmFsIHNiID0gU3RyaW5nQnVpbGRlcigpDQogICAgICAgIGZvciAoaiBpbiAwIHVudGlsIHRzLmxlbmd0aCkgc2IuYXBwZW5kKHRzLml0ZW0oaikudGV4dENvbnRlbnQub3JFbXB0eSgpKQ0KICAgICAgICBvdXQgKz0gc2IudG9TdHJpbmcoKQ0KICAgIH0NCiAgICByZXR1cm4gb3V0DQp9DQoNCnByaXZhdGUgZnVuIHBhcnNlU2hlZXRYbWwoeG1sOiBTdHJpbmcsIHNoYXJlZDogTGlzdDxTdHJpbmc+KTogTGlzdDxMaXN0PFN0cmluZz4+IHsNCiAgICB2YWwgZG9jID0geG1sRG9jdW1lbnQoeG1sKSA/OiByZXR1cm4gZW1wdHlMaXN0KCkNCiAgICB2YWwgcm93cyA9IGRvYy5nZXRFbGVtZW50c0J5VGFnTmFtZSgicm93IikNCiAgICB2YWwgb3V0ID0gQXJyYXlMaXN0PExpc3Q8U3RyaW5nPj4oKQ0KICAgIGZvciAociBpbiAwIHVudGlsIHJvd3MubGVuZ3RoKSB7DQogICAgICAgIHZhbCByb3dFbCA9IHJvd3MuaXRlbShyKSBhcz8gRWxlbWVudCA/OiBjb250aW51ZQ0KICAgICAgICB2YWwgY2VsbHMgPSByb3dFbC5nZXRFbGVtZW50c0J5VGFnTmFtZSgiYyIpDQogICAgICAgIHZhbCBtYXAgPSBzb3J0ZWRNYXBPZjxJbnQsIFN0cmluZz4oKQ0KICAgICAgICBmb3IgKGNpIGluIDAgdW50aWwgY2VsbHMubGVuZ3RoKSB7DQogICAgICAgICAgICB2YWwgYyA9IGNlbGxzLml0ZW0oY2kpIGFzPyBFbGVtZW50ID86IGNvbnRpbnVlDQogICAgICAgICAgICB2YWwgY29sID0gY29sdW1uSW5kZXgoYy5nZXRBdHRyaWJ1dGUoInIiKSkNCiAgICAgICAgICAgIGlmIChjb2wgPCAwKSBjb250aW51ZQ0KICAgICAgICAgICAgdmFsIHR5cGUgPSBjLmdldEF0dHJpYnV0ZSgidCIpDQogICAgICAgICAgICB2YWwgdmFsdWUgPSB3aGVuICh0eXBlKSB7DQogICAgICAgICAgICAgICAgInMiIC0+IHsNCiAgICAgICAgICAgICAgICAgICAgdmFsIGlkeCA9IGMuZ2V0RWxlbWVudHNCeVRhZ05hbWUoInYiKS5pdGVtKDApPy50ZXh0Q29udGVudD8udHJpbSgpPy50b0ludE9yTnVsbCgpDQogICAgICAgICAgICAgICAgICAgIGlkeD8ubGV0IHsgc2hhcmVkLmdldE9yTnVsbChpdCkgfS5vckVtcHR5KCkNCiAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgImlubGluZVN0ciIgLT4gew0KICAgICAgICAgICAgICAgICAgICB2YWwgdHMgPSBjLmdldEVsZW1lbnRzQnlUYWdOYW1lKCJ0IikNCiAgICAgICAgICAgICAgICAgICAgYnVpbGRTdHJpbmcgeyBmb3IgKGsgaW4gMCB1bnRpbCB0cy5sZW5ndGgpIGFwcGVuZCh0cy5pdGVtKGspLnRleHRDb250ZW50Lm9yRW1wdHkoKSkgfQ0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICBlbHNlIC0+IGMuZ2V0RWxlbWVudHNCeVRhZ05hbWUoInYiKS5pdGVtKDApPy50ZXh0Q29udGVudC5vckVtcHR5KCkNCiAgICAgICAgICAgIH0NCiAgICAgICAgICAgIG1hcFtjb2xdID0gdmFsdWUudHJpbSgpDQogICAgICAgIH0NCiAgICAgICAgaWYgKG1hcC5pc05vdEVtcHR5KCkpIHsNCiAgICAgICAgICAgIHZhbCBsaXN0ID0gTXV0YWJsZUxpc3QobWFwLmxhc3RLZXkoKSArIDEpIHsgIiIgfQ0KICAgICAgICAgICAgbWFwLmZvckVhY2ggeyAoaywgdikgLT4gbGlzdFtrXSA9IHYgfQ0KICAgICAgICAgICAgb3V0ICs9IGxpc3QNCiAgICAgICAgfQ0KICAgIH0NCiAgICByZXR1cm4gb3V0DQp9DQoNCi8qKiAiQTEiIOKGkiAw77yMIkFBMyIg4oaSIDI2ICovDQpwcml2YXRlIGZ1biBjb2x1bW5JbmRleChyZWY6IFN0cmluZyk6IEludCB7DQogICAgdmFyIHYgPSAwDQogICAgZm9yIChjaCBpbiByZWYpIHsNCiAgICAgICAgd2hlbiB7DQogICAgICAgICAgICBjaCBpbiAnQScuLidaJyAtPiB2ID0gdiAqIDI2ICsgKGNoIC0gJ0EnICsgMSkNCiAgICAgICAgICAgIGNoIGluICdhJy4uJ3onIC0+IHYgPSB2ICogMjYgKyAoY2ggLSAnYScgKyAxKQ0KICAgICAgICAgICAgZWxzZSAtPiBicmVhaw0KICAgICAgICB9DQogICAgfQ0KICAgIHJldHVybiB2IC0gMQ0KfQ0K
+// 二次开发新增：浙大城市学院「城院课表」定制，详见项目根目录 NOTICE.md。
+// 基于 crh2007530/brave-timetable-universal（Apache-2.0，Copyright 2025 XingHeYuZhuan）。
+package com.xingheyuzhuan.shiguangschedule.ui.exams
+
+import android.content.Context
+import android.net.Uri
+import android.provider.OpenableColumns
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.contract.ActivityResultContracts
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.remember
+import androidx.compose.ui.platform.LocalContext
+import com.xingheyuzhuan.shiguangschedule.data.repository.parseCsvRows
+import org.w3c.dom.Element
+import org.xml.sax.InputSource
+import java.io.ByteArrayInputStream
+import java.io.StringReader
+import java.util.zip.ZipInputStream
+import javax.xml.parsers.DocumentBuilderFactory
+
+@Composable
+internal actual fun rememberExamTablePicker(
+    onPicked: (fileName: String, rows: List<List<String>>?) -> Unit
+): (() -> Unit)? {
+    val context = LocalContext.current
+    val launcher = rememberLauncherForActivityResult(ActivityResultContracts.OpenDocument()) { uri ->
+        if (uri == null) {
+            onPicked("", null)
+            return@rememberLauncherForActivityResult
+        }
+        val name = queryDisplayName(context, uri) ?: "考试表格"
+        val rows = runCatching {
+            val bytes = context.contentResolver.openInputStream(uri)?.use { it.readBytes() }
+            if (bytes == null || bytes.isEmpty()) null else parseExamTableBytes(bytes)
+        }.getOrNull()
+        onPicked(name, rows)
+    }
+    return remember(launcher) {
+        {
+            launcher.launch(
+                arrayOf(
+                    "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                    "application/vnd.ms-excel",
+                    "text/csv",
+                    "text/comma-separated-values",
+                    "text/plain",
+                    "*/*",
+                )
+            )
+        }
+    }
+}
+
+private fun queryDisplayName(context: Context, uri: Uri): String? = runCatching {
+    context.contentResolver.query(uri, arrayOf(OpenableColumns.DISPLAY_NAME), null, null, null)?.use { c ->
+        if (c.moveToFirst()) c.getString(0) else null
+    }
+}.getOrNull()
+
+/** 判断文件类型：xlsx 是 zip（首字节 PK），其余按 CSV/文本解析。 */
+private fun parseExamTableBytes(bytes: ByteArray): List<List<String>>? {
+    if (bytes.size > 4 && bytes[0] == 'P'.code.toByte() && bytes[1] == 'K'.code.toByte()) {
+        return parseXlsx(bytes)
+    }
+    return parseCsvRows(String(bytes, Charsets.UTF_8)).takeIf { it.isNotEmpty() }
+}
+
+private fun parseXlsx(bytes: ByteArray): List<List<String>>? {
+    val entries = mutableMapOf<String, ByteArray>()
+    ZipInputStream(ByteArrayInputStream(bytes)).use { zis ->
+        while (true) {
+            val entry = zis.nextEntry ?: break
+            if (entry.isDirectory) continue
+            val name = entry.name
+            if (name.startsWith("xl/")) entries[name] = zis.readBytes()
+        }
+    }
+    val shared = entries["xl/sharedStrings.xml"]
+        ?.let { parseSharedStrings(String(it, Charsets.UTF_8)) }.orEmpty()
+    val sheetKey = entries.keys.firstOrNull { it.startsWith("xl/worksheets/sheet") } ?: return null
+    return parseSheetXml(String(entries.getValue(sheetKey), Charsets.UTF_8), shared)
+}
+
+private fun xmlDocument(text: String): org.w3c.dom.Document? = runCatching {
+    val factory = DocumentBuilderFactory.newInstance()
+    factory.isNamespaceAware = false
+    factory.newDocumentBuilder().parse(InputSource(StringReader(text)))
+}.getOrNull()
+
+private fun parseSharedStrings(xml: String): List<String> {
+    val doc = xmlDocument(xml) ?: return emptyList()
+    val sis = doc.getElementsByTagName("si")
+    val out = ArrayList<String>(sis.length)
+    for (i in 0 until sis.length) {
+        val si = sis.item(i) as? Element ?: continue
+        val ts = si.getElementsByTagName("t")
+        val sb = StringBuilder()
+        for (j in 0 until ts.length) sb.append(ts.item(j).textContent.orEmpty())
+        out += sb.toString()
+    }
+    return out
+}
+
+private fun parseSheetXml(xml: String, shared: List<String>): List<List<String>> {
+    val doc = xmlDocument(xml) ?: return emptyList()
+    val rows = doc.getElementsByTagName("row")
+    val out = ArrayList<List<String>>()
+    for (r in 0 until rows.length) {
+        val rowEl = rows.item(r) as? Element ?: continue
+        val cells = rowEl.getElementsByTagName("c")
+        val map = sortedMapOf<Int, String>()
+        for (ci in 0 until cells.length) {
+            val c = cells.item(ci) as? Element ?: continue
+            val col = columnIndex(c.getAttribute("r"))
+            if (col < 0) continue
+            val type = c.getAttribute("t")
+            val value = when (type) {
+                "s" -> {
+                    val idx = c.getElementsByTagName("v").item(0)?.textContent?.trim()?.toIntOrNull()
+                    idx?.let { shared.getOrNull(it) }.orEmpty()
+                }
+                "inlineStr" -> {
+                    val ts = c.getElementsByTagName("t")
+                    buildString { for (k in 0 until ts.length) append(ts.item(k).textContent.orEmpty()) }
+                }
+                else -> c.getElementsByTagName("v").item(0)?.textContent.orEmpty()
+            }
+            map[col] = value.trim()
+        }
+        if (map.isNotEmpty()) {
+            val list = MutableList(map.lastKey() + 1) { "" }
+            map.forEach { (k, v) -> list[k] = v }
+            out += list
+        }
+    }
+    return out
+}
+
+/** "A1" → 0，"AA3" → 26 */
+private fun columnIndex(ref: String): Int {
+    var v = 0
+    for (ch in ref) {
+        when {
+            ch in 'A'..'Z' -> v = v * 26 + (ch - 'A' + 1)
+            ch in 'a'..'z' -> v = v * 26 + (ch - 'a' + 1)
+            else -> break
+        }
+    }
+    return v - 1
+}

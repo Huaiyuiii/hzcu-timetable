@@ -1,1 +1,129 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLnNldHRpbmdzLmFkZGl0aW9uYWwNCg0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuQm94DQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Db2x1bW4NCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LmZpbGxNYXhXaWR0aA0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuZmlsbE1heFNpemUNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LnBhZGRpbmcNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5DaXJjdWxhclByb2dyZXNzSW5kaWNhdG9yDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuRXhwZXJpbWVudGFsTWF0ZXJpYWwzQXBpDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuSWNvbg0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLkljb25CdXR0b24NCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5NYXRlcmlhbFRoZW1lDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuU2NhZmZvbGQNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5UZXh0DQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuVG9wQXBwQmFyDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuVG9wQXBwQmFyRGVmYXVsdHMNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuQ29tcG9zYWJsZQ0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5nZXRWYWx1ZQ0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5wcm9kdWNlU3RhdGUNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLkFsaWdubWVudA0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuTW9kaWZpZXINCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdyYXBoaWNzLkNvbG9yDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS51bml0LmRwDQppbXBvcnQgY29tLm1pa2VwZW56LmFib3V0bGlicmFyaWVzLkxpYnMNCmltcG9ydCBjb20ubWlrZXBlbnouYWJvdXRsaWJyYXJpZXMudWkuY29tcG9zZS5tMy5MaWJyYXJpZXNDb250YWluZXINCmltcG9ydCBvcmcuamV0YnJhaW5zLmNvbXBvc2UucmVzb3VyY2VzLkV4cGVyaW1lbnRhbFJlc291cmNlQXBpDQppbXBvcnQgb3JnLmpldGJyYWlucy5jb21wb3NlLnJlc291cmNlcy5zdHJpbmdSZXNvdXJjZQ0KaW1wb3J0IG9yZy5qZXRicmFpbnMuY29tcG9zZS5yZXNvdXJjZXMudmVjdG9yUmVzb3VyY2UNCmltcG9ydCBzaGlndWFuZ3NjaGVkdWxlLnNoYXJlZC5nZW5lcmF0ZWQucmVzb3VyY2VzLlJlcw0KaW1wb3J0IHNoaWd1YW5nc2NoZWR1bGUuc2hhcmVkLmdlbmVyYXRlZC5yZXNvdXJjZXMuYTExeV9iYWNrDQppbXBvcnQgc2hpZ3VhbmdzY2hlZHVsZS5zaGFyZWQuZ2VuZXJhdGVkLnJlc291cmNlcy5hcnJvd19iYWNrXzI0cHgNCmltcG9ydCBzaGlndWFuZ3NjaGVkdWxlLnNoYXJlZC5nZW5lcmF0ZWQucmVzb3VyY2VzLnRleHRfbG9hZGluZ19mYWlsZWQNCmltcG9ydCBzaGlndWFuZ3NjaGVkdWxlLnNoYXJlZC5nZW5lcmF0ZWQucmVzb3VyY2VzLnRpdGxlX29wZW5fc291cmNlX2xpY2Vuc2VzDQoNCi8vIOWumuS5ieWKoOi9veeKtuaAgeWvhuWwgeaOpeWPow0KcHJpdmF0ZSBzZWFsZWQgaW50ZXJmYWNlIFJlc291cmNlU3RhdGU8b3V0IFQ+IHsNCiAgICBkYXRhIG9iamVjdCBMb2FkaW5nIDogUmVzb3VyY2VTdGF0ZTxOb3RoaW5nPg0KICAgIGRhdGEgY2xhc3MgU3VjY2VzczxUPih2YWwgZGF0YTogVCkgOiBSZXNvdXJjZVN0YXRlPFQ+DQogICAgZGF0YSBjbGFzcyBFcnJvcih2YWwgbWVzc2FnZTogU3RyaW5nKSA6IFJlc291cmNlU3RhdGU8Tm90aGluZz4NCn0NCg0KQE9wdEluKEV4cGVyaW1lbnRhbE1hdGVyaWFsM0FwaTo6Y2xhc3MsIEV4cGVyaW1lbnRhbFJlc291cmNlQXBpOjpjbGFzcykNCkBDb21wb3NhYmxlDQpmdW4gT3BlblNvdXJjZUxpY2Vuc2VzU2NyZWVuKG9uQmFjazogKCkgLT4gVW5pdCkgew0KDQogICAgdmFsIGxpYnJhcmllc1N0YXRlIGJ5IHByb2R1Y2VTdGF0ZTxSZXNvdXJjZVN0YXRlPExpYnM/Pj4oaW5pdGlhbFZhbHVlID0gUmVzb3VyY2VTdGF0ZS5Mb2FkaW5nKSB7DQogICAgICAgIHZhbHVlID0gdHJ5IHsNCiAgICAgICAgICAgIHZhbCBqc29uU3RyaW5nID0gUmVzLnJlYWRCeXRlcygiZmlsZXMvYWJvdXRsaWJyYXJpZXMuanNvbiIpLmRlY29kZVRvU3RyaW5nKCkNCiAgICAgICAgICAgIHZhbCBsaWJzID0gTGlicy5CdWlsZGVyKCkud2l0aEpzb24oanNvblN0cmluZykuYnVpbGQoKQ0KICAgICAgICAgICAgUmVzb3VyY2VTdGF0ZS5TdWNjZXNzKGxpYnMpDQogICAgICAgIH0gY2F0Y2ggKGU6IEV4Y2VwdGlvbikgew0KICAgICAgICAgICAgUmVzb3VyY2VTdGF0ZS5FcnJvcihlLm1lc3NhZ2UgPzogZS50b1N0cmluZygpKQ0KICAgICAgICB9DQogICAgfQ0KDQogICAgU2NhZmZvbGQoDQogICAgICAgIGNvbnRhaW5lckNvbG9yID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5iYWNrZ3JvdW5kLA0KICAgICAgICB0b3BCYXIgPSB7DQogICAgICAgICAgICBUb3BBcHBCYXIoDQogICAgICAgICAgICAgICAgdGl0bGUgPSB7DQogICAgICAgICAgICAgICAgICAgIFRleHQodGV4dCA9IHN0cmluZ1Jlc291cmNlKFJlcy5zdHJpbmcudGl0bGVfb3Blbl9zb3VyY2VfbGljZW5zZXMpKQ0KICAgICAgICAgICAgICAgIH0sDQogICAgICAgICAgICAgICAgbmF2aWdhdGlvbkljb24gPSB7DQogICAgICAgICAgICAgICAgICAgIEljb25CdXR0b24ob25DbGljayA9IG9uQmFjaykgew0KICAgICAgICAgICAgICAgICAgICAgICAgSWNvbigNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBpbWFnZVZlY3RvciA9IHZlY3RvclJlc291cmNlKFJlcy5kcmF3YWJsZS5hcnJvd19iYWNrXzI0cHgpLA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNvbnRlbnREZXNjcmlwdGlvbiA9IHN0cmluZ1Jlc291cmNlKFJlcy5zdHJpbmcuYTExeV9iYWNrKQ0KICAgICAgICAgICAgICAgICAgICAgICAgKQ0KICAgICAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgfSwNCiAgICAgICAgICAgICAgICBjb2xvcnMgPSBUb3BBcHBCYXJEZWZhdWx0cy50b3BBcHBCYXJDb2xvcnMoDQogICAgICAgICAgICAgICAgICAgIGNvbnRhaW5lckNvbG9yID0gQ29sb3IuVHJhbnNwYXJlbnQsDQogICAgICAgICAgICAgICAgICAgIHNjcm9sbGVkQ29udGFpbmVyQ29sb3IgPSBDb2xvci5UcmFuc3BhcmVudA0KICAgICAgICAgICAgICAgICkNCiAgICAgICAgICAgICkNCiAgICAgICAgfQ0KICAgICkgeyBpbm5lclBhZGRpbmcgLT4NCiAgICAgICAgQm94KA0KICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllcg0KICAgICAgICAgICAgICAgIC5maWxsTWF4U2l6ZSgpDQogICAgICAgICAgICAgICAgLnBhZGRpbmcoaW5uZXJQYWRkaW5nKSwNCiAgICAgICAgICAgIGNvbnRlbnRBbGlnbm1lbnQgPSBBbGlnbm1lbnQuQ2VudGVyDQogICAgICAgICkgew0KICAgICAgICAgICAgd2hlbiAodmFsIHN0YXRlID0gbGlicmFyaWVzU3RhdGUpIHsNCiAgICAgICAgICAgICAgICBpcyBSZXNvdXJjZVN0YXRlLkxvYWRpbmcgLT4gew0KICAgICAgICAgICAgICAgICAgICBDaXJjdWxhclByb2dyZXNzSW5kaWNhdG9yKCkNCiAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgaXMgUmVzb3VyY2VTdGF0ZS5TdWNjZXNzIC0+IHsNCiAgICAgICAgICAgICAgICAgICAgQ29sdW1uKG1vZGlmaWVyID0gTW9kaWZpZXIuZmlsbE1heFNpemUoKSkgew0KICAgICAgICAgICAgICAgICAgICAgICAgLy8g5p2l5rqQ5aOw5piO77yaQXBhY2hlLTIuMCDopoHmsYLkv53nlZnniYjmnYPkuI7lh7rlpIQNCiAgICAgICAgICAgICAgICAgICAgICAgIGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlN1cmZhY2UoDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgY29sb3IgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLnN1cmZhY2VWYXJpYW50LmNvcHkoYWxwaGEgPSAwLjQ1ZiksDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllcg0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAuZmlsbE1heFdpZHRoKCkNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgLnBhZGRpbmcoaG9yaXpvbnRhbCA9IDE2LmRwLCB2ZXJ0aWNhbCA9IDEyLmRwKSwNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBzaGFwZSA9IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5zaGFwZS5Sb3VuZGVkQ29ybmVyU2hhcGUoMTIuZHApDQogICAgICAgICAgICAgICAgICAgICAgICApIHsNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBDb2x1bW4obW9kaWZpZXIgPSBNb2RpZmllci5wYWRkaW5nKDEyLmRwKSkgew0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBUZXh0KA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIuadpea6kOivtOaYjiIsDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBzdHlsZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS5sYWJlbE1lZGl1bSwNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNvbG9yID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5vblN1cmZhY2VWYXJpYW50DQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICkNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgVGV4dCgNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICLmnKzlupTnlKjln7rkuo7lvIDmupDpobnnm67jgIzmi77lhYnor77nqIvooajjgI0oQXBhY2hlLTIuMCwgQ29weXJpZ2h0IDIwMjUgWGluZ0hlWXVaaHVhbikgIiArDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIuW8gOWPke+8jOivvuihqOS4juaXpeeoi+ahhuaetuayv+eUqOS4iua4uO+8m+agoeWbreeUn+a0u+OAgeaVmeWKoeWvvOWFpeOAgeepuuaVmeWupOafpeivouetieWKn+iDvSIgKw0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICLnlLHmnKzpobnnm67ni6znq4vlrp7njrDjgIIiLA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgc3R5bGUgPSBNYXRlcmlhbFRoZW1lLnR5cG9ncmFwaHkuYm9keVNtYWxsDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICkNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgICAgICAgICBMaWJyYXJpZXNDb250YWluZXIoDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgbGlicmFyaWVzID0gc3RhdGUuZGF0YSwNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpLndlaWdodCgxZikNCiAgICAgICAgICAgICAgICAgICAgICAgICkNCiAgICAgICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICBpcyBSZXNvdXJjZVN0YXRlLkVycm9yIC0+IHsNCiAgICAgICAgICAgICAgICAgICAgVGV4dCgNCiAgICAgICAgICAgICAgICAgICAgICAgIHRleHQgPSBzdHJpbmdSZXNvdXJjZShSZXMuc3RyaW5nLnRleHRfbG9hZGluZ19mYWlsZWQsIHN0YXRlLm1lc3NhZ2UpLA0KICAgICAgICAgICAgICAgICAgICAgICAgY29sb3IgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLmVycm9yLA0KICAgICAgICAgICAgICAgICAgICAgICAgc3R5bGUgPSBNYXRlcmlhbFRoZW1lLnR5cG9ncmFwaHkuYm9keU1lZGl1bSwNCiAgICAgICAgICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIucGFkZGluZygxNi5kcCkNCiAgICAgICAgICAgICAgICAgICAgKQ0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KICAgIH0NCn0=
+package com.xingheyuzhuan.shiguangschedule.ui.settings.additional
+
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.padding
+import androidx.compose.material3.CircularProgressIndicator
+import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Scaffold
+import androidx.compose.material3.Text
+import androidx.compose.material3.TopAppBar
+import androidx.compose.material3.TopAppBarDefaults
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.produceState
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.unit.dp
+import com.mikepenz.aboutlibraries.Libs
+import com.mikepenz.aboutlibraries.ui.compose.m3.LibrariesContainer
+import org.jetbrains.compose.resources.ExperimentalResourceApi
+import org.jetbrains.compose.resources.stringResource
+import org.jetbrains.compose.resources.vectorResource
+import shiguangschedule.shared.generated.resources.Res
+import shiguangschedule.shared.generated.resources.a11y_back
+import shiguangschedule.shared.generated.resources.arrow_back_24px
+import shiguangschedule.shared.generated.resources.text_loading_failed
+import shiguangschedule.shared.generated.resources.title_open_source_licenses
+
+// 定义加载状态密封接口
+private sealed interface ResourceState<out T> {
+    data object Loading : ResourceState<Nothing>
+    data class Success<T>(val data: T) : ResourceState<T>
+    data class Error(val message: String) : ResourceState<Nothing>
+}
+
+@OptIn(ExperimentalMaterial3Api::class, ExperimentalResourceApi::class)
+@Composable
+fun OpenSourceLicensesScreen(onBack: () -> Unit) {
+
+    val librariesState by produceState<ResourceState<Libs?>>(initialValue = ResourceState.Loading) {
+        value = try {
+            val jsonString = Res.readBytes("files/aboutlibraries.json").decodeToString()
+            val libs = Libs.Builder().withJson(jsonString).build()
+            ResourceState.Success(libs)
+        } catch (e: Exception) {
+            ResourceState.Error(e.message ?: e.toString())
+        }
+    }
+
+    Scaffold(
+        containerColor = MaterialTheme.colorScheme.background,
+        topBar = {
+            TopAppBar(
+                title = {
+                    Text(text = stringResource(Res.string.title_open_source_licenses))
+                },
+                navigationIcon = {
+                    IconButton(onClick = onBack) {
+                        Icon(
+                            imageVector = vectorResource(Res.drawable.arrow_back_24px),
+                            contentDescription = stringResource(Res.string.a11y_back)
+                        )
+                    }
+                },
+                colors = TopAppBarDefaults.topAppBarColors(
+                    containerColor = Color.Transparent,
+                    scrolledContainerColor = Color.Transparent
+                )
+            )
+        }
+    ) { innerPadding ->
+        Box(
+            modifier = Modifier
+                .fillMaxSize()
+                .padding(innerPadding),
+            contentAlignment = Alignment.Center
+        ) {
+            when (val state = librariesState) {
+                is ResourceState.Loading -> {
+                    CircularProgressIndicator()
+                }
+                is ResourceState.Success -> {
+                    Column(modifier = Modifier.fillMaxSize()) {
+                        // 来源声明：Apache-2.0 要求保留版权与出处
+                        androidx.compose.material3.Surface(
+                            color = MaterialTheme.colorScheme.surfaceVariant.copy(alpha = 0.45f),
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .padding(horizontal = 16.dp, vertical = 12.dp),
+                            shape = androidx.compose.foundation.shape.RoundedCornerShape(12.dp)
+                        ) {
+                            Column(modifier = Modifier.padding(12.dp)) {
+                                Text(
+                                    "来源说明",
+                                    style = MaterialTheme.typography.labelMedium,
+                                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                                )
+                                Text(
+                                    "本应用基于开源项目「拾光课程表」(Apache-2.0, Copyright 2025 XingHeYuZhuan) " +
+                                        "开发，课表与日程框架沿用上游；校园生活、教务导入、空教室查询等功能" +
+                                        "由本项目独立实现。",
+                                    style = MaterialTheme.typography.bodySmall
+                                )
+                            }
+                        }
+                        LibrariesContainer(
+                            libraries = state.data,
+                            modifier = Modifier.fillMaxWidth().weight(1f)
+                        )
+                    }
+                }
+                is ResourceState.Error -> {
+                    Text(
+                        text = stringResource(Res.string.text_loading_failed, state.message),
+                        color = MaterialTheme.colorScheme.error,
+                        style = MaterialTheme.typography.bodyMedium,
+                        modifier = Modifier.padding(16.dp)
+                    )
+                }
+            }
+        }
+    }
+}

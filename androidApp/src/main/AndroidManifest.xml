@@ -1,1 +1,202 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4NCjxtYW5pZmVzdCB4bWxuczphbmRyb2lkPSJodHRwOi8vc2NoZW1hcy5hbmRyb2lkLmNvbS9hcGsvcmVzL2FuZHJvaWQiDQogICAgeG1sbnM6dG9vbHM9Imh0dHA6Ly9zY2hlbWFzLmFuZHJvaWQuY29tL3Rvb2xzIj4NCg0KICAgIDx1c2VzLXBlcm1pc3Npb24gYW5kcm9pZDpuYW1lPSJhbmRyb2lkLnBlcm1pc3Npb24uSU5URVJORVQiIC8+DQogICAgPHVzZXMtcGVybWlzc2lvbiBhbmRyb2lkOm5hbWU9ImFuZHJvaWQucGVybWlzc2lvbi5SRVFVRVNUX0lOU1RBTExfUEFDS0FHRVMiIC8+DQogICAgPHVzZXMtcGVybWlzc2lvbiBhbmRyb2lkOm5hbWU9ImFuZHJvaWQucGVybWlzc2lvbi5WSUJSQVRFIiAvPg0KICAgIDx1c2VzLXBlcm1pc3Npb24gYW5kcm9pZDpuYW1lPSJhbmRyb2lkLnBlcm1pc3Npb24uQ0FNRVJBIiAvPg0KICAgIDx1c2VzLXBlcm1pc3Npb24gYW5kcm9pZDpuYW1lPSJhbmRyb2lkLnBlcm1pc3Npb24uQUNDRVNTX05FVFdPUktfU1RBVEUiIC8+DQogICAgPHVzZXMtcGVybWlzc2lvbiBhbmRyb2lkOm5hbWU9ImFuZHJvaWQucGVybWlzc2lvbi5TQ0hFRFVMRV9FWEFDVF9BTEFSTSIgLz4NCiAgICA8dXNlcy1wZXJtaXNzaW9uIGFuZHJvaWQ6bmFtZT0iYW5kcm9pZC5wZXJtaXNzaW9uLlBPU1RfTk9USUZJQ0FUSU9OUyIgLz4NCiAgICA8dXNlcy1wZXJtaXNzaW9uIGFuZHJvaWQ6bmFtZT0iYW5kcm9pZC5wZXJtaXNzaW9uLkFDQ0VTU19OT1RJRklDQVRJT05fUE9MSUNZIiAvPg0KICAgIDx1c2VzLXBlcm1pc3Npb24gYW5kcm9pZDpuYW1lPSJhbmRyb2lkLnBlcm1pc3Npb24uUkVDRUlWRV9CT09UX0NPTVBMRVRFRCIgLz4NCiAgICA8dXNlcy1wZXJtaXNzaW9uIGFuZHJvaWQ6bmFtZT0iYW5kcm9pZC5wZXJtaXNzaW9uLlBPU1RfUFJPTU9URURfTk9USUZJQ0FUSU9OUyIgLz4NCiAgICA8dXNlcy1wZXJtaXNzaW9uIGFuZHJvaWQ6bmFtZT0iYW5kcm9pZC5wZXJtaXNzaW9uLlNZU1RFTV9BTEVSVF9XSU5ET1ciIC8+DQogICAgPHVzZXMtcGVybWlzc2lvbiBhbmRyb2lkOm5hbWU9ImFuZHJvaWQucGVybWlzc2lvbi5GT1JFR1JPVU5EX1NFUlZJQ0UiIC8+DQogICAgPHVzZXMtcGVybWlzc2lvbiBhbmRyb2lkOm5hbWU9ImFuZHJvaWQucGVybWlzc2lvbi5GT1JFR1JPVU5EX1NFUlZJQ0VfU1BFQ0lBTF9VU0UiIC8+DQogICAgPHVzZXMtcGVybWlzc2lvbiBhbmRyb2lkOm5hbWU9ImFuZHJvaWQucGVybWlzc2lvbi5SRUNFSVZFX1NNUyIgLz4NCiAgICA8dXNlcy1wZXJtaXNzaW9uIGFuZHJvaWQ6bmFtZT0iYW5kcm9pZC5wZXJtaXNzaW9uLlJFQURfU01TIiAvPg0KICAgIDx1c2VzLXBlcm1pc3Npb24gYW5kcm9pZDpuYW1lPSJhbmRyb2lkLnBlcm1pc3Npb24uUkVBRF9DQUxFTkRBUiIgLz4NCiAgICA8dXNlcy1wZXJtaXNzaW9uIGFuZHJvaWQ6bmFtZT0iYW5kcm9pZC5wZXJtaXNzaW9uLldSSVRFX0NBTEVOREFSIiAvPg0KICAgIDwhLS0g5Zu95LqnIFJPTe+8iEh5cGVyT1MvTUlVSS9Db2xvck9TL09yaWdpbk9TIOetie+8ieivu+WPluW3suWuieijheW6lOeUqOWIl+ihqOeahOi/kOihjOaXtuadg+mZkCAtLT4NCiAgICA8dXNlcy1wZXJtaXNzaW9uIGFuZHJvaWQ6bmFtZT0iY29tLmFuZHJvaWQucGVybWlzc2lvbi5HRVRfSU5TVEFMTEVEX0FQUFMiIC8+DQoNCiAgICA8cXVlcmllcz4NCiAgICAgICAgPHBhY2thZ2UgYW5kcm9pZDpuYW1lPSJjb20ud2lzZWR1LmNwZGFpbHkiIC8+DQogICAgICAgIDxwYWNrYWdlIGFuZHJvaWQ6bmFtZT0iY29tLmVnLmFuZHJvaWQuQWxpcGF5R3Bob25lIiAvPg0KICAgICAgICA8cGFja2FnZSBhbmRyb2lkOm5hbWU9ImNvbS5jYWluaWFvLndpcmVsZXNzIiAvPg0KICAgICAgICA8cGFja2FnZSBhbmRyb2lkOm5hbWU9ImNvbS54dW5tZW5nLnBpbmR1b2R1byIgLz4NCiAgICAgICAgPHBhY2thZ2UgYW5kcm9pZDpuYW1lPSJjb20udGFvYmFvLnRhb2JhbyIgLz4NCiAgICAgICAgPHBhY2thZ2UgYW5kcm9pZDpuYW1lPSJjb20uc3MuYW5kcm9pZC51Z2MuYXdlbWUiIC8+DQogICAgICAgIDxwYWNrYWdlIGFuZHJvaWQ6bmFtZT0iY29tLmppbmdkb25nLmFwcC5tYWxsIiAvPg0KICAgICAgICA8cGFja2FnZSBhbmRyb2lkOm5hbWU9ImNvbS5jaGFveGluZy5tb2JpbGUiIC8+DQogICAgICAgIDxwYWNrYWdlIGFuZHJvaWQ6bmFtZT0iY29tLmFibGUud2lzZG9tdHJlZSIgLz4NCiAgICAgICAgPHBhY2thZ2UgYW5kcm9pZDpuYW1lPSJjbi51bmlwdXMuY2xvdWQiIC8+DQogICAgICAgIDxwYWNrYWdlIGFuZHJvaWQ6bmFtZT0iY24udW5pcHVzLnVjYW1wdXMuc3R1ZGVudCIgLz4NCiAgICAgICAgPHBhY2thZ2UgYW5kcm9pZDpuYW1lPSJjb20ucG9pbnRob3VzZS5jaGlndWFuIiAvPg0KICAgICAgICA8cGFja2FnZSBhbmRyb2lkOm5hbWU9ImNvbS5maWZlZHUuZmlmaXBsYXQiIC8+DQogICAgPC9xdWVyaWVzPg0KDQogICAgPGFwcGxpY2F0aW9uDQogICAgICAgIGFuZHJvaWQ6bmFtZT0iLk15QXBwbGljYXRpb24iDQogICAgICAgIGFuZHJvaWQ6YWxsb3dCYWNrdXA9InRydWUiDQogICAgICAgIGFuZHJvaWQ6ZGF0YUV4dHJhY3Rpb25SdWxlcz0iQHhtbC9kYXRhX2V4dHJhY3Rpb25fcnVsZXMiDQogICAgICAgIGFuZHJvaWQ6bmV0d29ya1NlY3VyaXR5Q29uZmlnPSJAeG1sL25ldHdvcmtfc2VjdXJpdHlfY29uZmlnIg0KICAgICAgICBhbmRyb2lkOmZ1bGxCYWNrdXBDb250ZW50PSJAeG1sL2JhY2t1cF9ydWxlcyINCiAgICAgICAgYW5kcm9pZDppY29uPSJAbWlwbWFwL2ljX2xhdW5jaGVyIg0KICAgICAgICBhbmRyb2lkOmxhYmVsPSJAc3RyaW5nL2FwcF9uYW1lIg0KICAgICAgICBhbmRyb2lkOnN1cHBvcnRzUnRsPSJ0cnVlIg0KICAgICAgICBhbmRyb2lkOnRoZW1lPSJAc3R5bGUvVGhlbWUuc2hpZ3VhbmdzY2hlZHVsZSINCiAgICAgICAgdG9vbHM6dGFyZ2V0QXBpPSIzMyINCiAgICAgICAgYW5kcm9pZDplbmFibGVPbkJhY2tJbnZva2VkQ2FsbGJhY2s9InRydWUiPg0KDQogICAgICAgIDxzZXJ2aWNlDQogICAgICAgICAgICBhbmRyb2lkOm5hbWU9ImFuZHJvaWR4LmFwcGNvbXBhdC5hcHAuQXBwTG9jYWxlc01ldGFkYXRhSG9sZGVyU2VydmljZSINCiAgICAgICAgICAgIGFuZHJvaWQ6ZW5hYmxlZD0iZmFsc2UiDQogICAgICAgICAgICBhbmRyb2lkOmV4cG9ydGVkPSJmYWxzZSI+DQogICAgICAgICAgICA8bWV0YS1kYXRhDQogICAgICAgICAgICAgICAgYW5kcm9pZDpuYW1lPSJhdXRvU3RvcmVMb2NhbGVzIg0KICAgICAgICAgICAgICAgIGFuZHJvaWQ6dmFsdWU9InRydWUiIC8+DQogICAgICAgIDwvc2VydmljZT4NCg0KICAgICAgICA8YWN0aXZpdHkNCiAgICAgICAgICAgIGFuZHJvaWQ6bmFtZT0iLk1haW5BY3Rpdml0eSINCiAgICAgICAgICAgIGFuZHJvaWQ6ZXhwb3J0ZWQ9InRydWUiDQogICAgICAgICAgICBhbmRyb2lkOmxhdW5jaE1vZGU9InNpbmdsZVRhc2siDQogICAgICAgICAgICBhbmRyb2lkOnRoZW1lPSJAc3R5bGUvVGhlbWUuc2hpZ3VhbmdzY2hlZHVsZSI+DQogICAgICAgICAgICA8aW50ZW50LWZpbHRlcj4NCiAgICAgICAgICAgICAgICA8YWN0aW9uIGFuZHJvaWQ6bmFtZT0iYW5kcm9pZC5pbnRlbnQuYWN0aW9uLk1BSU4iIC8+DQogICAgICAgICAgICAgICAgPGNhdGVnb3J5IGFuZHJvaWQ6bmFtZT0iYW5kcm9pZC5pbnRlbnQuY2F0ZWdvcnkuTEFVTkNIRVIiIC8+DQogICAgICAgICAgICA8L2ludGVudC1maWx0ZXI+DQoNCiAgICAgICAgICAgIDxpbnRlbnQtZmlsdGVyIGFuZHJvaWQ6bGFiZWw9IkBzdHJpbmcvaW50ZW50X2ltcG9ydF9jb3Vyc2VfdGFibGUiPg0KICAgICAgICAgICAgICAgIDxhY3Rpb24gYW5kcm9pZDpuYW1lPSJhbmRyb2lkLmludGVudC5hY3Rpb24uVklFVyIgLz4NCiAgICAgICAgICAgICAgICA8Y2F0ZWdvcnkgYW5kcm9pZDpuYW1lPSJhbmRyb2lkLmludGVudC5jYXRlZ29yeS5ERUZBVUxUIiAvPg0KICAgICAgICAgICAgICAgIDxjYXRlZ29yeSBhbmRyb2lkOm5hbWU9ImFuZHJvaWQuaW50ZW50LmNhdGVnb3J5LkJST1dTQUJMRSIgLz4NCg0KICAgICAgICAgICAgICAgIDxkYXRhIGFuZHJvaWQ6c2NoZW1lPSJjb250ZW50IiAvPg0KICAgICAgICAgICAgICAgIDxkYXRhIGFuZHJvaWQ6c2NoZW1lPSJmaWxlIiAvPg0KICAgICAgICAgICAgICAgIDxkYXRhIGFuZHJvaWQ6aG9zdD0iKiIgLz4NCiAgICAgICAgICAgICAgICA8ZGF0YSBhbmRyb2lkOnBhdGhQYXR0ZXJuPSIuKlxcLmpzb24iIC8+DQogICAgICAgICAgICAgICAgPGRhdGEgYW5kcm9pZDpwYXRoUGF0dGVybj0iLipcXC4uKlxcLmpzb24iIC8+DQogICAgICAgICAgICAgICAgPGRhdGEgYW5kcm9pZDpwYXRoUGF0dGVybj0iLipcXC4uKlxcLi4qXFwuanNvbiIgLz4NCiAgICAgICAgICAgIDwvaW50ZW50LWZpbHRlcj4NCg0KICAgICAgICAgICAgPGludGVudC1maWx0ZXIgYW5kcm9pZDpsYWJlbD0iQHN0cmluZy9pbnRlbnRfaW1wb3J0X2NvdXJzZV90YWJsZSI+DQogICAgICAgICAgICAgICAgPGFjdGlvbiBhbmRyb2lkOm5hbWU9ImFuZHJvaWQuaW50ZW50LmFjdGlvbi5WSUVXIiAvPg0KICAgICAgICAgICAgICAgIDxjYXRlZ29yeSBhbmRyb2lkOm5hbWU9ImFuZHJvaWQuaW50ZW50LmNhdGVnb3J5LkRFRkFVTFQiIC8+DQogICAgICAgICAgICAgICAgPGNhdGVnb3J5IGFuZHJvaWQ6bmFtZT0iYW5kcm9pZC5pbnRlbnQuY2F0ZWdvcnkuQlJPV1NBQkxFIiAvPg0KDQogICAgICAgICAgICAgICAgPGRhdGEgYW5kcm9pZDpzY2hlbWU9ImNvbnRlbnQiIC8+DQogICAgICAgICAgICAgICAgPGRhdGEgYW5kcm9pZDpzY2hlbWU9ImZpbGUiIC8+DQogICAgICAgICAgICAgICAgPGRhdGEgYW5kcm9pZDptaW1lVHlwZT0iYXBwbGljYXRpb24vanNvbiIgLz4NCiAgICAgICAgICAgICAgICA8ZGF0YSBhbmRyb2lkOm1pbWVUeXBlPSJ0ZXh0L3BsYWluIiAvPg0KICAgICAgICAgICAgICAgIDxkYXRhIGFuZHJvaWQ6bWltZVR5cGU9ImFwcGxpY2F0aW9uL29jdGV0LXN0cmVhbSIgLz4NCiAgICAgICAgICAgIDwvaW50ZW50LWZpbHRlcj4NCg0KICAgICAgICAgICAgPGludGVudC1maWx0ZXIgYW5kcm9pZDpsYWJlbD0iQHN0cmluZy9pbnRlbnRfaW1wb3J0X2NvdXJzZV90YWJsZSI+DQogICAgICAgICAgICAgICAgPGFjdGlvbiBhbmRyb2lkOm5hbWU9ImFuZHJvaWQuaW50ZW50LmFjdGlvbi5TRU5EIiAvPg0KICAgICAgICAgICAgICAgIDxjYXRlZ29yeSBhbmRyb2lkOm5hbWU9ImFuZHJvaWQuaW50ZW50LmNhdGVnb3J5LkRFRkFVTFQiIC8+DQoNCiAgICAgICAgICAgICAgICA8ZGF0YSBhbmRyb2lkOm1pbWVUeXBlPSJhcHBsaWNhdGlvbi9qc29uIiAvPg0KICAgICAgICAgICAgICAgIDxkYXRhIGFuZHJvaWQ6bWltZVR5cGU9InRleHQvcGxhaW4iIC8+DQogICAgICAgICAgICAgICAgPGRhdGEgYW5kcm9pZDptaW1lVHlwZT0iYXBwbGljYXRpb24vb2N0ZXQtc3RyZWFtIiAvPg0KICAgICAgICAgICAgICAgIDxkYXRhIGFuZHJvaWQ6bWltZVR5cGU9IiovKiIgLz4NCiAgICAgICAgICAgIDwvaW50ZW50LWZpbHRlcj4NCiAgICAgICAgPC9hY3Rpdml0eT4NCg0KICAgICAgICA8cmVjZWl2ZXINCiAgICAgICAgICAgIGFuZHJvaWQ6bmFtZT0iLnNlcnZpY2UuQ291cnNlQWxhcm1SZWNlaXZlciINCiAgICAgICAgICAgIGFuZHJvaWQ6ZW5hYmxlZD0idHJ1ZSINCiAgICAgICAgICAgIGFuZHJvaWQ6ZXhwb3J0ZWQ9ImZhbHNlIiAvPg0KDQogICAgICAgIDxyZWNlaXZlcg0KICAgICAgICAgICAgYW5kcm9pZDpuYW1lPSIud2lkZ2V0LnRpbnkuVGlueU5hdGl2ZVByb3ZpZGVyIg0KICAgICAgICAgICAgYW5kcm9pZDpsYWJlbD0iQHN0cmluZy93aWRnZXRfbmFtZV90aW55Ig0KICAgICAgICAgICAgYW5kcm9pZDpleHBvcnRlZD0iZmFsc2UiPg0KICAgICAgICAgICAgPGludGVudC1maWx0ZXI+DQogICAgICAgICAgICAgICAgPGFjdGlvbiBhbmRyb2lkOm5hbWU9ImFuZHJvaWQuYXBwd2lkZ2V0LmFjdGlvbi5BUFBXSURHRVRfVVBEQVRFIiAvPg0KICAgICAgICAgICAgPC9pbnRlbnQtZmlsdGVyPg0KICAgICAgICAgICAgPG1ldGEtZGF0YQ0KICAgICAgICAgICAgICAgIGFuZHJvaWQ6bmFtZT0iYW5kcm9pZC5hcHB3aWRnZXQucHJvdmlkZXIiDQogICAgICAgICAgICAgICAgYW5kcm9pZDpyZXNvdXJjZT0iQHhtbC9zaGlndWFuZ3NjaGVkdWxlX3Rpbnlfd2lkZ2V0IiAvPg0KICAgICAgICA8L3JlY2VpdmVyPg0KDQogICAgICAgIDxyZWNlaXZlcg0KICAgICAgICAgICAgYW5kcm9pZDpuYW1lPSIud2lkZ2V0LmNvbXBhY3QuQ29tcGFjdE5hdGl2ZVByb3ZpZGVyIg0KICAgICAgICAgICAgYW5kcm9pZDpsYWJlbD0iQHN0cmluZy93aWRnZXRfbmFtZV9jb21wYWN0Ig0KICAgICAgICAgICAgYW5kcm9pZDpleHBvcnRlZD0iZmFsc2UiPg0KICAgICAgICAgICAgPGludGVudC1maWx0ZXI+DQogICAgICAgICAgICAgICAgPGFjdGlvbiBhbmRyb2lkOm5hbWU9ImFuZHJvaWQuYXBwd2lkZ2V0LmFjdGlvbi5BUFBXSURHRVRfVVBEQVRFIiAvPg0KICAgICAgICAgICAgPC9pbnRlbnQtZmlsdGVyPg0KICAgICAgICAgICAgPG1ldGEtZGF0YQ0KICAgICAgICAgICAgICAgIGFuZHJvaWQ6bmFtZT0iYW5kcm9pZC5hcHB3aWRnZXQucHJvdmlkZXIiDQogICAgICAgICAgICAgICAgYW5kcm9pZDpyZXNvdXJjZT0iQHhtbC9zaGlndWFuZ3NjaGVkdWxlX2NvbXBhY3Rfd2lkZ2V0IiAvPg0KICAgICAgICA8L3JlY2VpdmVyPg0KDQogICAgICAgIDxyZWNlaXZlcg0KICAgICAgICAgICAgYW5kcm9pZDpuYW1lPSIud2lkZ2V0LmRvdWJsZV9kYXlzLkRvdWJsZURheXNOYXRpdmVQcm92aWRlciINCiAgICAgICAgICAgIGFuZHJvaWQ6bGFiZWw9IkBzdHJpbmcvd2lkZ2V0X25hbWVfZG91YmxlX2RheXMiDQogICAgICAgICAgICBhbmRyb2lkOmV4cG9ydGVkPSJmYWxzZSI+DQogICAgICAgICAgICA8aW50ZW50LWZpbHRlcj4NCiAgICAgICAgICAgICAgICA8YWN0aW9uIGFuZHJvaWQ6bmFtZT0iYW5kcm9pZC5hcHB3aWRnZXQuYWN0aW9uLkFQUFdJREdFVF9VUERBVEUiIC8+DQogICAgICAgICAgICA8L2ludGVudC1maWx0ZXI+DQogICAgICAgICAgICA8bWV0YS1kYXRhDQogICAgICAgICAgICAgICAgYW5kcm9pZDpuYW1lPSJhbmRyb2lkLmFwcHdpZGdldC5wcm92aWRlciINCiAgICAgICAgICAgICAgICBhbmRyb2lkOnJlc291cmNlPSJAeG1sL3NoaWd1YW5nc2NoZWR1bGVfZG91YmxlX2RheXNfd2lkZ2V0IiAvPg0KICAgICAgICA8L3JlY2VpdmVyPg0KDQogICAgICAgIDxyZWNlaXZlcg0KICAgICAgICAgICAgYW5kcm9pZDpuYW1lPSIud2lkZ2V0Lmxpc3RfdmVydGljYWwuTGlzdFZlcnRpY2FsTmF0aXZlUHJvdmlkZXIiDQogICAgICAgICAgICBhbmRyb2lkOmV4cG9ydGVkPSJmYWxzZSINCiAgICAgICAgICAgIGFuZHJvaWQ6bGFiZWw9IkBzdHJpbmcvd2lkZ2V0X25hbWVfbGlzdF92ZXJ0aWNhbCI+DQogICAgICAgICAgICA8aW50ZW50LWZpbHRlcj4NCiAgICAgICAgICAgICAgICA8YWN0aW9uIGFuZHJvaWQ6bmFtZT0iYW5kcm9pZC5hcHB3aWRnZXQuYWN0aW9uLkFQUFdJREdFVF9VUERBVEUiIC8+DQogICAgICAgICAgICA8L2ludGVudC1maWx0ZXI+DQogICAgICAgICAgICA8bWV0YS1kYXRhDQogICAgICAgICAgICAgICAgYW5kcm9pZDpuYW1lPSJhbmRyb2lkLmFwcHdpZGdldC5wcm92aWRlciINCiAgICAgICAgICAgICAgICBhbmRyb2lkOnJlc291cmNlPSJAeG1sL3NoaWd1YW5nc2NoZWR1bGVfbGlzdF92ZXJ0aWNhbF93aWRnZXQiIC8+DQogICAgICAgIDwvcmVjZWl2ZXI+DQoNCiAgICAgICAgPHByb3ZpZGVyDQogICAgICAgICAgICBhbmRyb2lkOm5hbWU9ImFuZHJvaWR4LnN0YXJ0dXAuSW5pdGlhbGl6YXRpb25Qcm92aWRlciINCiAgICAgICAgICAgIGFuZHJvaWQ6YXV0aG9yaXRpZXM9IiR7YXBwbGljYXRpb25JZH0uYW5kcm9pZHgtc3RhcnR1cCINCiAgICAgICAgICAgIHRvb2xzOm5vZGU9InJlbW92ZSIgLz4NCg0KICAgICAgICA8cHJvdmlkZXINCiAgICAgICAgICAgIGFuZHJvaWQ6bmFtZT0iYW5kcm9pZHguY29yZS5jb250ZW50LkZpbGVQcm92aWRlciINCiAgICAgICAgICAgIGFuZHJvaWQ6YXV0aG9yaXRpZXM9IiR7YXBwbGljYXRpb25JZH0uZmlsZXByb3ZpZGVyIg0KICAgICAgICAgICAgYW5kcm9pZDpleHBvcnRlZD0iZmFsc2UiDQogICAgICAgICAgICBhbmRyb2lkOmdyYW50VXJpUGVybWlzc2lvbnM9InRydWUiPg0KICAgICAgICAgICAgPG1ldGEtZGF0YQ0KICAgICAgICAgICAgICAgIGFuZHJvaWQ6bmFtZT0iYW5kcm9pZC5zdXBwb3J0LkZJTEVfUFJPVklERVJfUEFUSFMiDQogICAgICAgICAgICAgICAgYW5kcm9pZDpyZXNvdXJjZT0iQHhtbC9maWxlX3BhdGhzIiAvPg0KICAgICAgICA8L3Byb3ZpZGVyPg0KICAgICAgICA8c2VydmljZQ0KICAgICAgICAgICAgYW5kcm9pZDpuYW1lPSIuc2VydmljZS5DbGFzc0lzbGFuZFNlcnZpY2UiDQogICAgICAgICAgICBhbmRyb2lkOmV4cG9ydGVkPSJmYWxzZSINCiAgICAgICAgICAgIGFuZHJvaWQ6Zm9yZWdyb3VuZFNlcnZpY2VUeXBlPSJzcGVjaWFsVXNlIj4NCiAgICAgICAgICAgIDxwcm9wZXJ0eQ0KICAgICAgICAgICAgICAgIGFuZHJvaWQ6bmFtZT0iYW5kcm9pZC5hcHAuUFJPUEVSVFlfU1BFQ0lBTF9VU0VfRkdTX1NVQlRZUEUiDQogICAgICAgICAgICAgICAgYW5kcm9pZDp2YWx1ZT0iY2xhc3NfcmVtaW5kZXJfaXNsYW5kX292ZXJsYXkiIC8+DQogICAgICAgIDwvc2VydmljZT4NCiAgICAgICAgICAgIDxzZXJ2aWNlDQogICAgICAgICAgICBhbmRyb2lkOm5hbWU9ImNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUuZGF0YS5jYW1wdXMucGlja3VwLlBpY2t1cENvZGVMaXN0ZW5lciINCiAgICAgICAgICAgIGFuZHJvaWQ6ZXhwb3J0ZWQ9InRydWUiDQogICAgICAgICAgICBhbmRyb2lkOmxhYmVsPSLlj5bku7bnoIHoh6rliqjor7vlj5YiDQogICAgICAgICAgICBhbmRyb2lkOnBlcm1pc3Npb249ImFuZHJvaWQucGVybWlzc2lvbi5CSU5EX05PVElGSUNBVElPTl9MSVNURU5FUl9TRVJWSUNFIj4NCiAgICAgICAgICAgIDxpbnRlbnQtZmlsdGVyPg0KICAgICAgICAgICAgICAgIDxhY3Rpb24gYW5kcm9pZDpuYW1lPSJhbmRyb2lkLnNlcnZpY2Uubm90aWZpY2F0aW9uLk5vdGlmaWNhdGlvbkxpc3RlbmVyU2VydmljZSIgLz4NCiAgICAgICAgICAgIDwvaW50ZW50LWZpbHRlcj4NCiAgICAgICAgPC9zZXJ2aWNlPg0KICAgICAgICAgICAgPHJlY2VpdmVyDQogICAgICAgICAgICBhbmRyb2lkOm5hbWU9ImNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUuZGF0YS5jYW1wdXMucGlja3VwLlBpY2t1cFNtc1JlY2VpdmVyIg0KICAgICAgICAgICAgYW5kcm9pZDpleHBvcnRlZD0idHJ1ZSINCiAgICAgICAgICAgIGFuZHJvaWQ6cGVybWlzc2lvbj0iYW5kcm9pZC5wZXJtaXNzaW9uLkJST0FEQ0FTVF9TTVMiPg0KICAgICAgICAgICAgPGludGVudC1maWx0ZXIgYW5kcm9pZDpwcmlvcml0eT0iOTk5Ij4NCiAgICAgICAgICAgICAgICA8YWN0aW9uIGFuZHJvaWQ6bmFtZT0iYW5kcm9pZC5wcm92aWRlci5UZWxlcGhvbnkuU01TX1JFQ0VJVkVEIiAvPg0KICAgICAgICAgICAgPC9pbnRlbnQtZmlsdGVyPg0KICAgICAgICA8L3JlY2VpdmVyPg0KICAgIDwvYXBwbGljYXRpb24+DQo8L21hbmlmZXN0Pg0K
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.ACCESS_NOTIFICATION_POLICY" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <uses-permission android:name="android.permission.POST_PROMOTED_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
+    <uses-permission android:name="android.permission.RECEIVE_SMS" />
+    <uses-permission android:name="android.permission.READ_SMS" />
+    <uses-permission android:name="android.permission.READ_CALENDAR" />
+    <uses-permission android:name="android.permission.WRITE_CALENDAR" />
+    <!-- 国产 ROM（HyperOS/MIUI/ColorOS/OriginOS 等）读取已安装应用列表的运行时权限 -->
+    <uses-permission android:name="com.android.permission.GET_INSTALLED_APPS" />
+
+    <queries>
+        <package android:name="com.wisedu.cpdaily" />
+        <package android:name="com.eg.android.AlipayGphone" />
+        <package android:name="com.cainiao.wireless" />
+        <package android:name="com.xunmeng.pinduoduo" />
+        <package android:name="com.taobao.taobao" />
+        <package android:name="com.ss.android.ugc.aweme" />
+        <package android:name="com.jingdong.app.mall" />
+        <package android:name="com.chaoxing.mobile" />
+        <package android:name="com.able.wisdomtree" />
+        <package android:name="cn.unipus.cloud" />
+        <package android:name="cn.unipus.ucampus.student" />
+        <package android:name="com.pointhouse.chiguan" />
+        <package android:name="com.fifedu.fifiplat" />
+    </queries>
+
+    <application
+        android:name=".MyApplication"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:networkSecurityConfig="@xml/network_security_config"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.shiguangschedule"
+        tools:targetApi="33"
+        android:enableOnBackInvokedCallback="true">
+
+        <service
+            android:name="androidx.appcompat.app.AppLocalesMetadataHolderService"
+            android:enabled="false"
+            android:exported="false">
+            <meta-data
+                android:name="autoStoreLocales"
+                android:value="true" />
+        </service>
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:launchMode="singleTask"
+            android:theme="@style/Theme.shiguangschedule">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+
+            <intent-filter android:label="@string/intent_import_course_table">
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+
+                <data android:scheme="content" />
+                <data android:scheme="file" />
+                <data android:host="*" />
+                <data android:pathPattern=".*\\.json" />
+                <data android:pathPattern=".*\\..*\\.json" />
+                <data android:pathPattern=".*\\..*\\..*\\.json" />
+            </intent-filter>
+
+            <intent-filter android:label="@string/intent_import_course_table">
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+
+                <data android:scheme="content" />
+                <data android:scheme="file" />
+                <data android:mimeType="application/json" />
+                <data android:mimeType="text/plain" />
+                <data android:mimeType="application/octet-stream" />
+            </intent-filter>
+
+            <intent-filter android:label="@string/intent_import_course_table">
+                <action android:name="android.intent.action.SEND" />
+                <category android:name="android.intent.category.DEFAULT" />
+
+                <data android:mimeType="application/json" />
+                <data android:mimeType="text/plain" />
+                <data android:mimeType="application/octet-stream" />
+                <data android:mimeType="*/*" />
+            </intent-filter>
+        </activity>
+
+        <receiver
+            android:name=".service.CourseAlarmReceiver"
+            android:enabled="true"
+            android:exported="false" />
+
+        <receiver
+            android:name=".widget.tiny.TinyNativeProvider"
+            android:label="@string/widget_name_tiny"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/shiguangschedule_tiny_widget" />
+        </receiver>
+
+        <receiver
+            android:name=".widget.compact.CompactNativeProvider"
+            android:label="@string/widget_name_compact"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/shiguangschedule_compact_widget" />
+        </receiver>
+
+        <receiver
+            android:name=".widget.double_days.DoubleDaysNativeProvider"
+            android:label="@string/widget_name_double_days"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/shiguangschedule_double_days_widget" />
+        </receiver>
+
+        <receiver
+            android:name=".widget.list_vertical.ListVerticalNativeProvider"
+            android:exported="false"
+            android:label="@string/widget_name_list_vertical">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/shiguangschedule_list_vertical_widget" />
+        </receiver>
+
+        <provider
+            android:name="androidx.startup.InitializationProvider"
+            android:authorities="${applicationId}.androidx-startup"
+            tools:node="remove" />
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+        <service
+            android:name=".service.ClassIslandService"
+            android:exported="false"
+            android:foregroundServiceType="specialUse">
+            <property
+                android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+                android:value="class_reminder_island_overlay" />
+        </service>
+            <service
+            android:name="com.xingheyuzhuan.shiguangschedule.data.campus.pickup.PickupCodeListener"
+            android:exported="true"
+            android:label="取件码自动读取"
+            android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE">
+            <intent-filter>
+                <action android:name="android.service.notification.NotificationListenerService" />
+            </intent-filter>
+        </service>
+            <receiver
+            android:name="com.xingheyuzhuan.shiguangschedule.data.campus.pickup.PickupSmsReceiver"
+            android:exported="true"
+            android:permission="android.permission.BROADCAST_SMS">
+            <intent-filter android:priority="999">
+                <action android:name="android.provider.Telephony.SMS_RECEIVED" />
+            </intent-filter>
+        </receiver>
+    </application>
+</manifest>

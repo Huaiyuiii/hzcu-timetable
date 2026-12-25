@@ -1,1 +1,89 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLnNjaGVkdWxlLmNvbXBvbmVudHMNCg0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ3JhcGhpY3MuQ29sb3INCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdyYXBoaWNzLnRvQXJnYg0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5EcA0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5kcA0KaW1wb3J0IGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUuZGF0YS5tb2RlbC5EdWFsQ29sb3INCmltcG9ydCBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEubW9kZWwuU2NoZWR1bGVHcmlkU3R5bGUNCmltcG9ydCBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEubW9kZWwuc2NoZWR1bGVfc3R5bGUuQm9yZGVyVHlwZVByb3RvDQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS5kYXRhLm1vZGVsLnNjaGVkdWxlX3N0eWxlLlNjaGVkdWxlTW9kZVByb3RvDQoNCg0KLyoqDQogKiDjgJBQcmVzZW50YXRpb24gTGF5ZXIgTW9kZWzjgJENCiAqIOWwhuWOn+WniyBGbG9hdC9Mb25nIOWAvOeahCBTY2hlZHVsZUdyaWRTdHlsZSDovazmjaLkuLogQ29tcG9zZSDlvLrnsbvlnosgRHAvQ29sb3Ig55qE5YyF6KOF5a+56LGh44CCDQogKi8NCmRhdGEgY2xhc3MgU2NoZWR1bGVHcmlkU3R5bGVDb21wb3NlZCgNCiAgICAvLyBHcmlkIOWwuuWvuCAoRHApDQogICAgdmFsIHRpbWVDb2x1bW5XaWR0aDogRHAsDQogICAgdmFsIGRheUhlYWRlckhlaWdodDogRHAsDQogICAgdmFsIHNlY3Rpb25IZWlnaHQ6IERwLA0KDQogICAgLy8gQ291cnNlQmxvY2sg5aSW6KeCIChEcCAmIEZsb2F0KQ0KICAgIHZhbCBjb3Vyc2VCbG9ja0Nvcm5lclJhZGl1czogRHAsDQogICAgdmFsIGNvdXJzZUJsb2NrT3V0ZXJQYWRkaW5nOiBEcCwNCiAgICB2YWwgY291cnNlQmxvY2tJbm5lclBhZGRpbmc6IERwLA0KICAgIHZhbCBjb3Vyc2VCbG9ja0FscGhhOiBGbG9hdCwNCg0KICAgIC8vIOWtl+S9k+e8qeaUvuavlOS+iw0KICAgIHZhbCBmb250U2NhbGU6IEZsb2F0LA0KDQogICAgLy8g6aKc6ImyIChDb2xvcikNCiAgICB2YWwgY291cnNlQ29sb3JNYXBzOiBMaXN0PER1YWxDb2xvcj4sDQoNCiAgICAvLyBVSSDmuLLmn5PlvIDlhbMNCiAgICB2YWwgaGlkZUdyaWRMaW5lczogQm9vbGVhbiwgICAgICAvLyDmmK/lkKbpmpDol4/nvZHmoLznur8NCiAgICB2YWwgaGlkZVNlY3Rpb25UaW1lOiBCb29sZWFuLA0KICAgIHZhbCBoaWRlRGF0ZVVuZGVyRGF5OiBCb29sZWFuLA0KICAgIHZhbCBzaG93U3RhcnRUaW1lOiBCb29sZWFuLA0KDQogICAgdmFsIGhpZGVMb2NhdGlvbjogQm9vbGVhbiwgICAgICAgLy8g5piv5ZCm6ZqQ6JeP5LiK6K++5Zyw54K5DQogICAgdmFsIGhpZGVUZWFjaGVyOiBCb29sZWFuLCAgICAgICAgLy8g5piv5ZCm6ZqQ6JeP5o6I6K++6ICB5biIDQogICAgdmFsIHJlbW92ZUxvY2F0aW9uQXQ6IEJvb2xlYW4sICAgLy8g5piv5ZCm56e76Zmk5Zyw54K55YmN55qEIEAg56ym5Y+3DQoNCiAgICB2YWwgdGV4dEFsaWduQ2VudGVySG9yaXpvbnRhbDogQm9vbGVhbiwgLy8g5paH5a2X5rC05bmz5bGF5LitDQogICAgdmFsIHRleHRBbGlnbkNlbnRlclZlcnRpY2FsOiBCb29sZWFuLCAgIC8vIOaWh+Wtl+WeguebtOWxheS4rQ0KICAgIHZhbCBib3JkZXJUeXBlOiBCb3JkZXJUeXBlUHJvdG8sICAgICAgICAvLyDovrnmoYbnsbvlnosgKE5PTkUvU09MSUQvREFTSEVEKQ0KICAgIHZhbCBzY2hlZHVsZU1vZGU6IFNjaGVkdWxlTW9kZVByb3RvLCAgICAvLyDkvpsgVUkg5ZKM6YC76L6R5bGC5Yik5pat5b2T5YmN6LWw5ZOq56eN5o6S54mI6KeE5YiZDQoNCiAgICB2YWwgcGFnZVRleHRDb2xvcjogQ29sb3I/LCAvLyDpobXpnaLlrZfnrKbpopzoibINCiAgICB2YWwgY291cnNlVGV4dENvbG9yOiBDb2xvcj8sIC8vIOivvueoi+Wdl+aWh+Wtl+minOiJsg0KKSB7DQogICAgY29tcGFuaW9uIG9iamVjdCB7DQogICAgICAgIC8qKg0KICAgICAgICAgKiDmianlsZXlh73mlbDvvJrlsIbmlbDmja7mqKHlnosgKEZsb2F0L0xvbmcpIOi9rOaNouS4uiBVSSDlvLrnsbvlnovmqKHlnosgKERwL0NvbG9yKeOAgg0KICAgICAgICAgKi8NCiAgICAgICAgZnVuIFNjaGVkdWxlR3JpZFN0eWxlLnRvQ29tcG9zZWRTdHlsZSgpOiBTY2hlZHVsZUdyaWRTdHlsZUNvbXBvc2VkIHsNCiAgICAgICAgICAgIHJldHVybiBTY2hlZHVsZUdyaWRTdHlsZUNvbXBvc2VkKA0KICAgICAgICAgICAgICAgIHRpbWVDb2x1bW5XaWR0aCA9IHRoaXMudGltZUNvbHVtbldpZHRoRHAuZHAsDQogICAgICAgICAgICAgICAgZGF5SGVhZGVySGVpZ2h0ID0gdGhpcy5kYXlIZWFkZXJIZWlnaHREcC5kcCwNCiAgICAgICAgICAgICAgICBzZWN0aW9uSGVpZ2h0ID0gdGhpcy5zZWN0aW9uSGVpZ2h0RHAuZHAsDQogICAgICAgICAgICAgICAgY291cnNlQmxvY2tDb3JuZXJSYWRpdXMgPSB0aGlzLmNvdXJzZUJsb2NrQ29ybmVyUmFkaXVzRHAuZHAsDQogICAgICAgICAgICAgICAgY291cnNlQmxvY2tPdXRlclBhZGRpbmcgPSB0aGlzLmNvdXJzZUJsb2NrT3V0ZXJQYWRkaW5nRHAuZHAsDQogICAgICAgICAgICAgICAgY291cnNlQmxvY2tJbm5lclBhZGRpbmcgPSB0aGlzLmNvdXJzZUJsb2NrSW5uZXJQYWRkaW5nRHAuZHAsDQogICAgICAgICAgICAgICAgY291cnNlQmxvY2tBbHBoYSA9IHRoaXMuY291cnNlQmxvY2tBbHBoYUZsb2F0LA0KICAgICAgICAgICAgICAgIGZvbnRTY2FsZSA9IHRoaXMuY291cnNlQmxvY2tGb250U2NhbGUsDQogICAgICAgICAgICAgICAgY291cnNlQ29sb3JNYXBzID0gdGhpcy5jb3Vyc2VDb2xvck1hcHMubWFwIHsgZHVhbCAtPg0KICAgICAgICAgICAgICAgICAgICBEdWFsQ29sb3IoDQogICAgICAgICAgICAgICAgICAgICAgICBsaWdodCA9IENvbG9yKGR1YWwubGlnaHQudG9BcmdiKCkpLA0KICAgICAgICAgICAgICAgICAgICAgICAgZGFyayA9IENvbG9yKGR1YWwuZGFyay50b0FyZ2IoKSkNCiAgICAgICAgICAgICAgICAgICAgKQ0KICAgICAgICAgICAgICAgIH0sDQogICAgICAgICAgICAgICAgaGlkZUdyaWRMaW5lcyA9IHRoaXMuaGlkZUdyaWRMaW5lcywNCiAgICAgICAgICAgICAgICBoaWRlU2VjdGlvblRpbWUgPSB0aGlzLmhpZGVTZWN0aW9uVGltZSwNCiAgICAgICAgICAgICAgICBoaWRlRGF0ZVVuZGVyRGF5ID0gdGhpcy5oaWRlRGF0ZVVuZGVyRGF5LA0KICAgICAgICAgICAgICAgIHNob3dTdGFydFRpbWUgPSB0aGlzLnNob3dTdGFydFRpbWUsDQogICAgICAgICAgICAgICAgaGlkZUxvY2F0aW9uID0gdGhpcy5oaWRlTG9jYXRpb24sDQogICAgICAgICAgICAgICAgaGlkZVRlYWNoZXIgPSB0aGlzLmhpZGVUZWFjaGVyLA0KICAgICAgICAgICAgICAgIHJlbW92ZUxvY2F0aW9uQXQgPSB0aGlzLnJlbW92ZUxvY2F0aW9uQXQsDQogICAgICAgICAgICAgICAgdGV4dEFsaWduQ2VudGVySG9yaXpvbnRhbCA9IHRoaXMudGV4dEFsaWduQ2VudGVySG9yaXpvbnRhbCwNCiAgICAgICAgICAgICAgICB0ZXh0QWxpZ25DZW50ZXJWZXJ0aWNhbCA9IHRoaXMudGV4dEFsaWduQ2VudGVyVmVydGljYWwsDQogICAgICAgICAgICAgICAgYm9yZGVyVHlwZSA9IHRoaXMuYm9yZGVyVHlwZSwNCiAgICAgICAgICAgICAgICBzY2hlZHVsZU1vZGUgPSB0aGlzLnNjaGVkdWxlTW9kZSwNCiAgICAgICAgICAgICAgICBwYWdlVGV4dENvbG9yID0gdGhpcy5wYWdlVGV4dENvbG9yTG9uZz8ubGV0IHsgQ29sb3IoaXQpIH0sDQogICAgICAgICAgICAgICAgY291cnNlVGV4dENvbG9yID0gdGhpcy5jb3Vyc2VUZXh0Q29sb3JMb25nPy5sZXQgeyBDb2xvcihpdCkgfSwNCiAgICAgICAgICAgICkNCiAgICAgICAgfQ0KICAgIH0NCn0=
+package com.xingheyuzhuan.shiguangschedule.ui.schedule.components
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.toArgb
+import androidx.compose.ui.unit.Dp
+import androidx.compose.ui.unit.dp
+import com.xingheyuzhuan.shiguangschedule.data.model.DualColor
+import com.xingheyuzhuan.shiguangschedule.data.model.ScheduleGridStyle
+import com.xingheyuzhuan.shiguangschedule.data.model.schedule_style.BorderTypeProto
+import com.xingheyuzhuan.shiguangschedule.data.model.schedule_style.ScheduleModeProto
+
+
+/**
+ * 【Presentation Layer Model】
+ * 将原始 Float/Long 值的 ScheduleGridStyle 转换为 Compose 强类型 Dp/Color 的包装对象。
+ */
+data class ScheduleGridStyleComposed(
+    // Grid 尺寸 (Dp)
+    val timeColumnWidth: Dp,
+    val dayHeaderHeight: Dp,
+    val sectionHeight: Dp,
+
+    // CourseBlock 外观 (Dp & Float)
+    val courseBlockCornerRadius: Dp,
+    val courseBlockOuterPadding: Dp,
+    val courseBlockInnerPadding: Dp,
+    val courseBlockAlpha: Float,
+
+    // 字体缩放比例
+    val fontScale: Float,
+
+    // 颜色 (Color)
+    val courseColorMaps: List<DualColor>,
+
+    // UI 渲染开关
+    val hideGridLines: Boolean,      // 是否隐藏网格线
+    val hideSectionTime: Boolean,
+    val hideDateUnderDay: Boolean,
+    val showStartTime: Boolean,
+
+    val hideLocation: Boolean,       // 是否隐藏上课地点
+    val hideTeacher: Boolean,        // 是否隐藏授课老师
+    val removeLocationAt: Boolean,   // 是否移除地点前的 @ 符号
+
+    val textAlignCenterHorizontal: Boolean, // 文字水平居中
+    val textAlignCenterVertical: Boolean,   // 文字垂直居中
+    val borderType: BorderTypeProto,        // 边框类型 (NONE/SOLID/DASHED)
+    val scheduleMode: ScheduleModeProto,    // 供 UI 和逻辑层判断当前走哪种排版规则
+
+    val pageTextColor: Color?, // 页面字符颜色
+    val courseTextColor: Color?, // 课程块文字颜色
+) {
+    companion object {
+        /**
+         * 扩展函数：将数据模型 (Float/Long) 转换为 UI 强类型模型 (Dp/Color)。
+         */
+        fun ScheduleGridStyle.toComposedStyle(): ScheduleGridStyleComposed {
+            return ScheduleGridStyleComposed(
+                timeColumnWidth = this.timeColumnWidthDp.dp,
+                dayHeaderHeight = this.dayHeaderHeightDp.dp,
+                sectionHeight = this.sectionHeightDp.dp,
+                courseBlockCornerRadius = this.courseBlockCornerRadiusDp.dp,
+                courseBlockOuterPadding = this.courseBlockOuterPaddingDp.dp,
+                courseBlockInnerPadding = this.courseBlockInnerPaddingDp.dp,
+                courseBlockAlpha = this.courseBlockAlphaFloat,
+                fontScale = this.courseBlockFontScale,
+                courseColorMaps = this.courseColorMaps.map { dual ->
+                    DualColor(
+                        light = Color(dual.light.toArgb()),
+                        dark = Color(dual.dark.toArgb())
+                    )
+                },
+                hideGridLines = this.hideGridLines,
+                hideSectionTime = this.hideSectionTime,
+                hideDateUnderDay = this.hideDateUnderDay,
+                showStartTime = this.showStartTime,
+                hideLocation = this.hideLocation,
+                hideTeacher = this.hideTeacher,
+                removeLocationAt = this.removeLocationAt,
+                textAlignCenterHorizontal = this.textAlignCenterHorizontal,
+                textAlignCenterVertical = this.textAlignCenterVertical,
+                borderType = this.borderType,
+                scheduleMode = this.scheduleMode,
+                pageTextColor = this.pageTextColorLong?.let { Color(it) },
+                courseTextColor = this.courseTextColorLong?.let { Color(it) },
+            )
+        }
+    }
+}

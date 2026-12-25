@@ -1,1 +1,43 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEuZGIubWFpbg0KDQppbXBvcnQgYW5kcm9pZHgucm9vbTMuRW50aXR5DQppbXBvcnQgYW5kcm9pZHgucm9vbTMuRm9yZWlnbktleQ0KaW1wb3J0IGFuZHJvaWR4LnJvb20zLkluZGV4DQppbXBvcnQgYW5kcm9pZHgucm9vbTMuUHJpbWFyeUtleQ0KaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5TZXJpYWxpemFibGUNCg0KLyoqDQogKiBSb29tIOWunuS9k+exu++8jOS7o+ihqOKAnOivvueoi+KAneaVsOaNruihqOOAgg0KICog5a6D5a2Y5YKo5q+P6Zeo6K++56iL55qE6K+m57uG5L+h5oGv77yM5bm25LiOIGBDb3Vyc2VUYWJsZWAg5YWz6IGU44CCDQogKiDmlK/mjIHmoIflh4boioLmrKHml7bpl7Tlkozoh6rlrprkuYnlkajph43lpI3ml7bpl7TkuKTnp43mqKHlvI/jgIINCiAqLw0KQFNlcmlhbGl6YWJsZQ0KQEVudGl0eSgNCiAgICB0YWJsZU5hbWUgPSAiY291cnNlcyIsDQogICAgZm9yZWlnbktleXMgPSBbRm9yZWlnbktleSgNCiAgICAgICAgZW50aXR5ID0gQ291cnNlVGFibGU6OmNsYXNzLA0KICAgICAgICBwYXJlbnRDb2x1bW5zID0gWyJpZCJdLA0KICAgICAgICBjaGlsZENvbHVtbnMgPSBbImNvdXJzZVRhYmxlSWQiXSwNCiAgICAgICAgb25EZWxldGUgPSBGb3JlaWduS2V5LkNBU0NBREUNCiAgICApXSwNCiAgICBpbmRpY2VzID0gW0luZGV4KHZhbHVlID0gWyJjb3Vyc2VUYWJsZUlkIl0pXQ0KKQ0KZGF0YSBjbGFzcyBDb3Vyc2UoDQogICAgQFByaW1hcnlLZXkNCiAgICB2YWwgaWQ6IFN0cmluZywgLy8g6K++56iL55qE5ZSv5LiA5qCH6K+G56ymIFVVSUQNCiAgICB2YWwgY291cnNlVGFibGVJZDogU3RyaW5nLCAvLyDor77nqIvmiYDlsZ7nmoTor77ooaggSUQNCiAgICB2YWwgbmFtZTogU3RyaW5nLCAvLyDor77nqIvlkI3np7DvvIzkvovlpoIgIuekuuS+i+ivvueoiyINCiAgICB2YWwgdGVhY2hlcjogU3RyaW5nLCAvLyDmjojor77ogIHluIjlp5PlkI0NCiAgICB2YWwgcG9zaXRpb246IFN0cmluZywgLy8g5LiK6K++5Zyw54K577yM5L6L5aaCICLkuLvmpbxBMTAxIg0KICAgIHZhbCBkYXk6IEludCwgLy8g5LiK6K++55qE5pif5pyf5Yeg77yM5L6L5aaCIDE95ZGo5LiALCA3PeWRqOaXpQ0KDQogICAgLy8g6K6+5Li65Y+v56m677ya5b2T5L2/55So6Ieq5a6a5LmJ5pe26Ze05pe277yM6L+Z5Lqb5a2X5q615bCG6KKr5b+955WlDQogICAgdmFsIHN0YXJ0U2VjdGlvbjogSW50PywgLy8g6K++56iL5byA5aeL55qE6IqC5qyhDQogICAgdmFsIGVuZFNlY3Rpb246IEludD8sICAgLy8g6K++56iL57uT5p2f55qE6IqC5qyhDQogICAgdmFsIGlzQ3VzdG9tVGltZTogQm9vbGVhbiA9IGZhbHNlLCAvLyDmmK/lkKbkvb/nlKjoh6rlrprkuYnml7bpl7QgKHRydWU6IOS9v+eUqCBISDpNTSDlrZfnrKbkuLIpDQogICAgdmFsIGN1c3RvbVN0YXJ0VGltZTogU3RyaW5nPywgLy8g6Ieq5a6a5LmJ6LW35aeL5pe26Ze077yM5qC85byP5Li6ICJISDpNTSINCiAgICB2YWwgY3VzdG9tRW5kVGltZTogU3RyaW5nPywgICAvLyDoh6rlrprkuYnnu5PmnZ/ml7bpl7TvvIzmoLzlvI/kuLogIkhIOk1NIg0KICAgIHZhbCBjb2xvckludDogSW50LCAvLyDor77nqIvljaHniYfnmoTpopzoibLntKLlvJUNCiAgICB2YWwgcmVtYXJrOiBTdHJpbmc/ID0gbnVsbCwgLy8g6K++56iL5aSH5rOo5L+h5oGv77yM6ZmQIDMwMCDlrZfku6XlhoUNCiAgICB2YWwgY3JlZGl0OiBGbG9hdD8gPSBudWxsLCAvLyDor77nqIvlrabliIYNCik=
+package com.xingheyuzhuan.shiguangschedule.data.db.main
+
+import androidx.room3.Entity
+import androidx.room3.ForeignKey
+import androidx.room3.Index
+import androidx.room3.PrimaryKey
+import kotlinx.serialization.Serializable
+
+/**
+ * Room 实体类，代表“课程”数据表。
+ * 它存储每门课程的详细信息，并与 `CourseTable` 关联。
+ * 支持标准节次时间和自定义周重复时间两种模式。
+ */
+@Serializable
+@Entity(
+    tableName = "courses",
+    foreignKeys = [ForeignKey(
+        entity = CourseTable::class,
+        parentColumns = ["id"],
+        childColumns = ["courseTableId"],
+        onDelete = ForeignKey.CASCADE
+    )],
+    indices = [Index(value = ["courseTableId"])]
+)
+data class Course(
+    @PrimaryKey
+    val id: String, // 课程的唯一标识符 UUID
+    val courseTableId: String, // 课程所属的课表 ID
+    val name: String, // 课程名称，例如 "示例课程"
+    val teacher: String, // 授课老师姓名
+    val position: String, // 上课地点，例如 "主楼A101"
+    val day: Int, // 上课的星期几，例如 1=周一, 7=周日
+
+    // 设为可空：当使用自定义时间时，这些字段将被忽略
+    val startSection: Int?, // 课程开始的节次
+    val endSection: Int?,   // 课程结束的节次
+    val isCustomTime: Boolean = false, // 是否使用自定义时间 (true: 使用 HH:MM 字符串)
+    val customStartTime: String?, // 自定义起始时间，格式为 "HH:MM"
+    val customEndTime: String?,   // 自定义结束时间，格式为 "HH:MM"
+    val colorInt: Int, // 课程卡片的颜色索引
+    val remark: String? = null, // 课程备注信息，限 300 字以内
+    val credit: Float? = null, // 课程学分
+)

@@ -1,1 +1,31 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLmNvbXBvbmVudHMNCg0KaW1wb3J0IHBsYXRmb3JtLkZvdW5kYXRpb24uTlNVUkwNCmltcG9ydCBwbGF0Zm9ybS5VSUtpdC5VSUFjdGl2aXR5Vmlld0NvbnRyb2xsZXINCmltcG9ydCBwbGF0Zm9ybS5VSUtpdC5VSUFwcGxpY2F0aW9uDQppbXBvcnQgcGxhdGZvcm0uVUlLaXQuVUlXaW5kb3dTY2VuZQ0KDQphY3R1YWwgZnVuIHBsYXRmb3JtU2hhcmVGaWxlKGZpbGVQYXRoOiBTdHJpbmcsIG1pbWVUeXBlOiBTdHJpbmcpIHsNCiAgICB2YWwgZmlsZVVybCA9IE5TVVJMLmZpbGVVUkxXaXRoUGF0aChmaWxlUGF0aCkNCiAgICB2YWwgYWN0aXZpdHlJdGVtcyA9IGxpc3RPZihmaWxlVXJsKQ0KDQogICAgdmFsIGFjdGl2aXR5Vmlld0NvbnRyb2xsZXIgPSBVSUFjdGl2aXR5Vmlld0NvbnRyb2xsZXIoDQogICAgICAgIGFjdGl2aXR5SXRlbXMgPSBhY3Rpdml0eUl0ZW1zLA0KICAgICAgICBhcHBsaWNhdGlvbkFjdGl2aXRpZXMgPSBudWxsDQogICAgKQ0KDQogICAgLy8g6I635Y+W5b2T5YmN5aSE5LqO5r+A5rS754q25oCB55qEIFVJVmlld0NvbnRyb2xsZXIg5p2l5by55Ye65YiG5Lqr6Z2i5p2/DQogICAgdmFsIHdpbmRvd1NjZW5lID0gVUlBcHBsaWNhdGlvbi5zaGFyZWRBcHBsaWNhdGlvbi5jb25uZWN0ZWRTY2VuZXMNCiAgICAgICAgLmZpcnN0T3JOdWxsIHsgaXQgaXMgVUlXaW5kb3dTY2VuZSB9IGFzPyBVSVdpbmRvd1NjZW5lDQogICAgdmFsIHJvb3RWaWV3Q29udHJvbGxlciA9IHdpbmRvd1NjZW5lPy53aW5kb3dzDQogICAgICAgIC5vckVtcHR5KCkNCiAgICAgICAgLm1hcCB7IGl0IGFzPyBwbGF0Zm9ybS5VSUtpdC5VSVdpbmRvdyB9DQogICAgICAgIC5maXJzdE9yTnVsbCB7IGl0Py5pc0tleVdpbmRvdygpID09IHRydWUgfQ0KICAgICAgICA/LnJvb3RWaWV3Q29udHJvbGxlcg0KDQogICAgcm9vdFZpZXdDb250cm9sbGVyPy5wcmVzZW50Vmlld0NvbnRyb2xsZXIoDQogICAgICAgIGFjdGl2aXR5Vmlld0NvbnRyb2xsZXIsDQogICAgICAgIGFuaW1hdGVkID0gdHJ1ZSwNCiAgICAgICAgY29tcGxldGlvbiA9IG51bGwNCiAgICApDQp9
+package com.xingheyuzhuan.shiguangschedule.ui.components
+
+import platform.Foundation.NSURL
+import platform.UIKit.UIActivityViewController
+import platform.UIKit.UIApplication
+import platform.UIKit.UIWindowScene
+
+actual fun platformShareFile(filePath: String, mimeType: String) {
+    val fileUrl = NSURL.fileURLWithPath(filePath)
+    val activityItems = listOf(fileUrl)
+
+    val activityViewController = UIActivityViewController(
+        activityItems = activityItems,
+        applicationActivities = null
+    )
+
+    // 获取当前处于激活状态的 UIViewController 来弹出分享面板
+    val windowScene = UIApplication.sharedApplication.connectedScenes
+        .firstOrNull { it is UIWindowScene } as? UIWindowScene
+    val rootViewController = windowScene?.windows
+        .orEmpty()
+        .map { it as? platform.UIKit.UIWindow }
+        .firstOrNull { it?.isKeyWindow() == true }
+        ?.rootViewController
+
+    rootViewController?.presentViewController(
+        activityViewController,
+        animated = true,
+        completion = null
+    )
+}

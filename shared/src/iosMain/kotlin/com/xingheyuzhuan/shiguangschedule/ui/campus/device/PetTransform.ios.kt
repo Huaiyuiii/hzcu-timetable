@@ -1,1 +1,5 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLmNhbXB1cy5kZXZpY2UNCg0KaW50ZXJuYWwgYWN0dWFsIGZ1biBsb2FkUGV0VHJhbnNmb3JtKCk6IFBldFRyYW5zZm9ybSA9IFBldFRyYW5zZm9ybSgpDQoNCmludGVybmFsIGFjdHVhbCBmdW4gc2F2ZVBldFRyYW5zZm9ybSh0cmFuc2Zvcm06IFBldFRyYW5zZm9ybSkgPSBVbml0
+package com.xingheyuzhuan.shiguangschedule.ui.campus.device
+
+internal actual fun loadPetTransform(): PetTransform = PetTransform()
+
+internal actual fun savePetTransform(transform: PetTransform) = Unit

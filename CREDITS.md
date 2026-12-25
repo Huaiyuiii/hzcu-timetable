@@ -1,1 +1,62 @@
-IyDnrKzkuInmlrnlvIDmupDnu4Tku7bkuI7lj4LogIPor7TmmI4NCg0K5pys6aG555uu5Li65Liq5Lq65a2m5Lmg5LiO5qCh5Zut6Ieq55So5L2c5ZOB77yM6K++6KGo44CB5pel56iL562J5Z+656GA5qGG5p625Z+65LqO5LiK5ri4ICoq5ou+5YWJ6K++56iL6KGo77yIU2hpZ3VhbmdTY2hlZHVsZe+8iSoq77yIQXBhY2hlLTIuMO+8jENvcHlyaWdodCAyMDI1IFhpbmdIZVl1Wmh1YW7vvInlvIDlj5HvvIzmoKHlm63nlJ/mtLvkuI7mlZnliqHnm7jlhbPlip/og73nlLHmnKzpobnnm67ni6znq4vlrp7njrDjgIINCg0K5Lul5LiL5YiX5piO5omA5L2/55So5oiW5Y+C6ICD55qE5byA5rqQ6aG555uu5LiO5a+55bqU6K645Y+v5Y2P6K6u77yaDQoNCiMjIDEuIOaLvuWFieivvueoi+ihqO+8iEFwYWNoZS0yLjDvvIkNCg0KLSDpobnnm67vvJpTaGlndWFuZ1NjaGVkdWxl77yI5ou+5YWJ6K++56iL6KGo77yJDQotIOS9nOiAhe+8mlhpbmdIZVl1Wmh1YW4NCi0g5LuT5bqT77yaPGh0dHBzOi8vZ2l0aHViLmNvbS9TaGlHdWFuZ1NjaGVkdWxlL3NoaWd1YW5nc2NoZWR1bGU+DQotIOWNj+iuru+8mkFwYWNoZSBMaWNlbnNlIDIuMO+8iOWujOaVtOiuuOWPr+aWh+acrOingeagueebruW9lSBgTElDRU5TRWDvvIkNCg0KIyMgMi4g5ou+5YWJ5pWZ5Yqh6YCC6YWN5LuT5bqT77yITUlU77yJDQoNCi0g6aG555uu77yac2hpZ3Vhbmdfd2FyZWhvdXNlDQotIOS7k+W6k++8mjxodHRwczovL2dpdGh1Yi5jb20vU2hpR3VhbmdTY2hlZHVsZS9zaGlndWFuZ193YXJlaG91c2U+DQotIOWNj+iuru+8mk1JVCBMaWNlbnNlDQoNCiMjIDMuIFNjaGVkUu+8iE1JVO+8ieKAlOKAlCDlv6vpgJLouqvku73noIHllKTotbfljY/orq7lj4LogIMNCg0KLSDpobnnm67vvJpTY2hlZFIgwrcg5qCh5Zut5Yqp5omLDQotIOS9nOiAhe+8mkFsYW5zbWFvbHQNCi0g5LuT5bqT77yaPGh0dHBzOi8vZ2l0aHViLmNvbS9BbGFuc21hb2x0L1NjaGVkUj4NCi0g5Y2P6K6u77yaTUlUIExpY2Vuc2UNCi0g6K+05piO77ya5b+r6YCS5Y+W5Lu26Lqr5Lu956CB5ZSk6LW35rex6ZO+5qC85byP5Y+C6ICD5YW2IGBkYXRhL3BpY2t1cC9JZGVudGl0eUNvZGUua3Rg77yM5a6M5pW0IE1JVCDorrjlj6/mlofmnKzop4HkuIvmlofjgIINCg0KIyMgNC4g5qCh5Zut5LiO5pWZ5Yqh5a6Y5pa55o6l5Y+jDQoNCumAmueUqOaVmeWKoeezu+e7n++8iOato+aWueOAgeagkee7tOOAgeW8uuaZuuetie+8iemhtemdoueahOS6pOS6kuWdh+S+neaNruWumOaWueWFrOW8gOe9kemhtee7k+aehOeLrOeri+WunueOsO+8jOWxnuS6juaOpeWPo+S6kuaTjeS9nOS6i+WunuOAgg0KDQojIyA1LiDlhbbku5blvIDmupDkvp3otZYNCg0K5pys6aG555uu5L2/55So55qE56ys5LiJ5pa55byA5rqQ5L6d6LWW5bqT5riF5Y2V5Y+K5Y2P6K6u6K+05piO6KeB5qC555uu5b2VIGBUSElSRF9QQVJUWV9OT1RJQ0VTLm1kYOOAgg0KDQotLS0NCg0KIyMgTUlUIExpY2Vuc2XvvIhTY2hlZFLvvIkNCg0KYGBgDQpNSVQgTGljZW5zZQ0KDQpDb3B5cmlnaHQgKGMpIDIwMjYgQWxhbnNtYW9sdA0KDQpQZXJtaXNzaW9uIGlzIGhlcmVieSBncmFudGVkLCBmcmVlIG9mIGNoYXJnZSwgdG8gYW55IHBlcnNvbiBvYnRhaW5pbmcgYSBjb3B5DQpvZiB0aGlzIHNvZnR3YXJlIGFuZCBhc3NvY2lhdGVkIGRvY3VtZW50YXRpb24gZmlsZXMgKHRoZSAiU29mdHdhcmUiKSwgdG8gZGVhbA0KaW4gdGhlIFNvZnR3YXJlIHdpdGhvdXQgcmVzdHJpY3Rpb24sIGluY2x1ZGluZyB3aXRob3V0IGxpbWl0YXRpb24gdGhlIHJpZ2h0cw0KdG8gdXNlLCBjb3B5LCBtb2RpZnksIG1lcmdlLCBwdWJsaXNoLCBkaXN0cmlidXRlLCBzdWJsaWNlbnNlLCBhbmQvb3Igc2VsbA0KY29waWVzIG9mIHRoZSBTb2Z0d2FyZSwgYW5kIHRvIHBlcm1pdCBwZXJzb25zIHRvIHdob20gdGhlIFNvZnR3YXJlIGlzDQpmdXJuaXNoZWQgdG8gZG8gc28sIHN1YmplY3QgdG8gdGhlIGZvbGxvd2luZyBjb25kaXRpb25zOg0KDQpUaGUgYWJvdmUgY29weXJpZ2h0IG5vdGljZSBhbmQgdGhpcyBwZXJtaXNzaW9uIG5vdGljZSBzaGFsbCBiZSBpbmNsdWRlZCBpbiBhbGwNCmNvcGllcyBvciBzdWJzdGFudGlhbCBwb3J0aW9ucyBvZiB0aGUgU29mdHdhcmUuDQoNClRIRSBTT0ZUV0FSRSBJUyBQUk9WSURFRCAiQVMgSVMiLCBXSVRIT1VUIFdBUlJBTlRZIE9GIEFOWSBLSU5ELCBFWFBSRVNTIE9SDQpJTVBMSUVELCBJTkNMVURJTkcgQlVUIE5PVCBMSU1JVEVEIFRPIFRIRSBXQVJSQU5USUVTIE9GIE1FUkNIQU5UQUJJTElUWSwNCkZJVE5FU1MgRk9SIEEgUEFSVElDVUxBUiBQVVJQT1NFIEFORCBOT05JTkZSSU5HRU1FTlQuIElOIE5PIEVWRU5UIFNIQUxMIFRIRQ0KQVVUSE9SUyBPUiBDT1BZUklHSFQgSE9MREVSUyBCRSBMSUFCTEUgRk9SIEFOWSBDTEFJTSwgREFNQUdFUyBPUiBPVEhFUg0KTElBQklMSVRZLCBXSEVUSEVSIElOIEFOIEFDVElPTiBPRiBDT05UUkFDVCwgVE9SVCBPUiBPVEhFUldJU0UsIEFSSVNJTkcgRlJPTSwNCk9VVCBPRiBPUiBJTiBDT05ORUNUSU9OIFdJVEggVEhFIFNPRlRXQVJFIE9SIFRIRSBVU0UgT1IgT1RIRVIgREVBTElOR1MgSU4gVEhFDQpTT0ZUV0FSRS4NCmBgYA0K
+# 第三方开源组件与参考说明
+
+本项目为个人学习与校园自用作品，课表、日程等基础框架基于上游 **拾光课程表（ShiguangSchedule）**（Apache-2.0，Copyright 2025 XingHeYuZhuan）开发，校园生活与教务相关功能由本项目独立实现。
+
+以下列明所使用或参考的开源项目与对应许可协议：
+
+## 1. 拾光课程表（Apache-2.0）
+
+- 项目：ShiguangSchedule（拾光课程表）
+- 作者：XingHeYuZhuan
+- 仓库：<https://github.com/ShiGuangSchedule/shiguangschedule>
+- 协议：Apache License 2.0（完整许可文本见根目录 `LICENSE`）
+
+## 2. 拾光教务适配仓库（MIT）
+
+- 项目：shiguang_warehouse
+- 仓库：<https://github.com/ShiGuangSchedule/shiguang_warehouse>
+- 协议：MIT License
+
+## 3. SchedR（MIT）—— 快递身份码唤起协议参考
+
+- 项目：SchedR · 校园助手
+- 作者：Alansmaolt
+- 仓库：<https://github.com/Alansmaolt/SchedR>
+- 协议：MIT License
+- 说明：快递取件身份码唤起深链格式参考其 `data/pickup/IdentityCode.kt`，完整 MIT 许可文本见下文。
+
+## 4. 校园与教务官方接口
+
+通用教务系统（正方、树维、强智等）页面的交互均依据官方公开网页结构独立实现，属于接口互操作事实。
+
+## 5. 其他开源依赖
+
+本项目使用的第三方开源依赖库清单及协议说明见根目录 `THIRD_PARTY_NOTICES.md`。
+
+---
+
+## MIT License（SchedR）
+
+```
+MIT License
+
+Copyright (c) 2026 Alansmaolt
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```

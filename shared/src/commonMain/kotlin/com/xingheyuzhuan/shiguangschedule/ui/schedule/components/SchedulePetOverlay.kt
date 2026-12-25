@@ -1,1 +1,373 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLnNjaGVkdWxlLmNvbXBvbmVudHMNCg0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuYW5pbWF0aW9uLmNvcmUuRmFzdE91dFNsb3dJbkVhc2luZw0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuYW5pbWF0aW9uLmNvcmUuUmVwZWF0TW9kZQ0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuYW5pbWF0aW9uLmNvcmUuU3ByaW5nDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5hbmltYXRpb24uY29yZS5zcHJpbmcNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmFuaW1hdGlvbi5jb3JlLmFuaW1hdGVGbG9hdA0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuYW5pbWF0aW9uLmNvcmUuYW5pbWF0ZUZsb2F0QXNTdGF0ZQ0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuYW5pbWF0aW9uLmNvcmUucmVtZW1iZXJJbmZpbml0ZVRyYW5zaXRpb24NCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmFuaW1hdGlvbi5jb3JlLnR3ZWVuDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLkV4cGVyaW1lbnRhbEZvdW5kYXRpb25BcGkNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24uYmFja2dyb3VuZA0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5jb21iaW5lZENsaWNrYWJsZQ0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5nZXN0dXJlcy5kZXRlY3REcmFnR2VzdHVyZXMNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkJveA0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuQ29sdW1uDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5vZmZzZXQNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LnBhZGRpbmcNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LnNpemUNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24uc2hhcGUuUm91bmRlZENvcm5lclNoYXBlDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuTWF0ZXJpYWxUaGVtZQ0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlN1cmZhY2UNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5UZXh0DQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuTGF1bmNoZWRFZmZlY3QNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuZ2V0VmFsdWUNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUubXV0YWJsZVN0YXRlT2YNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUucmVtZW1iZXINCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuc2V0VmFsdWUNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLkFsaWdubWVudA0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuTW9kaWZpZXINCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmRyYXcuc2hhZG93DQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5ncmFwaGljcy5Db2xvcg0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ3JhcGhpY3MuZ3JhcGhpY3NMYXllcg0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuaW5wdXQucG9pbnRlci5wb2ludGVySW5wdXQNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmxheW91dC5Db250ZW50U2NhbGUNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnBsYXRmb3JtLnRlc3RUYWcNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnRleHQuZm9udC5Gb250V2VpZ2h0DQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS51bml0LkludE9mZnNldA0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5kcA0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5zcA0KaW1wb3J0IGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUudWkuY2FtcHVzLmRldmljZS5sb2FkUGV0SW1hZ2UNCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZGVsYXkNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmFuaW1hdGlvbi5jb3JlLmluZmluaXRlUmVwZWF0YWJsZQ0KaW1wb3J0IGtvdGxpbnguZGF0ZXRpbWUudG9Mb2NhbERhdGVUaW1lDQppbXBvcnQga290bGlueC5kYXRldGltZS5UaW1lWm9uZQ0KaW1wb3J0IG9yZy5qZXRicmFpbnMuY29tcG9zZS5yZXNvdXJjZXMucGFpbnRlclJlc291cmNlDQppbXBvcnQgc2hpZ3VhbmdzY2hlZHVsZS5zaGFyZWQuZ2VuZXJhdGVkLnJlc291cmNlcy5SZXMNCmltcG9ydCBzaGlndWFuZ3NjaGVkdWxlLnNoYXJlZC5nZW5lcmF0ZWQucmVzb3VyY2VzLnBldF9wZWFjZQ0KaW1wb3J0IHNoaWd1YW5nc2NoZWR1bGUuc2hhcmVkLmdlbmVyYXRlZC5yZXNvdXJjZXMucGV0X3N0YW5kDQppbXBvcnQgc2hpZ3VhbmdzY2hlZHVsZS5zaGFyZWQuZ2VuZXJhdGVkLnJlc291cmNlcy5wZXRfd2F2ZQ0KaW1wb3J0IGtvdGxpbi5tYXRoLnJvdW5kVG9JbnQNCg0KcHJpdmF0ZSBmdW4gY3VycmVudEhvdXIoKTogSW50ID0NCiAgICBrb3RsaW4udGltZS5DbG9jay5TeXN0ZW0ubm93KCkNCiAgICAgICAgLnRvTG9jYWxEYXRlVGltZShrb3RsaW54LmRhdGV0aW1lLlRpbWVab25lLm9mKCJBc2lhL1NoYW5naGFpIikpLmhvdXINCg0KaW50ZXJuYWwgb2JqZWN0IFNjaGVkdWxlUGV0VGVzdFRhZ3Mgew0KICAgIGNvbnN0IHZhbCBPVkVSTEFZID0gInNjaGVkdWxlX3BldF9vdmVybGF5Ig0KICAgIGNvbnN0IHZhbCBBVkFUQVIgPSAic2NoZWR1bGVfcGV0X2F2YXRhciINCiAgICBjb25zdCB2YWwgQlVCQkxFID0gInNjaGVkdWxlX3BldF9idWJibGUiDQogICAgY29uc3QgdmFsIEhFQVJUID0gInNjaGVkdWxlX3BldF9oZWFydCINCiAgICBjb25zdCB2YWwgQ09MTEFQU0VEX1BJTEwgPSAic2NoZWR1bGVfcGV0X2NvbGxhcHNlZF9waWxsIg0KfQ0KDQovKiog5ZCM5LiA5Liq5b2i6LGh6IO95ryU55qE5Yqo5L2c77yM6Z2g5peL6L2sL+WOi+aJgS/kvY3np7vnu4TlkIjlh7rmnaXjgIIgKi8NCnByaXZhdGUgZW51bSBjbGFzcyBQZXRBY3Rpb24odmFsIGxhYmVsOiBTdHJpbmcpIHsNCiAgICBJRExFKCLlj5HlkYYiKSwNCiAgICBXQUxLKCLmlaPmraUiKSwNCiAgICBKVU1QKCLouabkuIDkuIsiKSwNCiAgICBTUElOKCLovazlnIgiKSwNCiAgICBTSEFLRSgi5oqW5LiA5oqWIiksDQogICAgU1FVQVQoIui5suS4iyIpLA0KICAgIExJRSgi6Lq65bmzIiksDQogICAgV0FWRSgi5oub5omLIiksDQp9DQoNCi8qKg0KICog6K++6KGo6aG155qE5aW26JuZ5oyC5Lu244CCDQogKg0KICog5Y+q5pyJ5LiA5byg5b2i6LGh5Zu+77yM6Z2gIENhbnZhcyDlj5jmjaLmvJTlh7ogOCDnp43liqjkvZzvvJoNCiAqIOaVo+atpeOAgei5pui3s+OAgei9rOWciOOAgeaKluS4gOaKluOAgei5suS4i+OAgei6uuW5s+OAgeaLm+aJi+OAgeWPkeWRhuOAgg0KICog5Y2V5Ye75o2i5Y+w6K+N5bm26ZqP5py66Kem5Y+R5LiA5Liq5Yqo5L2c77yM5Y+M5Ye76aOY5b+D77yM6ZW/5oyJ5pS26LW344CCDQogKi8NCkBPcHRJbihFeHBlcmltZW50YWxGb3VuZGF0aW9uQXBpOjpjbGFzcykNCkBDb21wb3NhYmxlDQppbnRlcm5hbCBmdW4gU2NoZWR1bGVQZXRPdmVybGF5KA0KICAgIGN1cnJlbnRXZWVrOiBJbnQ/LA0KICAgIHRvZGF5Q291cnNlQ291bnQ6IEludCwNCiAgICBpc1NlbWVzdGVyU2V0OiBCb29sZWFuLA0KICAgIG1vZGlmaWVyOiBNb2RpZmllciA9IE1vZGlmaWVyLA0KKSB7DQogICAgdmFsIGN1c3RvbUltYWdlID0gcmVtZW1iZXIoVW5pdCkgeyBsb2FkUGV0SW1hZ2UoKSB9DQogICAgdmFyIHBvc2VJbmRleCBieSByZW1lbWJlciB7IG11dGFibGVTdGF0ZU9mKDApIH0NCiAgICB2YXIgbGluZUluZGV4IGJ5IHJlbWVtYmVyIHsgbXV0YWJsZVN0YXRlT2YoMCkgfQ0KICAgIHZhciBjb2xsYXBzZWQgYnkgcmVtZW1iZXIgeyBtdXRhYmxlU3RhdGVPZihmYWxzZSkgfQ0KICAgIHZhciBpc0RyYWdnaW5nIGJ5IHJlbWVtYmVyIHsgbXV0YWJsZVN0YXRlT2YoZmFsc2UpIH0NCiAgICB2YXIgZHJhZ1ggYnkgcmVtZW1iZXIgeyBtdXRhYmxlU3RhdGVPZigwZikgfQ0KICAgIHZhciBkcmFnWSBieSByZW1lbWJlciB7IG11dGFibGVTdGF0ZU9mKDBmKSB9DQogICAgdmFyIHdhbGtYIGJ5IHJlbWVtYmVyIHsgbXV0YWJsZVN0YXRlT2YoMGYpIH0NCiAgICB2YXIgZmFjaW5nIGJ5IHJlbWVtYmVyIHsgbXV0YWJsZVN0YXRlT2YoMWYpIH0NCiAgICB2YXIgYWN0aW9uIGJ5IHJlbWVtYmVyIHsgbXV0YWJsZVN0YXRlT2YoUGV0QWN0aW9uLklETEUpIH0NCiAgICB2YXIgYWN0aW9uVGljayBieSByZW1lbWJlciB7IG11dGFibGVTdGF0ZU9mKDApIH0NCiAgICB2YXIgc2hvd0hlYXJ0IGJ5IHJlbWVtYmVyIHsgbXV0YWJsZVN0YXRlT2YoZmFsc2UpIH0NCiAgICB2YXIgaGVhcnRUaWNrIGJ5IHJlbWVtYmVyIHsgbXV0YWJsZVN0YXRlT2YoMCkgfQ0KICAgIHZhciBidWJibGVPdmVycmlkZSBieSByZW1lbWJlciB7IG11dGFibGVTdGF0ZU9mPFN0cmluZz8+KG51bGwpIH0NCiAgICB2YXIgbGFzdEFjdGlvbkF0IGJ5IHJlbWVtYmVyIHsgbXV0YWJsZVN0YXRlT2Yoa290bGluLnRpbWUuQ2xvY2suU3lzdGVtLm5vdygpLnRvRXBvY2hNaWxsaXNlY29uZHMoKSkgfQ0KDQogICAgLy8g5q+PIDYwIOenkuWvueS4gOasoeihqO+8mui3qOi/hyAyMyDngrkgLyA2IOeCueS4jeeUqOmHjeWQryBBcHAg5Lmf6IO96Ieq5Yqo5YiH5o2i6K+t5rCUDQogICAgdmFyIG5vd0hvdXIgYnkgcmVtZW1iZXIgeyBtdXRhYmxlU3RhdGVPZihjdXJyZW50SG91cigpKSB9DQogICAgTGF1bmNoZWRFZmZlY3QoVW5pdCkgew0KICAgICAgICB3aGlsZSAodHJ1ZSkgew0KICAgICAgICAgICAgbm93SG91ciA9IGN1cnJlbnRIb3VyKCkNCiAgICAgICAgICAgIGRlbGF5KDYwXzAwMEwpDQogICAgICAgIH0NCiAgICB9DQogICAgdmFsIG5pZ2h0ID0gbm93SG91ciA+PSAyMyB8fCBub3dIb3VyIDwgNg0KICAgIHZhbCBwb3NlcyA9IHJlbWVtYmVyIHsNCiAgICAgICAgbGlzdE9mKFJlcy5kcmF3YWJsZS5wZXRfcGVhY2UsIFJlcy5kcmF3YWJsZS5wZXRfc3RhbmQsIFJlcy5kcmF3YWJsZS5wZXRfd2F2ZSkNCiAgICB9DQogICAgdmFsIGxpbmVzID0gcmVtZW1iZXIoY3VycmVudFdlZWssIHRvZGF5Q291cnNlQ291bnQsIGlzU2VtZXN0ZXJTZXQsIG5pZ2h0KSB7DQogICAgICAgIHdoZW4gew0KICAgICAgICAgICAgIWlzU2VtZXN0ZXJTZXQgLT4gbGlzdE9mKCLov5jmsqHorr7lvIDlrabml7bpl7Tlk6YiLCAi54K55bem5LiK6KeS5Y676K6+572u5ZCnIiwgIuaRuOaRuOWltuibmX4iKQ0KICAgICAgICAgICAgdG9kYXlDb3Vyc2VDb3VudCA8PSAwIC0+IGxpc3RPZigi5LuK5aSp5rKh6K++77yM5pG46bG877yBIiwgIuiusOW+l+WWneawtOS8keaBryIsICLnrKwgJHtjdXJyZW50V2VlayA/OiAxfSDlkajllaYiKQ0KICAgICAgICAgICAgbmlnaHQgLT4gbGlzdE9mKA0KICAgICAgICAgICAgICAgICLku4rlpKnmnIkgJHRvZGF5Q291cnNlQ291bnQg6IqC6K++5ZOmIiwNCiAgICAgICAgICAgICAgICAi56ysICR7Y3VycmVudFdlZWsgPzogMX0g5ZGo5Yqg5rK577yBIiwNCiAgICAgICAgICAgICAgICAi5Zuw5LqG4oCm5pma5a6J77yM5pep54K5552hIiwNCiAgICAgICAgICAgICkNCiAgICAgICAgICAgIGVsc2UgLT4gbGlzdE9mKA0KICAgICAgICAgICAgICAgICLku4rlpKnmnIkgJHRvZGF5Q291cnNlQ291bnQg6IqC6K++5ZOmIiwNCiAgICAgICAgICAgICAgICAi56ysICR7Y3VycmVudFdlZWsgPzogMX0g5ZGo5Yqg5rK577yBIiwNCiAgICAgICAgICAgICAgICAi5o+Q5YmN5Y675pWZ5a6k5Yir6L+f5YiwfiIsDQogICAgICAgICAgICAgICAgIuS4i+ivvuiusOW+l+WkmuWWneawtCIsDQogICAgICAgICAgICApDQogICAgICAgIH0NCiAgICB9DQoNCiAgICAvLyDliqjkvZzosIPluqbvvJrmr48gMyDnp5LmjaLkuIDkuKrvvIzlgbblsJTotbDliqgNCiAgICBMYXVuY2hlZEVmZmVjdChjb2xsYXBzZWQsIGlzRHJhZ2dpbmcsIGFjdGlvblRpY2spIHsNCiAgICAgICAgaWYgKGNvbGxhcHNlZCB8fCBpc0RyYWdnaW5nKSByZXR1cm5ATGF1bmNoZWRFZmZlY3QNCiAgICAgICAgZGVsYXkoMzAwMEwpDQogICAgICAgIHZhbCBwb29sID0gbGlzdE9mKA0KICAgICAgICAgICAgUGV0QWN0aW9uLklETEUsIFBldEFjdGlvbi5XQUxLLCBQZXRBY3Rpb24uSlVNUCwgUGV0QWN0aW9uLlNQSU4sDQogICAgICAgICAgICBQZXRBY3Rpb24uU0hBS0UsIFBldEFjdGlvbi5TUVVBVCwgUGV0QWN0aW9uLldBVkUsIFBldEFjdGlvbi5XQUxLLA0KICAgICAgICApDQogICAgICAgIHZhbCBuZXh0ID0gcG9vbC5yYW5kb20oKQ0KICAgICAgICBhY3Rpb24gPSBuZXh0DQogICAgICAgIGFjdGlvblRpY2sgKz0gMQ0KICAgICAgICBpZiAobmV4dCA9PSBQZXRBY3Rpb24uV0FMSykgew0KICAgICAgICAgICAgdmFsIHRhcmdldHMgPSBsaXN0T2YoLTcwZiwgLTE4ZiwgLTExMGYsIDZmLCAtNDBmKQ0KICAgICAgICAgICAgdmFsIHRhcmdldCA9IHRhcmdldHMucmFuZG9tKCkNCiAgICAgICAgICAgIGZhY2luZyA9IGlmICh0YXJnZXQgPCB3YWxrWCkgLTFmIGVsc2UgMWYNCiAgICAgICAgICAgIHdhbGtYID0gdGFyZ2V0DQogICAgICAgICAgICBwb3NlSW5kZXggPSAocG9zZUluZGV4ICsgMSkgJSBwb3Nlcy5zaXplDQogICAgICAgIH0NCiAgICAgICAgbGFzdEFjdGlvbkF0ID0ga290bGluLnRpbWUuQ2xvY2suU3lzdGVtLm5vdygpLnRvRXBvY2hNaWxsaXNlY29uZHMoKQ0KICAgIH0NCg0KICAgIC8vIOWKqOS9nOaMgee7reS4gOauteaXtumXtOWQjuWbnuWIsOWPkeWRhg0KICAgIExhdW5jaGVkRWZmZWN0KGFjdGlvbiwgYWN0aW9uVGljaykgew0KICAgICAgICBpZiAoYWN0aW9uID09IFBldEFjdGlvbi5JRExFKSByZXR1cm5ATGF1bmNoZWRFZmZlY3QNCiAgICAgICAgdmFsIGhvbGQgPSB3aGVuIChhY3Rpb24pIHsNCiAgICAgICAgICAgIFBldEFjdGlvbi5TUElOIC0+IDkwMEwNCiAgICAgICAgICAgIFBldEFjdGlvbi5KVU1QIC0+IDQwMEwNCiAgICAgICAgICAgIFBldEFjdGlvbi5TSEFLRSAtPiA2MDBMDQogICAgICAgICAgICBlbHNlIC0+IDE1MDBMDQogICAgICAgIH0NCiAgICAgICAgZGVsYXkoaG9sZCkNCiAgICAgICAgaWYgKGFjdGlvbiAhPSBQZXRBY3Rpb24uV0FMSykgYWN0aW9uID0gUGV0QWN0aW9uLklETEUNCiAgICB9DQoNCiAgICAvLyDkuYXlnZDkuI3liqgg4oaSIOi6uuW5s+edoeiniQ0KICAgIExhdW5jaGVkRWZmZWN0KFVuaXQpIHsNCiAgICAgICAgd2hpbGUgKHRydWUpIHsNCiAgICAgICAgICAgIGRlbGF5KDUwMDBMKQ0KICAgICAgICAgICAgdmFsIGlkbGUgPSBrb3RsaW4udGltZS5DbG9jay5TeXN0ZW0ubm93KCkudG9FcG9jaE1pbGxpc2Vjb25kcygpIC0gbGFzdEFjdGlvbkF0DQogICAgICAgICAgICBpZiAoaWRsZSA+IDQ1XzAwMCAmJiAhaXNEcmFnZ2luZykgYWN0aW9uID0gUGV0QWN0aW9uLkxJRQ0KICAgICAgICB9DQogICAgfQ0KDQogICAgTGF1bmNoZWRFZmZlY3Qoc2hvd0hlYXJ0KSB7DQogICAgICAgIGlmIChzaG93SGVhcnQpIHsNCiAgICAgICAgICAgIGRlbGF5KDEwMDBMKQ0KICAgICAgICAgICAgc2hvd0hlYXJ0ID0gZmFsc2UNCiAgICAgICAgfQ0KICAgIH0NCiAgICBMYXVuY2hlZEVmZmVjdChidWJibGVPdmVycmlkZSkgew0KICAgICAgICBpZiAoYnViYmxlT3ZlcnJpZGUgIT0gbnVsbCkgew0KICAgICAgICAgICAgZGVsYXkoMjIwMEwpDQogICAgICAgICAgICBidWJibGVPdmVycmlkZSA9IG51bGwNCiAgICAgICAgfQ0KICAgIH0NCg0KICAgIC8vIOWKqOS9nCDihpIg6KeG6KeJ5Y+C5pWwDQogICAgdmFsIHRhcmdldFJvdGF0aW9uID0gd2hlbiAoYWN0aW9uKSB7DQogICAgICAgIFBldEFjdGlvbi5TUElOIC0+IDM2MGYNCiAgICAgICAgUGV0QWN0aW9uLlNIQUtFIC0+IDE0Zg0KICAgICAgICBQZXRBY3Rpb24uV0FWRSAtPiA4Zg0KICAgICAgICBQZXRBY3Rpb24uTElFIC0+IDkwZg0KICAgICAgICBlbHNlIC0+IDBmDQogICAgfQ0KICAgIHZhbCB0YXJnZXRTY2FsZVkgPSB3aGVuIChhY3Rpb24pIHsNCiAgICAgICAgUGV0QWN0aW9uLlNRVUFUIC0+IDAuODJmDQogICAgICAgIFBldEFjdGlvbi5KVU1QIC0+IDAuOTJmDQogICAgICAgIFBldEFjdGlvbi5MSUUgLT4gMC45NWYNCiAgICAgICAgZWxzZSAtPiAxZg0KICAgIH0NCiAgICB2YWwgdGFyZ2V0U2NhbGVYID0gd2hlbiAoYWN0aW9uKSB7DQogICAgICAgIFBldEFjdGlvbi5TUVVBVCAtPiAxLjE0Zg0KICAgICAgICBQZXRBY3Rpb24uSlVNUCAtPiAxLjA2Zg0KICAgICAgICBlbHNlIC0+IDFmDQogICAgfQ0KICAgIHZhbCB0YXJnZXRPZmZzZXRZID0gd2hlbiAoYWN0aW9uKSB7DQogICAgICAgIFBldEFjdGlvbi5KVU1QIC0+IC0xNmYNCiAgICAgICAgUGV0QWN0aW9uLkxJRSAtPiAyNmYNCiAgICAgICAgUGV0QWN0aW9uLlNRVUFUIC0+IDZmDQogICAgICAgIGVsc2UgLT4gMGYNCiAgICB9DQoNCiAgICB2YWwgcm90YXRpb24gYnkgYW5pbWF0ZUZsb2F0QXNTdGF0ZSgNCiAgICAgICAgdGFyZ2V0VmFsdWUgPSBpZiAoYWN0aW9uID09IFBldEFjdGlvbi5TSEFLRSkgKGlmIChhY3Rpb25UaWNrICUgMiA9PSAwKSAxNGYgZWxzZSAtMTRmKSBlbHNlIHRhcmdldFJvdGF0aW9uLA0KICAgICAgICBhbmltYXRpb25TcGVjID0gaWYgKGFjdGlvbiA9PSBQZXRBY3Rpb24uU1BJTikgdHdlZW4oOTAwLCBlYXNpbmcgPSBGYXN0T3V0U2xvd0luRWFzaW5nKSBlbHNlIHNwcmluZyhkYW1waW5nUmF0aW8gPSAwLjVmLCBzdGlmZm5lc3MgPSBTcHJpbmcuU3RpZmZuZXNzTWVkaXVtKSwNCiAgICAgICAgbGFiZWwgPSAicGV0LXJvdGF0aW9uIg0KICAgICkNCiAgICB2YWwgc2NhbGVZIGJ5IGFuaW1hdGVGbG9hdEFzU3RhdGUodGFyZ2V0U2NhbGVZLCBzcHJpbmcoZGFtcGluZ1JhdGlvID0gMC40NWYpLCBsYWJlbCA9ICJwZXQtc2NhbGVZIikNCiAgICB2YWwgc2NhbGVYIGJ5IGFuaW1hdGVGbG9hdEFzU3RhdGUodGFyZ2V0U2NhbGVYLCBzcHJpbmcoZGFtcGluZ1JhdGlvID0gMC40NWYpLCBsYWJlbCA9ICJwZXQtc2NhbGVYIikNCiAgICB2YWwgb2Zmc2V0WSBieSBhbmltYXRlRmxvYXRBc1N0YXRlKHRhcmdldE9mZnNldFksIHNwcmluZyhkYW1waW5nUmF0aW8gPSAwLjVmLCBzdGlmZm5lc3MgPSBTcHJpbmcuU3RpZmZuZXNzTWVkaXVtTG93KSwgbGFiZWwgPSAicGV0LW9mZnNldFkiKQ0KICAgIHZhbCB3YWxrIGJ5IGFuaW1hdGVGbG9hdEFzU3RhdGUod2Fsa1gsIHR3ZWVuKDE1MDAsIGVhc2luZyA9IEZhc3RPdXRTbG93SW5FYXNpbmcpLCBsYWJlbCA9ICJwZXQtd2FsayIpDQoNCiAgICB2YWwgYnJlYXRoZSBieSByZW1lbWJlckluZmluaXRlVHJhbnNpdGlvbihsYWJlbCA9ICJwZXQtYnJlYXRoZSIpLmFuaW1hdGVGbG9hdCgNCiAgICAgICAgaW5pdGlhbFZhbHVlID0gLTEuNWYsDQogICAgICAgIHRhcmdldFZhbHVlID0gMS41ZiwNCiAgICAgICAgYW5pbWF0aW9uU3BlYyA9IGluZmluaXRlUmVwZWF0YWJsZSh0d2VlbigxNjAwLCBlYXNpbmcgPSBGYXN0T3V0U2xvd0luRWFzaW5nKSwgUmVwZWF0TW9kZS5SZXZlcnNlKSwNCiAgICAgICAgbGFiZWwgPSAicGV0LWJyZWF0aGUtdmFsdWUiLA0KICAgICkNCg0KICAgIGlmIChjb2xsYXBzZWQpIHsNCiAgICAgICAgU3VyZmFjZSgNCiAgICAgICAgICAgIG1vZGlmaWVyID0gbW9kaWZpZXINCiAgICAgICAgICAgICAgICAudGVzdFRhZyhTY2hlZHVsZVBldFRlc3RUYWdzLkNPTExBUFNFRF9QSUxMKQ0KICAgICAgICAgICAgICAgIC5jb21iaW5lZENsaWNrYWJsZShvbkNsaWNrID0geyBjb2xsYXBzZWQgPSBmYWxzZSB9LCBvbkxvbmdDbGljayA9IHsgY29sbGFwc2VkID0gZmFsc2UgfSksDQogICAgICAgICAgICBzaGFwZSA9IFJvdW5kZWRDb3JuZXJTaGFwZSg1MCksDQogICAgICAgICAgICBjb2xvciA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUuc3VyZmFjZUNvbnRhaW5lckhpZ2gsDQogICAgICAgICAgICBzaGFkb3dFbGV2YXRpb24gPSA2LmRwDQogICAgICAgICkgew0KICAgICAgICAgICAgVGV4dCgNCiAgICAgICAgICAgICAgICAi8J+QuCDlpbbom5kiLA0KICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIucGFkZGluZyhob3Jpem9udGFsID0gMTQuZHAsIHZlcnRpY2FsID0gOC5kcCksDQogICAgICAgICAgICAgICAgZm9udFNpemUgPSAxMi5zcCwNCiAgICAgICAgICAgICAgICBmb250V2VpZ2h0ID0gRm9udFdlaWdodC5TZW1pQm9sZA0KICAgICAgICAgICAgKQ0KICAgICAgICB9DQogICAgICAgIHJldHVybg0KICAgIH0NCg0KICAgIEJveChtb2RpZmllciA9IG1vZGlmaWVyLnRlc3RUYWcoU2NoZWR1bGVQZXRUZXN0VGFncy5PVkVSTEFZKSkgew0KICAgICAgICBDb2x1bW4oDQogICAgICAgICAgICBob3Jpem9udGFsQWxpZ25tZW50ID0gQWxpZ25tZW50LkNlbnRlckhvcml6b250YWxseSwNCiAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXINCiAgICAgICAgICAgICAgICAub2Zmc2V0IHsgSW50T2Zmc2V0KCh3YWxrICsgZHJhZ1gpLnJvdW5kVG9JbnQoKSwgKG9mZnNldFkgKyBkcmFnWSkucm91bmRUb0ludCgpKSB9DQogICAgICAgICAgICAgICAgLnBvaW50ZXJJbnB1dChVbml0KSB7DQogICAgICAgICAgICAgICAgICAgIGRldGVjdERyYWdHZXN0dXJlcygNCiAgICAgICAgICAgICAgICAgICAgICAgIG9uRHJhZ1N0YXJ0ID0geyBpc0RyYWdnaW5nID0gdHJ1ZSB9LA0KICAgICAgICAgICAgICAgICAgICAgICAgb25EcmFnRW5kID0geyBpc0RyYWdnaW5nID0gZmFsc2U7IGFjdGlvbiA9IFBldEFjdGlvbi5KVU1QIH0sDQogICAgICAgICAgICAgICAgICAgICAgICBvbkRyYWdDYW5jZWwgPSB7IGlzRHJhZ2dpbmcgPSBmYWxzZSB9LA0KICAgICAgICAgICAgICAgICAgICApIHsgY2hhbmdlLCBhbW91bnQgLT4NCiAgICAgICAgICAgICAgICAgICAgICAgIGNoYW5nZS5jb25zdW1lKCkNCiAgICAgICAgICAgICAgICAgICAgICAgIGRyYWdYICs9IGFtb3VudC54DQogICAgICAgICAgICAgICAgICAgICAgICBkcmFnWSArPSBhbW91bnQueQ0KICAgICAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgICAgIC5jb21iaW5lZENsaWNrYWJsZSgNCiAgICAgICAgICAgICAgICAgICAgb25DbGljayA9IHsNCiAgICAgICAgICAgICAgICAgICAgICAgIGxhc3RBY3Rpb25BdCA9IGtvdGxpbi50aW1lLkNsb2NrLlN5c3RlbS5ub3coKS50b0Vwb2NoTWlsbGlzZWNvbmRzKCkNCiAgICAgICAgICAgICAgICAgICAgICAgIGxpbmVJbmRleCA9IChsaW5lSW5kZXggKyAxKSAlIGxpbmVzLnNpemUNCiAgICAgICAgICAgICAgICAgICAgICAgIHBvc2VJbmRleCA9IChwb3NlSW5kZXggKyAxKSAlIHBvc2VzLnNpemUNCiAgICAgICAgICAgICAgICAgICAgICAgIGJ1YmJsZU92ZXJyaWRlID0gbnVsbA0KICAgICAgICAgICAgICAgICAgICAgICAgYWN0aW9uID0gbGlzdE9mKA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIFBldEFjdGlvbi5KVU1QLCBQZXRBY3Rpb24uU1BJTiwgUGV0QWN0aW9uLlNIQUtFLA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIFBldEFjdGlvbi5TUVVBVCwgUGV0QWN0aW9uLldBVkUsIFBldEFjdGlvbi5KVU1QLA0KICAgICAgICAgICAgICAgICAgICAgICAgKS5yYW5kb20oKQ0KICAgICAgICAgICAgICAgICAgICAgICAgYWN0aW9uVGljayArPSAxDQogICAgICAgICAgICAgICAgICAgIH0sDQogICAgICAgICAgICAgICAgICAgIG9uRG91YmxlQ2xpY2sgPSB7DQogICAgICAgICAgICAgICAgICAgICAgICBoZWFydFRpY2sgKz0gMQ0KICAgICAgICAgICAgICAgICAgICAgICAgc2hvd0hlYXJ0ID0gdHJ1ZQ0KICAgICAgICAgICAgICAgICAgICAgICAgYnViYmxlT3ZlcnJpZGUgPSAi5Zi/5Zi/fiINCiAgICAgICAgICAgICAgICAgICAgICAgIGFjdGlvbiA9IFBldEFjdGlvbi5TUElODQogICAgICAgICAgICAgICAgICAgICAgICBhY3Rpb25UaWNrICs9IDENCiAgICAgICAgICAgICAgICAgICAgfSwNCiAgICAgICAgICAgICAgICAgICAgb25Mb25nQ2xpY2sgPSB7IGNvbGxhcHNlZCA9IHRydWUgfSwNCiAgICAgICAgICAgICAgICApLA0KICAgICAgICApIHsNCiAgICAgICAgICAgIC8vIOawlOazoeS4jeWPguS4jue/u+i9rO+8jOawuOi/nOaYr+ato+WQkeaWh+Wtlw0KICAgICAgICAgICAgQm94KA0KICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXINCiAgICAgICAgICAgICAgICAgICAgLnRlc3RUYWcoU2NoZWR1bGVQZXRUZXN0VGFncy5CVUJCTEUpDQogICAgICAgICAgICAgICAgICAgIC5zaGFkb3coMy5kcCwgUm91bmRlZENvcm5lclNoYXBlKDEyLmRwKSkNCiAgICAgICAgICAgICAgICAgICAgLmJhY2tncm91bmQoTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5zdXJmYWNlLCBSb3VuZGVkQ29ybmVyU2hhcGUoMTIuZHApKQ0KICAgICAgICAgICAgICAgICAgICAucGFkZGluZyhob3Jpem9udGFsID0gOS5kcCwgdmVydGljYWwgPSA0LmRwKQ0KICAgICAgICAgICAgKSB7DQogICAgICAgICAgICAgICAgVGV4dCgNCiAgICAgICAgICAgICAgICAgICAgd2hlbiB7DQogICAgICAgICAgICAgICAgICAgICAgICBhY3Rpb24gPT0gUGV0QWN0aW9uLkxJRSAtPiAiWnp64oCmIg0KICAgICAgICAgICAgICAgICAgICAgICAgZWxzZSAtPiBidWJibGVPdmVycmlkZSA/OiBsaW5lc1tsaW5lSW5kZXhdDQogICAgICAgICAgICAgICAgICAgIH0sDQogICAgICAgICAgICAgICAgICAgIGZvbnRTaXplID0gMTAuc3AsDQogICAgICAgICAgICAgICAgICAgIGZvbnRXZWlnaHQgPSBGb250V2VpZ2h0Lk1lZGl1bSwNCiAgICAgICAgICAgICAgICAgICAgY29sb3IgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLm9uU3VyZmFjZQ0KICAgICAgICAgICAgICAgICkNCiAgICAgICAgICAgIH0NCg0KICAgICAgICAgICAgQm94KGNvbnRlbnRBbGlnbm1lbnQgPSBBbGlnbm1lbnQuQ2VudGVyKSB7DQogICAgICAgICAgICAgICAgQm94KA0KICAgICAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLmdyYXBoaWNzTGF5ZXIgew0KICAgICAgICAgICAgICAgICAgICAgICAgdmFsIHN4ID0gZmFjaW5nICogc2NhbGVYDQogICAgICAgICAgICAgICAgICAgICAgICB0aGlzLnNjYWxlWCA9IHN4DQogICAgICAgICAgICAgICAgICAgICAgICB0aGlzLnNjYWxlWSA9IHNjYWxlWQ0KICAgICAgICAgICAgICAgICAgICAgICAgcm90YXRpb25aID0gcm90YXRpb24NCiAgICAgICAgICAgICAgICAgICAgICAgIHRyYW5zZm9ybU9yaWdpbiA9IGFuZHJvaWR4LmNvbXBvc2UudWkuZ3JhcGhpY3MuVHJhbnNmb3JtT3JpZ2luKDAuNWYsIDAuODVmKQ0KICAgICAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgKSB7DQogICAgICAgICAgICAgICAgICAgIHZhbCBpbWFnZU1vZGlmaWVyID0gTW9kaWZpZXINCiAgICAgICAgICAgICAgICAgICAgICAgIC5zaXplKDkyLmRwKQ0KICAgICAgICAgICAgICAgICAgICAgICAgLm9mZnNldCh5ID0gYnJlYXRoZS5kcCkNCiAgICAgICAgICAgICAgICAgICAgICAgIC50ZXN0VGFnKFNjaGVkdWxlUGV0VGVzdFRhZ3MuQVZBVEFSKQ0KICAgICAgICAgICAgICAgICAgICBpZiAoY3VzdG9tSW1hZ2UgIT0gbnVsbCkgew0KICAgICAgICAgICAgICAgICAgICAgICAgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLkltYWdlKA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIGJpdG1hcCA9IGN1c3RvbUltYWdlLA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNvbnRlbnREZXNjcmlwdGlvbiA9IG51bGwsDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgY29udGVudFNjYWxlID0gQ29udGVudFNjYWxlLkZpdCwNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBtb2RpZmllciA9IGltYWdlTW9kaWZpZXINCiAgICAgICAgICAgICAgICAgICAgICAgICkNCiAgICAgICAgICAgICAgICAgICAgfSBlbHNlIHsNCiAgICAgICAgICAgICAgICAgICAgICAgIGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5JbWFnZSgNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBwYWludGVyID0gcGFpbnRlclJlc291cmNlKHBvc2VzW3Bvc2VJbmRleF0pLA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNvbnRlbnREZXNjcmlwdGlvbiA9IG51bGwsDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgY29udGVudFNjYWxlID0gQ29udGVudFNjYWxlLkZpdCwNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBtb2RpZmllciA9IGltYWdlTW9kaWZpZXINCiAgICAgICAgICAgICAgICAgICAgICAgICkNCiAgICAgICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgICAgIH0NCg0KICAgICAgICAgICAgICAgIGlmIChzaG93SGVhcnQpIHsNCiAgICAgICAgICAgICAgICAgICAgVGV4dCgNCiAgICAgICAgICAgICAgICAgICAgICAgICLinaTvuI8iLA0KICAgICAgICAgICAgICAgICAgICAgICAgZm9udFNpemUgPSAxNi5zcCwNCiAgICAgICAgICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXINCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAudGVzdFRhZyhTY2hlZHVsZVBldFRlc3RUYWdzLkhFQVJUKQ0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIC5vZmZzZXQoeCA9ICgxOCArIGhlYXJ0VGljayAqIDIpLmRwLCB5ID0gKC01MiAtIGhlYXJ0VGljayAqIDIpLmRwKQ0KICAgICAgICAgICAgICAgICAgICApDQogICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgfQ0KDQogICAgICAgICAgICAvLyDokL3lnLDpmLTlvbHvvJrliqjkvZzov5vooYzml7bnvKnlsI8NCiAgICAgICAgICAgIEJveCgNCiAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyDQogICAgICAgICAgICAgICAgICAgIC5ncmFwaGljc0xheWVyIHsNCiAgICAgICAgICAgICAgICAgICAgICAgIHZhbCBzID0gd2hlbiAoYWN0aW9uKSB7DQogICAgICAgICAgICAgICAgICAgICAgICAgICAgUGV0QWN0aW9uLkpVTVAgLT4gMC43Zg0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIFBldEFjdGlvbi5MSUUgLT4gMS4xNWYNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBlbHNlIC0+IDFmDQogICAgICAgICAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgICAgICAgICB0aGlzLnNjYWxlWCA9IHMNCiAgICAgICAgICAgICAgICAgICAgICAgIHRoaXMuc2NhbGVZID0gcw0KICAgICAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgICAgIC5zaXplKHdpZHRoID0gNDYuZHAsIGhlaWdodCA9IDguZHApDQogICAgICAgICAgICAgICAgICAgIC5iYWNrZ3JvdW5kKENvbG9yKDB4MUEwMDAwMDApLCBSb3VuZGVkQ29ybmVyU2hhcGUoNTApKQ0KICAgICAgICAgICAgKQ0KICAgICAgICB9DQogICAgfQ0KfQ0K
+package com.xingheyuzhuan.shiguangschedule.ui.schedule.components
+
+import androidx.compose.animation.core.FastOutSlowInEasing
+import androidx.compose.animation.core.RepeatMode
+import androidx.compose.animation.core.Spring
+import androidx.compose.animation.core.spring
+import androidx.compose.animation.core.animateFloat
+import androidx.compose.animation.core.animateFloatAsState
+import androidx.compose.animation.core.rememberInfiniteTransition
+import androidx.compose.animation.core.tween
+import androidx.compose.foundation.ExperimentalFoundationApi
+import androidx.compose.foundation.background
+import androidx.compose.foundation.combinedClickable
+import androidx.compose.foundation.gestures.detectDragGestures
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.offset
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Surface
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.shadow
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.input.pointer.pointerInput
+import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.IntOffset
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import com.xingheyuzhuan.shiguangschedule.ui.campus.device.loadPetImage
+import kotlinx.coroutines.delay
+import androidx.compose.animation.core.infiniteRepeatable
+import kotlinx.datetime.toLocalDateTime
+import kotlinx.datetime.TimeZone
+import org.jetbrains.compose.resources.painterResource
+import shiguangschedule.shared.generated.resources.Res
+import shiguangschedule.shared.generated.resources.pet_peace
+import shiguangschedule.shared.generated.resources.pet_stand
+import shiguangschedule.shared.generated.resources.pet_wave
+import kotlin.math.roundToInt
+
+private fun currentHour(): Int =
+    kotlin.time.Clock.System.now()
+        .toLocalDateTime(kotlinx.datetime.TimeZone.of("Asia/Shanghai")).hour
+
+internal object SchedulePetTestTags {
+    const val OVERLAY = "schedule_pet_overlay"
+    const val AVATAR = "schedule_pet_avatar"
+    const val BUBBLE = "schedule_pet_bubble"
+    const val HEART = "schedule_pet_heart"
+    const val COLLAPSED_PILL = "schedule_pet_collapsed_pill"
+}
+
+/** 同一个形象能演的动作，靠旋转/压扁/位移组合出来。 */
+private enum class PetAction(val label: String) {
+    IDLE("发呆"),
+    WALK("散步"),
+    JUMP("蹦一下"),
+    SPIN("转圈"),
+    SHAKE("抖一抖"),
+    SQUAT("蹲下"),
+    LIE("躺平"),
+    WAVE("招手"),
+}
+
+/**
+ * 课表页的奶蛙挂件。
+ *
+ * 只有一张形象图，靠 Canvas 变换演出 8 种动作：
+ * 散步、蹦跳、转圈、抖一抖、蹲下、躺平、招手、发呆。
+ * 单击换台词并随机触发一个动作，双击飘心，长按收起。
+ */
+@OptIn(ExperimentalFoundationApi::class)
+@Composable
+internal fun SchedulePetOverlay(
+    currentWeek: Int?,
+    todayCourseCount: Int,
+    isSemesterSet: Boolean,
+    modifier: Modifier = Modifier,
+) {
+    val customImage = remember(Unit) { loadPetImage() }
+    var poseIndex by remember { mutableStateOf(0) }
+    var lineIndex by remember { mutableStateOf(0) }
+    var collapsed by remember { mutableStateOf(false) }
+    var isDragging by remember { mutableStateOf(false) }
+    var dragX by remember { mutableStateOf(0f) }
+    var dragY by remember { mutableStateOf(0f) }
+    var walkX by remember { mutableStateOf(0f) }
+    var facing by remember { mutableStateOf(1f) }
+    var action by remember { mutableStateOf(PetAction.IDLE) }
+    var actionTick by remember { mutableStateOf(0) }
+    var showHeart by remember { mutableStateOf(false) }
+    var heartTick by remember { mutableStateOf(0) }
+    var bubbleOverride by remember { mutableStateOf<String?>(null) }
+    var lastActionAt by remember { mutableStateOf(kotlin.time.Clock.System.now().toEpochMilliseconds()) }
+
+    // 每 60 秒对一次表：跨过 23 点 / 6 点不用重启 App 也能自动切换语气
+    var nowHour by remember { mutableStateOf(currentHour()) }
+    LaunchedEffect(Unit) {
+        while (true) {
+            nowHour = currentHour()
+            delay(60_000L)
+        }
+    }
+    val night = nowHour >= 23 || nowHour < 6
+    val poses = remember {
+        listOf(Res.drawable.pet_peace, Res.drawable.pet_stand, Res.drawable.pet_wave)
+    }
+    val lines = remember(currentWeek, todayCourseCount, isSemesterSet, night) {
+        when {
+            !isSemesterSet -> listOf("还没设开学时间哦", "点左上角去设置吧", "摸摸奶蛙~")
+            todayCourseCount <= 0 -> listOf("今天没课，摸鱼！", "记得喝水休息", "第 ${currentWeek ?: 1} 周啦")
+            night -> listOf(
+                "今天有 $todayCourseCount 节课哦",
+                "第 ${currentWeek ?: 1} 周加油！",
+                "困了…晚安，早点睡",
+            )
+            else -> listOf(
+                "今天有 $todayCourseCount 节课哦",
+                "第 ${currentWeek ?: 1} 周加油！",
+                "提前去教室别迟到~",
+                "下课记得多喝水",
+            )
+        }
+    }
+
+    // 动作调度：每 3 秒换一个，偶尔走动
+    LaunchedEffect(collapsed, isDragging, actionTick) {
+        if (collapsed || isDragging) return@LaunchedEffect
+        delay(3000L)
+        val pool = listOf(
+            PetAction.IDLE, PetAction.WALK, PetAction.JUMP, PetAction.SPIN,
+            PetAction.SHAKE, PetAction.SQUAT, PetAction.WAVE, PetAction.WALK,
+        )
+        val next = pool.random()
+        action = next
+        actionTick += 1
+        if (next == PetAction.WALK) {
+            val targets = listOf(-70f, -18f, -110f, 6f, -40f)
+            val target = targets.random()
+            facing = if (target < walkX) -1f else 1f
+            walkX = target
+            poseIndex = (poseIndex + 1) % poses.size
+        }
+        lastActionAt = kotlin.time.Clock.System.now().toEpochMilliseconds()
+    }
+
+    // 动作持续一段时间后回到发呆
+    LaunchedEffect(action, actionTick) {
+        if (action == PetAction.IDLE) return@LaunchedEffect
+        val hold = when (action) {
+            PetAction.SPIN -> 900L
+            PetAction.JUMP -> 400L
+            PetAction.SHAKE -> 600L
+            else -> 1500L
+        }
+        delay(hold)
+        if (action != PetAction.WALK) action = PetAction.IDLE
+    }
+
+    // 久坐不动 → 躺平睡觉
+    LaunchedEffect(Unit) {
+        while (true) {
+            delay(5000L)
+            val idle = kotlin.time.Clock.System.now().toEpochMilliseconds() - lastActionAt
+            if (idle > 45_000 && !isDragging) action = PetAction.LIE
+        }
+    }
+
+    LaunchedEffect(showHeart) {
+        if (showHeart) {
+            delay(1000L)
+            showHeart = false
+        }
+    }
+    LaunchedEffect(bubbleOverride) {
+        if (bubbleOverride != null) {
+            delay(2200L)
+            bubbleOverride = null
+        }
+    }
+
+    // 动作 → 视觉参数
+    val targetRotation = when (action) {
+        PetAction.SPIN -> 360f
+        PetAction.SHAKE -> 14f
+        PetAction.WAVE -> 8f
+        PetAction.LIE -> 90f
+        else -> 0f
+    }
+    val targetScaleY = when (action) {
+        PetAction.SQUAT -> 0.82f
+        PetAction.JUMP -> 0.92f
+        PetAction.LIE -> 0.95f
+        else -> 1f
+    }
+    val targetScaleX = when (action) {
+        PetAction.SQUAT -> 1.14f
+        PetAction.JUMP -> 1.06f
+        else -> 1f
+    }
+    val targetOffsetY = when (action) {
+        PetAction.JUMP -> -16f
+        PetAction.LIE -> 26f
+        PetAction.SQUAT -> 6f
+        else -> 0f
+    }
+
+    val rotation by animateFloatAsState(
+        targetValue = if (action == PetAction.SHAKE) (if (actionTick % 2 == 0) 14f else -14f) else targetRotation,
+        animationSpec = if (action == PetAction.SPIN) tween(900, easing = FastOutSlowInEasing) else spring(dampingRatio = 0.5f, stiffness = Spring.StiffnessMedium),
+        label = "pet-rotation"
+    )
+    val scaleY by animateFloatAsState(targetScaleY, spring(dampingRatio = 0.45f), label = "pet-scaleY")
+    val scaleX by animateFloatAsState(targetScaleX, spring(dampingRatio = 0.45f), label = "pet-scaleX")
+    val offsetY by animateFloatAsState(targetOffsetY, spring(dampingRatio = 0.5f, stiffness = Spring.StiffnessMediumLow), label = "pet-offsetY")
+    val walk by animateFloatAsState(walkX, tween(1500, easing = FastOutSlowInEasing), label = "pet-walk")
+
+    val breathe by rememberInfiniteTransition(label = "pet-breathe").animateFloat(
+        initialValue = -1.5f,
+        targetValue = 1.5f,
+        animationSpec = infiniteRepeatable(tween(1600, easing = FastOutSlowInEasing), RepeatMode.Reverse),
+        label = "pet-breathe-value",
+    )
+
+    if (collapsed) {
+        Surface(
+            modifier = modifier
+                .testTag(SchedulePetTestTags.COLLAPSED_PILL)
+                .combinedClickable(onClick = { collapsed = false }, onLongClick = { collapsed = false }),
+            shape = RoundedCornerShape(50),
+            color = MaterialTheme.colorScheme.surfaceContainerHigh,
+            shadowElevation = 6.dp
+        ) {
+            Text(
+                "🐸 奶蛙",
+                modifier = Modifier.padding(horizontal = 14.dp, vertical = 8.dp),
+                fontSize = 12.sp,
+                fontWeight = FontWeight.SemiBold
+            )
+        }
+        return
+    }
+
+    Box(modifier = modifier.testTag(SchedulePetTestTags.OVERLAY)) {
+        Column(
+            horizontalAlignment = Alignment.CenterHorizontally,
+            modifier = Modifier
+                .offset { IntOffset((walk + dragX).roundToInt(), (offsetY + dragY).roundToInt()) }
+                .pointerInput(Unit) {
+                    detectDragGestures(
+                        onDragStart = { isDragging = true },
+                        onDragEnd = { isDragging = false; action = PetAction.JUMP },
+                        onDragCancel = { isDragging = false },
+                    ) { change, amount ->
+                        change.consume()
+                        dragX += amount.x
+                        dragY += amount.y
+                    }
+                }
+                .combinedClickable(
+                    onClick = {
+                        lastActionAt = kotlin.time.Clock.System.now().toEpochMilliseconds()
+                        lineIndex = (lineIndex + 1) % lines.size
+                        poseIndex = (poseIndex + 1) % poses.size
+                        bubbleOverride = null
+                        action = listOf(
+                            PetAction.JUMP, PetAction.SPIN, PetAction.SHAKE,
+                            PetAction.SQUAT, PetAction.WAVE, PetAction.JUMP,
+                        ).random()
+                        actionTick += 1
+                    },
+                    onDoubleClick = {
+                        heartTick += 1
+                        showHeart = true
+                        bubbleOverride = "嘿嘿~"
+                        action = PetAction.SPIN
+                        actionTick += 1
+                    },
+                    onLongClick = { collapsed = true },
+                ),
+        ) {
+            // 气泡不参与翻转，永远是正向文字
+            Box(
+                modifier = Modifier
+                    .testTag(SchedulePetTestTags.BUBBLE)
+                    .shadow(3.dp, RoundedCornerShape(12.dp))
+                    .background(MaterialTheme.colorScheme.surface, RoundedCornerShape(12.dp))
+                    .padding(horizontal = 9.dp, vertical = 4.dp)
+            ) {
+                Text(
+                    when {
+                        action == PetAction.LIE -> "Zzz…"
+                        else -> bubbleOverride ?: lines[lineIndex]
+                    },
+                    fontSize = 10.sp,
+                    fontWeight = FontWeight.Medium,
+                    color = MaterialTheme.colorScheme.onSurface
+                )
+            }
+
+            Box(contentAlignment = Alignment.Center) {
+                Box(
+                    modifier = Modifier.graphicsLayer {
+                        val sx = facing * scaleX
+                        this.scaleX = sx
+                        this.scaleY = scaleY
+                        rotationZ = rotation
+                        transformOrigin = androidx.compose.ui.graphics.TransformOrigin(0.5f, 0.85f)
+                    }
+                ) {
+                    val imageModifier = Modifier
+                        .size(92.dp)
+                        .offset(y = breathe.dp)
+                        .testTag(SchedulePetTestTags.AVATAR)
+                    if (customImage != null) {
+                        androidx.compose.foundation.Image(
+                            bitmap = customImage,
+                            contentDescription = null,
+                            contentScale = ContentScale.Fit,
+                            modifier = imageModifier
+                        )
+                    } else {
+                        androidx.compose.foundation.Image(
+                            painter = painterResource(poses[poseIndex]),
+                            contentDescription = null,
+                            contentScale = ContentScale.Fit,
+                            modifier = imageModifier
+                        )
+                    }
+                }
+
+                if (showHeart) {
+                    Text(
+                        "❤️",
+                        fontSize = 16.sp,
+                        modifier = Modifier
+                            .testTag(SchedulePetTestTags.HEART)
+                            .offset(x = (18 + heartTick * 2).dp, y = (-52 - heartTick * 2).dp)
+                    )
+                }
+            }
+
+            // 落地阴影：动作进行时缩小
+            Box(
+                modifier = Modifier
+                    .graphicsLayer {
+                        val s = when (action) {
+                            PetAction.JUMP -> 0.7f
+                            PetAction.LIE -> 1.15f
+                            else -> 1f
+                        }
+                        this.scaleX = s
+                        this.scaleY = s
+                    }
+                    .size(width = 46.dp, height = 8.dp)
+                    .background(Color(0x1A000000), RoundedCornerShape(50))
+            )
+        }
+    }
+}

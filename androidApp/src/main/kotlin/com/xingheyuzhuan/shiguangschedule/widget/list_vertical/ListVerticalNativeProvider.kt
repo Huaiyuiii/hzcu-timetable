@@ -1,1 +1,43 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLndpZGdldC5saXN0X3ZlcnRpY2FsDQoNCmltcG9ydCBhbmRyb2lkLmFwcHdpZGdldC5BcHBXaWRnZXRNYW5hZ2VyDQppbXBvcnQgYW5kcm9pZC5hcHB3aWRnZXQuQXBwV2lkZ2V0UHJvdmlkZXINCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ29udGV4dA0KaW1wb3J0IGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUud2lkZ2V0LldvcmtNYW5hZ2VySGVscGVyDQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS53aWRnZXQudXBkYXRlQWxsV2lkZ2V0cw0KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5NYWluU2NvcGUNCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMubGF1bmNoDQoNCi8qKg0KICog5Z6C55u05YiX6KGo54mI5bCP57uE5Lu25o6l5pS25ZmoDQogKiDotJ/otKPlk43lupTns7vnu5/liLfmlrDlub/mkq3lubbop6blj5EgTGlzdFZlcnRpY2FsTmF0aXZlUmVuZGVyZXIg6L+b6KGM5riy5p+TDQogKi8NCmNsYXNzIExpc3RWZXJ0aWNhbE5hdGl2ZVByb3ZpZGVyIDogQXBwV2lkZ2V0UHJvdmlkZXIoKSB7DQogICAgcHJpdmF0ZSB2YWwgc2NvcGUgPSBNYWluU2NvcGUoKQ0KDQogICAgLyoqDQogICAgICog5b2T5bCP57uE5Lu26ZyA6KaB5pu05paw5pe26LCD55So77yI57O757uf5a6a5pe25oiW5omL5Yqo6K+35rGC77yJDQogICAgICovDQogICAgb3ZlcnJpZGUgZnVuIG9uVXBkYXRlKGNvbnRleHQ6IENvbnRleHQsIGFwcFdpZGdldE1hbmFnZXI6IEFwcFdpZGdldE1hbmFnZXIsIGFwcFdpZGdldElkczogSW50QXJyYXkpIHsNCiAgICAgICAgc2NvcGUubGF1bmNoIHsNCiAgICAgICAgICAgIHVwZGF0ZUFsbFdpZGdldHMoY29udGV4dCkNCiAgICAgICAgfQ0KICAgIH0NCg0KICAgIC8qKg0KICAgICAqIOW9k+esrOS4gOS4quivpeexu+Wei+eahOWwj+e7hOS7tua3u+WKoOWIsOahjOmdouaXtuiwg+eUqA0KICAgICAqLw0KICAgIG92ZXJyaWRlIGZ1biBvbkVuYWJsZWQoY29udGV4dDogQ29udGV4dCkgew0KICAgICAgICBzdXBlci5vbkVuYWJsZWQoY29udGV4dCkNCiAgICAgICAgLy8g56Gu5L+d5ZCO5Y+w5Lu75Yqh5q2j5Zyo6L+Q6KGMDQogICAgICAgIFdvcmtNYW5hZ2VySGVscGVyLnNjaGVkdWxlUGVyaW9kaWNXb3JrKGNvbnRleHQpDQogICAgfQ0KDQogICAgLyoqDQogICAgICog5b2T6K+l57G75Z6L55qE5pyA5ZCO5LiA5Liq5bCP57uE5Lu25LuO5qGM6Z2i56e76Zmk5pe26LCD55SoDQogICAgICovDQogICAgb3ZlcnJpZGUgZnVuIG9uRGlzYWJsZWQoY29udGV4dDogQ29udGV4dCkgew0KICAgICAgICBzdXBlci5vbkRpc2FibGVkKGNvbnRleHQpDQogICAgICAgIFdvcmtNYW5hZ2VySGVscGVyLmNhbmNlbEFsbFdvcmsoY29udGV4dCkNCiAgICB9DQp9
+package com.xingheyuzhuan.shiguangschedule.widget.list_vertical
+
+import android.appwidget.AppWidgetManager
+import android.appwidget.AppWidgetProvider
+import android.content.Context
+import com.xingheyuzhuan.shiguangschedule.widget.WorkManagerHelper
+import com.xingheyuzhuan.shiguangschedule.widget.updateAllWidgets
+import kotlinx.coroutines.MainScope
+import kotlinx.coroutines.launch
+
+/**
+ * 垂直列表版小组件接收器
+ * 负责响应系统刷新广播并触发 ListVerticalNativeRenderer 进行渲染
+ */
+class ListVerticalNativeProvider : AppWidgetProvider() {
+    private val scope = MainScope()
+
+    /**
+     * 当小组件需要更新时调用（系统定时或手动请求）
+     */
+    override fun onUpdate(context: Context, appWidgetManager: AppWidgetManager, appWidgetIds: IntArray) {
+        scope.launch {
+            updateAllWidgets(context)
+        }
+    }
+
+    /**
+     * 当第一个该类型的小组件添加到桌面时调用
+     */
+    override fun onEnabled(context: Context) {
+        super.onEnabled(context)
+        // 确保后台任务正在运行
+        WorkManagerHelper.schedulePeriodicWork(context)
+    }
+
+    /**
+     * 当该类型的最后一个小组件从桌面移除时调用
+     */
+    override fun onDisabled(context: Context) {
+        super.onDisabled(context)
+        WorkManagerHelper.cancelAllWork(context)
+    }
+}

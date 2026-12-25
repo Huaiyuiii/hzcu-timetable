@@ -1,1 +1,11 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLmNhbXB1cy5kZXZpY2UNCg0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5Db21wb3NhYmxlDQoNCi8qKg0KICog5LuO55u45YaM6YCJ5LiA5byg5Zu+54mH5L2c5Li65a6g54mp5b2i6LGh44CCDQogKg0KICog6L+U5ZueIG51bGwg6KGo56S65bmz5Y+w5LiN5pSv5oyB77yb5Zue6LCD5Y+C5pWw5Li6IHRydWUg6KGo56S65bey5L+d5a2Y5oiQ5Yqf77yI5LiL5qyh57uE5ZCI5Y2z55Sf5pWI77yJ44CCDQogKi8NCkBDb21wb3NhYmxlDQppbnRlcm5hbCBleHBlY3QgZnVuIHJlbWVtYmVyUGV0SW1hZ2VQaWNrZXIob25QaWNrZWQ6IChCb29sZWFuKSAtPiBVbml0KTogKCgpIC0+IFVuaXQpPw0K
+package com.xingheyuzhuan.shiguangschedule.ui.campus.device
+
+import androidx.compose.runtime.Composable
+
+/**
+ * 从相册选一张图片作为宠物形象。
+ *
+ * 返回 null 表示平台不支持；回调参数为 true 表示已保存成功（下次组合即生效）。
+ */
+@Composable
+internal expect fun rememberPetImagePicker(onPicked: (Boolean) -> Unit): (() -> Unit)?

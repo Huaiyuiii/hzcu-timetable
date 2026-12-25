@@ -1,1 +1,48 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEuZGkNCg0KaW1wb3J0IG9raW8uUGF0aA0KaW1wb3J0IG9raW8uUGF0aC5Db21wYW5pb24udG9QYXRoDQppbXBvcnQgb3JnLmtvaW4uY29yZS5hbm5vdGF0aW9uLk5hbWVkDQppbXBvcnQgb3JnLmtvaW4uY29yZS5hbm5vdGF0aW9uLlNpbmdsZQ0KaW1wb3J0IHBsYXRmb3JtLkZvdW5kYXRpb24uTlNCdW5kbGUNCmltcG9ydCBwbGF0Zm9ybS5Gb3VuZGF0aW9uLk5TQ2FjaGVzRGlyZWN0b3J5DQppbXBvcnQgcGxhdGZvcm0uRm91bmRhdGlvbi5OU0RvY3VtZW50RGlyZWN0b3J5DQppbXBvcnQgcGxhdGZvcm0uRm91bmRhdGlvbi5OU1NlYXJjaFBhdGhGb3JEaXJlY3Rvcmllc0luRG9tYWlucw0KaW1wb3J0IHBsYXRmb3JtLkZvdW5kYXRpb24uTlNVc2VyRG9tYWluTWFzaw0KDQovKioNCiAqIGlPUyDlubPlj7DnmoQgUGxhdGZvcm1FbnZpcm9ubWVudCDlrp7njrANCiAqLw0KYWN0dWFsIG9iamVjdCBQbGF0Zm9ybUVudmlyb25tZW50IHsNCiAgICBhY3R1YWwgdmFsIGN1cnJlbnRQbGF0Zm9ybTogVGFyZ2V0UGxhdGZvcm0gPSBUYXJnZXRQbGF0Zm9ybS5JT1MNCn0NCg0KQFNpbmdsZQ0KY2xhc3MgSW9zQXBwU3RvcmFnZSA6IEFwcFN0b3JhZ2Ugew0KICAgIG92ZXJyaWRlIHZhbCBmaWxlc0RpcjogUGF0aA0KICAgICAgICBnZXQoKSB7DQogICAgICAgICAgICB2YWwgcGF0aHMgPSBOU1NlYXJjaFBhdGhGb3JEaXJlY3Rvcmllc0luRG9tYWlucyhOU0RvY3VtZW50RGlyZWN0b3J5LCBOU1VzZXJEb21haW5NYXNrLCB0cnVlKQ0KICAgICAgICAgICAgdmFsIHBhdGhTdHIgPSBwYXRocy5maXJzdCgpIGFzPyBTdHJpbmcgPzogIiINCiAgICAgICAgICAgIHJldHVybiBwYXRoU3RyLnRvUGF0aCgpDQogICAgICAgIH0NCg0KICAgIG92ZXJyaWRlIHZhbCBjYWNoZURpcjogUGF0aA0KICAgICAgICBnZXQoKSB7DQogICAgICAgICAgICB2YWwgcGF0aHMgPSBOU1NlYXJjaFBhdGhGb3JEaXJlY3Rvcmllc0luRG9tYWlucyhOU0NhY2hlc0RpcmVjdG9yeSwgTlNVc2VyRG9tYWluTWFzaywgdHJ1ZSkNCiAgICAgICAgICAgIHZhbCBwYXRoU3RyID0gcGF0aHMuZmlyc3QoKSBhcz8gU3RyaW5nID86ICIiDQogICAgICAgICAgICByZXR1cm4gcGF0aFN0ci50b1BhdGgoKQ0KICAgICAgICB9DQoNCiAgICBvdmVycmlkZSBmdW4gZ2V0RGF0YWJhc2VQYXRoKGRiTmFtZTogU3RyaW5nKTogU3RyaW5nIHsNCiAgICAgICAgcmV0dXJuICIkZmlsZXNEaXIvJGRiTmFtZSINCiAgICB9DQp9DQoNCi8qKg0KICog6YCa6L+HIGlPUyBOU0J1bmRsZSDmj5DkvpvlupTnlKjniYjmnKzlkI3np7ANCiAqLw0KQFNpbmdsZQ0KQE5hbWVkKCJBcHBWZXJzaW9uTmFtZSIpDQpmdW4gcHJvdmlkZUFwcFZlcnNpb25OYW1lKCk6IFN0cmluZyB7DQogICAgcmV0dXJuIE5TQnVuZGxlLm1haW5CdW5kbGUub2JqZWN0Rm9ySW5mb0RpY3Rpb25hcnlLZXkoIkNGQnVuZGxlU2hvcnRWZXJzaW9uU3RyaW5nIikgYXM/IFN0cmluZyA/OiAiMS4wLjAiDQp9
+package com.xingheyuzhuan.shiguangschedule.data.di
+
+import okio.Path
+import okio.Path.Companion.toPath
+import org.koin.core.annotation.Named
+import org.koin.core.annotation.Single
+import platform.Foundation.NSBundle
+import platform.Foundation.NSCachesDirectory
+import platform.Foundation.NSDocumentDirectory
+import platform.Foundation.NSSearchPathForDirectoriesInDomains
+import platform.Foundation.NSUserDomainMask
+
+/**
+ * iOS 平台的 PlatformEnvironment 实现
+ */
+actual object PlatformEnvironment {
+    actual val currentPlatform: TargetPlatform = TargetPlatform.IOS
+}
+
+@Single
+class IosAppStorage : AppStorage {
+    override val filesDir: Path
+        get() {
+            val paths = NSSearchPathForDirectoriesInDomains(NSDocumentDirectory, NSUserDomainMask, true)
+            val pathStr = paths.first() as? String ?: ""
+            return pathStr.toPath()
+        }
+
+    override val cacheDir: Path
+        get() {
+            val paths = NSSearchPathForDirectoriesInDomains(NSCachesDirectory, NSUserDomainMask, true)
+            val pathStr = paths.first() as? String ?: ""
+            return pathStr.toPath()
+        }
+
+    override fun getDatabasePath(dbName: String): String {
+        return "$filesDir/$dbName"
+    }
+}
+
+/**
+ * 通过 iOS NSBundle 提供应用版本名称
+ */
+@Single
+@Named("AppVersionName")
+fun provideAppVersionName(): String {
+    return NSBundle.mainBundle.objectForInfoDictionaryKey("CFBundleShortVersionString") as? String ?: "1.0.0"
+}

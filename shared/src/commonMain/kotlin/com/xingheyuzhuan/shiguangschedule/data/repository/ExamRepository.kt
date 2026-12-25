@@ -1,1 +1,51 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEucmVwb3NpdG9yeQ0KDQppbXBvcnQgYW5kcm9pZHguZGF0YXN0b3JlLmNvcmUuRGF0YVN0b3JlDQppbXBvcnQgYW5kcm9pZHguZGF0YXN0b3JlLnByZWZlcmVuY2VzLmNvcmUuUHJlZmVyZW5jZXMNCmltcG9ydCBhbmRyb2lkeC5kYXRhc3RvcmUucHJlZmVyZW5jZXMuY29yZS5lZGl0DQppbXBvcnQgYW5kcm9pZHguZGF0YXN0b3JlLnByZWZlcmVuY2VzLmNvcmUuc3RyaW5nUHJlZmVyZW5jZXNLZXkNCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5kaXN0aW5jdFVudGlsQ2hhbmdlZA0KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93Lm1hcA0KaW1wb3J0IGtvdGxpbnguZGF0ZXRpbWUuTG9jYWxEYXRlDQppbXBvcnQga290bGlueC5kYXRldGltZS5Mb2NhbFRpbWUNCmltcG9ydCBrb3RsaW54LnNlcmlhbGl6YXRpb24uU2VyaWFsaXphYmxlDQppbXBvcnQga290bGlueC5zZXJpYWxpemF0aW9uLmpzb24uSnNvbg0KaW1wb3J0IG9yZy5rb2luLmNvcmUuYW5ub3RhdGlvbi5OYW1lZA0KaW1wb3J0IG9yZy5rb2luLmNvcmUuYW5ub3RhdGlvbi5TaW5nbGUNCg0KQFNlcmlhbGl6YWJsZQ0KZGF0YSBjbGFzcyBFeGFtUGxhbigNCiAgICB2YWwgaWQ6IFN0cmluZywNCiAgICB2YWwgY291cnNlOiBTdHJpbmcsDQogICAgdmFsIGRhdGU6IExvY2FsRGF0ZSwNCiAgICB2YWwgc3RhcnQ6IExvY2FsVGltZSwNCiAgICB2YWwgZW5kOiBMb2NhbFRpbWU/LA0KICAgIHZhbCByb29tOiBTdHJpbmcsDQogICAgLyoqIOiAg+WcuuW6p+S9jeWPt++8m+epuuihqOekuuaVmeWKoeayoee7meaIluacquWhq+OAgiAqLw0KICAgIHZhbCBzZWF0OiBTdHJpbmcgPSAiIiwNCikNCg0KQFNpbmdsZQ0KY2xhc3MgRXhhbVJlcG9zaXRvcnkoQE5hbWVkKCJBcHBTZXR0aW5ncyIpIHByaXZhdGUgdmFsIHN0b3JlOiBEYXRhU3RvcmU8UHJlZmVyZW5jZXM+KSB7DQogICAgcHJpdmF0ZSB2YWwgZXhhbXNLZXkgPSBzdHJpbmdQcmVmZXJlbmNlc0tleSgiYnJhdmVfZXhhbV9wbGFucyIpDQoNCiAgICB2YWwgZXhhbXMgPSBzdG9yZS5kYXRhLm1hcCB7IHByZWZlcmVuY2VzIC0+DQogICAgICAgIHJlYWRFeGFtcyhwcmVmZXJlbmNlcykuc29ydGVkV2l0aChjb21wYXJlQnkoeyBpdC5kYXRlIH0sIHsgaXQuc3RhcnQgfSwgeyBpdC5jb3Vyc2UgfSkpDQogICAgfS5kaXN0aW5jdFVudGlsQ2hhbmdlZCgpDQoNCiAgICBzdXNwZW5kIGZ1biBzYXZlKGV4YW06IEV4YW1QbGFuKSB7DQogICAgICAgIHN0b3JlLmVkaXQgeyBwcmVmZXJlbmNlcyAtPg0KICAgICAgICAgICAgdmFsIGV4YW1zID0gcmVhZEV4YW1zKHByZWZlcmVuY2VzKS5maWx0ZXJOb3QgeyBpdC5pZCA9PSBleGFtLmlkIH0gKyBleGFtDQogICAgICAgICAgICBwcmVmZXJlbmNlc1tleGFtc0tleV0gPSBKc29uLmVuY29kZVRvU3RyaW5nKGV4YW1zKQ0KICAgICAgICB9DQogICAgfQ0KDQogICAgc3VzcGVuZCBmdW4gZGVsZXRlKGlkOiBTdHJpbmcpIHsNCiAgICAgICAgc3RvcmUuZWRpdCB7IHByZWZlcmVuY2VzIC0+DQogICAgICAgICAgICBwcmVmZXJlbmNlc1tleGFtc0tleV0gPSBKc29uLmVuY29kZVRvU3RyaW5nKHJlYWRFeGFtcyhwcmVmZXJlbmNlcykuZmlsdGVyTm90IHsgaXQuaWQgPT0gaWQgfSkNCiAgICAgICAgfQ0KICAgIH0NCg0KICAgIHByaXZhdGUgZnVuIHJlYWRFeGFtcyhwcmVmZXJlbmNlczogUHJlZmVyZW5jZXMpOiBMaXN0PEV4YW1QbGFuPiA9DQogICAgICAgIHByZWZlcmVuY2VzW2V4YW1zS2V5XT8ubGV0IHsgSnNvbi5kZWNvZGVGcm9tU3RyaW5nPExpc3Q8RXhhbVBsYW4+PihpdCkgfS5vckVtcHR5KCkNCn0NCg==
+package com.xingheyuzhuan.shiguangschedule.data.repository
+
+import androidx.datastore.core.DataStore
+import androidx.datastore.preferences.core.Preferences
+import androidx.datastore.preferences.core.edit
+import androidx.datastore.preferences.core.stringPreferencesKey
+import kotlinx.coroutines.flow.distinctUntilChanged
+import kotlinx.coroutines.flow.map
+import kotlinx.datetime.LocalDate
+import kotlinx.datetime.LocalTime
+import kotlinx.serialization.Serializable
+import kotlinx.serialization.json.Json
+import org.koin.core.annotation.Named
+import org.koin.core.annotation.Single
+
+@Serializable
+data class ExamPlan(
+    val id: String,
+    val course: String,
+    val date: LocalDate,
+    val start: LocalTime,
+    val end: LocalTime?,
+    val room: String,
+    /** 考场座位号；空表示教务没给或未填。 */
+    val seat: String = "",
+)
+
+@Single
+class ExamRepository(@Named("AppSettings") private val store: DataStore<Preferences>) {
+    private val examsKey = stringPreferencesKey("brave_exam_plans")
+
+    val exams = store.data.map { preferences ->
+        readExams(preferences).sortedWith(compareBy({ it.date }, { it.start }, { it.course }))
+    }.distinctUntilChanged()
+
+    suspend fun save(exam: ExamPlan) {
+        store.edit { preferences ->
+            val exams = readExams(preferences).filterNot { it.id == exam.id } + exam
+            preferences[examsKey] = Json.encodeToString(exams)
+        }
+    }
+
+    suspend fun delete(id: String) {
+        store.edit { preferences ->
+            preferences[examsKey] = Json.encodeToString(readExams(preferences).filterNot { it.id == id })
+        }
+    }
+
+    private fun readExams(preferences: Preferences): List<ExamPlan> =
+        preferences[examsKey]?.let { Json.decodeFromString<List<ExamPlan>>(it) }.orEmpty()
+}

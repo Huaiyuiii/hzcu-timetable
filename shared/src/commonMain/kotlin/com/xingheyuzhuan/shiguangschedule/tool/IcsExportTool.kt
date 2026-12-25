@@ -1,1 +1,202 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnRvb2wNCg0KaW1wb3J0IGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUuZGF0YS5kYi5tYWluLkNvdXJzZQ0KaW1wb3J0IGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUuZGF0YS5kYi5tYWluLkNvdXJzZVdpdGhXZWVrcw0KaW1wb3J0IGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUuZGF0YS5kYi5tYWluLlRpbWVTbG90DQppbXBvcnQga290bGlueC5kYXRldGltZS5EYXRlVGltZVVuaXQNCmltcG9ydCBrb3RsaW54LmRhdGV0aW1lLkRheU9mV2Vlaw0KaW1wb3J0IGtvdGxpbnguZGF0ZXRpbWUuTG9jYWxEYXRlDQppbXBvcnQga290bGlueC5kYXRldGltZS5Mb2NhbERhdGVUaW1lDQppbXBvcnQga290bGlueC5kYXRldGltZS5Mb2NhbFRpbWUNCmltcG9ydCBrb3RsaW54LmRhdGV0aW1lLmRheXNVbnRpbA0KaW1wb3J0IGtvdGxpbnguZGF0ZXRpbWUuaXNvRGF5TnVtYmVyDQppbXBvcnQga290bGlueC5kYXRldGltZS5taW51cw0KaW1wb3J0IGtvdGxpbnguZGF0ZXRpbWUubnVtYmVyDQppbXBvcnQga290bGlueC5kYXRldGltZS5wbHVzDQppbXBvcnQgb3JnLmpldGJyYWlucy5jb21wb3NlLnJlc291cmNlcy5nZXRTdHJpbmcNCmltcG9ydCBzaGlndWFuZ3NjaGVkdWxlLnNoYXJlZC5nZW5lcmF0ZWQucmVzb3VyY2VzLlJlcw0KaW1wb3J0IHNoaWd1YW5nc2NoZWR1bGUuc2hhcmVkLmdlbmVyYXRlZC5yZXNvdXJjZXMuY291cnNlX3RlYWNoZXJfcHJlZml4DQppbXBvcnQga290bGluLnRpbWUuQ2xvY2sNCmltcG9ydCBrb3RsaW4udGltZS5JbnN0YW50DQppbXBvcnQga290bGluLnV1aWQuRXhwZXJpbWVudGFsVXVpZEFwaQ0KaW1wb3J0IGtvdGxpbi51dWlkLlV1aWQNCg0KLyoqDQogKiDor77ooajmlbDmja7ovazmjaLkuI4gSUNTIOaXpeWOhueUn+aIkOW3peWFt+exu++8iOWfuuS6jiBLb3RsaW4gTXVsdGlwbGF0Zm9ybe+8iQ0KICovDQpvYmplY3QgSWNzRXhwb3J0VG9vbCB7DQoNCiAgICAvKioNCiAgICAgKiDmoLjlv4PlvJXmk47vvJrpgY3ljoblubborqHnrpflrabmnJ/lhoXmiYDmnInor77nqIvnmoTlhbfkvZPlj5HnlJ/ml7bpl7Tlrp7kvovjgIINCiAgICAgKi8NCiAgICBzdXNwZW5kIGlubGluZSBmdW4gcHJvY2Vzc0NvdXJzZUluc3RhbmNlcygNCiAgICAgICAgY291cnNlczogTGlzdDxDb3Vyc2VXaXRoV2Vla3M+LA0KICAgICAgICBjcm9zc2lubGluZSBnZXRUaW1lU2xvdHNGb3JEYXRlOiBzdXNwZW5kIChMb2NhbERhdGUpIC0+IExpc3Q8VGltZVNsb3Q+LA0KICAgICAgICBzZW1lc3RlclN0YXJ0RGF0ZTogTG9jYWxEYXRlLA0KICAgICAgICBzZW1lc3RlclRvdGFsV2Vla3M6IEludCwNCiAgICAgICAgZmlyc3REYXlPZldlZWtJbnQ6IEludCwNCiAgICAgICAgY3Jvc3NpbmxpbmUgaXNIb2xpZGF5RGF0ZTogc3VzcGVuZCAoTG9jYWxEYXRlKSAtPiBCb29sZWFuLA0KICAgICAgICBjcm9zc2lubGluZSBhY3Rpb246IHN1c3BlbmQgKGNvdXJzZTogQ291cnNlLCBzdGFydERhdGVUaW1lOiBMb2NhbERhdGVUaW1lLCBlbmREYXRlVGltZTogTG9jYWxEYXRlVGltZSwgd2Vla051bWJlcjogSW50KSAtPiBVbml0DQogICAgKSB7DQogICAgICAgIHZhbCBkYXlPZldlZWtNYXAgPSBtYXBPZigNCiAgICAgICAgICAgIDEgdG8gRGF5T2ZXZWVrLk1PTkRBWSwNCiAgICAgICAgICAgIDIgdG8gRGF5T2ZXZWVrLlRVRVNEQVksDQogICAgICAgICAgICAzIHRvIERheU9mV2Vlay5XRURORVNEQVksDQogICAgICAgICAgICA0IHRvIERheU9mV2Vlay5USFVSU0RBWSwNCiAgICAgICAgICAgIDUgdG8gRGF5T2ZXZWVrLkZSSURBWSwNCiAgICAgICAgICAgIDYgdG8gRGF5T2ZXZWVrLlNBVFVSREFZLA0KICAgICAgICAgICAgNyB0byBEYXlPZldlZWsuU1VOREFZDQogICAgICAgICkNCg0KICAgICAgICB2YWwgZmlyc3REYXlPZldlZWsgPSBkYXlPZldlZWtNYXBbZmlyc3REYXlPZldlZWtJbnRdID86IERheU9mV2Vlay5NT05EQVkNCg0KICAgICAgICAvLyDlr7npvZDlrabmnJ/otbflp4vlkajnmoTnrKzkuIDlpKkNCiAgICAgICAgdmFsIGRpZmYgPSAoc2VtZXN0ZXJTdGFydERhdGUuZGF5T2ZXZWVrLmlzb0RheU51bWJlciAtIGZpcnN0RGF5T2ZXZWVrLmlzb0RheU51bWJlciArIDcpICUgNw0KICAgICAgICB2YWwgYWxpZ25lZFNlbWVzdGVyU3RhcnQgPSBzZW1lc3RlclN0YXJ0RGF0ZS5taW51cyhkaWZmLnRvTG9uZygpLCBEYXRlVGltZVVuaXQuREFZKQ0KDQogICAgICAgIGNvdXJzZXMuZm9yRWFjaCB7IGNvdXJzZVdpdGhXZWVrcyAtPg0KICAgICAgICAgICAgdmFsIGNvdXJzZSA9IGNvdXJzZVdpdGhXZWVrcy5jb3Vyc2UNCiAgICAgICAgICAgIHZhbCB3ZWVrcyA9IGNvdXJzZVdpdGhXZWVrcy53ZWVrcy5tYXAgeyBpdC53ZWVrTnVtYmVyIH0NCiAgICAgICAgICAgIHZhbCBkYXlPZldlZWsgPSBkYXlPZldlZWtNYXBbY291cnNlLmRheV0gPzogcmV0dXJuQGZvckVhY2gNCg0KICAgICAgICAgICAgd2Vla3MuZm9yRWFjaCB7IHdlZWsgLT4NCiAgICAgICAgICAgICAgICB2YWwgZGF5T2Zmc2V0ID0gKGRheU9mV2Vlay5pc29EYXlOdW1iZXIgLSBmaXJzdERheU9mV2Vlay5pc29EYXlOdW1iZXIgKyA3KSAlIDcNCiAgICAgICAgICAgICAgICB2YWwgZGF0ZSA9IGFsaWduZWRTZW1lc3RlclN0YXJ0DQogICAgICAgICAgICAgICAgICAgIC5wbHVzKCh3ZWVrIC0gMSkudG9Mb25nKCksIERhdGVUaW1lVW5pdC5XRUVLKQ0KICAgICAgICAgICAgICAgICAgICAucGx1cyhkYXlPZmZzZXQudG9Mb25nKCksIERhdGVUaW1lVW5pdC5EQVkpDQoNCiAgICAgICAgICAgICAgICB2YWwgd2Vla0luZGV4ID0gYWxpZ25lZFNlbWVzdGVyU3RhcnQuZGF5c1VudGlsKGRhdGUpIC8gNyArIDENCiAgICAgICAgICAgICAgICBpZiAod2Vla0luZGV4ID4gc2VtZXN0ZXJUb3RhbFdlZWtzKSByZXR1cm5AZm9yRWFjaA0KDQogICAgICAgICAgICAgICAgaWYgKGlzSG9saWRheURhdGUoZGF0ZSkpIHJldHVybkBmb3JFYWNoDQoNCiAgICAgICAgICAgICAgICB2YWwgdGltZVNsb3RzID0gZ2V0VGltZVNsb3RzRm9yRGF0ZShkYXRlKQ0KICAgICAgICAgICAgICAgIHZhbCB0aW1lU2xvdE1hcCA9IHRpbWVTbG90cy5hc3NvY2lhdGVCeSB7IGl0Lm51bWJlciB9DQoNCiAgICAgICAgICAgICAgICB2YWwgc3RhcnRUaW1lOiBMb2NhbFRpbWUNCiAgICAgICAgICAgICAgICB2YWwgZW5kVGltZTogTG9jYWxUaW1lDQogICAgICAgICAgICAgICAgaWYgKGNvdXJzZS5pc0N1c3RvbVRpbWUpIHsNCiAgICAgICAgICAgICAgICAgICAgdmFsIHMgPSBjb3Vyc2UuY3VzdG9tU3RhcnRUaW1lID86IHJldHVybkBmb3JFYWNoDQogICAgICAgICAgICAgICAgICAgIHZhbCBlID0gY291cnNlLmN1c3RvbUVuZFRpbWUgPzogcmV0dXJuQGZvckVhY2gNCiAgICAgICAgICAgICAgICAgICAgdHJ5IHsNCiAgICAgICAgICAgICAgICAgICAgICAgIHN0YXJ0VGltZSA9IExvY2FsVGltZS5wYXJzZShzKQ0KICAgICAgICAgICAgICAgICAgICAgICAgZW5kVGltZSA9IExvY2FsVGltZS5wYXJzZShlKQ0KICAgICAgICAgICAgICAgICAgICB9IGNhdGNoIChfOiBFeGNlcHRpb24pIHsgcmV0dXJuQGZvckVhY2ggfQ0KICAgICAgICAgICAgICAgIH0gZWxzZSB7DQogICAgICAgICAgICAgICAgICAgIHZhbCBzID0gdGltZVNsb3RNYXBbY291cnNlLnN0YXJ0U2VjdGlvbl0/LnN0YXJ0VGltZSA/OiByZXR1cm5AZm9yRWFjaA0KICAgICAgICAgICAgICAgICAgICB2YWwgZSA9IHRpbWVTbG90TWFwW2NvdXJzZS5lbmRTZWN0aW9uXT8uZW5kVGltZSA/OiByZXR1cm5AZm9yRWFjaA0KICAgICAgICAgICAgICAgICAgICB0cnkgew0KICAgICAgICAgICAgICAgICAgICAgICAgc3RhcnRUaW1lID0gTG9jYWxUaW1lLnBhcnNlKHMpDQogICAgICAgICAgICAgICAgICAgICAgICBlbmRUaW1lID0gTG9jYWxUaW1lLnBhcnNlKGUpDQogICAgICAgICAgICAgICAgICAgIH0gY2F0Y2ggKF86IEV4Y2VwdGlvbikgeyByZXR1cm5AZm9yRWFjaCB9DQogICAgICAgICAgICAgICAgfQ0KDQogICAgICAgICAgICAgICAgYWN0aW9uKA0KICAgICAgICAgICAgICAgICAgICBjb3Vyc2UsDQogICAgICAgICAgICAgICAgICAgIExvY2FsRGF0ZVRpbWUoZGF0ZSwgc3RhcnRUaW1lKSwNCiAgICAgICAgICAgICAgICAgICAgTG9jYWxEYXRlVGltZShkYXRlLCBlbmRUaW1lKSwNCiAgICAgICAgICAgICAgICAgICAgd2Vlaw0KICAgICAgICAgICAgICAgICkNCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KICAgIH0NCg0KICAgIC8qKg0KICAgICAqIOeUn+aIkOagh+WHhiBJQ1Mg5pel5Y6G5paH5Lu25YaF5a655a2X56ym5LiyDQogICAgICovDQogICAgc3VzcGVuZCBmdW4gZ2VuZXJhdGVJY3NGaWxlQ29udGVudCgNCiAgICAgICAgY291cnNlczogTGlzdDxDb3Vyc2VXaXRoV2Vla3M+LA0KICAgICAgICBnZXRUaW1lU2xvdHNGb3JEYXRlOiBzdXNwZW5kIChMb2NhbERhdGUpIC0+IExpc3Q8VGltZVNsb3Q+LA0KICAgICAgICBzZW1lc3RlclN0YXJ0RGF0ZTogTG9jYWxEYXRlLA0KICAgICAgICBzZW1lc3RlclRvdGFsV2Vla3M6IEludCwNCiAgICAgICAgZmlyc3REYXlPZldlZWtJbnQ6IEludCwNCiAgICAgICAgYWxhcm1NaW51dGVzOiBJbnQ/ID0gbnVsbCwNCiAgICAgICAgaXNIb2xpZGF5RGF0ZTogc3VzcGVuZCAoTG9jYWxEYXRlKSAtPiBCb29sZWFuID0geyBmYWxzZSB9DQogICAgKTogU3RyaW5nIHsNCiAgICAgICAgdmFsIGljcyA9IFN0cmluZ0J1aWxkZXIoKQ0KDQogICAgICAgIC8vIOagh+WHhiBJQ1Mg5aS06KeE6IyDDQogICAgICAgIGljcy5hcHBlbmQoIkJFR0lOOlZDQUxFTkRBUlxyXG4iKQ0KICAgICAgICBpY3MuYXBwZW5kKCJWRVJTSU9OOjIuMFxyXG4iKQ0KICAgICAgICBpY3MuYXBwZW5kKCJQUk9ESUQ6LS8vU2hpR3VhbmdTY2hlZHVsZS8vWkhcclxuIikNCiAgICAgICAgaWNzLmFwcGVuZCgiQ0FMU0NBTEU6R1JFR09SSUFOXHJcbiIpDQogICAgICAgIGljcy5hcHBlbmQoIk1FVEhPRDpQVUJMSVNIXHJcbiIpDQogICAgICAgIGljcy5hcHBlbmQoIkJFR0lOOlZUSU1FWk9ORVxyXG4iKQ0KICAgICAgICBpY3MuYXBwZW5kKCJUWklEOkFzaWEvU2hhbmdoYWlcclxuIikNCiAgICAgICAgaWNzLmFwcGVuZCgiQkVHSU46U1RBTkRBUkRcclxuIikNCiAgICAgICAgaWNzLmFwcGVuZCgiRFRTVEFSVDoxOTcwMDEwMVQwMDAwMDBaXHJcbiIpDQogICAgICAgIGljcy5hcHBlbmQoIlRaT0ZGU0VURlJPTTorMDgwMFxyXG4iKQ0KICAgICAgICBpY3MuYXBwZW5kKCJUWk9GRlNFVFRPOiswODAwXHJcbiIpDQogICAgICAgIGljcy5hcHBlbmQoIkVORDpTVEFOREFSRFxyXG4iKQ0KICAgICAgICBpY3MuYXBwZW5kKCJFTkQ6VlRJTUVaT05FXHJcbiIpDQoNCiAgICAgICAgdmFsIGR0U3RhbXBTdHIgPSBmb3JtYXREYXRlVGltZVV0YyhDbG9jay5TeXN0ZW0ubm93KCkpDQoNCiAgICAgICAgcHJvY2Vzc0NvdXJzZUluc3RhbmNlcygNCiAgICAgICAgICAgIGNvdXJzZXMsIGdldFRpbWVTbG90c0ZvckRhdGUsIHNlbWVzdGVyU3RhcnREYXRlLCBzZW1lc3RlclRvdGFsV2Vla3MsIGZpcnN0RGF5T2ZXZWVrSW50LCBpc0hvbGlkYXlEYXRlDQogICAgICAgICkgeyBjb3Vyc2UsIHN0YXJ0LCBlbmQsIF8gLT4NCiAgICAgICAgICAgIGljcy5hcHBlbmQoIkJFR0lOOlZFVkVOVFxyXG4iKQ0KICAgICAgICAgICAgaWNzLmFwcGVuZCgiVUlEOiR7Z2VuZXJhdGVVaWQoKX1Ac2hpZ3VhbmdzY2hlZHVsZS5jb21cclxuIikNCiAgICAgICAgICAgIGljcy5hcHBlbmQoIkRUU1RBTVA6JGR0U3RhbXBTdHJcclxuIikNCiAgICAgICAgICAgIGljcy5hcHBlbmQoIkRUU1RBUlQ7VFpJRD1Bc2lhL1NoYW5naGFpOiR7Zm9ybWF0RGF0ZVRpbWVMb2NhbChzdGFydCl9XHJcbiIpDQogICAgICAgICAgICBpY3MuYXBwZW5kKCJEVEVORDtUWklEPUFzaWEvU2hhbmdoYWk6JHtmb3JtYXREYXRlVGltZUxvY2FsKGVuZCl9XHJcbiIpDQogICAgICAgICAgICBpY3MuYXBwZW5kKCJTVU1NQVJZOiR7ZXNjYXBlVGV4dChjb3Vyc2UubmFtZSl9XHJcbiIpDQoNCiAgICAgICAgICAgIGlmIChjb3Vyc2UucG9zaXRpb24uaXNOb3RCbGFuaygpKSB7DQogICAgICAgICAgICAgICAgaWNzLmFwcGVuZCgiTE9DQVRJT046JHtlc2NhcGVUZXh0KGNvdXJzZS5wb3NpdGlvbil9XHJcbiIpDQogICAgICAgICAgICB9DQoNCiAgICAgICAgICAgIGlmIChjb3Vyc2UudGVhY2hlci5pc05vdEJsYW5rKCkpIHsNCiAgICAgICAgICAgICAgICB2YWwgdGVhY2hlckRlc2NyaXB0aW9uID0gZ2V0U3RyaW5nKFJlcy5zdHJpbmcuY291cnNlX3RlYWNoZXJfcHJlZml4LCBjb3Vyc2UudGVhY2hlcikNCiAgICAgICAgICAgICAgICBpY3MuYXBwZW5kKCJERVNDUklQVElPTjoke2VzY2FwZVRleHQodGVhY2hlckRlc2NyaXB0aW9uKX1cclxuIikNCiAgICAgICAgICAgIH0NCg0KICAgICAgICAgICAgaWYgKGFsYXJtTWludXRlcyAhPSBudWxsICYmIGFsYXJtTWludXRlcyBpbiAwLi42MCkgew0KICAgICAgICAgICAgICAgIGljcy5hcHBlbmQoIkJFR0lOOlZBTEFSTVxyXG4iKQ0KICAgICAgICAgICAgICAgIGljcy5hcHBlbmQoIkFDVElPTjpESVNQTEFZXHJcbiIpDQogICAgICAgICAgICAgICAgaWNzLmFwcGVuZCgiREVTQ1JJUFRJT0466K++56iL5o+Q6YaSXHJcbiIpDQogICAgICAgICAgICAgICAgaWNzLmFwcGVuZCgiVFJJR0dFUjotUFQke2FsYXJtTWludXRlc31NXHJcbiIpDQogICAgICAgICAgICAgICAgaWNzLmFwcGVuZCgiRU5EOlZBTEFSTVxyXG4iKQ0KICAgICAgICAgICAgfQ0KICAgICAgICAgICAgaWNzLmFwcGVuZCgiRU5EOlZFVkVOVFxyXG4iKQ0KICAgICAgICB9DQoNCiAgICAgICAgaWNzLmFwcGVuZCgiRU5EOlZDQUxFTkRBUlxyXG4iKQ0KICAgICAgICByZXR1cm4gaWNzLnRvU3RyaW5nKCkNCiAgICB9DQoNCiAgICAvKioNCiAgICAgKiDmoLzlvI/ljJbmnKzlnLDml7bpl7TkuLogSUNTIOagh+WHhuWtl+espuS4suagvOW8j++8iFlZWVlNTUREJ1QnSEhNTVNT77yJDQogICAgICovDQogICAgcHJpdmF0ZSBmdW4gZm9ybWF0RGF0ZVRpbWVMb2NhbChkYXRlVGltZTogTG9jYWxEYXRlVGltZSk6IFN0cmluZyB7DQogICAgICAgIHZhbCB5ID0gZGF0ZVRpbWUueWVhci50b1N0cmluZygpLnBhZFN0YXJ0KDQsICcwJykNCiAgICAgICAgdmFsIG0gPSBkYXRlVGltZS5tb250aC5udW1iZXIudG9TdHJpbmcoKS5wYWRTdGFydCgyLCAnMCcpDQogICAgICAgIHZhbCBkID0gZGF0ZVRpbWUuZGF5LnRvU3RyaW5nKCkucGFkU3RhcnQoMiwgJzAnKQ0KICAgICAgICB2YWwgaCA9IGRhdGVUaW1lLmhvdXIudG9TdHJpbmcoKS5wYWRTdGFydCgyLCAnMCcpDQogICAgICAgIHZhbCBtaW4gPSBkYXRlVGltZS5taW51dGUudG9TdHJpbmcoKS5wYWRTdGFydCgyLCAnMCcpDQogICAgICAgIHZhbCBzID0gZGF0ZVRpbWUuc2Vjb25kLnRvU3RyaW5nKCkucGFkU3RhcnQoMiwgJzAnKQ0KICAgICAgICByZXR1cm4gIiR7eX0ke219JHtkfVQke2h9JHttaW59JHtzfSINCiAgICB9DQoNCiAgICAvKioNCiAgICAgKiDmoLzlvI/ljJYgVVRDIOaXtumXtOaIs+S4uiBJQ1Mg5qCH5YeG5qC85byPDQogICAgICovDQogICAgcHJpdmF0ZSBmdW4gZm9ybWF0RGF0ZVRpbWVVdGMoaW5zdGFudDogSW5zdGFudCk6IFN0cmluZyB7DQogICAgICAgIHJldHVybiBpbnN0YW50LnRvU3RyaW5nKCkucmVwbGFjZSgiLSIsICIiKS5yZXBsYWNlKCI6IiwgIiIpLnN1YnN0cmluZ0JlZm9yZSgiLiIpICsgIloiDQogICAgfQ0KDQogICAgLyoqDQogICAgICog55Sf5oiQ5ZSv5LiA55qE5LqL5Lu25qCH6K+G56ymIFVVSUQg5Liy77yI5Z+65LqOIEtvdGxpbiDmoIflh4blupMgVXVpZCBBUEnvvIkNCiAgICAgKi8NCiAgICBAT3B0SW4oRXhwZXJpbWVudGFsVXVpZEFwaTo6Y2xhc3MpDQogICAgcHJpdmF0ZSBmdW4gZ2VuZXJhdGVVaWQoKTogU3RyaW5nIHsNCiAgICAgICAgcmV0dXJuIFV1aWQucmFuZG9tKCkudG9TdHJpbmcoKQ0KICAgIH0NCg0KICAgIC8qKg0KICAgICAqIOi9rOS5iSBJQ1Mg5qC85byP5Lit55qE54m55q6K5a2X56ymDQogICAgICovDQogICAgcHJpdmF0ZSBmdW4gZXNjYXBlVGV4dCh0ZXh0OiBTdHJpbmcpOiBTdHJpbmcgew0KICAgICAgICByZXR1cm4gdGV4dC5yZXBsYWNlKCJcXCIsICJcXFxcIikucmVwbGFjZSgiOyIsICJcXDsiKS5yZXBsYWNlKCIsIiwgIlxcLCIpLnJlcGxhY2UoIlxuIiwgIlxcbiIpDQogICAgfQ0KfQ==
+package com.xingheyuzhuan.shiguangschedule.tool
+
+import com.xingheyuzhuan.shiguangschedule.data.db.main.Course
+import com.xingheyuzhuan.shiguangschedule.data.db.main.CourseWithWeeks
+import com.xingheyuzhuan.shiguangschedule.data.db.main.TimeSlot
+import kotlinx.datetime.DateTimeUnit
+import kotlinx.datetime.DayOfWeek
+import kotlinx.datetime.LocalDate
+import kotlinx.datetime.LocalDateTime
+import kotlinx.datetime.LocalTime
+import kotlinx.datetime.daysUntil
+import kotlinx.datetime.isoDayNumber
+import kotlinx.datetime.minus
+import kotlinx.datetime.number
+import kotlinx.datetime.plus
+import org.jetbrains.compose.resources.getString
+import shiguangschedule.shared.generated.resources.Res
+import shiguangschedule.shared.generated.resources.course_teacher_prefix
+import kotlin.time.Clock
+import kotlin.time.Instant
+import kotlin.uuid.ExperimentalUuidApi
+import kotlin.uuid.Uuid
+
+/**
+ * 课表数据转换与 ICS 日历生成工具类（基于 Kotlin Multiplatform）
+ */
+object IcsExportTool {
+
+    /**
+     * 核心引擎：遍历并计算学期内所有课程的具体发生时间实例。
+     */
+    suspend inline fun processCourseInstances(
+        courses: List<CourseWithWeeks>,
+        crossinline getTimeSlotsForDate: suspend (LocalDate) -> List<TimeSlot>,
+        semesterStartDate: LocalDate,
+        semesterTotalWeeks: Int,
+        firstDayOfWeekInt: Int,
+        crossinline isHolidayDate: suspend (LocalDate) -> Boolean,
+        crossinline action: suspend (course: Course, startDateTime: LocalDateTime, endDateTime: LocalDateTime, weekNumber: Int) -> Unit
+    ) {
+        val dayOfWeekMap = mapOf(
+            1 to DayOfWeek.MONDAY,
+            2 to DayOfWeek.TUESDAY,
+            3 to DayOfWeek.WEDNESDAY,
+            4 to DayOfWeek.THURSDAY,
+            5 to DayOfWeek.FRIDAY,
+            6 to DayOfWeek.SATURDAY,
+            7 to DayOfWeek.SUNDAY
+        )
+
+        val firstDayOfWeek = dayOfWeekMap[firstDayOfWeekInt] ?: DayOfWeek.MONDAY
+
+        // 对齐学期起始周的第一天
+        val diff = (semesterStartDate.dayOfWeek.isoDayNumber - firstDayOfWeek.isoDayNumber + 7) % 7
+        val alignedSemesterStart = semesterStartDate.minus(diff.toLong(), DateTimeUnit.DAY)
+
+        courses.forEach { courseWithWeeks ->
+            val course = courseWithWeeks.course
+            val weeks = courseWithWeeks.weeks.map { it.weekNumber }
+            val dayOfWeek = dayOfWeekMap[course.day] ?: return@forEach
+
+            weeks.forEach { week ->
+                val dayOffset = (dayOfWeek.isoDayNumber - firstDayOfWeek.isoDayNumber + 7) % 7
+                val date = alignedSemesterStart
+                    .plus((week - 1).toLong(), DateTimeUnit.WEEK)
+                    .plus(dayOffset.toLong(), DateTimeUnit.DAY)
+
+                val weekIndex = alignedSemesterStart.daysUntil(date) / 7 + 1
+                if (weekIndex > semesterTotalWeeks) return@forEach
+
+                if (isHolidayDate(date)) return@forEach
+
+                val timeSlots = getTimeSlotsForDate(date)
+                val timeSlotMap = timeSlots.associateBy { it.number }
+
+                val startTime: LocalTime
+                val endTime: LocalTime
+                if (course.isCustomTime) {
+                    val s = course.customStartTime ?: return@forEach
+                    val e = course.customEndTime ?: return@forEach
+                    try {
+                        startTime = LocalTime.parse(s)
+                        endTime = LocalTime.parse(e)
+                    } catch (_: Exception) { return@forEach }
+                } else {
+                    val s = timeSlotMap[course.startSection]?.startTime ?: return@forEach
+                    val e = timeSlotMap[course.endSection]?.endTime ?: return@forEach
+                    try {
+                        startTime = LocalTime.parse(s)
+                        endTime = LocalTime.parse(e)
+                    } catch (_: Exception) { return@forEach }
+                }
+
+                action(
+                    course,
+                    LocalDateTime(date, startTime),
+                    LocalDateTime(date, endTime),
+                    week
+                )
+            }
+        }
+    }
+
+    /**
+     * 生成标准 ICS 日历文件内容字符串
+     */
+    suspend fun generateIcsFileContent(
+        courses: List<CourseWithWeeks>,
+        getTimeSlotsForDate: suspend (LocalDate) -> List<TimeSlot>,
+        semesterStartDate: LocalDate,
+        semesterTotalWeeks: Int,
+        firstDayOfWeekInt: Int,
+        alarmMinutes: Int? = null,
+        isHolidayDate: suspend (LocalDate) -> Boolean = { false }
+    ): String {
+        val ics = StringBuilder()
+
+        // 标准 ICS 头规范
+        ics.append("BEGIN:VCALENDAR\r\n")
+        ics.append("VERSION:2.0\r\n")
+        ics.append("PRODID:-//ShiGuangSchedule//ZH\r\n")
+        ics.append("CALSCALE:GREGORIAN\r\n")
+        ics.append("METHOD:PUBLISH\r\n")
+        ics.append("BEGIN:VTIMEZONE\r\n")
+        ics.append("TZID:Asia/Shanghai\r\n")
+        ics.append("BEGIN:STANDARD\r\n")
+        ics.append("DTSTART:19700101T000000Z\r\n")
+        ics.append("TZOFFSETFROM:+0800\r\n")
+        ics.append("TZOFFSETTO:+0800\r\n")
+        ics.append("END:STANDARD\r\n")
+        ics.append("END:VTIMEZONE\r\n")
+
+        val dtStampStr = formatDateTimeUtc(Clock.System.now())
+
+        processCourseInstances(
+            courses, getTimeSlotsForDate, semesterStartDate, semesterTotalWeeks, firstDayOfWeekInt, isHolidayDate
+        ) { course, start, end, _ ->
+            ics.append("BEGIN:VEVENT\r\n")
+            ics.append("UID:${generateUid()}@shiguangschedule.com\r\n")
+            ics.append("DTSTAMP:$dtStampStr\r\n")
+            ics.append("DTSTART;TZID=Asia/Shanghai:${formatDateTimeLocal(start)}\r\n")
+            ics.append("DTEND;TZID=Asia/Shanghai:${formatDateTimeLocal(end)}\r\n")
+            ics.append("SUMMARY:${escapeText(course.name)}\r\n")
+
+            if (course.position.isNotBlank()) {
+                ics.append("LOCATION:${escapeText(course.position)}\r\n")
+            }
+
+            if (course.teacher.isNotBlank()) {
+                val teacherDescription = getString(Res.string.course_teacher_prefix, course.teacher)
+                ics.append("DESCRIPTION:${escapeText(teacherDescription)}\r\n")
+            }
+
+            if (alarmMinutes != null && alarmMinutes in 0..60) {
+                ics.append("BEGIN:VALARM\r\n")
+                ics.append("ACTION:DISPLAY\r\n")
+                ics.append("DESCRIPTION:课程提醒\r\n")
+                ics.append("TRIGGER:-PT${alarmMinutes}M\r\n")
+                ics.append("END:VALARM\r\n")
+            }
+            ics.append("END:VEVENT\r\n")
+        }
+
+        ics.append("END:VCALENDAR\r\n")
+        return ics.toString()
+    }
+
+    /**
+     * 格式化本地时间为 ICS 标准字符串格式（YYYYMMDD'T'HHMMSS）
+     */
+    private fun formatDateTimeLocal(dateTime: LocalDateTime): String {
+        val y = dateTime.year.toString().padStart(4, '0')
+        val m = dateTime.month.number.toString().padStart(2, '0')
+        val d = dateTime.day.toString().padStart(2, '0')
+        val h = dateTime.hour.toString().padStart(2, '0')
+        val min = dateTime.minute.toString().padStart(2, '0')
+        val s = dateTime.second.toString().padStart(2, '0')
+        return "${y}${m}${d}T${h}${min}${s}"
+    }
+
+    /**
+     * 格式化 UTC 时间戳为 ICS 标准格式
+     */
+    private fun formatDateTimeUtc(instant: Instant): String {
+        return instant.toString().replace("-", "").replace(":", "").substringBefore(".") + "Z"
+    }
+
+    /**
+     * 生成唯一的事件标识符 UUID 串（基于 Kotlin 标准库 Uuid API）
+     */
+    @OptIn(ExperimentalUuidApi::class)
+    private fun generateUid(): String {
+        return Uuid.random().toString()
+    }
+
+    /**
+     * 转义 ICS 格式中的特殊字符
+     */
+    private fun escapeText(text: String): String {
+        return text.replace("\\", "\\\\").replace(";", "\\;").replace(",", "\\,").replace("\n", "\\n")
+    }
+}

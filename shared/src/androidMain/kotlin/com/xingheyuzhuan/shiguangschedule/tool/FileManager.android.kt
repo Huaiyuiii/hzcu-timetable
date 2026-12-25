@@ -1,1 +1,151 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnRvb2wNCg0KaW1wb3J0IGFuZHJvaWQuY29udGVudC5JbnRlbnQNCmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLkJpdG1hcEZhY3RvcnkNCmltcG9ydCBhbmRyb2lkLndlYmtpdC5NaW1lVHlwZU1hcA0KaW1wb3J0IGFuZHJvaWR4LmFjdGl2aXR5LmNvbXBvc2UucmVtZW1iZXJMYXVuY2hlckZvckFjdGl2aXR5UmVzdWx0DQppbXBvcnQgYW5kcm9pZHguYWN0aXZpdHkucmVzdWx0LlBpY2tWaXN1YWxNZWRpYVJlcXVlc3QNCmltcG9ydCBhbmRyb2lkeC5hY3Rpdml0eS5yZXN1bHQuY29udHJhY3QuQWN0aXZpdHlSZXN1bHRDb250cmFjdHMNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuQ29tcG9zYWJsZQ0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5nZXRWYWx1ZQ0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5tdXRhYmxlU3RhdGVPZg0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5yZW1lbWJlcg0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5yZW1lbWJlckNvcm91dGluZVNjb3BlDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnJlbWVtYmVyVXBkYXRlZFN0YXRlDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnNldFZhbHVlDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5ncmFwaGljcy5hc0ltYWdlQml0bWFwDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5wbGF0Zm9ybS5Mb2NhbENvbnRleHQNCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuRGlzcGF0Y2hlcnMNCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMubGF1bmNoDQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLndpdGhDb250ZXh0DQoNCmNsYXNzIEFuZHJvaWRGaWxlTWFuYWdlcigNCiAgICBwcml2YXRlIHZhbCBvblBpY2tJbWFnZTogKCkgLT4gVW5pdCwNCiAgICBwcml2YXRlIHZhbCBvbkltcG9ydEZpbGU6IChMaXN0PFN0cmluZz4pIC0+IFVuaXQsDQogICAgcHJpdmF0ZSB2YWwgb25FeHBvcnRGaWxlOiAoU3RyaW5nLCBCeXRlQXJyYXkpIC0+IFVuaXQNCikgOiBGaWxlTWFuYWdlciB7DQogICAgb3ZlcnJpZGUgZnVuIHBpY2tJbWFnZSgpID0gb25QaWNrSW1hZ2UoKQ0KICAgIG92ZXJyaWRlIGZ1biBpbXBvcnRGaWxlKGFsbG93ZWRFeHRlbnNpb25zOiBMaXN0PFN0cmluZz4pID0gb25JbXBvcnRGaWxlKGFsbG93ZWRFeHRlbnNpb25zKQ0KICAgIG92ZXJyaWRlIGZ1biBleHBvcnRGaWxlKGRlZmF1bHRGaWxlTmFtZTogU3RyaW5nLCBieXRlczogQnl0ZUFycmF5KSA9IG9uRXhwb3J0RmlsZShkZWZhdWx0RmlsZU5hbWUsIGJ5dGVzKQ0KfQ0KDQpAQ29tcG9zYWJsZQ0KYWN0dWFsIGZ1biByZW1lbWJlckZpbGVNYW5hZ2VyKGNhbGxiYWNrczogRmlsZU1hbmFnZXJDYWxsYmFja3MpOiBGaWxlTWFuYWdlciB7DQogICAgdmFsIGNvbnRleHQgPSBMb2NhbENvbnRleHQuY3VycmVudA0KICAgIHZhbCBzY29wZSA9IHJlbWVtYmVyQ29yb3V0aW5lU2NvcGUoKQ0KDQogICAgLy8g5L2/55SoIHJlbWVtYmVyVXBkYXRlZFN0YXRlIOS/neivgeWcqOmHjee7mOaXtuWni+e7iOiDveaLv+WIsOacgOaWsOeahOWbnuiwgw0KICAgIHZhbCBjdXJyZW50Q2FsbGJhY2tzIGJ5IHJlbWVtYmVyVXBkYXRlZFN0YXRlKGNhbGxiYWNrcykNCg0KICAgIC8vIDEuIOWbvueJh+mAieaLqeWZqCAoUGlja1Zpc3VhbE1lZGlhKQ0KICAgIHZhbCBpbWFnZUxhdW5jaGVyID0gcmVtZW1iZXJMYXVuY2hlckZvckFjdGl2aXR5UmVzdWx0KA0KICAgICAgICBjb250cmFjdCA9IEFjdGl2aXR5UmVzdWx0Q29udHJhY3RzLlBpY2tWaXN1YWxNZWRpYSgpDQogICAgKSB7IHVyaSAtPg0KICAgICAgICBpZiAodXJpID09IG51bGwpIHsNCiAgICAgICAgICAgIGN1cnJlbnRDYWxsYmFja3Mub25JbWFnZVBpY2tlZD8uaW52b2tlKG51bGwpDQogICAgICAgICAgICByZXR1cm5AcmVtZW1iZXJMYXVuY2hlckZvckFjdGl2aXR5UmVzdWx0DQogICAgICAgIH0NCiAgICAgICAgc2NvcGUubGF1bmNoKERpc3BhdGNoZXJzLklPKSB7DQogICAgICAgICAgICB2YWwgYml0bWFwID0gdHJ5IHsNCiAgICAgICAgICAgICAgICBjb250ZXh0LmNvbnRlbnRSZXNvbHZlci5vcGVuSW5wdXRTdHJlYW0odXJpKT8udXNlIHsgc3RyZWFtIC0+DQogICAgICAgICAgICAgICAgICAgIEJpdG1hcEZhY3RvcnkuZGVjb2RlU3RyZWFtKHN0cmVhbSk/LmFzSW1hZ2VCaXRtYXAoKQ0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgIH0gY2F0Y2ggKGU6IEV4Y2VwdGlvbikgew0KICAgICAgICAgICAgICAgIGUucHJpbnRTdGFja1RyYWNlKCkNCiAgICAgICAgICAgICAgICBudWxsDQogICAgICAgICAgICB9DQogICAgICAgICAgICB3aXRoQ29udGV4dChEaXNwYXRjaGVycy5NYWluKSB7DQogICAgICAgICAgICAgICAgY3VycmVudENhbGxiYWNrcy5vbkltYWdlUGlja2VkPy5pbnZva2UoYml0bWFwKQ0KICAgICAgICAgICAgfQ0KICAgICAgICB9DQogICAgfQ0KDQogICAgLy8gMi4g5paH5Lu25a+85YWl5ZmoIChHZXRDb250ZW50KQ0KICAgIHZhbCBpbXBvcnRMYXVuY2hlciA9IHJlbWVtYmVyTGF1bmNoZXJGb3JBY3Rpdml0eVJlc3VsdCgNCiAgICAgICAgY29udHJhY3QgPSBBY3Rpdml0eVJlc3VsdENvbnRyYWN0cy5TdGFydEFjdGl2aXR5Rm9yUmVzdWx0KCkNCiAgICApIHsgcmVzdWx0IC0+DQogICAgICAgIGlmIChyZXN1bHQucmVzdWx0Q29kZSAhPSBhbmRyb2lkLmFwcC5BY3Rpdml0eS5SRVNVTFRfT0spIHsNCiAgICAgICAgICAgIGN1cnJlbnRDYWxsYmFja3Mub25GaWxlSW1wb3J0ZWQ/Lmludm9rZShudWxsLCBudWxsKQ0KICAgICAgICAgICAgcmV0dXJuQHJlbWVtYmVyTGF1bmNoZXJGb3JBY3Rpdml0eVJlc3VsdA0KICAgICAgICB9DQogICAgICAgIHZhbCB1cmkgPSByZXN1bHQuZGF0YT8uZGF0YQ0KICAgICAgICBpZiAodXJpID09IG51bGwpIHsNCiAgICAgICAgICAgIGN1cnJlbnRDYWxsYmFja3Mub25GaWxlSW1wb3J0ZWQ/Lmludm9rZShudWxsLCBudWxsKQ0KICAgICAgICAgICAgcmV0dXJuQHJlbWVtYmVyTGF1bmNoZXJGb3JBY3Rpdml0eVJlc3VsdA0KICAgICAgICB9DQogICAgICAgIHNjb3BlLmxhdW5jaChEaXNwYXRjaGVycy5JTykgew0KICAgICAgICAgICAgdmFsIGJ5dGVzID0gdHJ5IHsNCiAgICAgICAgICAgICAgICBjb250ZXh0LmNvbnRlbnRSZXNvbHZlci5vcGVuSW5wdXRTdHJlYW0odXJpKT8udXNlIHsgaXQucmVhZEJ5dGVzKCkgfQ0KICAgICAgICAgICAgfSBjYXRjaCAoZTogRXhjZXB0aW9uKSB7DQogICAgICAgICAgICAgICAgZS5wcmludFN0YWNrVHJhY2UoKQ0KICAgICAgICAgICAgICAgIG51bGwNCiAgICAgICAgICAgIH0NCiAgICAgICAgICAgIHdpdGhDb250ZXh0KERpc3BhdGNoZXJzLk1haW4pIHsNCiAgICAgICAgICAgICAgICBjdXJyZW50Q2FsbGJhY2tzLm9uRmlsZUltcG9ydGVkPy5pbnZva2UoYnl0ZXMsIHVyaS5sYXN0UGF0aFNlZ21lbnQpDQogICAgICAgICAgICB9DQogICAgICAgIH0NCiAgICB9DQoNCiAgICAvLyAzLiDmlofku7blr7zlh7rlmaggKENyZWF0ZURvY3VtZW50KQ0KICAgIHZhciBwZW5kaW5nRXhwb3J0Qnl0ZXMgYnkgcmVtZW1iZXIgeyBtdXRhYmxlU3RhdGVPZjxCeXRlQXJyYXk/PihudWxsKSB9DQoNCiAgICB2YWwgZXhwb3J0TGF1bmNoZXIgPSByZW1lbWJlckxhdW5jaGVyRm9yQWN0aXZpdHlSZXN1bHQoDQogICAgICAgIGNvbnRyYWN0ID0gQWN0aXZpdHlSZXN1bHRDb250cmFjdHMuQ3JlYXRlRG9jdW1lbnQoIiovKiIpDQogICAgKSB7IHVyaSAtPg0KICAgICAgICB2YWwgYnl0ZXNUb1dyaXRlID0gcGVuZGluZ0V4cG9ydEJ5dGVzDQogICAgICAgIGlmICh1cmkgPT0gbnVsbCB8fCBieXRlc1RvV3JpdGUgPT0gbnVsbCkgew0KICAgICAgICAgICAgY3VycmVudENhbGxiYWNrcy5vbkZpbGVFeHBvcnRlZD8uaW52b2tlKGZhbHNlKQ0KICAgICAgICAgICAgcmV0dXJuQHJlbWVtYmVyTGF1bmNoZXJGb3JBY3Rpdml0eVJlc3VsdA0KICAgICAgICB9DQogICAgICAgIHNjb3BlLmxhdW5jaChEaXNwYXRjaGVycy5JTykgew0KICAgICAgICAgICAgdmFsIHN1Y2Nlc3MgPSB0cnkgew0KICAgICAgICAgICAgICAgIGNvbnRleHQuY29udGVudFJlc29sdmVyLm9wZW5PdXRwdXRTdHJlYW0odXJpKT8udXNlIHsgc3RyZWFtIC0+DQogICAgICAgICAgICAgICAgICAgIHN0cmVhbS53cml0ZShieXRlc1RvV3JpdGUpDQogICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgICAgIHRydWUNCiAgICAgICAgICAgIH0gY2F0Y2ggKGU6IEV4Y2VwdGlvbikgew0KICAgICAgICAgICAgICAgIGUucHJpbnRTdGFja1RyYWNlKCkNCiAgICAgICAgICAgICAgICBmYWxzZQ0KICAgICAgICAgICAgfQ0KICAgICAgICAgICAgcGVuZGluZ0V4cG9ydEJ5dGVzID0gbnVsbA0KICAgICAgICAgICAgd2l0aENvbnRleHQoRGlzcGF0Y2hlcnMuTWFpbikgew0KICAgICAgICAgICAgICAgIGN1cnJlbnRDYWxsYmFja3Mub25GaWxlRXhwb3J0ZWQ/Lmludm9rZShzdWNjZXNzKQ0KICAgICAgICAgICAgfQ0KICAgICAgICB9DQogICAgfQ0KDQogICAgcmV0dXJuIHJlbWVtYmVyIHsNCiAgICAgICAgQW5kcm9pZEZpbGVNYW5hZ2VyKA0KICAgICAgICAgICAgb25QaWNrSW1hZ2UgPSB7DQogICAgICAgICAgICAgICAgaW1hZ2VMYXVuY2hlci5sYXVuY2goUGlja1Zpc3VhbE1lZGlhUmVxdWVzdChBY3Rpdml0eVJlc3VsdENvbnRyYWN0cy5QaWNrVmlzdWFsTWVkaWEuSW1hZ2VPbmx5KSkNCiAgICAgICAgICAgIH0sDQogICAgICAgICAgICBvbkltcG9ydEZpbGUgPSB7IGV4dGVuc2lvbnMgLT4NCiAgICAgICAgICAgICAgICB2YWwgaW50ZW50ID0gSW50ZW50KEludGVudC5BQ1RJT05fT1BFTl9ET0NVTUVOVCkuYXBwbHkgew0KICAgICAgICAgICAgICAgICAgICBhZGRDYXRlZ29yeShJbnRlbnQuQ0FURUdPUllfT1BFTkFCTEUpDQoNCiAgICAgICAgICAgICAgICAgICAgaWYgKGV4dGVuc2lvbnMuaXNOb3RFbXB0eSgpKSB7DQogICAgICAgICAgICAgICAgICAgICAgICB2YWwgbWltZVR5cGVzID0gZXh0ZW5zaW9ucy5tYXBOb3ROdWxsIHsgZXh0IC0+DQogICAgICAgICAgICAgICAgICAgICAgICAgICAgTWltZVR5cGVNYXAuZ2V0U2luZ2xldG9uKCkuZ2V0TWltZVR5cGVGcm9tRXh0ZW5zaW9uKGV4dC5sb3dlcmNhc2UoKSkNCiAgICAgICAgICAgICAgICAgICAgICAgIH0udG9UeXBlZEFycmF5KCkNCg0KICAgICAgICAgICAgICAgICAgICAgICAgaWYgKG1pbWVUeXBlcy5pc05vdEVtcHR5KCkpIHsNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB0eXBlID0gbWltZVR5cGVzLmZpcnN0KCkNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBwdXRFeHRyYShJbnRlbnQuRVhUUkFfTUlNRV9UWVBFUywgbWltZVR5cGVzKQ0KICAgICAgICAgICAgICAgICAgICAgICAgfSBlbHNlIHsNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB0eXBlID0gIiovKiINCiAgICAgICAgICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICAgICAgfSBlbHNlIHsNCiAgICAgICAgICAgICAgICAgICAgICAgIHR5cGUgPSAiKi8qIg0KICAgICAgICAgICAgICAgICAgICB9DQoNCiAgICAgICAgICAgICAgICAgICAgcHV0RXh0cmEoSW50ZW50LkVYVFJBX0FMTE9XX01VTFRJUExFLCBmYWxzZSkNCiAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgaW1wb3J0TGF1bmNoZXIubGF1bmNoKGludGVudCkNCiAgICAgICAgICAgIH0sDQogICAgICAgICAgICBvbkV4cG9ydEZpbGUgPSB7IGZpbGVOYW1lLCBieXRlcyAtPg0KICAgICAgICAgICAgICAgIHBlbmRpbmdFeHBvcnRCeXRlcyA9IGJ5dGVzDQogICAgICAgICAgICAgICAgZXhwb3J0TGF1bmNoZXIubGF1bmNoKGZpbGVOYW1lKQ0KICAgICAgICAgICAgfQ0KICAgICAgICApDQogICAgfQ0KfQ==
+package com.xingheyuzhuan.shiguangschedule.tool
+
+import android.content.Intent
+import android.graphics.BitmapFactory
+import android.webkit.MimeTypeMap
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.PickVisualMediaRequest
+import androidx.activity.result.contract.ActivityResultContracts
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.runtime.rememberUpdatedState
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.graphics.asImageBitmap
+import androidx.compose.ui.platform.LocalContext
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
+
+class AndroidFileManager(
+    private val onPickImage: () -> Unit,
+    private val onImportFile: (List<String>) -> Unit,
+    private val onExportFile: (String, ByteArray) -> Unit
+) : FileManager {
+    override fun pickImage() = onPickImage()
+    override fun importFile(allowedExtensions: List<String>) = onImportFile(allowedExtensions)
+    override fun exportFile(defaultFileName: String, bytes: ByteArray) = onExportFile(defaultFileName, bytes)
+}
+
+@Composable
+actual fun rememberFileManager(callbacks: FileManagerCallbacks): FileManager {
+    val context = LocalContext.current
+    val scope = rememberCoroutineScope()
+
+    // 使用 rememberUpdatedState 保证在重绘时始终能拿到最新的回调
+    val currentCallbacks by rememberUpdatedState(callbacks)
+
+    // 1. 图片选择器 (PickVisualMedia)
+    val imageLauncher = rememberLauncherForActivityResult(
+        contract = ActivityResultContracts.PickVisualMedia()
+    ) { uri ->
+        if (uri == null) {
+            currentCallbacks.onImagePicked?.invoke(null)
+            return@rememberLauncherForActivityResult
+        }
+        scope.launch(Dispatchers.IO) {
+            val bitmap = try {
+                context.contentResolver.openInputStream(uri)?.use { stream ->
+                    BitmapFactory.decodeStream(stream)?.asImageBitmap()
+                }
+            } catch (e: Exception) {
+                e.printStackTrace()
+                null
+            }
+            withContext(Dispatchers.Main) {
+                currentCallbacks.onImagePicked?.invoke(bitmap)
+            }
+        }
+    }
+
+    // 2. 文件导入器 (GetContent)
+    val importLauncher = rememberLauncherForActivityResult(
+        contract = ActivityResultContracts.StartActivityForResult()
+    ) { result ->
+        if (result.resultCode != android.app.Activity.RESULT_OK) {
+            currentCallbacks.onFileImported?.invoke(null, null)
+            return@rememberLauncherForActivityResult
+        }
+        val uri = result.data?.data
+        if (uri == null) {
+            currentCallbacks.onFileImported?.invoke(null, null)
+            return@rememberLauncherForActivityResult
+        }
+        scope.launch(Dispatchers.IO) {
+            val bytes = try {
+                context.contentResolver.openInputStream(uri)?.use { it.readBytes() }
+            } catch (e: Exception) {
+                e.printStackTrace()
+                null
+            }
+            withContext(Dispatchers.Main) {
+                currentCallbacks.onFileImported?.invoke(bytes, uri.lastPathSegment)
+            }
+        }
+    }
+
+    // 3. 文件导出器 (CreateDocument)
+    var pendingExportBytes by remember { mutableStateOf<ByteArray?>(null) }
+
+    val exportLauncher = rememberLauncherForActivityResult(
+        contract = ActivityResultContracts.CreateDocument("*/*")
+    ) { uri ->
+        val bytesToWrite = pendingExportBytes
+        if (uri == null || bytesToWrite == null) {
+            currentCallbacks.onFileExported?.invoke(false)
+            return@rememberLauncherForActivityResult
+        }
+        scope.launch(Dispatchers.IO) {
+            val success = try {
+                context.contentResolver.openOutputStream(uri)?.use { stream ->
+                    stream.write(bytesToWrite)
+                }
+                true
+            } catch (e: Exception) {
+                e.printStackTrace()
+                false
+            }
+            pendingExportBytes = null
+            withContext(Dispatchers.Main) {
+                currentCallbacks.onFileExported?.invoke(success)
+            }
+        }
+    }
+
+    return remember {
+        AndroidFileManager(
+            onPickImage = {
+                imageLauncher.launch(PickVisualMediaRequest(ActivityResultContracts.PickVisualMedia.ImageOnly))
+            },
+            onImportFile = { extensions ->
+                val intent = Intent(Intent.ACTION_OPEN_DOCUMENT).apply {
+                    addCategory(Intent.CATEGORY_OPENABLE)
+
+                    if (extensions.isNotEmpty()) {
+                        val mimeTypes = extensions.mapNotNull { ext ->
+                            MimeTypeMap.getSingleton().getMimeTypeFromExtension(ext.lowercase())
+                        }.toTypedArray()
+
+                        if (mimeTypes.isNotEmpty()) {
+                            type = mimeTypes.first()
+                            putExtra(Intent.EXTRA_MIME_TYPES, mimeTypes)
+                        } else {
+                            type = "*/*"
+                        }
+                    } else {
+                        type = "*/*"
+                    }
+
+                    putExtra(Intent.EXTRA_ALLOW_MULTIPLE, false)
+                }
+                importLauncher.launch(intent)
+            },
+            onExportFile = { fileName, bytes ->
+                pendingExportBytes = bytes
+                exportLauncher.launch(fileName)
+            }
+        )
+    }
+}

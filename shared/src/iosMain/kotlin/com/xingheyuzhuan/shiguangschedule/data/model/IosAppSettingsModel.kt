@@ -1,1 +1,26 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEubW9kZWwNCg0KaW1wb3J0IGFuZHJvaWR4LmRhdGFzdG9yZS5wcmVmZXJlbmNlcy5jb3JlLlByZWZlcmVuY2VzDQoNCi8qKg0KICogaU9TIOW5s+WPsOS4k+WxnuW6lOeUqOiuvue9ruS4muWKoeaooeWei++8iOmqqOaetu+8iQ0KICog5ZCO57ut6ZyA6KaB5pe25Zyo5q2k5aSE5re75Yqg5a2X5q615ZKMIEtleQ0KICovDQpkYXRhIGNsYXNzIElvc0FwcFNldHRpbmdzTW9kZWwoDQogICAgLy8g5Li05pe25Y2g5L2N5Y+C5pWw77yM5ruh6LazIEtvdGxpbiDmlbDmja7nsbvlv4XpobvmnInoh7PlsJHkuIDkuKrlj4LmlbDnmoTor63ms5XopoHmsYINCiAgICB2YWwgcGxhY2Vob2xkZXI6IEJvb2xlYW4gPSBmYWxzZQ0KKSB7DQogICAgY29tcGFuaW9uIG9iamVjdCB7DQogICAgICAgIC8vIFRPRE86IOacquadpeWcqOi/memHjOWumuS5iSBpT1Mg5LiT5bGe55qEIFByZWZlcmVuY2VzLktleQ0KDQogICAgICAgIC8qKg0KICAgICAgICAgKiDku44gUHJlZmVyZW5jZXMg5Lit6Kej5p6Q5Ye65qih5Z6LDQogICAgICAgICAqLw0KICAgICAgICBmdW4gZnJvbVByZWZlcmVuY2VzKHByZWZzOiBQcmVmZXJlbmNlcyk6IElvc0FwcFNldHRpbmdzTW9kZWwgew0KICAgICAgICAgICAgdmFsIGQgPSBJb3NBcHBTZXR0aW5nc01vZGVsKCkNCiAgICAgICAgICAgIHJldHVybiBJb3NBcHBTZXR0aW5nc01vZGVsKA0KICAgICAgICAgICAgICAgIC8vIHBsYWNlaG9sZGVyID0gcHJlZnNbLi4uXSA/OiBkLnBsYWNlaG9sZGVyDQogICAgICAgICAgICApDQogICAgICAgIH0NCiAgICB9DQp9
+package com.xingheyuzhuan.shiguangschedule.data.model
+
+import androidx.datastore.preferences.core.Preferences
+
+/**
+ * iOS 平台专属应用设置业务模型（骨架）
+ * 后续需要时在此处添加字段和 Key
+ */
+data class IosAppSettingsModel(
+    // 临时占位参数，满足 Kotlin 数据类必须有至少一个参数的语法要求
+    val placeholder: Boolean = false
+) {
+    companion object {
+        // TODO: 未来在这里定义 iOS 专属的 Preferences.Key
+
+        /**
+         * 从 Preferences 中解析出模型
+         */
+        fun fromPreferences(prefs: Preferences): IosAppSettingsModel {
+            val d = IosAppSettingsModel()
+            return IosAppSettingsModel(
+                // placeholder = prefs[...] ?: d.placeholder
+            )
+        }
+    }
+}

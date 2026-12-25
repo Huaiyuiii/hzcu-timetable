@@ -1,1 +1,20 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLmNhbXB1cy5waWNrdXANCg0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5Db21wb3NhYmxlDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnJlbWVtYmVyDQoNCi8qKiBpb3Mg5bmz5Y+w5rKh5pyJ5reY5a6dL+aLvOWkmuWkmiBBcHDvvIzouqvku73noIHlhaXlj6Pnm7TmjqXmiqXlkYrkuI3lj6/nlKjjgIIgKi8NCnByaXZhdGUgb2JqZWN0IE5vb3BQaWNrdXBJZGVudGl0eSA6IFBpY2t1cElkZW50aXR5IHsNCiAgICBvdmVycmlkZSB2YWwgcmVmcmVzaFRpY2s6IEludCA9IDANCiAgICBvdmVycmlkZSBmdW4gaW5zdGFsbGVkKHNob3A6IFBpY2t1cFNob3ApOiBCb29sZWFuID0gZmFsc2UNCiAgICBvdmVycmlkZSBmdW4gbmVlZHNBcHBMaXN0UGVybWlzc2lvbigpOiBCb29sZWFuID0gZmFsc2UNCiAgICBvdmVycmlkZSBmdW4gcmVxdWVzdEFwcExpc3RQZXJtaXNzaW9uKCkgPSBVbml0DQogICAgb3ZlcnJpZGUgZnVuIG9wZW5QZXJtaXNzaW9uU2V0dGluZ3MoKSA9IFVuaXQNCiAgICBvdmVycmlkZSBmdW4gb3BlbihzaG9wOiBQaWNrdXBTaG9wKTogQm9vbGVhbiA9IGZhbHNlDQogICAgb3ZlcnJpZGUgZnVuIG9wZW5TdG9yZShzaG9wOiBQaWNrdXBTaG9wKSA9IFVuaXQNCiAgICBvdmVycmlkZSBmdW4gYWxpcGF5QXZhaWxhYmxlKCk6IEJvb2xlYW4gPSBmYWxzZQ0KICAgIG92ZXJyaWRlIGZ1biBvcGVuQWxpcGF5KCk6IEJvb2xlYW4gPSBmYWxzZQ0KfQ0KDQpAQ29tcG9zYWJsZQ0KaW50ZXJuYWwgYWN0dWFsIGZ1biByZW1lbWJlclBpY2t1cElkZW50aXR5KCk6IFBpY2t1cElkZW50aXR5ID0gcmVtZW1iZXIgeyBOb29wUGlja3VwSWRlbnRpdHkgfQ==
+package com.xingheyuzhuan.shiguangschedule.ui.campus.pickup
+
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.remember
+
+/** ios 平台没有淘宝/拼多多 App，身份码入口直接报告不可用。 */
+private object NoopPickupIdentity : PickupIdentity {
+    override val refreshTick: Int = 0
+    override fun installed(shop: PickupShop): Boolean = false
+    override fun needsAppListPermission(): Boolean = false
+    override fun requestAppListPermission() = Unit
+    override fun openPermissionSettings() = Unit
+    override fun open(shop: PickupShop): Boolean = false
+    override fun openStore(shop: PickupShop) = Unit
+    override fun alipayAvailable(): Boolean = false
+    override fun openAlipay(): Boolean = false
+}
+
+@Composable
+internal actual fun rememberPickupIdentity(): PickupIdentity = remember { NoopPickupIdentity }

@@ -1,1 +1,38 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEuZGIubWFpbg0KDQppbXBvcnQgYW5kcm9pZHgucm9vbTMuRW50aXR5DQppbXBvcnQgYW5kcm9pZHgucm9vbTMuRm9yZWlnbktleQ0KaW1wb3J0IGFuZHJvaWR4LnJvb20zLkluZGV4DQppbXBvcnQgYW5kcm9pZHgucm9vbTMuUHJpbWFyeUtleQ0KaW1wb3J0IGtvdGxpbnguZGF0ZXRpbWUuRGF5T2ZXZWVrDQppbXBvcnQga290bGlueC5kYXRldGltZS5pc29EYXlOdW1iZXINCmltcG9ydCBrb3RsaW54LnNlcmlhbGl6YXRpb24uU2VyaWFsaXphYmxlDQoNCi8qKg0KICogUm9vbSDlrp7kvZPnsbvvvIzku6PooajigJzor77ooajphY3nva7igJ3mlbDmja7ooajjgIINCiAqIOS4jiBDb3Vyc2VUYWJsZSDlvaLmiJDkuIDlr7nkuIDlhbPns7vvvIzlrZjlgqjor77ooajkuJPlsZ7nmoTorr7nva7jgIINCiAqLw0KQFNlcmlhbGl6YWJsZQ0KQEVudGl0eSgNCiAgICB0YWJsZU5hbWUgPSAiY291cnNlX3RhYmxlX2NvbmZpZyIsDQogICAgZm9yZWlnbktleXMgPSBbDQogICAgICAgIEZvcmVpZ25LZXkoDQogICAgICAgICAgICBlbnRpdHkgPSBDb3Vyc2VUYWJsZTo6Y2xhc3MsDQogICAgICAgICAgICBwYXJlbnRDb2x1bW5zID0gWyJpZCJdLA0KICAgICAgICAgICAgY2hpbGRDb2x1bW5zID0gWyJjb3Vyc2VUYWJsZUlkIl0sDQogICAgICAgICAgICBvbkRlbGV0ZSA9IEZvcmVpZ25LZXkuQ0FTQ0FERQ0KICAgICAgICApDQogICAgXSwNCiAgICBpbmRpY2VzID0gWw0KICAgICAgICBJbmRleCh2YWx1ZSA9IFsiY291cnNlVGFibGVJZCJdLCB1bmlxdWUgPSB0cnVlKQ0KICAgIF0NCikNCmRhdGEgY2xhc3MgQ291cnNlVGFibGVDb25maWcoDQogICAgQFByaW1hcnlLZXkNCiAgICB2YWwgY291cnNlVGFibGVJZDogU3RyaW5nLCAvLyDjgJDkuLvplK4v5aSW6ZSu44CR5YWz6IGU55qE6K++6KGoIElE77yM56Gu5L+d5LiA5Liq6K++6KGo5Y+q5pyJ5LiA5p2h6YWN572u6K6w5b2VDQoNCiAgICB2YWwgc2hvd1dlZWtlbmRzOiBCb29sZWFuID0gZmFsc2UsIC8vIOaYr+WQpuWcqOivvuihqOinhuWbvuS4reaYvuekuuWRqOacq++8iOWRqOWFreOAgeWRqOaXpe+8iQ0KICAgIHZhbCBzZW1lc3RlclN0YXJ0RGF0ZTogU3RyaW5nPyA9IG51bGwsIC8vIOWtpuacn+W8gOWni+aXpeacn++8iOagvOW8j+S4uiAieXl5eS1NTS1kZCLvvInvvIznlKjkuo7orqHnrpflvZPliY3lkajmlbANCiAgICB2YWwgc2VtZXN0ZXJUb3RhbFdlZWtzOiBJbnQgPSAyMCwgLy8g5pys5a2m5pyf55qE5oC75ZGo5pWw77yM55So5LqO5a6a5LmJ5a2m5pyf6IyD5Zu0DQogICAgdmFsIGZpcnN0RGF5T2ZXZWVrOiBJbnQgPSBEYXlPZldlZWsuTU9OREFZLmlzb0RheU51bWJlciAvLyDor6Xor77ooajorqHnrpflkajmlbDml7bvvIzkuIDlkajnmoTotbflp4vml6XvvIgxPeWRqOS4gO+8jDc95ZGo5pel77yJDQop
+package com.xingheyuzhuan.shiguangschedule.data.db.main
+
+import androidx.room3.Entity
+import androidx.room3.ForeignKey
+import androidx.room3.Index
+import androidx.room3.PrimaryKey
+import kotlinx.datetime.DayOfWeek
+import kotlinx.datetime.isoDayNumber
+import kotlinx.serialization.Serializable
+
+/**
+ * Room 实体类，代表“课表配置”数据表。
+ * 与 CourseTable 形成一对一关系，存储课表专属的设置。
+ */
+@Serializable
+@Entity(
+    tableName = "course_table_config",
+    foreignKeys = [
+        ForeignKey(
+            entity = CourseTable::class,
+            parentColumns = ["id"],
+            childColumns = ["courseTableId"],
+            onDelete = ForeignKey.CASCADE
+        )
+    ],
+    indices = [
+        Index(value = ["courseTableId"], unique = true)
+    ]
+)
+data class CourseTableConfig(
+    @PrimaryKey
+    val courseTableId: String, // 【主键/外键】关联的课表 ID，确保一个课表只有一条配置记录
+
+    val showWeekends: Boolean = false, // 是否在课表视图中显示周末（周六、周日）
+    val semesterStartDate: String? = null, // 学期开始日期（格式为 "yyyy-MM-dd"），用于计算当前周数
+    val semesterTotalWeeks: Int = 20, // 本学期的总周数，用于定义学期范围
+    val firstDayOfWeek: Int = DayOfWeek.MONDAY.isoDayNumber // 该课表计算周数时，一周的起始日（1=周一，7=周日）
+)

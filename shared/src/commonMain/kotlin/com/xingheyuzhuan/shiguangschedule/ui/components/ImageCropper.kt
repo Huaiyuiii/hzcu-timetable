@@ -1,1 +1,283 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLmNvbXBvbmVudHMNCg0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5DYW52YXMNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24uYmFja2dyb3VuZA0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5ib3JkZXINCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24uZ2VzdHVyZXMuZGV0ZWN0VHJhbnNmb3JtR2VzdHVyZXMNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkFycmFuZ2VtZW50DQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Cb3gNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkJveFdpdGhDb25zdHJhaW50cw0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuUm93DQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5maWxsTWF4U2l6ZQ0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuZmlsbE1heFdpZHRoDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5vZmZzZXQNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LnBhZGRpbmcNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LnNpemUNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24uc2hhcGUuUm91bmRlZENvcm5lclNoYXBlDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuQnV0dG9uDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuQnV0dG9uRGVmYXVsdHMNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5DaXJjdWxhclByb2dyZXNzSW5kaWNhdG9yDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuTWF0ZXJpYWxUaGVtZQ0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlRleHQNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuQ29tcG9zYWJsZQ0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5MYXVuY2hlZEVmZmVjdA0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5nZXRWYWx1ZQ0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5tdXRhYmxlRmxvYXRTdGF0ZU9mDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLm11dGFibGVTdGF0ZU9mDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnJlbWVtYmVyDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnJlbWVtYmVyQ29yb3V0aW5lU2NvcGUNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuc2V0VmFsdWUNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLkFsaWdubWVudA0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuTW9kaWZpZXINCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdlb21ldHJ5Lk9mZnNldA0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ2VvbWV0cnkuUmVjdA0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ2VvbWV0cnkuU2l6ZQ0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ3JhcGhpY3MuQ2xpcE9wDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5ncmFwaGljcy5JbWFnZUJpdG1hcA0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ3JhcGhpY3MuUGF0aA0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ3JhcGhpY3MuZHJhd3Njb3BlLmNsaXBQYXRoDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5pbnB1dC5wb2ludGVyLnBvaW50ZXJJbnB1dA0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkubGF5b3V0Lm9uR2xvYmFsbHlQb3NpdGlvbmVkDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5wbGF0Zm9ybS5Mb2NhbERlbnNpdHkNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnVuaXQuSW50T2Zmc2V0DQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS51bml0LkludFNpemUNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnVuaXQuZHANCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnVuaXQudG9TaXplDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS56SW5kZXgNCmltcG9ydCBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEuZGkuVGFyZ2V0UGxhdGZvcm0NCmltcG9ydCBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEuZGkuaXNQbGF0Zm9ybVN1cHBvcnRlZA0KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5sYXVuY2gNCmltcG9ydCBvcmcuamV0YnJhaW5zLmNvbXBvc2UucmVzb3VyY2VzLnN0cmluZ1Jlc291cmNlDQppbXBvcnQgc2hpZ3VhbmdzY2hlZHVsZS5zaGFyZWQuZ2VuZXJhdGVkLnJlc291cmNlcy5SZXMNCmltcG9ydCBzaGlndWFuZ3NjaGVkdWxlLnNoYXJlZC5nZW5lcmF0ZWQucmVzb3VyY2VzLmFjdGlvbl9jYW5jZWwNCmltcG9ydCBzaGlndWFuZ3NjaGVkdWxlLnNoYXJlZC5nZW5lcmF0ZWQucmVzb3VyY2VzLmFjdGlvbl9jb25maXJtX2Nyb3ANCmltcG9ydCBrb3RsaW4ubWF0aC5tYXgNCmltcG9ydCBrb3RsaW4ubWF0aC5taW4NCmltcG9ydCBrb3RsaW4ubWF0aC5yb3VuZFRvSW50DQoNCi8qKg0KICog5piv5ZCm5ZCv55So6KOB5Ymq6aKE6KeI56qX5Y+j5byA5YWzDQogKi8NCnZhbCBpc0Nyb3BXaW5kb3dFbmFibGVkOiBCb29sZWFuDQogICAgZ2V0KCkgPSBpc1BsYXRmb3JtU3VwcG9ydGVkKFRhcmdldFBsYXRmb3JtLm1vYmlsZSkNCg0KLyoqDQogKiDot6jlubPlj7DpgJrnlKjlm77niYfoo4Hliarnu4Tku7YNCiAqLw0KQENvbXBvc2FibGUNCmZ1biBJbWFnZUNyb3BwZXIoDQogICAgaW1hZ2VCaXRtYXA6IEltYWdlQml0bWFwPywNCiAgICBhc3BlY3RSYXRpbzogRmxvYXQsDQogICAgb25Dcm9wQ29uZmlybWVkOiAoQnl0ZUFycmF5KSAtPiBVbml0LA0KICAgIG9uRGlzbWlzczogKCkgLT4gVW5pdA0KKSB7DQogICAgaWYgKGltYWdlQml0bWFwID09IG51bGwpIHJldHVybg0KDQogICAgdmFsIGNvcm91dGluZVNjb3BlID0gcmVtZW1iZXJDb3JvdXRpbmVTY29wZSgpDQoNCiAgICAvLyDoi6XlvZPliY3lubPlj7DlhbPpl63kuobpooTop4jnqpflj6PvvIjlpoIgRGVza3RvcO+8ie+8jOWQjuWPsOW8guatpemdmem7mOi9rOS4uiBCeXRlQXJyYXkg5bm255u05o6l5Zue6LCDDQogICAgTGF1bmNoZWRFZmZlY3QoaW1hZ2VCaXRtYXApIHsNCiAgICAgICAgaWYgKCFpc0Nyb3BXaW5kb3dFbmFibGVkKSB7DQogICAgICAgICAgICB2YWwgYnl0ZXMgPSBjcm9wSW1hZ2VCaXRtYXBOYXRpdmUoDQogICAgICAgICAgICAgICAgc291cmNlID0gaW1hZ2VCaXRtYXAsDQogICAgICAgICAgICAgICAgc3JjTGVmdCA9IDAsDQogICAgICAgICAgICAgICAgc3JjVG9wID0gMCwNCiAgICAgICAgICAgICAgICBjcm9wV2lkdGggPSBpbWFnZUJpdG1hcC53aWR0aCwNCiAgICAgICAgICAgICAgICBjcm9wSGVpZ2h0ID0gaW1hZ2VCaXRtYXAuaGVpZ2h0DQogICAgICAgICAgICApDQogICAgICAgICAgICBvbkNyb3BDb25maXJtZWQoYnl0ZXMpDQogICAgICAgICAgICByZXR1cm5ATGF1bmNoZWRFZmZlY3QNCiAgICAgICAgfQ0KICAgIH0NCg0KICAgIGlmICghaXNDcm9wV2luZG93RW5hYmxlZCkgcmV0dXJuDQoNCiAgICB2YXIgY29udGFpbmVyU2l6ZSBieSByZW1lbWJlciB7IG11dGFibGVTdGF0ZU9mKFNpemUuWmVybykgfQ0KICAgIHZhbCBkZW5zaXR5ID0gTG9jYWxEZW5zaXR5LmN1cnJlbnQNCiAgICB2YXIgaXNDcm9wcGluZyBieSByZW1lbWJlciB7IG11dGFibGVTdGF0ZU9mKGZhbHNlKSB9DQoNCiAgICBCb3goDQogICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXINCiAgICAgICAgICAgIC5maWxsTWF4U2l6ZSgpDQogICAgICAgICAgICAuYmFja2dyb3VuZChNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLnN1cmZhY2UpDQogICAgICAgICAgICAuekluZGV4KDEwZiksDQogICAgICAgIGNvbnRlbnRBbGlnbm1lbnQgPSBBbGlnbm1lbnQuQ2VudGVyDQogICAgKSB7DQogICAgICAgIHZhciBzY2FsZSBieSByZW1lbWJlciB7IG11dGFibGVGbG9hdFN0YXRlT2YoMWYpIH0NCiAgICAgICAgdmFyIG9mZnNldCBieSByZW1lbWJlciB7IG11dGFibGVTdGF0ZU9mKE9mZnNldC5aZXJvKSB9DQoNCiAgICAgICAgQm94V2l0aENvbnN0cmFpbnRzKA0KICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllcg0KICAgICAgICAgICAgICAgIC5maWxsTWF4U2l6ZSgpDQogICAgICAgICAgICAgICAgLm9uR2xvYmFsbHlQb3NpdGlvbmVkIHsgY29udGFpbmVyU2l6ZSA9IGl0LnNpemUudG9TaXplKCkgfQ0KICAgICAgICApIHsNCiAgICAgICAgICAgIHZhbCBjdyA9IGNvbnN0cmFpbnRzLm1heFdpZHRoLnRvRmxvYXQoKQ0KICAgICAgICAgICAgdmFsIGNoID0gY29uc3RyYWludHMubWF4SGVpZ2h0LnRvRmxvYXQoKQ0KDQogICAgICAgICAgICB2YWwgYnV0dG9uQXJlYUhlaWdodCA9IHdpdGgoZGVuc2l0eSkgeyAxMjAuZHAudG9QeCgpIH0NCiAgICAgICAgICAgIHZhbCB0b3BQYWRkaW5nID0gd2l0aChkZW5zaXR5KSB7IDYwLmRwLnRvUHgoKSB9DQogICAgICAgICAgICB2YWwgYXZhaWxhYmxlSGVpZ2h0ID0gY2ggLSBidXR0b25BcmVhSGVpZ2h0IC0gdG9wUGFkZGluZw0KDQogICAgICAgICAgICB2YWwgY3JvcFdpZHRoQ2FuZGlkYXRlID0gY3cgKiAwLjc1Zg0KICAgICAgICAgICAgdmFsIGNyb3BIZWlnaHRDYW5kaWRhdGUgPSBjcm9wV2lkdGhDYW5kaWRhdGUgLyBhc3BlY3RSYXRpbw0KDQogICAgICAgICAgICB2YWwgKGNyb3BXaWR0aCwgY3JvcEhlaWdodCkgPSBpZiAoY3JvcEhlaWdodENhbmRpZGF0ZSA+IGF2YWlsYWJsZUhlaWdodCkgew0KICAgICAgICAgICAgICAgIHZhbCBoID0gYXZhaWxhYmxlSGVpZ2h0ICogMC44NWYNCiAgICAgICAgICAgICAgICBQYWlyKGggKiBhc3BlY3RSYXRpbywgaCkNCiAgICAgICAgICAgIH0gZWxzZSB7DQogICAgICAgICAgICAgICAgUGFpcihjcm9wV2lkdGhDYW5kaWRhdGUsIGNyb3BIZWlnaHRDYW5kaWRhdGUpDQogICAgICAgICAgICB9DQoNCiAgICAgICAgICAgIHZhbCBjcm9wUmVjdCA9IFJlY3QoDQogICAgICAgICAgICAgICAgbGVmdCA9IChjdyAtIGNyb3BXaWR0aCkgLyAyLA0KICAgICAgICAgICAgICAgIHRvcCA9IHRvcFBhZGRpbmcgKyAoYXZhaWxhYmxlSGVpZ2h0IC0gY3JvcEhlaWdodCkgLyAyLA0KICAgICAgICAgICAgICAgIHJpZ2h0ID0gKGN3ICsgY3JvcFdpZHRoKSAvIDIsDQogICAgICAgICAgICAgICAgYm90dG9tID0gdG9wUGFkZGluZyArIChhdmFpbGFibGVIZWlnaHQgKyBjcm9wSGVpZ2h0KSAvIDINCiAgICAgICAgICAgICkNCg0KICAgICAgICAgICAgTGF1bmNoZWRFZmZlY3QoaW1hZ2VCaXRtYXAsIGNvbnRhaW5lclNpemUpIHsNCiAgICAgICAgICAgICAgICBpZiAoY29udGFpbmVyU2l6ZSAhPSBTaXplLlplcm8pIHsNCiAgICAgICAgICAgICAgICAgICAgdmFsIGltZ1cgPSBpbWFnZUJpdG1hcC53aWR0aC50b0Zsb2F0KCkNCiAgICAgICAgICAgICAgICAgICAgdmFsIGltZ0ggPSBpbWFnZUJpdG1hcC5oZWlnaHQudG9GbG9hdCgpDQogICAgICAgICAgICAgICAgICAgIHNjYWxlID0gbWF4KGNyb3BXaWR0aCAvIGltZ1csIGNyb3BIZWlnaHQgLyBpbWdIKQ0KICAgICAgICAgICAgICAgICAgICB2YWwgY2VudGVyWCA9IGNyb3BSZWN0LmxlZnQgKyBjcm9wV2lkdGggLyAyDQogICAgICAgICAgICAgICAgICAgIHZhbCBjZW50ZXJZID0gY3JvcFJlY3QudG9wICsgY3JvcEhlaWdodCAvIDINCiAgICAgICAgICAgICAgICAgICAgb2Zmc2V0ID0gT2Zmc2V0KGNlbnRlclggLSBjdyAvIDIsIGNlbnRlclkgLSBjaCAvIDIpDQogICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgfQ0KDQogICAgICAgICAgICBmdW4gY29uc3RyYWluT2Zmc2V0KG5ld09mZnNldDogT2Zmc2V0LCBuZXdTY2FsZTogRmxvYXQpOiBPZmZzZXQgew0KICAgICAgICAgICAgICAgIHZhbCBpbWdXID0gaW1hZ2VCaXRtYXAud2lkdGggKiBuZXdTY2FsZQ0KICAgICAgICAgICAgICAgIHZhbCBpbWdIID0gaW1hZ2VCaXRtYXAuaGVpZ2h0ICogbmV3U2NhbGUNCiAgICAgICAgICAgICAgICB2YWwgbWluWCA9IGNyb3BSZWN0LnJpZ2h0IC0gKGN3ICsgaW1nVykgLyAyDQogICAgICAgICAgICAgICAgdmFsIG1heFggPSBjcm9wUmVjdC5sZWZ0IC0gKGN3IC0gaW1nVykgLyAyDQogICAgICAgICAgICAgICAgdmFsIG1pblkgPSBjcm9wUmVjdC5ib3R0b20gLSAoY2ggKyBpbWdIKSAvIDINCiAgICAgICAgICAgICAgICB2YWwgbWF4WSA9IGNyb3BSZWN0LnRvcCAtIChjaCAtIGltZ0gpIC8gMg0KICAgICAgICAgICAgICAgIHJldHVybiBPZmZzZXQoDQogICAgICAgICAgICAgICAgICAgIG5ld09mZnNldC54LmNvZXJjZUluKG1pbihtaW5YLCBtYXhYKSwgbWF4KG1pblgsIG1heFgpKSwNCiAgICAgICAgICAgICAgICAgICAgbmV3T2Zmc2V0LnkuY29lcmNlSW4obWluKG1pblksIG1heFkpLCBtYXgobWluWSwgbWF4WSkpDQogICAgICAgICAgICAgICAgKQ0KICAgICAgICAgICAgfQ0KDQogICAgICAgICAgICBCb3goDQogICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllcg0KICAgICAgICAgICAgICAgICAgICAuZmlsbE1heFNpemUoKQ0KICAgICAgICAgICAgICAgICAgICAucG9pbnRlcklucHV0KFVuaXQpIHsNCiAgICAgICAgICAgICAgICAgICAgICAgIGRldGVjdFRyYW5zZm9ybUdlc3R1cmVzIHsgXywgcGFuLCB6b29tLCBfIC0+DQogICAgICAgICAgICAgICAgICAgICAgICAgICAgaWYgKCFpc0Nyb3BwaW5nKSB7DQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZhbCBtaW5TY2FsZSA9IG1heChjcm9wV2lkdGggLyBpbWFnZUJpdG1hcC53aWR0aCwgY3JvcEhlaWdodCAvIGltYWdlQml0bWFwLmhlaWdodCkNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdmFsIG5ld1NjYWxlID0gKHNjYWxlICogem9vbSkuY29lcmNlQXRMZWFzdChtaW5TY2FsZSkNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgc2NhbGUgPSBuZXdTY2FsZQ0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBvZmZzZXQgPSBjb25zdHJhaW5PZmZzZXQob2Zmc2V0ICsgcGFuLCBuZXdTY2FsZSkNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICkgew0KICAgICAgICAgICAgICAgIENhbnZhcyhtb2RpZmllciA9IE1vZGlmaWVyLmZpbGxNYXhTaXplKCkpIHsNCiAgICAgICAgICAgICAgICAgICAgdmFsIGltZ1cgPSBpbWFnZUJpdG1hcC53aWR0aCAqIHNjYWxlDQogICAgICAgICAgICAgICAgICAgIHZhbCBpbWdIID0gaW1hZ2VCaXRtYXAuaGVpZ2h0ICogc2NhbGUNCiAgICAgICAgICAgICAgICAgICAgdmFsIHN0YXJ0WCA9IChjdyAtIGltZ1cpIC8gMiArIG9mZnNldC54DQogICAgICAgICAgICAgICAgICAgIHZhbCBzdGFydFkgPSAoY2ggLSBpbWdIKSAvIDIgKyBvZmZzZXQueQ0KDQogICAgICAgICAgICAgICAgICAgIGRyYXdJbWFnZSgNCiAgICAgICAgICAgICAgICAgICAgICAgIGltYWdlID0gaW1hZ2VCaXRtYXAsDQogICAgICAgICAgICAgICAgICAgICAgICBkc3RPZmZzZXQgPSBJbnRPZmZzZXQoc3RhcnRYLnJvdW5kVG9JbnQoKSwgc3RhcnRZLnJvdW5kVG9JbnQoKSksDQogICAgICAgICAgICAgICAgICAgICAgICBkc3RTaXplID0gSW50U2l6ZShpbWdXLnJvdW5kVG9JbnQoKSwgaW1nSC5yb3VuZFRvSW50KCkpDQogICAgICAgICAgICAgICAgICAgICkNCiAgICAgICAgICAgICAgICB9DQoNCiAgICAgICAgICAgICAgICB2YWwgc2NyaW1Db2xvciA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUuc2NyaW0NCg0KICAgICAgICAgICAgICAgIENhbnZhcyhtb2RpZmllciA9IE1vZGlmaWVyLmZpbGxNYXhTaXplKCkpIHsNCiAgICAgICAgICAgICAgICAgICAgdmFsIHBhdGggPSBQYXRoKCkuYXBwbHkgeyBhZGRSZWN0KGNyb3BSZWN0KSB9DQogICAgICAgICAgICAgICAgICAgIGNsaXBQYXRoKHBhdGgsIGNsaXBPcCA9IENsaXBPcC5EaWZmZXJlbmNlKSB7DQogICAgICAgICAgICAgICAgICAgICAgICBkcmF3UmVjdChzY3JpbUNvbG9yLmNvcHkoYWxwaGEgPSAwLjc1ZikpDQogICAgICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICB9DQoNCiAgICAgICAgICAgICAgICBCb3goDQogICAgICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXINCiAgICAgICAgICAgICAgICAgICAgICAgIC5vZmZzZXQgeyBJbnRPZmZzZXQoY3JvcFJlY3QubGVmdC5yb3VuZFRvSW50KCksIGNyb3BSZWN0LnRvcC5yb3VuZFRvSW50KCkpIH0NCiAgICAgICAgICAgICAgICAgICAgICAgIC5zaXplKHdpdGgoZGVuc2l0eSkgeyBjcm9wV2lkdGgudG9EcCgpIH0sIHdpdGgoZGVuc2l0eSkgeyBjcm9wSGVpZ2h0LnRvRHAoKSB9KQ0KICAgICAgICAgICAgICAgICAgICAgICAgLmJvcmRlcigxLjUuZHAsIE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUub3V0bGluZS5jb3B5KGFscGhhID0gMC44ZikpDQogICAgICAgICAgICAgICAgKQ0KICAgICAgICAgICAgfQ0KDQogICAgICAgICAgICBSb3coDQogICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllcg0KICAgICAgICAgICAgICAgICAgICAuZmlsbE1heFdpZHRoKCkNCiAgICAgICAgICAgICAgICAgICAgLmFsaWduKEFsaWdubWVudC5Cb3R0b21DZW50ZXIpDQogICAgICAgICAgICAgICAgICAgIC5wYWRkaW5nKGhvcml6b250YWwgPSAyNC5kcCwgdmVydGljYWwgPSA0OC5kcCksDQogICAgICAgICAgICAgICAgaG9yaXpvbnRhbEFycmFuZ2VtZW50ID0gQXJyYW5nZW1lbnQuc3BhY2VkQnkoMTYuZHAsIEFsaWdubWVudC5DZW50ZXJIb3Jpem9udGFsbHkpLA0KICAgICAgICAgICAgICAgIHZlcnRpY2FsQWxpZ25tZW50ID0gQWxpZ25tZW50LkNlbnRlclZlcnRpY2FsbHkNCiAgICAgICAgICAgICkgew0KICAgICAgICAgICAgICAgIC8vIOWPlua2iOaMiemSrg0KICAgICAgICAgICAgICAgIEJ1dHRvbigNCiAgICAgICAgICAgICAgICAgICAgZW5hYmxlZCA9ICFpc0Nyb3BwaW5nLA0KICAgICAgICAgICAgICAgICAgICBvbkNsaWNrID0gb25EaXNtaXNzLA0KICAgICAgICAgICAgICAgICAgICBzaGFwZSA9IFJvdW5kZWRDb3JuZXJTaGFwZSgyNC5kcCksDQogICAgICAgICAgICAgICAgICAgIGNvbG9ycyA9IEJ1dHRvbkRlZmF1bHRzLmJ1dHRvbkNvbG9ycygNCiAgICAgICAgICAgICAgICAgICAgICAgIGNvbnRhaW5lckNvbG9yID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5zdXJmYWNlVmFyaWFudCwNCiAgICAgICAgICAgICAgICAgICAgICAgIGNvbnRlbnRDb2xvciA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUub25TdXJmYWNlVmFyaWFudA0KICAgICAgICAgICAgICAgICAgICApDQogICAgICAgICAgICAgICAgKSB7DQogICAgICAgICAgICAgICAgICAgIFRleHQoc3RyaW5nUmVzb3VyY2UoUmVzLnN0cmluZy5hY3Rpb25fY2FuY2VsKSkNCiAgICAgICAgICAgICAgICB9DQoNCiAgICAgICAgICAgICAgICAvLyDnoa7orqTmjInpkq4NCiAgICAgICAgICAgICAgICBCdXR0b24oDQogICAgICAgICAgICAgICAgICAgIGVuYWJsZWQgPSAhaXNDcm9wcGluZywNCiAgICAgICAgICAgICAgICAgICAgb25DbGljayA9IHsNCiAgICAgICAgICAgICAgICAgICAgICAgIGNvcm91dGluZVNjb3BlLmxhdW5jaCB7DQogICAgICAgICAgICAgICAgICAgICAgICAgICAgaXNDcm9wcGluZyA9IHRydWUNCg0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZhbCBpbWdXID0gaW1hZ2VCaXRtYXAud2lkdGggKiBzY2FsZQ0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZhbCBpbWdIID0gaW1hZ2VCaXRtYXAuaGVpZ2h0ICogc2NhbGUNCg0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZhbCBpbWdTdGFydFggPSAoY3cgLSBpbWdXKSAvIDIgKyBvZmZzZXQueA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZhbCBpbWdTdGFydFkgPSAoY2ggLSBpbWdIKSAvIDIgKyBvZmZzZXQueQ0KDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgdmFsIHNyY0xlZnQgPSBtYXgoMCwgKChjcm9wUmVjdC5sZWZ0IC0gaW1nU3RhcnRYKSAvIHNjYWxlKS5yb3VuZFRvSW50KCkpDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgdmFsIHNyY1RvcCA9IG1heCgwLCAoKGNyb3BSZWN0LnRvcCAtIGltZ1N0YXJ0WSkgLyBzY2FsZSkucm91bmRUb0ludCgpKQ0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZhbCBzcmNXID0gKGNyb3BXaWR0aCAvIHNjYWxlKS5yb3VuZFRvSW50KCkNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB2YWwgc3JjSCA9IChjcm9wSGVpZ2h0IC8gc2NhbGUpLnJvdW5kVG9JbnQoKQ0KDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgdmFsIGNyb3BwZWRCeXRlcyA9IGNyb3BJbWFnZUJpdG1hcE5hdGl2ZSgNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgc291cmNlID0gaW1hZ2VCaXRtYXAsDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHNyY0xlZnQgPSBzcmNMZWZ0LA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBzcmNUb3AgPSBzcmNUb3AsDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNyb3BXaWR0aCA9IHNyY1csDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNyb3BIZWlnaHQgPSBzcmNIDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgKQ0KDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgaXNDcm9wcGluZyA9IGZhbHNlDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgb25Dcm9wQ29uZmlybWVkKGNyb3BwZWRCeXRlcykNCiAgICAgICAgICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICAgICAgfSwNCiAgICAgICAgICAgICAgICAgICAgc2hhcGUgPSBSb3VuZGVkQ29ybmVyU2hhcGUoMjQuZHApDQogICAgICAgICAgICAgICAgKSB7DQogICAgICAgICAgICAgICAgICAgIGlmIChpc0Nyb3BwaW5nKSB7DQogICAgICAgICAgICAgICAgICAgICAgICBDaXJjdWxhclByb2dyZXNzSW5kaWNhdG9yKA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIuc2l6ZSgyMC5kcCksDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgY29sb3IgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLm9uUHJpbWFyeSwNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBzdHJva2VXaWR0aCA9IDIuZHANCiAgICAgICAgICAgICAgICAgICAgICAgICkNCiAgICAgICAgICAgICAgICAgICAgfSBlbHNlIHsNCiAgICAgICAgICAgICAgICAgICAgICAgIFRleHQoc3RyaW5nUmVzb3VyY2UoUmVzLnN0cmluZy5hY3Rpb25fY29uZmlybV9jcm9wKSkNCiAgICAgICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KICAgIH0NCn0NCg0KLyoqDQogKiBOYXRpdmUg6KOB5Ymq5o6l5Y+j55u05o6l6L+U5Zue5YyF5ZCr5Zu+54mH5pWw5o2u77yISlBFRy9QTkfvvInnmoQgQnl0ZUFycmF5DQogKi8NCmV4cGVjdCBzdXNwZW5kIGZ1biBjcm9wSW1hZ2VCaXRtYXBOYXRpdmUoDQogICAgc291cmNlOiBJbWFnZUJpdG1hcCwNCiAgICBzcmNMZWZ0OiBJbnQsDQogICAgc3JjVG9wOiBJbnQsDQogICAgY3JvcFdpZHRoOiBJbnQsDQogICAgY3JvcEhlaWdodDogSW50DQopOiBCeXRlQXJyYXk=
+package com.xingheyuzhuan.shiguangschedule.ui.components
+
+import androidx.compose.foundation.Canvas
+import androidx.compose.foundation.background
+import androidx.compose.foundation.border
+import androidx.compose.foundation.gestures.detectTransformGestures
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.BoxWithConstraints
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.offset
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.Button
+import androidx.compose.material3.ButtonDefaults
+import androidx.compose.material3.CircularProgressIndicator
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableFloatStateOf
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.geometry.Rect
+import androidx.compose.ui.geometry.Size
+import androidx.compose.ui.graphics.ClipOp
+import androidx.compose.ui.graphics.ImageBitmap
+import androidx.compose.ui.graphics.Path
+import androidx.compose.ui.graphics.drawscope.clipPath
+import androidx.compose.ui.input.pointer.pointerInput
+import androidx.compose.ui.layout.onGloballyPositioned
+import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.unit.IntOffset
+import androidx.compose.ui.unit.IntSize
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.toSize
+import androidx.compose.ui.zIndex
+import com.xingheyuzhuan.shiguangschedule.data.di.TargetPlatform
+import com.xingheyuzhuan.shiguangschedule.data.di.isPlatformSupported
+import kotlinx.coroutines.launch
+import org.jetbrains.compose.resources.stringResource
+import shiguangschedule.shared.generated.resources.Res
+import shiguangschedule.shared.generated.resources.action_cancel
+import shiguangschedule.shared.generated.resources.action_confirm_crop
+import kotlin.math.max
+import kotlin.math.min
+import kotlin.math.roundToInt
+
+/**
+ * 是否启用裁剪预览窗口开关
+ */
+val isCropWindowEnabled: Boolean
+    get() = isPlatformSupported(TargetPlatform.mobile)
+
+/**
+ * 跨平台通用图片裁剪组件
+ */
+@Composable
+fun ImageCropper(
+    imageBitmap: ImageBitmap?,
+    aspectRatio: Float,
+    onCropConfirmed: (ByteArray) -> Unit,
+    onDismiss: () -> Unit
+) {
+    if (imageBitmap == null) return
+
+    val coroutineScope = rememberCoroutineScope()
+
+    // 若当前平台关闭了预览窗口（如 Desktop），后台异步静默转为 ByteArray 并直接回调
+    LaunchedEffect(imageBitmap) {
+        if (!isCropWindowEnabled) {
+            val bytes = cropImageBitmapNative(
+                source = imageBitmap,
+                srcLeft = 0,
+                srcTop = 0,
+                cropWidth = imageBitmap.width,
+                cropHeight = imageBitmap.height
+            )
+            onCropConfirmed(bytes)
+            return@LaunchedEffect
+        }
+    }
+
+    if (!isCropWindowEnabled) return
+
+    var containerSize by remember { mutableStateOf(Size.Zero) }
+    val density = LocalDensity.current
+    var isCropping by remember { mutableStateOf(false) }
+
+    Box(
+        modifier = Modifier
+            .fillMaxSize()
+            .background(MaterialTheme.colorScheme.surface)
+            .zIndex(10f),
+        contentAlignment = Alignment.Center
+    ) {
+        var scale by remember { mutableFloatStateOf(1f) }
+        var offset by remember { mutableStateOf(Offset.Zero) }
+
+        BoxWithConstraints(
+            modifier = Modifier
+                .fillMaxSize()
+                .onGloballyPositioned { containerSize = it.size.toSize() }
+        ) {
+            val cw = constraints.maxWidth.toFloat()
+            val ch = constraints.maxHeight.toFloat()
+
+            val buttonAreaHeight = with(density) { 120.dp.toPx() }
+            val topPadding = with(density) { 60.dp.toPx() }
+            val availableHeight = ch - buttonAreaHeight - topPadding
+
+            val cropWidthCandidate = cw * 0.75f
+            val cropHeightCandidate = cropWidthCandidate / aspectRatio
+
+            val (cropWidth, cropHeight) = if (cropHeightCandidate > availableHeight) {
+                val h = availableHeight * 0.85f
+                Pair(h * aspectRatio, h)
+            } else {
+                Pair(cropWidthCandidate, cropHeightCandidate)
+            }
+
+            val cropRect = Rect(
+                left = (cw - cropWidth) / 2,
+                top = topPadding + (availableHeight - cropHeight) / 2,
+                right = (cw + cropWidth) / 2,
+                bottom = topPadding + (availableHeight + cropHeight) / 2
+            )
+
+            LaunchedEffect(imageBitmap, containerSize) {
+                if (containerSize != Size.Zero) {
+                    val imgW = imageBitmap.width.toFloat()
+                    val imgH = imageBitmap.height.toFloat()
+                    scale = max(cropWidth / imgW, cropHeight / imgH)
+                    val centerX = cropRect.left + cropWidth / 2
+                    val centerY = cropRect.top + cropHeight / 2
+                    offset = Offset(centerX - cw / 2, centerY - ch / 2)
+                }
+            }
+
+            fun constrainOffset(newOffset: Offset, newScale: Float): Offset {
+                val imgW = imageBitmap.width * newScale
+                val imgH = imageBitmap.height * newScale
+                val minX = cropRect.right - (cw + imgW) / 2
+                val maxX = cropRect.left - (cw - imgW) / 2
+                val minY = cropRect.bottom - (ch + imgH) / 2
+                val maxY = cropRect.top - (ch - imgH) / 2
+                return Offset(
+                    newOffset.x.coerceIn(min(minX, maxX), max(minX, maxX)),
+                    newOffset.y.coerceIn(min(minY, maxY), max(minY, maxY))
+                )
+            }
+
+            Box(
+                modifier = Modifier
+                    .fillMaxSize()
+                    .pointerInput(Unit) {
+                        detectTransformGestures { _, pan, zoom, _ ->
+                            if (!isCropping) {
+                                val minScale = max(cropWidth / imageBitmap.width, cropHeight / imageBitmap.height)
+                                val newScale = (scale * zoom).coerceAtLeast(minScale)
+                                scale = newScale
+                                offset = constrainOffset(offset + pan, newScale)
+                            }
+                        }
+                    }
+            ) {
+                Canvas(modifier = Modifier.fillMaxSize()) {
+                    val imgW = imageBitmap.width * scale
+                    val imgH = imageBitmap.height * scale
+                    val startX = (cw - imgW) / 2 + offset.x
+                    val startY = (ch - imgH) / 2 + offset.y
+
+                    drawImage(
+                        image = imageBitmap,
+                        dstOffset = IntOffset(startX.roundToInt(), startY.roundToInt()),
+                        dstSize = IntSize(imgW.roundToInt(), imgH.roundToInt())
+                    )
+                }
+
+                val scrimColor = MaterialTheme.colorScheme.scrim
+
+                Canvas(modifier = Modifier.fillMaxSize()) {
+                    val path = Path().apply { addRect(cropRect) }
+                    clipPath(path, clipOp = ClipOp.Difference) {
+                        drawRect(scrimColor.copy(alpha = 0.75f))
+                    }
+                }
+
+                Box(
+                    modifier = Modifier
+                        .offset { IntOffset(cropRect.left.roundToInt(), cropRect.top.roundToInt()) }
+                        .size(with(density) { cropWidth.toDp() }, with(density) { cropHeight.toDp() })
+                        .border(1.5.dp, MaterialTheme.colorScheme.outline.copy(alpha = 0.8f))
+                )
+            }
+
+            Row(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .align(Alignment.BottomCenter)
+                    .padding(horizontal = 24.dp, vertical = 48.dp),
+                horizontalArrangement = Arrangement.spacedBy(16.dp, Alignment.CenterHorizontally),
+                verticalAlignment = Alignment.CenterVertically
+            ) {
+                // 取消按钮
+                Button(
+                    enabled = !isCropping,
+                    onClick = onDismiss,
+                    shape = RoundedCornerShape(24.dp),
+                    colors = ButtonDefaults.buttonColors(
+                        containerColor = MaterialTheme.colorScheme.surfaceVariant,
+                        contentColor = MaterialTheme.colorScheme.onSurfaceVariant
+                    )
+                ) {
+                    Text(stringResource(Res.string.action_cancel))
+                }
+
+                // 确认按钮
+                Button(
+                    enabled = !isCropping,
+                    onClick = {
+                        coroutineScope.launch {
+                            isCropping = true
+
+                            val imgW = imageBitmap.width * scale
+                            val imgH = imageBitmap.height * scale
+
+                            val imgStartX = (cw - imgW) / 2 + offset.x
+                            val imgStartY = (ch - imgH) / 2 + offset.y
+
+                            val srcLeft = max(0, ((cropRect.left - imgStartX) / scale).roundToInt())
+                            val srcTop = max(0, ((cropRect.top - imgStartY) / scale).roundToInt())
+                            val srcW = (cropWidth / scale).roundToInt()
+                            val srcH = (cropHeight / scale).roundToInt()
+
+                            val croppedBytes = cropImageBitmapNative(
+                                source = imageBitmap,
+                                srcLeft = srcLeft,
+                                srcTop = srcTop,
+                                cropWidth = srcW,
+                                cropHeight = srcH
+                            )
+
+                            isCropping = false
+                            onCropConfirmed(croppedBytes)
+                        }
+                    },
+                    shape = RoundedCornerShape(24.dp)
+                ) {
+                    if (isCropping) {
+                        CircularProgressIndicator(
+                            modifier = Modifier.size(20.dp),
+                            color = MaterialTheme.colorScheme.onPrimary,
+                            strokeWidth = 2.dp
+                        )
+                    } else {
+                        Text(stringResource(Res.string.action_confirm_crop))
+                    }
+                }
+            }
+        }
+    }
+}
+
+/**
+ * Native 裁剪接口直接返回包含图片数据（JPEG/PNG）的 ByteArray
+ */
+expect suspend fun cropImageBitmapNative(
+    source: ImageBitmap,
+    srcLeft: Int,
+    srcTop: Int,
+    cropWidth: Int,
+    cropHeight: Int
+): ByteArray

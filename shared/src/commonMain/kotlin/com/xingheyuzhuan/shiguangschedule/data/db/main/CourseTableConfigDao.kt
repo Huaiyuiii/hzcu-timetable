@@ -1,1 +1,42 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEuZGIubWFpbg0KDQppbXBvcnQgYW5kcm9pZHgucm9vbTMuRGFvDQppbXBvcnQgYW5kcm9pZHgucm9vbTMuSW5zZXJ0DQppbXBvcnQgYW5kcm9pZHgucm9vbTMuT25Db25mbGljdFN0cmF0ZWd5DQppbXBvcnQgYW5kcm9pZHgucm9vbTMuUXVlcnkNCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5GbG93DQoNCkBEYW8NCmludGVyZmFjZSBDb3Vyc2VUYWJsZUNvbmZpZ0RhbyB7DQoNCiAgICAvKioNCiAgICAgKiDojrflj5bmiYDmnInor77ooajphY3nva7vvIjnlKjkuo7lhajph4/lpIfku73vvIkNCiAgICAgKi8NCiAgICBAUXVlcnkoIlNFTEVDVCAqIEZST00gY291cnNlX3RhYmxlX2NvbmZpZyIpDQogICAgc3VzcGVuZCBmdW4gZ2V0QWxsKCk6IExpc3Q8Q291cnNlVGFibGVDb25maWc+DQoNCiAgICAvKioNCiAgICAgKiDmuIXnqbrmiYDmnInor77ooajphY3nva7vvIjnlKjkuo7lhajph4/mgaLlpI3vvIkNCiAgICAgKi8NCiAgICBAUXVlcnkoIkRFTEVURSBGUk9NIGNvdXJzZV90YWJsZV9jb25maWciKQ0KICAgIHN1c3BlbmQgZnVuIGNsZWFyQWxsKCkNCg0KICAgIC8qKg0KICAgICAqIOaPkuWFpeaIluabtOaWsOivvuihqOmFjee9ruOAgg0KICAgICAqIOW9k+mFjee9ruW3suWtmOWcqOaXtu+8jOi/m+ihjOabv+aNou+8iOabtOaWsO+8ieOAgg0KICAgICAqLw0KICAgIEBJbnNlcnQob25Db25mbGljdCA9IE9uQ29uZmxpY3RTdHJhdGVneS5SRVBMQUNFKQ0KICAgIHN1c3BlbmQgZnVuIGluc2VydE9yVXBkYXRlKGNvbmZpZzogQ291cnNlVGFibGVDb25maWcpDQoNCiAgICAvKioNCiAgICAgKiDmoLnmja7or77ooahJROiOt+WPlumFjee9ru+8jOS7pSBGbG93IOW9ouW8j+i/lOWbnu+8jOeUqOS6juebkeWQrOWPmOWMluOAgg0KICAgICAqLw0KICAgIEBRdWVyeSgiU0VMRUNUICogRlJPTSBjb3Vyc2VfdGFibGVfY29uZmlnIFdIRVJFIGNvdXJzZVRhYmxlSWQgPSA6Y291cnNlVGFibGVJZCIpDQogICAgZnVuIGdldENvbmZpZ0J5SWQoY291cnNlVGFibGVJZDogU3RyaW5nKTogRmxvdzxDb3Vyc2VUYWJsZUNvbmZpZz8+DQoNCiAgICAvKioNCiAgICAgKiDkuIDmrKHmgKfojrflj5bphY3nva7vvIznlKjkuo7orqHnrpfmiJbkuI3pnIDopoHnm5HlkKznmoTlnLrmma/jgIINCiAgICAgKi8NCiAgICBAUXVlcnkoIlNFTEVDVCAqIEZST00gY291cnNlX3RhYmxlX2NvbmZpZyBXSEVSRSBjb3Vyc2VUYWJsZUlkID0gOmNvdXJzZVRhYmxlSWQgTElNSVQgMSIpDQogICAgc3VzcGVuZCBmdW4gZ2V0Q29uZmlnT25jZShjb3Vyc2VUYWJsZUlkOiBTdHJpbmcpOiBDb3Vyc2VUYWJsZUNvbmZpZz8NCn0=
+package com.xingheyuzhuan.shiguangschedule.data.db.main
+
+import androidx.room3.Dao
+import androidx.room3.Insert
+import androidx.room3.OnConflictStrategy
+import androidx.room3.Query
+import kotlinx.coroutines.flow.Flow
+
+@Dao
+interface CourseTableConfigDao {
+
+    /**
+     * 获取所有课表配置（用于全量备份）
+     */
+    @Query("SELECT * FROM course_table_config")
+    suspend fun getAll(): List<CourseTableConfig>
+
+    /**
+     * 清空所有课表配置（用于全量恢复）
+     */
+    @Query("DELETE FROM course_table_config")
+    suspend fun clearAll()
+
+    /**
+     * 插入或更新课表配置。
+     * 当配置已存在时，进行替换（更新）。
+     */
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    suspend fun insertOrUpdate(config: CourseTableConfig)
+
+    /**
+     * 根据课表ID获取配置，以 Flow 形式返回，用于监听变化。
+     */
+    @Query("SELECT * FROM course_table_config WHERE courseTableId = :courseTableId")
+    fun getConfigById(courseTableId: String): Flow<CourseTableConfig?>
+
+    /**
+     * 一次性获取配置，用于计算或不需要监听的场景。
+     */
+    @Query("SELECT * FROM course_table_config WHERE courseTableId = :courseTableId LIMIT 1")
+    suspend fun getConfigOnce(courseTableId: String): CourseTableConfig?
+}

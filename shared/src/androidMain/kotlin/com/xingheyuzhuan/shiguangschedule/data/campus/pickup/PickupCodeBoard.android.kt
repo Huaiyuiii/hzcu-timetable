@@ -1,1 +1,81 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEuY2FtcHVzLnBpY2t1cA0KDQppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQNCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuU2hhcmVkUHJlZmVyZW5jZXMNCg0KLyoqDQogKiBTaGFyZWRQcmVmZXJlbmNlcyDniYjlj5bku7bnoIHnnIvmnb/jgIINCiAqDQogKiDlrZjlgqjmoLzlvI/vvJpgY29kZXxwbGF0Zm9ybXxzdGF0aW9ufGF0YO+8jOWkmuadoeeUqOaNouihjOWIhumalO+8jOacgOWkmuS/neeVmSAxMCDmnaHvvJsNCiAqIOi2hei/hyA3IOWkqeeahOiHquWKqOi/h+acn++8jOmBv+WFjeaXp+eggeS4gOebtOWghuWcqOWNoeeJh+S4iuOAgg0KICovDQppbnRlcm5hbCBhY3R1YWwgb2JqZWN0IFBpY2t1cENvZGVCb2FyZCB7DQoNCiAgICBwcml2YXRlIGNvbnN0IHZhbCBQUkVGX05BTUUgPSAicGlja3VwX2NvZGVzIg0KICAgIHByaXZhdGUgY29uc3QgdmFsIEtFWV9FTlRSSUVTID0gImVudHJpZXMiDQogICAgcHJpdmF0ZSBjb25zdCB2YWwgTUFYX0tFRVAgPSAxMA0KICAgIHByaXZhdGUgY29uc3QgdmFsIE1BWF9BR0VfTVMgPSA3TCAqIDI0ICogNjAgKiA2MCAqIDEwMDANCiAgICBwcml2YXRlIGNvbnN0IHZhbCBTRVAgPSAiXHUwMDAxIg0KDQogICAgcHJpdmF0ZSBmdW4gcHJlZnMoKTogU2hhcmVkUHJlZmVyZW5jZXMgPQ0KICAgICAgICBBcHBDb250ZXh0SG9sZGVyLnJlcXVpcmUoKS5nZXRTaGFyZWRQcmVmZXJlbmNlcyhQUkVGX05BTUUsIENvbnRleHQuTU9ERV9QUklWQVRFKQ0KDQogICAgcHJpdmF0ZSBmdW4gZGVjb2RlKHJhdzogU3RyaW5nPyk6IExpc3Q8UGlja3VwQ29kZT4gew0KICAgICAgICBpZiAocmF3LmlzTnVsbE9yQmxhbmsoKSkgcmV0dXJuIGVtcHR5TGlzdCgpDQogICAgICAgIHJldHVybiByYXcuc3BsaXQoIlxuIikubWFwTm90TnVsbCB7IGxpbmUgLT4NCiAgICAgICAgICAgIHZhbCBwYXJ0cyA9IGxpbmUuc3BsaXQoU0VQKQ0KICAgICAgICAgICAgaWYgKHBhcnRzLnNpemUgPCAyKSByZXR1cm5AbWFwTm90TnVsbCBudWxsDQogICAgICAgICAgICB2YWwgY29kZSA9IHBhcnRzWzBdLnRyaW0oKQ0KICAgICAgICAgICAgaWYgKGNvZGUuaXNFbXB0eSgpKSByZXR1cm5AbWFwTm90TnVsbCBudWxsDQogICAgICAgICAgICBQaWNrdXBDb2RlKA0KICAgICAgICAgICAgICAgIGNvZGUgPSBjb2RlLA0KICAgICAgICAgICAgICAgIHBsYXRmb3JtID0gcGFydHMuZ2V0T3JOdWxsKDEpLm9yRW1wdHkoKSwNCiAgICAgICAgICAgICAgICBzdGF0aW9uID0gcGFydHMuZ2V0T3JOdWxsKDIpLm9yRW1wdHkoKSwNCiAgICAgICAgICAgICAgICBhdCA9IHBhcnRzLmdldE9yTnVsbCgzKT8udG9Mb25nT3JOdWxsKCkgPzogMEwsDQogICAgICAgICAgICApDQogICAgICAgIH0NCiAgICB9DQoNCiAgICBwcml2YXRlIGZ1biBlbmNvZGUoZW50cmllczogTGlzdDxQaWNrdXBDb2RlPik6IFN0cmluZyA9IGVudHJpZXMuam9pblRvU3RyaW5nKCJcbiIpIHsNCiAgICAgICAgbGlzdE9mKGl0LmNvZGUsIGl0LnBsYXRmb3JtLCBpdC5zdGF0aW9uLCBpdC5hdC50b1N0cmluZygpKS5qb2luVG9TdHJpbmcoU0VQKQ0KICAgIH0NCg0KICAgIHByaXZhdGUgZnVuIGZyZXNoKGVudHJpZXM6IExpc3Q8UGlja3VwQ29kZT4pOiBMaXN0PFBpY2t1cENvZGU+IHsNCiAgICAgICAgdmFsIG5vdyA9IFN5c3RlbS5jdXJyZW50VGltZU1pbGxpcygpDQogICAgICAgIHJldHVybiBlbnRyaWVzLmZpbHRlciB7IGl0LmF0IDw9IDBMIHx8IG5vdyAtIGl0LmF0IDw9IE1BWF9BR0VfTVMgfQ0KICAgIH0NCg0KICAgIGFjdHVhbCBmdW4gcmVjZW50KGxpbWl0OiBJbnQpOiBMaXN0PFBpY2t1cENvZGU+IHsNCiAgICAgICAgdmFsIGFsbCA9IGRlY29kZShwcmVmcygpLmdldFN0cmluZyhLRVlfRU5UUklFUywgbnVsbCkpDQogICAgICAgIHZhbCBhbGl2ZSA9IGZyZXNoKGFsbCkNCiAgICAgICAgaWYgKGFsaXZlLnNpemUgIT0gYWxsLnNpemUpIHsNCiAgICAgICAgICAgIC8vIOmhuuaJi+aKiui/h+acn+eahOS7juWtmOWCqOmHjOa4heaOiQ0KICAgICAgICAgICAgcHJlZnMoKS5lZGl0KCkucHV0U3RyaW5nKEtFWV9FTlRSSUVTLCBlbmNvZGUoYWxpdmUpKS5hcHBseSgpDQogICAgICAgIH0NCiAgICAgICAgcmV0dXJuIGFsaXZlLnNvcnRlZEJ5RGVzY2VuZGluZyB7IGl0LmF0IH0udGFrZShsaW1pdC5jb2VyY2VBdExlYXN0KDEpKQ0KICAgIH0NCg0KICAgIGFjdHVhbCBmdW4gcHVzaChlbnRyeTogUGlja3VwQ29kZSkgew0KICAgICAgICB2YWwgbm9ybWFsaXplZCA9IGVudHJ5LmNvcHkoDQogICAgICAgICAgICBjb2RlID0gZW50cnkuY29kZS50cmltKCksDQogICAgICAgICAgICBhdCA9IGlmIChlbnRyeS5hdCA+IDBMKSBlbnRyeS5hdCBlbHNlIFN5c3RlbS5jdXJyZW50VGltZU1pbGxpcygpLA0KICAgICAgICApDQogICAgICAgIGlmIChub3JtYWxpemVkLmNvZGUuaXNFbXB0eSgpKSByZXR1cm4NCiAgICAgICAgdmFsIGV4aXN0aW5nID0gZnJlc2goZGVjb2RlKHByZWZzKCkuZ2V0U3RyaW5nKEtFWV9FTlRSSUVTLCBudWxsKSkpDQogICAgICAgICAgICAuZmlsdGVyTm90IHsgaXQuY29kZSA9PSBub3JtYWxpemVkLmNvZGUgfQ0KICAgICAgICB2YWwgbWVyZ2VkID0gKGxpc3RPZihub3JtYWxpemVkKSArIGV4aXN0aW5nKS50YWtlKE1BWF9LRUVQKQ0KICAgICAgICBwcmVmcygpLmVkaXQoKS5wdXRTdHJpbmcoS0VZX0VOVFJJRVMsIGVuY29kZShtZXJnZWQpKS5hcHBseSgpDQogICAgfQ0KDQogICAgYWN0dWFsIGZ1biByZW1vdmUoY29kZTogU3RyaW5nKSB7DQogICAgICAgIHZhbCB0YXJnZXQgPSBjb2RlLnRyaW0oKQ0KICAgICAgICBpZiAodGFyZ2V0LmlzRW1wdHkoKSkgcmV0dXJuDQogICAgICAgIHZhbCBleGlzdGluZyA9IGRlY29kZShwcmVmcygpLmdldFN0cmluZyhLRVlfRU5UUklFUywgbnVsbCkpDQogICAgICAgICAgICAuZmlsdGVyTm90IHsgaXQuY29kZSA9PSB0YXJnZXQgfQ0KICAgICAgICBwcmVmcygpLmVkaXQoKS5wdXRTdHJpbmcoS0VZX0VOVFJJRVMsIGVuY29kZShleGlzdGluZykpLmFwcGx5KCkNCiAgICB9DQoNCiAgICBhY3R1YWwgZnVuIGNsZWFyKCkgew0KICAgICAgICBwcmVmcygpLmVkaXQoKS5yZW1vdmUoS0VZX0VOVFJJRVMpLmFwcGx5KCkNCiAgICB9DQp9DQo=
+package com.xingheyuzhuan.shiguangschedule.data.campus.pickup
+
+import android.content.Context
+import android.content.SharedPreferences
+
+/**
+ * SharedPreferences 版取件码看板。
+ *
+ * 存储格式：`code|platform|station|at`，多条用换行分隔，最多保留 10 条；
+ * 超过 7 天的自动过期，避免旧码一直堆在卡片上。
+ */
+internal actual object PickupCodeBoard {
+
+    private const val PREF_NAME = "pickup_codes"
+    private const val KEY_ENTRIES = "entries"
+    private const val MAX_KEEP = 10
+    private const val MAX_AGE_MS = 7L * 24 * 60 * 60 * 1000
+    private const val SEP = "\u0001"
+
+    private fun prefs(): SharedPreferences =
+        AppContextHolder.require().getSharedPreferences(PREF_NAME, Context.MODE_PRIVATE)
+
+    private fun decode(raw: String?): List<PickupCode> {
+        if (raw.isNullOrBlank()) return emptyList()
+        return raw.split("\n").mapNotNull { line ->
+            val parts = line.split(SEP)
+            if (parts.size < 2) return@mapNotNull null
+            val code = parts[0].trim()
+            if (code.isEmpty()) return@mapNotNull null
+            PickupCode(
+                code = code,
+                platform = parts.getOrNull(1).orEmpty(),
+                station = parts.getOrNull(2).orEmpty(),
+                at = parts.getOrNull(3)?.toLongOrNull() ?: 0L,
+            )
+        }
+    }
+
+    private fun encode(entries: List<PickupCode>): String = entries.joinToString("\n") {
+        listOf(it.code, it.platform, it.station, it.at.toString()).joinToString(SEP)
+    }
+
+    private fun fresh(entries: List<PickupCode>): List<PickupCode> {
+        val now = System.currentTimeMillis()
+        return entries.filter { it.at <= 0L || now - it.at <= MAX_AGE_MS }
+    }
+
+    actual fun recent(limit: Int): List<PickupCode> {
+        val all = decode(prefs().getString(KEY_ENTRIES, null))
+        val alive = fresh(all)
+        if (alive.size != all.size) {
+            // 顺手把过期的从存储里清掉
+            prefs().edit().putString(KEY_ENTRIES, encode(alive)).apply()
+        }
+        return alive.sortedByDescending { it.at }.take(limit.coerceAtLeast(1))
+    }
+
+    actual fun push(entry: PickupCode) {
+        val normalized = entry.copy(
+            code = entry.code.trim(),
+            at = if (entry.at > 0L) entry.at else System.currentTimeMillis(),
+        )
+        if (normalized.code.isEmpty()) return
+        val existing = fresh(decode(prefs().getString(KEY_ENTRIES, null)))
+            .filterNot { it.code == normalized.code }
+        val merged = (listOf(normalized) + existing).take(MAX_KEEP)
+        prefs().edit().putString(KEY_ENTRIES, encode(merged)).apply()
+    }
+
+    actual fun remove(code: String) {
+        val target = code.trim()
+        if (target.isEmpty()) return
+        val existing = decode(prefs().getString(KEY_ENTRIES, null))
+            .filterNot { it.code == target }
+        prefs().edit().putString(KEY_ENTRIES, encode(existing)).apply()
+    }
+
+    actual fun clear() {
+        prefs().edit().remove(KEY_ENTRIES).apply()
+    }
+}

@@ -1,1 +1,120 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLnNldHRpbmdzDQoNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkFycmFuZ2VtZW50DQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Db2x1bW4NCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LmZpbGxNYXhXaWR0aA0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuaGVpZ2h0SW4NCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LnBhZGRpbmcNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5BbGVydERpYWxvZw0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLk1hdGVyaWFsVGhlbWUNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5PdXRsaW5lZFRleHRGaWVsZA0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlRleHQNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5UZXh0QnV0dG9uDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuZ2V0VmFsdWUNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUubXV0YWJsZVN0YXRlT2YNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUucmVtZW1iZXINCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUucmVtZW1iZXJDb3JvdXRpbmVTY29wZQ0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5zZXRWYWx1ZQ0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuTW9kaWZpZXINCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnRleHQuZm9udC5Gb250V2VpZ2h0DQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS51bml0LmRwDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS51bml0LnNwDQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS5kYXRhLmZlZWRiYWNrLkZlZWRiYWNrQ2xpZW50DQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS5kYXRhLnVwZGF0ZS5kZXZpY2VOYW1lDQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS5kYXRhLnVwZGF0ZS5jdXJyZW50QXBwVmVyc2lvbg0KaW1wb3J0IGlvLmt0b3IuY2xpZW50Lkh0dHBDbGllbnQNCmltcG9ydCBpby5rdG9yLmNsaWVudC5lbmdpbmUub2todHRwLk9rSHR0cA0KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5sYXVuY2gNCg0KLyoqDQogKiDmhI/op4Hlj43ppojvvJrlhpnkuIDmrrXor53lj5HliLDkvZzogIXnmoTlsI/mnI3liqHjgIINCiAqDQogKiDlj6rluKblhoXlrrkgKyDniYjmnKzlj7fvvIzkuI3luKbotKblj7fjgIHor77ooajjgIHkvY3nva7jgIINCiAqLw0KQENvbXBvc2FibGUNCmludGVybmFsIGZ1biBGZWVkYmFja0J1dHRvbihtb2RpZmllcjogTW9kaWZpZXIgPSBNb2RpZmllcikgew0KICAgIHZhciBvcGVuIGJ5IHJlbWVtYmVyIHsgbXV0YWJsZVN0YXRlT2YoZmFsc2UpIH0NCiAgICB2YXIgdGV4dCBieSByZW1lbWJlciB7IG11dGFibGVTdGF0ZU9mKCIiKSB9DQogICAgdmFyIGNvbnRhY3QgYnkgcmVtZW1iZXIgeyBtdXRhYmxlU3RhdGVPZigiIikgfQ0KICAgIHZhciBzZW5kaW5nIGJ5IHJlbWVtYmVyIHsgbXV0YWJsZVN0YXRlT2YoZmFsc2UpIH0NCiAgICB2YXIgcmVzdWx0IGJ5IHJlbWVtYmVyIHsgbXV0YWJsZVN0YXRlT2Y8U3RyaW5nPz4obnVsbCkgfQ0KICAgIHZhbCBzY29wZSA9IHJlbWVtYmVyQ29yb3V0aW5lU2NvcGUoKQ0KICAgIHZhbCB2ZXJzaW9uID0gcmVtZW1iZXIgeyBjdXJyZW50QXBwVmVyc2lvbigpIH0NCg0KICAgIFRleHRCdXR0b24oDQogICAgICAgIG1vZGlmaWVyID0gbW9kaWZpZXIuaGVpZ2h0SW4obWluID0gNDQuZHApLA0KICAgICAgICBvbkNsaWNrID0geyBvcGVuID0gdHJ1ZTsgcmVzdWx0ID0gbnVsbCB9DQogICAgKSB7DQogICAgICAgIFRleHQoIuaEj+ingeWPjemmiCIsIGZvbnRTaXplID0gMTcuc3AsIGZvbnRXZWlnaHQgPSBGb250V2VpZ2h0Lk5vcm1hbCkNCiAgICB9DQoNCiAgICBpZiAob3Blbikgew0KICAgICAgICBBbGVydERpYWxvZygNCiAgICAgICAgICAgIG9uRGlzbWlzc1JlcXVlc3QgPSB7IGlmICghc2VuZGluZykgb3BlbiA9IGZhbHNlIH0sDQogICAgICAgICAgICB0aXRsZSA9IHsgVGV4dCgi5oSP6KeB5Y+N6aaIIiwgZm9udFNpemUgPSAyMC5zcCkgfSwNCiAgICAgICAgICAgIHRleHQgPSB7DQogICAgICAgICAgICAgICAgQ29sdW1uKHZlcnRpY2FsQXJyYW5nZW1lbnQgPSBBcnJhbmdlbWVudC5zcGFjZWRCeSg4LmRwKSkgew0KICAgICAgICAgICAgICAgICAgICBUZXh0KA0KICAgICAgICAgICAgICAgICAgICAgICAgIumBh+WIsCBidWfjgIHmg7PopoHku4DkuYjlip/og73vvIzlhpnlnKjov5nph4zjgILlj6rmnInlvIDlj5HogIXog73nnIvliLDjgIIiLA0KICAgICAgICAgICAgICAgICAgICAgICAgZm9udFNpemUgPSAxMy5zcCwNCiAgICAgICAgICAgICAgICAgICAgICAgIGNvbG9yID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5vblN1cmZhY2VWYXJpYW50DQogICAgICAgICAgICAgICAgICAgICkNCiAgICAgICAgICAgICAgICAgICAgT3V0bGluZWRUZXh0RmllbGQoDQogICAgICAgICAgICAgICAgICAgICAgICB2YWx1ZSA9IHRleHQsDQogICAgICAgICAgICAgICAgICAgICAgICBvblZhbHVlQ2hhbmdlID0geyB0ZXh0ID0gaXQudGFrZSgyMDAwKSB9LA0KICAgICAgICAgICAgICAgICAgICAgICAgbGFiZWwgPSB7IFRleHQoIuWGheWuuSIpIH0sDQogICAgICAgICAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgLmZpbGxNYXhXaWR0aCgpDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgLmhlaWdodEluKG1pbiA9IDEyMC5kcCkNCiAgICAgICAgICAgICAgICAgICAgKQ0KICAgICAgICAgICAgICAgICAgICBPdXRsaW5lZFRleHRGaWVsZCgNCiAgICAgICAgICAgICAgICAgICAgICAgIHZhbHVlID0gY29udGFjdCwNCiAgICAgICAgICAgICAgICAgICAgICAgIG9uVmFsdWVDaGFuZ2UgPSB7IGNvbnRhY3QgPSBpdC50YWtlKDYwKSB9LA0KICAgICAgICAgICAgICAgICAgICAgICAgbGFiZWwgPSB7IFRleHQoIuiBlOezu+aWueW8j++8iOWPr+eVmeepuu+8iSIpIH0sDQogICAgICAgICAgICAgICAgICAgICAgICBzaW5nbGVMaW5lID0gdHJ1ZSwNCiAgICAgICAgICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIuZmlsbE1heFdpZHRoKCkNCiAgICAgICAgICAgICAgICAgICAgKQ0KICAgICAgICAgICAgICAgICAgICBUZXh0KA0KICAgICAgICAgICAgICAgICAgICAgICAgIuS8muW4puS4iueJiOacrOWPtyAke3ZlcnNpb24ubmFtZX3vvIzkuI3luKbkvaDnmoTotKblj7flkozor77ooajjgIIiLA0KICAgICAgICAgICAgICAgICAgICAgICAgZm9udFNpemUgPSAxMS5zcCwNCiAgICAgICAgICAgICAgICAgICAgICAgIGNvbG9yID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5vblN1cmZhY2VWYXJpYW50DQogICAgICAgICAgICAgICAgICAgICkNCiAgICAgICAgICAgICAgICAgICAgcmVzdWx0Py5sZXQgew0KICAgICAgICAgICAgICAgICAgICAgICAgVGV4dChpdCwgZm9udFNpemUgPSAxMy5zcCwgY29sb3IgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLnByaW1hcnkpDQogICAgICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICB9LA0KICAgICAgICAgICAgY29uZmlybUJ1dHRvbiA9IHsNCiAgICAgICAgICAgICAgICBUZXh0QnV0dG9uKA0KICAgICAgICAgICAgICAgICAgICBlbmFibGVkID0gIXNlbmRpbmcgJiYgdGV4dC5pc05vdEJsYW5rKCksDQogICAgICAgICAgICAgICAgICAgIG9uQ2xpY2sgPSB7DQogICAgICAgICAgICAgICAgICAgICAgICBzY29wZS5sYXVuY2ggew0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIHNlbmRpbmcgPSB0cnVlDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgdmFsIGNsaWVudCA9IEh0dHBDbGllbnQoT2tIdHRwKQ0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZhbCBvayA9IHJ1bkNhdGNoaW5nIHsNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgRmVlZGJhY2tDbGllbnQuc2VuZCgNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNsaWVudCA9IGNsaWVudCwNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHRleHQgPSB0ZXh0LA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdmVyc2lvbiA9IHZlcnNpb24ubmFtZSwNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGRldmljZSA9IGRldmljZU5hbWUoKSwNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNvbnRhY3QgPSBjb250YWN0LA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICApDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgfS5nZXRPckRlZmF1bHQoZmFsc2UpDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgcnVuQ2F0Y2hpbmcgeyBjbGllbnQuY2xvc2UoKSB9DQogICAgICAgICAgICAgICAgICAgICAgICAgICAgc2VuZGluZyA9IGZhbHNlDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgcmVzdWx0ID0gaWYgKG9rKSAi5bey5Y+R6YCB77yM6LCi6LCi77yBIiBlbHNlICLlj5HpgIHlpLHotKXvvIznqI3lkI7lho3or5UiDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgaWYgKG9rKSB7DQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHRleHQgPSAiIg0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBjb250YWN0ID0gIiINCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICApIHsgVGV4dChpZiAoc2VuZGluZykgIuWPkemAgeS4reKApiIgZWxzZSAi5Y+R6YCBIiwgZm9udFNpemUgPSAxNy5zcCkgfQ0KICAgICAgICAgICAgfSwNCiAgICAgICAgICAgIGRpc21pc3NCdXR0b24gPSB7DQogICAgICAgICAgICAgICAgVGV4dEJ1dHRvbihvbkNsaWNrID0geyBvcGVuID0gZmFsc2UgfSkgeyBUZXh0KCLlhbPpl60iLCBmb250U2l6ZSA9IDE3LnNwKSB9DQogICAgICAgICAgICB9DQogICAgICAgICkNCiAgICB9DQp9DQo=
+package com.xingheyuzhuan.shiguangschedule.ui.settings
+
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.padding
+import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import com.xingheyuzhuan.shiguangschedule.data.feedback.FeedbackClient
+import com.xingheyuzhuan.shiguangschedule.data.update.deviceName
+import com.xingheyuzhuan.shiguangschedule.data.update.currentAppVersion
+import io.ktor.client.HttpClient
+import io.ktor.client.engine.okhttp.OkHttp
+import kotlinx.coroutines.launch
+
+/**
+ * 意见反馈：写一段话发到作者的小服务。
+ *
+ * 只带内容 + 版本号，不带账号、课表、位置。
+ */
+@Composable
+internal fun FeedbackButton(modifier: Modifier = Modifier) {
+    var open by remember { mutableStateOf(false) }
+    var text by remember { mutableStateOf("") }
+    var contact by remember { mutableStateOf("") }
+    var sending by remember { mutableStateOf(false) }
+    var result by remember { mutableStateOf<String?>(null) }
+    val scope = rememberCoroutineScope()
+    val version = remember { currentAppVersion() }
+
+    TextButton(
+        modifier = modifier.heightIn(min = 44.dp),
+        onClick = { open = true; result = null }
+    ) {
+        Text("意见反馈", fontSize = 17.sp, fontWeight = FontWeight.Normal)
+    }
+
+    if (open) {
+        AlertDialog(
+            onDismissRequest = { if (!sending) open = false },
+            title = { Text("意见反馈", fontSize = 20.sp) },
+            text = {
+                Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                    Text(
+                        "遇到 bug、想要什么功能，写在这里。只有开发者能看到。",
+                        fontSize = 13.sp,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant
+                    )
+                    OutlinedTextField(
+                        value = text,
+                        onValueChange = { text = it.take(2000) },
+                        label = { Text("内容") },
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .heightIn(min = 120.dp)
+                    )
+                    OutlinedTextField(
+                        value = contact,
+                        onValueChange = { contact = it.take(60) },
+                        label = { Text("联系方式（可留空）") },
+                        singleLine = true,
+                        modifier = Modifier.fillMaxWidth()
+                    )
+                    Text(
+                        "会带上版本号 ${version.name}，不带你的账号和课表。",
+                        fontSize = 11.sp,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant
+                    )
+                    result?.let {
+                        Text(it, fontSize = 13.sp, color = MaterialTheme.colorScheme.primary)
+                    }
+                }
+            },
+            confirmButton = {
+                TextButton(
+                    enabled = !sending && text.isNotBlank(),
+                    onClick = {
+                        scope.launch {
+                            sending = true
+                            val client = HttpClient(OkHttp)
+                            val ok = runCatching {
+                                FeedbackClient.send(
+                                    client = client,
+                                    text = text,
+                                    version = version.name,
+                                    device = deviceName(),
+                                    contact = contact,
+                                )
+                            }.getOrDefault(false)
+                            runCatching { client.close() }
+                            sending = false
+                            result = if (ok) "已发送，谢谢！" else "发送失败，稍后再试"
+                            if (ok) {
+                                text = ""
+                                contact = ""
+                            }
+                        }
+                    }
+                ) { Text(if (sending) "发送中…" else "发送", fontSize = 17.sp) }
+            },
+            dismissButton = {
+                TextButton(onClick = { open = false }) { Text("关闭", fontSize = 17.sp) }
+            }
+        )
+    }
+}

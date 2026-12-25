@@ -1,1 +1,70 @@
-IyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tDQojIFI4L1Byb0d1YXJkIOa3t+a3humFjee9ruaWh+S7tg0KIyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tDQoNCiMg5Z+656GA5YWo5bGA6K6+572uIC0tLQ0KLWtlZXBhdHRyaWJ1dGVzIFNvdXJjZUZpbGUsTGluZU51bWJlclRhYmxlLFNpZ25hdHVyZSxJbm5lckNsYXNzZXMsRW5jbG9zaW5nTWV0aG9kLEFubm90YXRpb25EZWZhdWx0LCpBbm5vdGF0aW9uKg0KDQojIOS+nei1luazqOWFpSAoS29pbikgLS0tDQojIOS/neeVmSBLb2luIOaguOW/g+exu+WPiiBEU0wg55u45YWzDQota2VlcCBjbGFzcyBvcmcua29pbi4qKiB7ICo7IH0NCg0KIyDkv53nlZkgS29pbiBBbm5vdGF0aW9ucyDlj4rlhbbnlJ/miJDnmoTmqKHlnZcgKEtTUCDot6/lvoQpDQota2VlcCBjbGFzcyBvcmcua29pbi5rc3AuZ2VuZXJhdGVkLioqIHsgKjsgfQ0KLWtlZXAgQG9yZy5rb2luLmNvcmUuYW5ub3RhdGlvbi5Nb2R1bGUgY2xhc3MgKiB7ICo7IH0NCg0KIyDnoa7kv50gS29pbiDog73lpJ/osIPnlKjooqvms6jop6PnsbvnmoTmnoTpgKDlh73mlbDov5vooYzkvp3otZbms6jlhaUNCi1rZWVwY2xhc3NtZW1iZXJzIGNsYXNzICogew0KICAgIEBvcmcua29pbi5jb3JlLmFubm90YXRpb24uU2luZ2xlIDxpbml0PiguLi4pOw0KICAgIEBvcmcua29pbi5jb3JlLmFubm90YXRpb24uRmFjdG9yeSA8aW5pdD4oLi4uKTsNCiAgICBAb3JnLmtvaW4uY29yZS5hbm5vdGF0aW9uLktvaW5WaWV3TW9kZWwgPGluaXQ+KC4uLik7DQogICAgQG9yZy5rb2luLmNvcmUuYW5ub3RhdGlvbi5OYW1lZCA8aW5pdD4oLi4uKTsNCn0NCg0KIyDljp/nlJ/nu4Tku7bkuI4gV29ya01hbmFnZXINCi1rZWVwIHB1YmxpYyBjbGFzcyAqIGV4dGVuZHMgYW5kcm9pZC5hcHB3aWRnZXQuQXBwV2lkZ2V0UHJvdmlkZXIgew0KICAgIHB1YmxpYyB2b2lkICooYW5kcm9pZC5jb250ZW50LkNvbnRleHQsIGFuZHJvaWQuY29udGVudC5JbnRlbnQpOw0KICAgIDxpbml0PigpOw0KfQ0KLWtlZXAgY2xhc3MgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS53aWRnZXQuKiogeyAqOyB9DQota2VlcCBjbGFzcyAqIGV4dGVuZHMgYW5kcm9pZHgud29yay5MaXN0ZW5hYmxlV29ya2VyIHsNCiAgICBwdWJsaWMgPGluaXQ+KGFuZHJvaWQuY29udGVudC5Db250ZXh0LCBhbmRyb2lkeC53b3JrLldvcmtlclBhcmFtZXRlcnMpOw0KfQ0KDQojIOe9kee7nOW6kyAoS3RvcikNCi1kb250d2FybiBpby5rdG9yLioqDQoNCiMg5pel5b+X5LiO5p6B6Ie05LyY5YyWDQota2VlcCBjbGFzcyBvcmcuc2xmNGouaW1wbC4qKiB7ICo7IH0NCg0KIyDnp7vpmaQgQW5kcm9pZCDns7vnu5/osIPor5Xml6Xlv5cgKHYvZC9pL3cpDQotYXNzdW1lbm9zaWRlZWZmZWN0cyBjbGFzcyBhbmRyb2lkLnV0aWwuTG9nIHsNCiAgICBwdWJsaWMgc3RhdGljIGludCB2KC4uLik7DQogICAgcHVibGljIHN0YXRpYyBpbnQgZCguLi4pOw0KICAgIHB1YmxpYyBzdGF0aWMgaW50IGkoLi4uKTsNCiAgICBwdWJsaWMgc3RhdGljIGludCB3KC4uLik7DQp9DQoNCiMg5pWw5o2u6Kej5p6QIChLb3RsaW54IFNlcmlhbGl6YXRpb24gJiBXaXJlIFByb3RvYnVmKSAtLS0NCi1rZWVwIGNsYXNzIGtvdGxpbi5NZXRhZGF0YSB7ICo7IH0NCi1rZWVwIEBrb3RsaW54LnNlcmlhbGl6YXRpb24uU2VyaWFsaXphYmxlIGNsYXNzICogeyAqKiBDb21wYW5pb247IH0NCi1rZWVwY2xhc3NtZW1iZXJzIGNsYXNzICogeyAqKiogd3JpdGUkU2VsZiguLi4pOyA8aW5pdD4oaW50LCAuLi4pOyB9DQota2VlcCBjbGFzcyAqKiQkc2VyaWFsaXplciB7ICo7IH0NCg0KLWtlZXAgY2xhc3MgKiBpbXBsZW1lbnRzIGNvbS5zcXVhcmV1cC53aXJlLk1lc3NhZ2Ugew0KICAgIDxmaWVsZHM+Ow0KICAgIDxtZXRob2RzPjsNCn0NCi1rZWVwIGNsYXNzICogaW1wbGVtZW50cyBjb20uc3F1YXJldXAud2lyZS5XaXJlRW51bSB7ICo7IH0NCi1rZWVwY2xhc3NtZW1iZXJzIGNsYXNzICogaW1wbGVtZW50cyBjb20uc3F1YXJldXAud2lyZS5NZXNzYWdlIHsNCiAgICBwdWJsaWMgc3RhdGljICoqKiBBREFQVEVSOw0KfQ0KLWtlZXAgY2xhc3MgKiBleHRlbmRzIGNvbS5zcXVhcmV1cC53aXJlLlByb3RvQWRhcHRlciB7ICo7IH0NCg0KDQojIOaVsOaNruaooeWei+S4juaVsOaNruW6kw0KLWRvbnR3YXJuIGFuZHJvaWR4LnNxbGl0ZS4qKg0KLWtlZXAgY2xhc3MgYW5kcm9pZHguc3FsaXRlLioqIHsgKjsgfQ0KLWtlZXAgY2xhc3MgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS5zaGFyZWQuKiogeyAqOyB9DQota2VlcCBjbGFzcyBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEuZGIuKiogeyAqOyB9DQota2VlcCBjbGFzcyBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEubW9kZWwuKiogeyAqOyB9
+# -------------------------------------------------------------------------
+# R8/ProGuard 混淆配置文件
+# -------------------------------------------------------------------------
+
+# 基础全局设置 ---
+-keepattributes SourceFile,LineNumberTable,Signature,InnerClasses,EnclosingMethod,AnnotationDefault,*Annotation*
+
+# 依赖注入 (Koin) ---
+# 保留 Koin 核心类及 DSL 相关
+-keep class org.koin.** { *; }
+
+# 保留 Koin Annotations 及其生成的模块 (KSP 路径)
+-keep class org.koin.ksp.generated.** { *; }
+-keep @org.koin.core.annotation.Module class * { *; }
+
+# 确保 Koin 能够调用被注解类的构造函数进行依赖注入
+-keepclassmembers class * {
+    @org.koin.core.annotation.Single <init>(...);
+    @org.koin.core.annotation.Factory <init>(...);
+    @org.koin.core.annotation.KoinViewModel <init>(...);
+    @org.koin.core.annotation.Named <init>(...);
+}
+
+# 原生组件与 WorkManager
+-keep public class * extends android.appwidget.AppWidgetProvider {
+    public void *(android.content.Context, android.content.Intent);
+    <init>();
+}
+-keep class com.xingheyuzhuan.shiguangschedule.widget.** { *; }
+-keep class * extends androidx.work.ListenableWorker {
+    public <init>(android.content.Context, androidx.work.WorkerParameters);
+}
+
+# 网络库 (Ktor)
+-dontwarn io.ktor.**
+
+# 日志与极致优化
+-keep class org.slf4j.impl.** { *; }
+
+# 移除 Android 系统调试日志 (v/d/i/w)
+-assumenosideeffects class android.util.Log {
+    public static int v(...);
+    public static int d(...);
+    public static int i(...);
+    public static int w(...);
+}
+
+# 数据解析 (Kotlinx Serialization & Wire Protobuf) ---
+-keep class kotlin.Metadata { *; }
+-keep @kotlinx.serialization.Serializable class * { ** Companion; }
+-keepclassmembers class * { *** write$Self(...); <init>(int, ...); }
+-keep class **$$serializer { *; }
+
+-keep class * implements com.squareup.wire.Message {
+    <fields>;
+    <methods>;
+}
+-keep class * implements com.squareup.wire.WireEnum { *; }
+-keepclassmembers class * implements com.squareup.wire.Message {
+    public static *** ADAPTER;
+}
+-keep class * extends com.squareup.wire.ProtoAdapter { *; }
+
+
+# 数据模型与数据库
+-dontwarn androidx.sqlite.**
+-keep class androidx.sqlite.** { *; }
+-keep class com.xingheyuzhuan.shiguangschedule.shared.** { *; }
+-keep class com.xingheyuzhuan.shiguangschedule.data.db.** { *; }
+-keep class com.xingheyuzhuan.shiguangschedule.data.model.** { *; }

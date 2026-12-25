@@ -1,1 +1,11 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLmNhbXB1cy5kZXZpY2UNCg0KLyoqIOWuoOeJqeWbvueJh+eahOaYvuekuuW+ruiwg++8mue8qeaUvuS4juWeguebtOWBj+enu++8iGRw77yJ44CCICovDQppbnRlcm5hbCBkYXRhIGNsYXNzIFBldFRyYW5zZm9ybSgNCiAgICB2YWwgc2NhbGU6IEZsb2F0ID0gMWYsDQogICAgdmFsIG9mZnNldFk6IEZsb2F0ID0gMGYsDQopDQoNCmludGVybmFsIGV4cGVjdCBmdW4gbG9hZFBldFRyYW5zZm9ybSgpOiBQZXRUcmFuc2Zvcm0NCg0KaW50ZXJuYWwgZXhwZWN0IGZ1biBzYXZlUGV0VHJhbnNmb3JtKHRyYW5zZm9ybTogUGV0VHJhbnNmb3JtKQ0K
+package com.xingheyuzhuan.shiguangschedule.ui.campus.device
+
+/** 宠物图片的显示微调：缩放与垂直偏移（dp）。 */
+internal data class PetTransform(
+    val scale: Float = 1f,
+    val offsetY: Float = 0f,
+)
+
+internal expect fun loadPetTransform(): PetTransform
+
+internal expect fun savePetTransform(transform: PetTransform)

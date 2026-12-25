@@ -1,1 +1,189 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLnNjaG9vbHNlbGVjdGlvbi53ZWINCg0KLyoqDQogKiBBbmRyb2lkIOW5s+WPsOS4k+Wxnu+8muaLpuaIqiBYSFIsIEZldGNoIOWSjCBGb3JtIFBPU1Qg6K+35rGC55qEIEpTIOiEmuacrA0KICovDQp2YWwgSlNfSU5URVJDRVBUX1BPU1QgPSAiIiINCihmdW5jdGlvbigpIHsNCiAgICB2YXIgYnJpZGdlID0gd2luZG93LldlYlBvc3RTZXJ2aWNlOw0KICAgIGlmICghYnJpZGdlIHx8IHdpbmRvdy5fcG9zdEludGVyY2VwdEluamVjdGVkKSByZXR1cm47DQogICAgd2luZG93Ll9wb3N0SW50ZXJjZXB0SW5qZWN0ZWQgPSB0cnVlOw0KDQogICAgdmFyIHJlcXVlc3RJZEhlYWRlciA9ICdYLVdlYlZpZXctUG9zdC1JZCc7DQogICAgdmFyIHJlcXVlc3RJZFBhcmFtID0gJ193ZWJ2aWV3X3Bvc3RfaWQnOw0KDQogICAgZnVuY3Rpb24gcmVnaXN0ZXIoaWQsIGJvZHksIGNvbnRlbnRUeXBlKSB7DQogICAgICAgIHRyeSB7DQogICAgICAgICAgICBpZiAod2luZG93LldlYlBvc3RTZXJ2aWNlICYmIHdpbmRvdy5XZWJQb3N0U2VydmljZS5yZWdpc3Rlcikgew0KICAgICAgICAgICAgICAgIHdpbmRvdy5XZWJQb3N0U2VydmljZS5yZWdpc3RlcihpZCwgYm9keSwgY29udGVudFR5cGUgfHwgJycpOw0KICAgICAgICAgICAgfQ0KICAgICAgICB9IGNhdGNoKGUpIHsNCiAgICAgICAgICAgIGNvbnNvbGUuZXJyb3IoIldlYlBvc3RTZXJ2aWNlIHJlZ2lzdGVyIGVycm9yOiIsIGUpOw0KICAgICAgICB9DQogICAgfQ0KDQogICAgLy8gLS0tIDEuIFhNTEh0dHBSZXF1ZXN0IEludGVyY2VwdGlvbiAtLS0NCiAgICB2YXIgb2xkT3BlbiA9IFhNTEh0dHBSZXF1ZXN0LnByb3RvdHlwZS5vcGVuOw0KICAgIFhNTEh0dHBSZXF1ZXN0LnByb3RvdHlwZS5vcGVuID0gZnVuY3Rpb24obWV0aG9kLCB1cmwpIHsNCiAgICAgICAgdGhpcy5fbWV0aG9kID0gbWV0aG9kOw0KICAgICAgICB0aGlzLl91cmwgPSB1cmw7DQogICAgICAgIHRoaXMuX2hlYWRlcnMgPSB7fTsNCiAgICAgICAgcmV0dXJuIG9sZE9wZW4uYXBwbHkodGhpcywgYXJndW1lbnRzKTsNCiAgICB9Ow0KDQogICAgdmFyIG9sZFNldFJlcXVlc3RIZWFkZXIgPSBYTUxIdHRwUmVxdWVzdC5wcm90b3R5cGUuc2V0UmVxdWVzdEhlYWRlcjsNCiAgICBYTUxIdHRwUmVxdWVzdC5wcm90b3R5cGUuc2V0UmVxdWVzdEhlYWRlciA9IGZ1bmN0aW9uKGhlYWRlciwgdmFsdWUpIHsNCiAgICAgICAgdHJ5IHsNCiAgICAgICAgICAgIGlmICh0aGlzLl9oZWFkZXJzICYmIGhlYWRlcikgew0KICAgICAgICAgICAgICAgIHRoaXMuX2hlYWRlcnNbaGVhZGVyXSA9IHZhbHVlOw0KICAgICAgICAgICAgfQ0KICAgICAgICAgICAgaWYgKGhlYWRlciAmJiBoZWFkZXIudG9Mb3dlckNhc2UoKSA9PT0gJ3gtcmVxdWVzdGVkLXdpdGgnKSByZXR1cm47DQogICAgICAgIH0gY2F0Y2goZSkgew0KICAgICAgICAgICAgY29uc29sZS5lcnJvcigiWEhSIHNldFJlcXVlc3RIZWFkZXIgZXJyb3I6IiwgZSk7DQogICAgICAgIH0NCiAgICAgICAgcmV0dXJuIG9sZFNldFJlcXVlc3RIZWFkZXIuYXBwbHkodGhpcywgYXJndW1lbnRzKTsNCiAgICB9Ow0KDQogICAgdmFyIG9sZFNlbmQgPSBYTUxIdHRwUmVxdWVzdC5wcm90b3R5cGUuc2VuZDsNCiAgICBYTUxIdHRwUmVxdWVzdC5wcm90b3R5cGUuc2VuZCA9IGZ1bmN0aW9uKGJvZHkpIHsNCiAgICAgICAgdHJ5IHsNCiAgICAgICAgICAgIGlmICh0aGlzLl9tZXRob2QgJiYgdGhpcy5fbWV0aG9kLnRvVXBwZXJDYXNlKCkgIT09ICdHRVQnICYmIGJvZHkpIHsNCiAgICAgICAgICAgICAgICB2YXIgaWQgPSAneGhyXycgKyBEYXRlLm5vdygpICsgJ18nICsgTWF0aC5yYW5kb20oKS50b1N0cmluZygzNikuc3Vic3RyKDIpOw0KICAgICAgICAgICAgICAgIHZhciBjb250ZW50VHlwZSA9ICh0aGlzLl9oZWFkZXJzICYmICh0aGlzLl9oZWFkZXJzWydDb250ZW50LVR5cGUnXSB8fCB0aGlzLl9oZWFkZXJzWydjb250ZW50LXR5cGUnXSkpIHx8ICcnOw0KICAgICAgICAgICAgICAgIA0KICAgICAgICAgICAgICAgIHZhciBib2R5U3RyID0gJyc7DQogICAgICAgICAgICAgICAgaWYgKHR5cGVvZiBib2R5ID09PSAnc3RyaW5nJykgew0KICAgICAgICAgICAgICAgICAgICBib2R5U3RyID0gYm9keTsNCiAgICAgICAgICAgICAgICB9IGVsc2UgaWYgKHdpbmRvdy5Gb3JtRGF0YSAmJiBib2R5IGluc3RhbmNlb2YgRm9ybURhdGEpIHsNCiAgICAgICAgICAgICAgICAgICAgaWYgKHdpbmRvdy5VUkxTZWFyY2hQYXJhbXMpIHsNCiAgICAgICAgICAgICAgICAgICAgICAgIHZhciBwYXJhbXMgPSBuZXcgVVJMU2VhcmNoUGFyYW1zKCk7DQogICAgICAgICAgICAgICAgICAgICAgICBmb3IgKHZhciBwYWlyIG9mIGJvZHkuZW50cmllcygpKSB7DQogICAgICAgICAgICAgICAgICAgICAgICAgICAgcGFyYW1zLmFwcGVuZChwYWlyWzBdLCBwYWlyWzFdKTsNCiAgICAgICAgICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICAgICAgICAgIGJvZHlTdHIgPSBwYXJhbXMudG9TdHJpbmcoKTsNCiAgICAgICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgICAgICAgICBpZiAoIWNvbnRlbnRUeXBlKSBjb250ZW50VHlwZSA9ICdhcHBsaWNhdGlvbi94LXd3dy1mb3JtLXVybGVuY29kZWQnOw0KICAgICAgICAgICAgICAgIH0gZWxzZSBpZiAod2luZG93LlVSTFNlYXJjaFBhcmFtcyAmJiBib2R5IGluc3RhbmNlb2YgVVJMU2VhcmNoUGFyYW1zKSB7DQogICAgICAgICAgICAgICAgICAgIGJvZHlTdHIgPSBib2R5LnRvU3RyaW5nKCk7DQogICAgICAgICAgICAgICAgICAgIGlmICghY29udGVudFR5cGUpIGNvbnRlbnRUeXBlID0gJ2FwcGxpY2F0aW9uL3gtd3d3LWZvcm0tdXJsZW5jb2RlZCc7DQogICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgICAgIA0KICAgICAgICAgICAgICAgIGlmIChib2R5U3RyKSB7DQogICAgICAgICAgICAgICAgICAgIHJlZ2lzdGVyKGlkLCBib2R5U3RyLCBjb250ZW50VHlwZSk7DQogICAgICAgICAgICAgICAgICAgIHRoaXMuc2V0UmVxdWVzdEhlYWRlcihyZXF1ZXN0SWRIZWFkZXIsIGlkKTsNCiAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICB9DQogICAgICAgIH0gY2F0Y2goZSkgew0KICAgICAgICAgICAgY29uc29sZS5lcnJvcigiWEhSIHNlbmQgaW50ZXJjZXB0IGVycm9yOiIsIGUpOw0KICAgICAgICB9DQogICAgICAgIHJldHVybiBvbGRTZW5kLmFwcGx5KHRoaXMsIGFyZ3VtZW50cyk7DQogICAgfTsNCg0KICAgIC8vIC0tLSAyLiBGZXRjaCBBUEkgSW50ZXJjZXB0aW9uIC0tLQ0KICAgIGlmICh3aW5kb3cuZmV0Y2gpIHsNCiAgICAgICAgdmFyIG9sZEZldGNoID0gd2luZG93LmZldGNoOw0KICAgICAgICB3aW5kb3cuZmV0Y2ggPSBmdW5jdGlvbihpbnB1dCwgaW5pdCkgew0KICAgICAgICAgICAgdHJ5IHsNCiAgICAgICAgICAgICAgICB2YXIgb3B0aW9ucyA9IGluaXQgfHwge307DQogICAgICAgICAgICAgICAgdmFyIG1ldGhvZCA9IG9wdGlvbnMubWV0aG9kOw0KICAgICAgICAgICAgICAgIA0KICAgICAgICAgICAgICAgIGlmICghbWV0aG9kICYmIGlucHV0ICYmIHR5cGVvZiBpbnB1dCA9PT0gJ29iamVjdCcgJiYgaW5wdXQubWV0aG9kKSB7DQogICAgICAgICAgICAgICAgICAgIG1ldGhvZCA9IGlucHV0Lm1ldGhvZDsNCiAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgaWYgKCFtZXRob2QpIG1ldGhvZCA9ICdHRVQnOw0KDQogICAgICAgICAgICAgICAgdmFyIGJvZHkgPSBvcHRpb25zLmJvZHk7DQoNCiAgICAgICAgICAgICAgICBpZiAobWV0aG9kLnRvVXBwZXJDYXNlKCkgIT09ICdHRVQnICYmIGJvZHkpIHsNCiAgICAgICAgICAgICAgICAgICAgdmFyIGlkID0gJ2ZldGNoXycgKyBEYXRlLm5vdygpICsgJ18nICsgTWF0aC5yYW5kb20oKS50b1N0cmluZygzNikuc3Vic3RyKDIpOw0KICAgICAgICAgICAgICAgICAgICB2YXIgY29udGVudFR5cGUgPSAnJzsNCiAgICAgICAgICAgICAgICAgICAgDQogICAgICAgICAgICAgICAgICAgIC8vIOaPkOWPliBDb250ZW50LVR5cGUNCiAgICAgICAgICAgICAgICAgICAgdmFyIGhlYWRlcnMgPSBvcHRpb25zLmhlYWRlcnMgfHwgKGlucHV0ICYmIHR5cGVvZiBpbnB1dCA9PT0gJ29iamVjdCcgPyBpbnB1dC5oZWFkZXJzIDogbnVsbCk7DQogICAgICAgICAgICAgICAgICAgIGlmIChoZWFkZXJzKSB7DQogICAgICAgICAgICAgICAgICAgICAgICBpZiAod2luZG93LkhlYWRlcnMgJiYgaGVhZGVycyBpbnN0YW5jZW9mIEhlYWRlcnMpIHsNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBjb250ZW50VHlwZSA9IGhlYWRlcnMuZ2V0KCdDb250ZW50LVR5cGUnKSB8fCBoZWFkZXJzLmdldCgnY29udGVudC10eXBlJykgfHwgJyc7DQogICAgICAgICAgICAgICAgICAgICAgICB9IGVsc2UgaWYgKEFycmF5LmlzQXJyYXkoaGVhZGVycykpIHsNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBmb3IgKHZhciBpID0gMDsgaSA8IGhlYWRlcnMubGVuZ3RoOyBpKyspIHsNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgaWYgKGhlYWRlcnNbaV0gJiYgaGVhZGVyc1tpXVswXSAmJiBoZWFkZXJzW2ldWzBdLnRvTG93ZXJDYXNlKCkgPT09ICdjb250ZW50LXR5cGUnKSB7DQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBjb250ZW50VHlwZSA9IGhlYWRlcnNbaV1bMV07DQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBicmVhazsNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICAgICAgICAgIH0gZWxzZSBpZiAodHlwZW9mIGhlYWRlcnMgPT09ICdvYmplY3QnKSB7DQogICAgICAgICAgICAgICAgICAgICAgICAgICAgY29udGVudFR5cGUgPSBoZWFkZXJzWydDb250ZW50LVR5cGUnXSB8fCBoZWFkZXJzWydjb250ZW50LXR5cGUnXSB8fCAnJzsNCiAgICAgICAgICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICAgICAgfQ0KDQogICAgICAgICAgICAgICAgICAgIHZhciBib2R5U3RyID0gJyc7DQogICAgICAgICAgICAgICAgICAgIGlmICh0eXBlb2YgYm9keSA9PT0gJ3N0cmluZycpIHsNCiAgICAgICAgICAgICAgICAgICAgICAgIGJvZHlTdHIgPSBib2R5Ow0KICAgICAgICAgICAgICAgICAgICB9IGVsc2UgaWYgKHdpbmRvdy5VUkxTZWFyY2hQYXJhbXMgJiYgYm9keSBpbnN0YW5jZW9mIFVSTFNlYXJjaFBhcmFtcykgew0KICAgICAgICAgICAgICAgICAgICAgICAgYm9keVN0ciA9IGJvZHkudG9TdHJpbmcoKTsNCiAgICAgICAgICAgICAgICAgICAgICAgIGlmICghY29udGVudFR5cGUpIGNvbnRlbnRUeXBlID0gJ2FwcGxpY2F0aW9uL3gtd3d3LWZvcm0tdXJsZW5jb2RlZCc7DQogICAgICAgICAgICAgICAgICAgIH0gZWxzZSBpZiAod2luZG93LkZvcm1EYXRhICYmIGJvZHkgaW5zdGFuY2VvZiBGb3JtRGF0YSkgew0KICAgICAgICAgICAgICAgICAgICAgICAgaWYgKHdpbmRvdy5VUkxTZWFyY2hQYXJhbXMpIHsNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB2YXIgcCA9IG5ldyBVUkxTZWFyY2hQYXJhbXMoKTsNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBmb3IgKHZhciBwYWlyIG9mIGJvZHkuZW50cmllcygpKSB7DQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHAuYXBwZW5kKHBhaXJbMF0sIHBhaXJbMV0pOw0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBib2R5U3RyID0gcC50b1N0cmluZygpOw0KICAgICAgICAgICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgICAgICAgICAgICAgaWYgKCFjb250ZW50VHlwZSkgY29udGVudFR5cGUgPSAnYXBwbGljYXRpb24veC13d3ctZm9ybS11cmxlbmNvZGVkJzsNCiAgICAgICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgICAgICAgICANCiAgICAgICAgICAgICAgICAgICAgaWYgKGJvZHlTdHIpIHsNCiAgICAgICAgICAgICAgICAgICAgICAgIHJlZ2lzdGVyKGlkLCBib2R5U3RyLCBjb250ZW50VHlwZSk7DQogICAgICAgICAgICAgICAgICAgICAgICANCiAgICAgICAgICAgICAgICAgICAgICAgIC8vIOazqOWFpSBSZXF1ZXN0IElEIEhlYWRlcg0KICAgICAgICAgICAgICAgICAgICAgICAgaWYgKCFvcHRpb25zLmhlYWRlcnMpIG9wdGlvbnMuaGVhZGVycyA9IHt9Ow0KICAgICAgICAgICAgICAgICAgICAgICAgaWYgKHdpbmRvdy5IZWFkZXJzICYmIG9wdGlvbnMuaGVhZGVycyBpbnN0YW5jZW9mIEhlYWRlcnMpIHsNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBvcHRpb25zLmhlYWRlcnMuc2V0KHJlcXVlc3RJZEhlYWRlciwgaWQpOw0KICAgICAgICAgICAgICAgICAgICAgICAgfSBlbHNlIGlmIChBcnJheS5pc0FycmF5KG9wdGlvbnMuaGVhZGVycykpIHsNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBvcHRpb25zLmhlYWRlcnMucHVzaChbcmVxdWVzdElkSGVhZGVyLCBpZF0pOw0KICAgICAgICAgICAgICAgICAgICAgICAgfSBlbHNlIGlmICh0eXBlb2Ygb3B0aW9ucy5oZWFkZXJzID09PSAnb2JqZWN0Jykgew0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIG9wdGlvbnMuaGVhZGVyc1tyZXF1ZXN0SWRIZWFkZXJdID0gaWQ7DQogICAgICAgICAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgcmV0dXJuIG9sZEZldGNoLmNhbGwodGhpcywgaW5wdXQsIG9wdGlvbnMpOw0KICAgICAgICAgICAgfSBjYXRjaChlKSB7DQogICAgICAgICAgICAgICAgY29uc29sZS5lcnJvcigiRmV0Y2ggaW50ZXJjZXB0IGVycm9yOiIsIGUpOw0KICAgICAgICAgICAgICAgIHJldHVybiBvbGRGZXRjaC5hcHBseSh0aGlzLCBhcmd1bWVudHMpOw0KICAgICAgICAgICAgfQ0KICAgICAgICB9Ow0KICAgIH0NCg0KICAgIC8vIC0tLSAzLiBUcmFkaXRpb25hbCBGb3JtIFN1Ym1pdCBJbnRlcmNlcHRpb24gLS0tDQogICAgZG9jdW1lbnQuYWRkRXZlbnRMaXN0ZW5lcignc3VibWl0JywgZnVuY3Rpb24oZSkgew0KICAgICAgICB0cnkgew0KICAgICAgICAgICAgdmFyIGZvcm0gPSBlLnRhcmdldDsNCiAgICAgICAgICAgIGlmICghZm9ybSB8fCAhZm9ybS50YWdOYW1lIHx8IGZvcm0udGFnTmFtZS50b0xvd2VyQ2FzZSgpICE9PSAnZm9ybScpIHJldHVybjsNCiAgICAgICAgICAgIGlmICghZm9ybS5tZXRob2QgfHwgZm9ybS5tZXRob2QudG9Mb3dlckNhc2UoKSAhPT0gJ3Bvc3QnKSByZXR1cm47DQoNCiAgICAgICAgICAgIGlmIChmb3JtLnF1ZXJ5U2VsZWN0b3IgJiYgZm9ybS5xdWVyeVNlbGVjdG9yKCdpbnB1dFt0eXBlPSJmaWxlIl0nKSkgcmV0dXJuOw0KDQogICAgICAgICAgICB2YXIgaWQgPSAnZm9ybV8nICsgRGF0ZS5ub3coKSArICdfJyArIE1hdGgucmFuZG9tKCkudG9TdHJpbmcoMzYpLnN1YnN0cigyKTsNCiAgICAgICAgICAgIHZhciBmb3JtRGF0YSA9IG5ldyBGb3JtRGF0YShmb3JtKTsNCiAgICAgICAgICAgIA0KICAgICAgICAgICAgdmFyIHN1Ym1pdHRlciA9IGUuc3VibWl0dGVyIHx8IGRvY3VtZW50LmFjdGl2ZUVsZW1lbnQ7DQogICAgICAgICAgICBpZiAoc3VibWl0dGVyICYmIHN1Ym1pdHRlci5mb3JtID09PSBmb3JtICYmIHN1Ym1pdHRlci5uYW1lKSB7DQogICAgICAgICAgICAgICAgZm9ybURhdGEuYXBwZW5kKHN1Ym1pdHRlci5uYW1lLCBzdWJtaXR0ZXIudmFsdWUpOw0KICAgICAgICAgICAgfQ0KDQogICAgICAgICAgICBpZiAod2luZG93LlVSTFNlYXJjaFBhcmFtcykgew0KICAgICAgICAgICAgICAgIHZhciBwYXJhbXMgPSBuZXcgVVJMU2VhcmNoUGFyYW1zKGZvcm1EYXRhKTsNCiAgICAgICAgICAgICAgICByZWdpc3RlcihpZCwgcGFyYW1zLnRvU3RyaW5nKCksICdhcHBsaWNhdGlvbi94LXd3dy1mb3JtLXVybGVuY29kZWQnKTsNCg0KICAgICAgICAgICAgICAgIHZhciBhY3Rpb24gPSBmb3JtLmdldEF0dHJpYnV0ZSgnYWN0aW9uJykgfHwgd2luZG93LmxvY2F0aW9uLmhyZWY7DQogICAgICAgICAgICAgICAgdmFyIHNlcGFyYXRvciA9IGFjdGlvbi5pbmRleE9mKCc/JykgIT09IC0xID8gJyYnIDogJz8nOw0KICAgICAgICAgICAgICAgIGZvcm0uc2V0QXR0cmlidXRlKCdhY3Rpb24nLCBhY3Rpb24gKyBzZXBhcmF0b3IgKyByZXF1ZXN0SWRQYXJhbSArICc9JyArIGlkKTsNCiAgICAgICAgICAgIH0NCiAgICAgICAgfSBjYXRjaChlcnIpIHsNCiAgICAgICAgICAgIGNvbnNvbGUuZXJyb3IoIkZvcm0gc3VibWl0IGludGVyY2VwdCBlcnJvcjoiLCBlcnIpOw0KICAgICAgICB9DQogICAgfSwgdHJ1ZSk7DQoNCiAgICBjb25zb2xlLmxvZygnVW5pZmllZCBYLVJlcXVlc3RlZC1XaXRoIGludGVyY2VwdG9yIGFjdGl2ZScpOw0KfSkoKTsNCiIiIi50cmltSW5kZW50KCk=
+package com.xingheyuzhuan.shiguangschedule.ui.schoolselection.web
+
+/**
+ * Android 平台专属：拦截 XHR, Fetch 和 Form POST 请求的 JS 脚本
+ */
+val JS_INTERCEPT_POST = """
+(function() {
+    var bridge = window.WebPostService;
+    if (!bridge || window._postInterceptInjected) return;
+    window._postInterceptInjected = true;
+
+    var requestIdHeader = 'X-WebView-Post-Id';
+    var requestIdParam = '_webview_post_id';
+
+    function register(id, body, contentType) {
+        try {
+            if (window.WebPostService && window.WebPostService.register) {
+                window.WebPostService.register(id, body, contentType || '');
+            }
+        } catch(e) {
+            console.error("WebPostService register error:", e);
+        }
+    }
+
+    // --- 1. XMLHttpRequest Interception ---
+    var oldOpen = XMLHttpRequest.prototype.open;
+    XMLHttpRequest.prototype.open = function(method, url) {
+        this._method = method;
+        this._url = url;
+        this._headers = {};
+        return oldOpen.apply(this, arguments);
+    };
+
+    var oldSetRequestHeader = XMLHttpRequest.prototype.setRequestHeader;
+    XMLHttpRequest.prototype.setRequestHeader = function(header, value) {
+        try {
+            if (this._headers && header) {
+                this._headers[header] = value;
+            }
+            if (header && header.toLowerCase() === 'x-requested-with') return;
+        } catch(e) {
+            console.error("XHR setRequestHeader error:", e);
+        }
+        return oldSetRequestHeader.apply(this, arguments);
+    };
+
+    var oldSend = XMLHttpRequest.prototype.send;
+    XMLHttpRequest.prototype.send = function(body) {
+        try {
+            if (this._method && this._method.toUpperCase() !== 'GET' && body) {
+                var id = 'xhr_' + Date.now() + '_' + Math.random().toString(36).substr(2);
+                var contentType = (this._headers && (this._headers['Content-Type'] || this._headers['content-type'])) || '';
+                
+                var bodyStr = '';
+                if (typeof body === 'string') {
+                    bodyStr = body;
+                } else if (window.FormData && body instanceof FormData) {
+                    if (window.URLSearchParams) {
+                        var params = new URLSearchParams();
+                        for (var pair of body.entries()) {
+                            params.append(pair[0], pair[1]);
+                        }
+                        bodyStr = params.toString();
+                    }
+                    if (!contentType) contentType = 'application/x-www-form-urlencoded';
+                } else if (window.URLSearchParams && body instanceof URLSearchParams) {
+                    bodyStr = body.toString();
+                    if (!contentType) contentType = 'application/x-www-form-urlencoded';
+                }
+                
+                if (bodyStr) {
+                    register(id, bodyStr, contentType);
+                    this.setRequestHeader(requestIdHeader, id);
+                }
+            }
+        } catch(e) {
+            console.error("XHR send intercept error:", e);
+        }
+        return oldSend.apply(this, arguments);
+    };
+
+    // --- 2. Fetch API Interception ---
+    if (window.fetch) {
+        var oldFetch = window.fetch;
+        window.fetch = function(input, init) {
+            try {
+                var options = init || {};
+                var method = options.method;
+                
+                if (!method && input && typeof input === 'object' && input.method) {
+                    method = input.method;
+                }
+                if (!method) method = 'GET';
+
+                var body = options.body;
+
+                if (method.toUpperCase() !== 'GET' && body) {
+                    var id = 'fetch_' + Date.now() + '_' + Math.random().toString(36).substr(2);
+                    var contentType = '';
+                    
+                    // 提取 Content-Type
+                    var headers = options.headers || (input && typeof input === 'object' ? input.headers : null);
+                    if (headers) {
+                        if (window.Headers && headers instanceof Headers) {
+                            contentType = headers.get('Content-Type') || headers.get('content-type') || '';
+                        } else if (Array.isArray(headers)) {
+                            for (var i = 0; i < headers.length; i++) {
+                                if (headers[i] && headers[i][0] && headers[i][0].toLowerCase() === 'content-type') {
+                                    contentType = headers[i][1];
+                                    break;
+                                }
+                            }
+                        } else if (typeof headers === 'object') {
+                            contentType = headers['Content-Type'] || headers['content-type'] || '';
+                        }
+                    }
+
+                    var bodyStr = '';
+                    if (typeof body === 'string') {
+                        bodyStr = body;
+                    } else if (window.URLSearchParams && body instanceof URLSearchParams) {
+                        bodyStr = body.toString();
+                        if (!contentType) contentType = 'application/x-www-form-urlencoded';
+                    } else if (window.FormData && body instanceof FormData) {
+                        if (window.URLSearchParams) {
+                            var p = new URLSearchParams();
+                            for (var pair of body.entries()) {
+                                p.append(pair[0], pair[1]);
+                            }
+                            bodyStr = p.toString();
+                        }
+                        if (!contentType) contentType = 'application/x-www-form-urlencoded';
+                    }
+                    
+                    if (bodyStr) {
+                        register(id, bodyStr, contentType);
+                        
+                        // 注入 Request ID Header
+                        if (!options.headers) options.headers = {};
+                        if (window.Headers && options.headers instanceof Headers) {
+                            options.headers.set(requestIdHeader, id);
+                        } else if (Array.isArray(options.headers)) {
+                            options.headers.push([requestIdHeader, id]);
+                        } else if (typeof options.headers === 'object') {
+                            options.headers[requestIdHeader] = id;
+                        }
+                    }
+                }
+                return oldFetch.call(this, input, options);
+            } catch(e) {
+                console.error("Fetch intercept error:", e);
+                return oldFetch.apply(this, arguments);
+            }
+        };
+    }
+
+    // --- 3. Traditional Form Submit Interception ---
+    document.addEventListener('submit', function(e) {
+        try {
+            var form = e.target;
+            if (!form || !form.tagName || form.tagName.toLowerCase() !== 'form') return;
+            if (!form.method || form.method.toLowerCase() !== 'post') return;
+
+            if (form.querySelector && form.querySelector('input[type="file"]')) return;
+
+            var id = 'form_' + Date.now() + '_' + Math.random().toString(36).substr(2);
+            var formData = new FormData(form);
+            
+            var submitter = e.submitter || document.activeElement;
+            if (submitter && submitter.form === form && submitter.name) {
+                formData.append(submitter.name, submitter.value);
+            }
+
+            if (window.URLSearchParams) {
+                var params = new URLSearchParams(formData);
+                register(id, params.toString(), 'application/x-www-form-urlencoded');
+
+                var action = form.getAttribute('action') || window.location.href;
+                var separator = action.indexOf('?') !== -1 ? '&' : '?';
+                form.setAttribute('action', action + separator + requestIdParam + '=' + id);
+            }
+        } catch(err) {
+            console.error("Form submit intercept error:", err);
+        }
+    }, true);
+
+    console.log('Unified X-Requested-With interceptor active');
+})();
+""".trimIndent()

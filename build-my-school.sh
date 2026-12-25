@@ -1,1 +1,24 @@
-IyEvdXNyL2Jpbi9lbnYgYmFzaA0Kc2V0IC1ldW8gcGlwZWZhaWwNCmNkICIkKGRpcm5hbWUgIiQwIikiDQoNCmlmIFsgISAtZiAiLi9zY2hvb2wuanNvbiIgXTsgdGhlbg0KICBlY2hvICLmnKrmib7liLDmoLnnm67lvZUgc2Nob29sLmpzb24iID4mMg0KICBleGl0IDENCmZpDQoNCmlmIFsgLXogIiR7SkFWQV9IT01FOi19IiBdIHx8IFsgLXogIiR7QU5EUk9JRF9IT01FOi0ke0FORFJPSURfU0RLX1JPT1Q6LX19IiBdOyB0aGVuDQogIGVjaG8gIuacquajgOa1i+WIsOacrOacuiBKREsgMjEg5oiWIEFuZHJvaWQgU0RL44CCIg0KICBlY2hvICLmjqjojZDnm7TmjqXmiormlLnlpb3nmoQgc2Nob29sLmpzb24g5o6o6YCB5Yiw5L2g55qEIEdpdEh1YiBGb3JrIOS7k+W6k++8jEdpdEh1YiBBY3Rpb25zIOS8muWFjei0ueS6keerr+e8luivkeS4k+WxniBBUEvvvIEiDQogIGV4aXQgMQ0KZmkNCg0KU0NIT09MX0lEPSQocHl0aG9uMyAtYyAnaW1wb3J0IGpzb24scmU7IGQ9anNvbi5sb2FkKG9wZW4oInNjaG9vbC5qc29uIixlbmNvZGluZz0idXRmLTgiKSk7IHM9cmUuc3ViKCJbXmEtejAtOV0iLCIiLGQuZ2V0KCJpZCIsInVuaXZlcnNhbCIpLmxvd2VyKCkpOyBwcmludChzIGlmIHMgYW5kIHNbMF0uaXNhbHBoYSgpIGVsc2UgKCJzIitzIGlmIHMgZWxzZSAidW5pdmVyc2FsIikpJykNCmVjaG8gIj09PSDmraPlnKjkuLogc2Nob29sLmpzb24gKCRTQ0hPT0xfSUQpIOaehOW7uuS4k+WxniBBUEsgPT09Ig0KDQouL2dyYWRsZXcgOmFuZHJvaWRBcHA6YXNzZW1ibGVEZWJ1ZyAtLW5vLWRhZW1vbg0KDQpBUEs9JChscyAtdCBhbmRyb2lkQXBwL2J1aWxkL291dHB1dHMvYXBrL2RlYnVnLyphcm02NC12OGEqLmFwayB8IGhlYWQgLW4gMSkNCk9VVD0iLi9icmF2ZS10aW1ldGFibGUtJHtTQ0hPT0xfSUR9LWFybTY0LmFwayINCmNwIC1mICIkQVBLIiAiJE9VVCINCmVjaG8gIj09PSDmnoTlu7rmiJDlip/vvJokT1VUID09PSINCg==
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")"
+
+if [ ! -f "./school.json" ]; then
+  echo "未找到根目录 school.json" >&2
+  exit 1
+fi
+
+if [ -z "${JAVA_HOME:-}" ] || [ -z "${ANDROID_HOME:-${ANDROID_SDK_ROOT:-}}" ]; then
+  echo "未检测到本机 JDK 21 或 Android SDK。"
+  echo "推荐直接把改好的 school.json 推送到你的 GitHub Fork 仓库，GitHub Actions 会免费云端编译专属 APK！"
+  exit 1
+fi
+
+SCHOOL_ID=$(python3 -c 'import json,re; d=json.load(open("school.json",encoding="utf-8")); s=re.sub("[^a-z0-9]","",d.get("id","universal").lower()); print(s if s and s[0].isalpha() else ("s"+s if s else "universal"))')
+echo "=== 正在为 school.json ($SCHOOL_ID) 构建专属 APK ==="
+
+./gradlew :androidApp:assembleDebug --no-daemon
+
+APK=$(ls -t androidApp/build/outputs/apk/debug/*arm64-v8a*.apk | head -n 1)
+OUT="./brave-timetable-${SCHOOL_ID}-arm64.apk"
+cp -f "$APK" "$OUT"
+echo "=== 构建成功：$OUT ==="

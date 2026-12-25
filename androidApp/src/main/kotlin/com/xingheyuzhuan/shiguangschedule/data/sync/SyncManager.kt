@@ -1,1 +1,119 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEuc3luYw0KDQppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQNCmltcG9ydCBhbmRyb2lkLnV0aWwuTG9nDQppbXBvcnQgYW5kcm9pZHgud29yay5FeGlzdGluZ1dvcmtQb2xpY3kNCmltcG9ydCBhbmRyb2lkeC53b3JrLkV4aXN0aW5nUGVyaW9kaWNXb3JrUG9saWN5DQppbXBvcnQgYW5kcm9pZHgud29yay5PbmVUaW1lV29ya1JlcXVlc3RCdWlsZGVyDQppbXBvcnQgYW5kcm9pZHgud29yay5QZXJpb2RpY1dvcmtSZXF1ZXN0QnVpbGRlcg0KaW1wb3J0IGFuZHJvaWR4LndvcmsuV29ya01hbmFnZXINCmltcG9ydCBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEucmVwb3NpdG9yeS5BbmRyb2lkQXBwU2V0dGluZ3NSZXBvc2l0b3J5DQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS5kYXRhLnJlcG9zaXRvcnkuQXBwU2V0dGluZ3NSZXBvc2l0b3J5DQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS5kYXRhLnJlcG9zaXRvcnkuU3R5bGVTZXR0aW5nc1JlcG9zaXRvcnkNCmltcG9ydCBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnNlcnZpY2UuQ291cnNlTm90aWZpY2F0aW9uV29ya2VyDQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS5zZXJ2aWNlLkRuZFNjaGVkdWxlcldvcmtlcg0KaW1wb3J0IGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUud2lkZ2V0LnVwZGF0ZUFsbFdpZGdldHMNCmltcG9ydCBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLndpZGdldC5GdWxsRGF0YVN5bmNXb3JrZXINCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuQ29yb3V0aW5lU2NvcGUNCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuRGlzcGF0Y2hlcnMNCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuRmxvd1ByZXZpZXcNCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuU3VwZXJ2aXNvckpvYg0KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LmRlYm91bmNlDQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuZGlzdGluY3RVbnRpbENoYW5nZWQNCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5sYXVuY2hJbg0KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93Lm1hcA0KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93Lm9uRWFjaA0KaW1wb3J0IG9yZy5rb2luLmNvcmUuYW5ub3RhdGlvbi5TaW5nbGUNCmltcG9ydCBqYXZhLnV0aWwuY29uY3VycmVudC5UaW1lVW5pdA0KaW1wb3J0IGtvdGxpbi50aW1lLkR1cmF0aW9uLkNvbXBhbmlvbi5taWxsaXNlY29uZHMNCg0KLyoqDQogKiDlubPlj7DlsYLlkIzmraXnrqHnkIblmajvvIhBbmRyb2lkIOerr++8ieOAgg0KICog5LuF6LSf6LSj5ZON5bqU5YWx5Lqr5bGCIChLTVApIOeahOWQjOatpeWujOaIkOS/oeWPt+OAgUFuZHJvaWQg5pys5Zyw5qC35byP5pu05paw5Lul5Y+KIEFuZHJvaWQg5LiT5bGe6YWN572u5Y+Y5pu077yMDQogKiDmiafooYzns7vnu58gV2lkZ2V0IOWIt+aWsOWPiiBXb3JrTWFuYWdlciDosIPluqbjgIINCiAqLw0KQE9wdEluKEZsb3dQcmV2aWV3OjpjbGFzcykNCkBTaW5nbGUoY3JlYXRlZEF0U3RhcnQgPSB0cnVlKQ0KY2xhc3MgU3luY01hbmFnZXIoDQogICAgcHJpdmF0ZSB2YWwgYXBwQ29udGV4dDogQ29udGV4dCwNCiAgICBwcml2YXRlIHZhbCB3aWRnZXREYXRhU3luY2hyb25pemVyOiBXaWRnZXREYXRhU3luY2hyb25pemVyLA0KICAgIHByaXZhdGUgdmFsIHN0eWxlU2V0dGluZ3NSZXBvc2l0b3J5OiBTdHlsZVNldHRpbmdzUmVwb3NpdG9yeSwNCiAgICBwcml2YXRlIHZhbCBhbmRyb2lkQXBwU2V0dGluZ3NSZXBvc2l0b3J5OiBBbmRyb2lkQXBwU2V0dGluZ3NSZXBvc2l0b3J5LA0KICAgIHByaXZhdGUgdmFsIGFwcFNldHRpbmdzUmVwb3NpdG9yeTogQXBwU2V0dGluZ3NSZXBvc2l0b3J5DQopIHsNCg0KICAgIHByaXZhdGUgdmFsIHNjb3BlID0gQ29yb3V0aW5lU2NvcGUoRGlzcGF0Y2hlcnMuSU8gKyBTdXBlcnZpc29ySm9iKCkpDQoNCiAgICBpbml0IHsNCiAgICAgICAgLy8gMS4g55uR5ZCsIEtNUCDlhbHkuqvlsYLnmoTlkIzmraXlrozmiJDkv6Hlj7fvvIjor77ooajlj5jmm7TkuI7lhazlhbHmj5DphpLorr7nva7lj5jmm7TvvIkNCiAgICAgICAgd2lkZ2V0RGF0YVN5bmNocm9uaXplci5zeW5jQ29tcGxldGVkRmxvdw0KICAgICAgICAgICAgLmRlYm91bmNlKDMwMEwubWlsbGlzZWNvbmRzKQ0KICAgICAgICAgICAgLm9uRWFjaCB7DQogICAgICAgICAgICAgICAgTG9nLmQoIlN5bmNNYW5hZ2VyIiwgIuaUtuWIsOWFseS6q+WxguWQjOatpeWujOaIkOmAmuefpe+8jOato+WcqOiwg+W6piBXb3JrZXIg5Lu75Yqh5Y+K5Yi35paw5bCP57uE5Lu2Li4uIikNCiAgICAgICAgICAgICAgICB0cmlnZ2VyTm90aWZpY2F0aW9uV29ya2VyKCkNCiAgICAgICAgICAgICAgICBEbmRTY2hlZHVsZXJXb3JrZXIuZW5xdWV1ZVdvcmsoYXBwQ29udGV4dCkNCiAgICAgICAgICAgICAgICB1cGRhdGVBbGxXaWRnZXRzKGFwcENvbnRleHQpDQogICAgICAgICAgICB9DQogICAgICAgICAgICAubGF1bmNoSW4oc2NvcGUpDQoNCiAgICAgICAgLy8gMi4g55uR5ZCsIEFuZHJvaWQg56uv5LiT5bGe55qE5qC35byP5pu05paw5LqL5Lu2DQogICAgICAgIHN0eWxlU2V0dGluZ3NSZXBvc2l0b3J5LnN0eWxlVXBkYXRlZEZsb3cNCiAgICAgICAgICAgIC5kZWJvdW5jZSgzMDBMLm1pbGxpc2Vjb25kcykNCiAgICAgICAgICAgIC5vbkVhY2ggew0KICAgICAgICAgICAgICAgIExvZy5kKCJTeW5jTWFuYWdlciIsICLmlLbliLDmoLflvI/mm7TmlLnpgJrnn6XvvIzmraPlnKjliLfmlrDlsI/nu4Tku7YuLi4iKQ0KICAgICAgICAgICAgICAgIHVwZGF0ZUFsbFdpZGdldHMoYXBwQ29udGV4dCkNCiAgICAgICAgICAgIH0NCiAgICAgICAgICAgIC5sYXVuY2hJbihzY29wZSkNCg0KICAgICAgICAvLyAzLiDnm5HlkKwgQW5kcm9pZCDlubPlj7DkuJPlsZ7phY3nva7kuK3kuI4gRE5EIC8g6YCa55+l6LCD5bqm55u45YWz55qE5a2X5q61DQogICAgICAgIGFuZHJvaWRBcHBTZXR0aW5nc1JlcG9zaXRvcnkuZ2V0U2V0dGluZ3MoKQ0KICAgICAgICAgICAgLm1hcCB7IHNldHRpbmdzIC0+DQogICAgICAgICAgICAgICAgc2V0dGluZ3MuYXV0b0NvbnRyb2xNb2RlDQogICAgICAgICAgICB9DQogICAgICAgICAgICAuZGlzdGluY3RVbnRpbENoYW5nZWQoKQ0KICAgICAgICAgICAgLmRlYm91bmNlKDMwMEwubWlsbGlzZWNvbmRzKQ0KICAgICAgICAgICAgLm9uRWFjaCB7DQogICAgICAgICAgICAgICAgTG9nLmQoIlN5bmNNYW5hZ2VyIiwgIuaUtuWIsCBBbmRyb2lkIOS4k+WxnumFjee9ruWPmOabtO+8jOato+WcqOmHjeaWsOiwg+W6piBETkQg5LiO6YCa55+l5Lu75YqhLi4uIikNCiAgICAgICAgICAgICAgICBEbmRTY2hlZHVsZXJXb3JrZXIuZW5xdWV1ZVdvcmsoYXBwQ29udGV4dCkNCiAgICAgICAgICAgIH0NCiAgICAgICAgICAgIC5sYXVuY2hJbihzY29wZSkNCg0KICAgICAgICBhbmRyb2lkQXBwU2V0dGluZ3NSZXBvc2l0b3J5LmdldFNldHRpbmdzKCkNCiAgICAgICAgICAgIC5tYXAgeyBpdC5yZW1pbmRlckNvdXJzZU5hbWVzIH0NCiAgICAgICAgICAgIC5kaXN0aW5jdFVudGlsQ2hhbmdlZCgpDQogICAgICAgICAgICAuZGVib3VuY2UoMzAwTC5taWxsaXNlY29uZHMpDQogICAgICAgICAgICAub25FYWNoIHsgdHJpZ2dlck5vdGlmaWNhdGlvbldvcmtlcigpIH0NCiAgICAgICAgICAgIC5sYXVuY2hJbihzY29wZSkNCg0KICAgICAgICBhcHBTZXR0aW5nc1JlcG9zaXRvcnkuZ2V0QXBwU2V0dGluZ3MoKQ0KICAgICAgICAgICAgLm1hcCB7IGl0LnJlbWluZGVyRW5hYmxlZCB9DQogICAgICAgICAgICAuZGlzdGluY3RVbnRpbENoYW5nZWQoKQ0KICAgICAgICAgICAgLm9uRWFjaCB7IGVuYWJsZWQgLT4NCiAgICAgICAgICAgICAgICB2YWwgbWFuYWdlciA9IFdvcmtNYW5hZ2VyLmdldEluc3RhbmNlKGFwcENvbnRleHQpDQogICAgICAgICAgICAgICAgdmFsIHdvcmtOYW1lID0gIkNvdXJzZVJlbWluZGVyRGFpbHlTeW5jIg0KICAgICAgICAgICAgICAgIGlmIChlbmFibGVkKSB7DQogICAgICAgICAgICAgICAgICAgIG1hbmFnZXIuZW5xdWV1ZVVuaXF1ZVBlcmlvZGljV29yaygNCiAgICAgICAgICAgICAgICAgICAgICAgIHdvcmtOYW1lLA0KICAgICAgICAgICAgICAgICAgICAgICAgRXhpc3RpbmdQZXJpb2RpY1dvcmtQb2xpY3kuS0VFUCwNCiAgICAgICAgICAgICAgICAgICAgICAgIFBlcmlvZGljV29ya1JlcXVlc3RCdWlsZGVyPEZ1bGxEYXRhU3luY1dvcmtlcj4oMSwgVGltZVVuaXQuREFZUykNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAuc2V0SW5pdGlhbERlbGF5KDEsIFRpbWVVbml0LkRBWVMpDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgLmJ1aWxkKCkNCiAgICAgICAgICAgICAgICAgICAgKQ0KICAgICAgICAgICAgICAgIH0gZWxzZSB7DQogICAgICAgICAgICAgICAgICAgIG1hbmFnZXIuY2FuY2VsVW5pcXVlV29yayh3b3JrTmFtZSkNCiAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICB9DQogICAgICAgICAgICAubGF1bmNoSW4oc2NvcGUpDQoNCiAgICAgICAgTG9nLmQoIlN5bmNNYW5hZ2VyIiwgIkFuZHJvaWQg5bmz5Y+w5ZCM5q2l6LCD5bqm5Zmo5Yid5aeL5YyW5a6M5q+V44CCIikNCiAgICB9DQoNCiAgICBwcml2YXRlIGZ1biB0cmlnZ2VyTm90aWZpY2F0aW9uV29ya2VyKCkgew0KICAgICAgICB2YWwgd29ya1JlcXVlc3QgPSBPbmVUaW1lV29ya1JlcXVlc3RCdWlsZGVyPENvdXJzZU5vdGlmaWNhdGlvbldvcmtlcj4oKS5idWlsZCgpDQogICAgICAgIFdvcmtNYW5hZ2VyLmdldEluc3RhbmNlKGFwcENvbnRleHQpLmVucXVldWVVbmlxdWVXb3JrKA0KICAgICAgICAgICAgIkNvdXJzZU5vdGlmaWNhdGlvbldvcmtlcl9TeW5jX1VwZGF0ZSIsDQogICAgICAgICAgICBFeGlzdGluZ1dvcmtQb2xpY3kuUkVQTEFDRSwNCiAgICAgICAgICAgIHdvcmtSZXF1ZXN0DQogICAgICAgICkNCiAgICB9DQp9DQo=
+package com.xingheyuzhuan.shiguangschedule.data.sync
+
+import android.content.Context
+import android.util.Log
+import androidx.work.ExistingWorkPolicy
+import androidx.work.ExistingPeriodicWorkPolicy
+import androidx.work.OneTimeWorkRequestBuilder
+import androidx.work.PeriodicWorkRequestBuilder
+import androidx.work.WorkManager
+import com.xingheyuzhuan.shiguangschedule.data.repository.AndroidAppSettingsRepository
+import com.xingheyuzhuan.shiguangschedule.data.repository.AppSettingsRepository
+import com.xingheyuzhuan.shiguangschedule.data.repository.StyleSettingsRepository
+import com.xingheyuzhuan.shiguangschedule.service.CourseNotificationWorker
+import com.xingheyuzhuan.shiguangschedule.service.DndSchedulerWorker
+import com.xingheyuzhuan.shiguangschedule.widget.updateAllWidgets
+import com.xingheyuzhuan.shiguangschedule.widget.FullDataSyncWorker
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.FlowPreview
+import kotlinx.coroutines.SupervisorJob
+import kotlinx.coroutines.flow.debounce
+import kotlinx.coroutines.flow.distinctUntilChanged
+import kotlinx.coroutines.flow.launchIn
+import kotlinx.coroutines.flow.map
+import kotlinx.coroutines.flow.onEach
+import org.koin.core.annotation.Single
+import java.util.concurrent.TimeUnit
+import kotlin.time.Duration.Companion.milliseconds
+
+/**
+ * 平台层同步管理器（Android 端）。
+ * 仅负责响应共享层 (KMP) 的同步完成信号、Android 本地样式更新以及 Android 专属配置变更，
+ * 执行系统 Widget 刷新及 WorkManager 调度。
+ */
+@OptIn(FlowPreview::class)
+@Single(createdAtStart = true)
+class SyncManager(
+    private val appContext: Context,
+    private val widgetDataSynchronizer: WidgetDataSynchronizer,
+    private val styleSettingsRepository: StyleSettingsRepository,
+    private val androidAppSettingsRepository: AndroidAppSettingsRepository,
+    private val appSettingsRepository: AppSettingsRepository
+) {
+
+    private val scope = CoroutineScope(Dispatchers.IO + SupervisorJob())
+
+    init {
+        // 1. 监听 KMP 共享层的同步完成信号（课表变更与公共提醒设置变更）
+        widgetDataSynchronizer.syncCompletedFlow
+            .debounce(300L.milliseconds)
+            .onEach {
+                Log.d("SyncManager", "收到共享层同步完成通知，正在调度 Worker 任务及刷新小组件...")
+                triggerNotificationWorker()
+                DndSchedulerWorker.enqueueWork(appContext)
+                updateAllWidgets(appContext)
+            }
+            .launchIn(scope)
+
+        // 2. 监听 Android 端专属的样式更新事件
+        styleSettingsRepository.styleUpdatedFlow
+            .debounce(300L.milliseconds)
+            .onEach {
+                Log.d("SyncManager", "收到样式更改通知，正在刷新小组件...")
+                updateAllWidgets(appContext)
+            }
+            .launchIn(scope)
+
+        // 3. 监听 Android 平台专属配置中与 DND / 通知调度相关的字段
+        androidAppSettingsRepository.getSettings()
+            .map { settings ->
+                settings.autoControlMode
+            }
+            .distinctUntilChanged()
+            .debounce(300L.milliseconds)
+            .onEach {
+                Log.d("SyncManager", "收到 Android 专属配置变更，正在重新调度 DND 与通知任务...")
+                DndSchedulerWorker.enqueueWork(appContext)
+            }
+            .launchIn(scope)
+
+        androidAppSettingsRepository.getSettings()
+            .map { it.reminderCourseNames }
+            .distinctUntilChanged()
+            .debounce(300L.milliseconds)
+            .onEach { triggerNotificationWorker() }
+            .launchIn(scope)
+
+        appSettingsRepository.getAppSettings()
+            .map { it.reminderEnabled }
+            .distinctUntilChanged()
+            .onEach { enabled ->
+                val manager = WorkManager.getInstance(appContext)
+                val workName = "CourseReminderDailySync"
+                if (enabled) {
+                    manager.enqueueUniquePeriodicWork(
+                        workName,
+                        ExistingPeriodicWorkPolicy.KEEP,
+                        PeriodicWorkRequestBuilder<FullDataSyncWorker>(1, TimeUnit.DAYS)
+                            .setInitialDelay(1, TimeUnit.DAYS)
+                            .build()
+                    )
+                } else {
+                    manager.cancelUniqueWork(workName)
+                }
+            }
+            .launchIn(scope)
+
+        Log.d("SyncManager", "Android 平台同步调度器初始化完毕。")
+    }
+
+    private fun triggerNotificationWorker() {
+        val workRequest = OneTimeWorkRequestBuilder<CourseNotificationWorker>().build()
+        WorkManager.getInstance(appContext).enqueueUniqueWork(
+            "CourseNotificationWorker_Sync_Update",
+            ExistingWorkPolicy.REPLACE,
+            workRequest
+        )
+    }
+}

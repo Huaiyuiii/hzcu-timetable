@@ -1,1 +1,284 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLmNhbXB1cy5waWNrdXANCg0KaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0DQppbXBvcnQgYW5kcm9pZC5jb250ZW50LkludGVudA0KaW1wb3J0IGFuZHJvaWQuY29udGVudC5wbS5QYWNrYWdlTWFuYWdlcg0KaW1wb3J0IGFuZHJvaWQubmV0LlVyaQ0KaW1wb3J0IGFuZHJvaWQucHJvdmlkZXIuU2V0dGluZ3MNCmltcG9ydCBhbmRyb2lkeC5hY3Rpdml0eS5jb21wb3NlLnJlbWVtYmVyTGF1bmNoZXJGb3JBY3Rpdml0eVJlc3VsdA0KaW1wb3J0IGFuZHJvaWR4LmFjdGl2aXR5LnJlc3VsdC5jb250cmFjdC5BY3Rpdml0eVJlc3VsdENvbnRyYWN0cw0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5Db21wb3NhYmxlDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkRpc3Bvc2FibGVFZmZlY3QNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuSW50U3RhdGUNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUubXV0YWJsZUludFN0YXRlT2YNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUucmVtZW1iZXINCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnBsYXRmb3JtLkxvY2FsQ29udGV4dA0KaW1wb3J0IGFuZHJvaWR4LmNvcmUuY29udGVudC5Db250ZXh0Q29tcGF0DQppbXBvcnQgYW5kcm9pZHgubGlmZWN5Y2xlLkxpZmVjeWNsZQ0KaW1wb3J0IGFuZHJvaWR4LmxpZmVjeWNsZS5MaWZlY3ljbGVFdmVudE9ic2VydmVyDQppbXBvcnQgYW5kcm9pZHgubGlmZWN5Y2xlLmNvbXBvc2UuTG9jYWxMaWZlY3ljbGVPd25lcg0KDQovKioNCiAqIOWUpOi1t+iPnOm4nyAvIOaLvOWkmuWkmiAvIOa3mOWuneeahOi6q+S7veeggemhte+8jOW5tuaPkOS+m+WbveS6pyBST03jgIzor7vlj5blupTnlKjliJfooajjgI3mnYPpmZDnmoTnm7Tovr7mjojmnYPlhaXlj6PjgIINCiAqDQogKiDouqvku73noIHnlLHlr7nmlrkgQXBwIOeUqOiHquW3seeahOeZu+W9leaAgea4suafk++8jOesrOS4ieaWueWPquiDveaKiumCo+S4gOmhteWUpOi1t++8mw0KICog5byA5bGP5bm/5ZGK5bGe5LqO5a+55pa5IEFwcO+8jOWklumDqOaXoOazlei3s+i/h+OAgg0KICovDQpwcml2YXRlIG9iamVjdCBQaWNrdXBSZXNvbHZlciB7DQoNCiAgICBjb25zdCB2YWwgUEtHX0NBSU5JQU8gPSAiY29tLmNhaW5pYW8ud2lyZWxlc3MiDQogICAgY29uc3QgdmFsIFBLR19QSU5EVU9EVU8gPSAiY29tLnh1bm1lbmcucGluZHVvZHVvIg0KICAgIGNvbnN0IHZhbCBQS0dfVEFPQkFPID0gImNvbS50YW9iYW8udGFvYmFvIg0KICAgIGNvbnN0IHZhbCBQS0dfRE9VWUlOID0gImNvbS5zcy5hbmRyb2lkLnVnYy5hd2VtZSINCiAgICBjb25zdCB2YWwgUEtHX0pEID0gImNvbS5qaW5nZG9uZy5hcHAubWFsbCINCiAgICBjb25zdCB2YWwgUEtHX0FMSVBBWSA9ICJjb20uZWcuYW5kcm9pZC5BbGlwYXlHcGhvbmUiDQoNCiAgICAvKiog5bel5L+h6YOoL+azsOWwlOagh+WHhuWumuS5ieeahOOAjOivu+WPluW6lOeUqOWIl+ihqOOAjei/kOihjOaXtuadg+mZkO+8iEh5cGVyT1MvTUlVSS9Db2xvck9TL09yaWdpbk9TIOetieaUr+aMge+8ieOAgiAqLw0KICAgIGNvbnN0IHZhbCBQRVJNX0dFVF9JTlNUQUxMRURfQVBQUyA9ICJjb20uYW5kcm9pZC5wZXJtaXNzaW9uLkdFVF9JTlNUQUxMRURfQVBQUyINCg0KICAgIC8qKiDmt5jlrp3opoHotbAgdGJvcGVuIOS4rei9rO+8jGg1VXJsIOW/hemhu+aVtOS9kyBVUkwg57yW56CB77yM5ZCm5YiZ5Y+q5omT5byA6aaW6aG144CCICovDQogICAgcHJpdmF0ZSBjb25zdCB2YWwgVEFPQkFPX1VSSSA9DQogICAgICAgICJ0YW9iYW86Ly9tLnRhb2Jhby5jb20vdGJvcGVuL2luZGV4Lmh0bWwiICsNCiAgICAgICAgICAgICI/aDVVcmw9aHR0cHMlM0ElMkYlMkZwYWdlcy1mYXN0Lm0udGFvYmFvLmNvbSUyRndvdyUyRnolMkZ1bmlhcHAlMkYxMDExNzE3IiArDQogICAgICAgICAgICAiJTJGbGFzdC1taWxlLWZlJTJGZW5kLWNvbGxlY3QtcGxhdGZvcm0lMkZpZGVudGl0eS1jb2RlJTNGeC1zc3IlM0R0cnVlIg0KDQogICAgLyoqIHRhYj1JRF9DT0RFIOebtOi+vui6q+S7veeggemhte+8m2VudHJ5X3NvdXJjZT0xMSDmoIforrDlpJbpg6jllKTotbfjgIIgKi8NCiAgICBwcml2YXRlIGNvbnN0IHZhbCBQSU5EVU9EVU9fVVJJID0NCiAgICAgICAgInBpbmR1b2R1bzovL2NvbS54dW5tZW5nLnBpbmR1b2R1by9tZGtkL3BhY2thZ2U/dGFiPUlEX0NPREUmZW50cnlfc291cmNlPTExIg0KDQogICAgLyoqIOaKlumfs+WVhuWfjuOAjOaIkeeahOiuouWNleOAjeWIl+ihqO+8jOi/m+W+heaUtui0p+WNs+WPr+eci+W/q+mAkuWPluS7tueggeOAgiAqLw0KICAgIHByaXZhdGUgY29uc3QgdmFsIERPVVlJTl9VUkkgPSAic25zc2RrMTEyODovL2Vjb21fb3JkZXJfbGlzdCINCg0KICAgIC8qKiDkuqzkuJzorqLljZXliJfooajpobXvvIhKU09OIOWPguaVsOWBmiBVUkwg57yW56CB77yJ77yM6L+b5b6F5pS26LSn5Y2z5Y+v55yL5Y+W5Lu256CB44CCICovDQogICAgcHJpdmF0ZSBjb25zdCB2YWwgSkRfVVJJID0NCiAgICAgICAgIm9wZW5hcHAuamRtb2JpbGU6Ly92aXJ0dWFsP3BhcmFtcz0lN0IlMjJjYXRlZ29yeSUyMiUzQSUyMmp1bXAlMjIlMkMlMjJkZXMlMjIlM0ElMjJvcmRlcmxpc3QlMjIlN0QiDQoNCiAgICAvKioNCiAgICAgKiDoj5zpuJ/nmoTmt7Hpk77mjInluLjop4HlvaLlvI/kvp3mrKHlsJ3or5XvvJsNCiAgICAgKiDpg73kuI3miJDlsLHpgIDlm57jgIzmioroj5zpuJ/mi4notbfmnaXjgI3vvIznlLHnlKjmiLfngrnkuIDkuIvouqvku73noIHjgIINCiAgICAgKi8NCiAgICBwcml2YXRlIHZhbCBDQUlOSUFPX1VSSVMgPSBsaXN0T2YoDQogICAgICAgICJjYWluaWFvOi8vY2Fpbmlhby5jb20vaWRlbnRpdHljb2RlIiwNCiAgICAgICAgImNhaW5pYW86Ly9pZGVudGl0eWNvZGUiLA0KICAgICAgICAiY2Fpbmlhb2dsb2JhbDovL2lkZW50aXR5Y29kZSIsDQogICAgKQ0KDQogICAgZnVuIHBhY2thZ2VPZihzaG9wOiBQaWNrdXBTaG9wKTogU3RyaW5nID0gd2hlbiAoc2hvcCkgew0KICAgICAgICBQaWNrdXBTaG9wLkNBSU5JQU8gLT4gUEtHX0NBSU5JQU8NCiAgICAgICAgUGlja3VwU2hvcC5QSU5EVU9EVU8gLT4gUEtHX1BJTkRVT0RVTw0KICAgICAgICBQaWNrdXBTaG9wLlRBT0JBTyAtPiBQS0dfVEFPQkFPDQogICAgICAgIFBpY2t1cFNob3AuRE9VWUlOIC0+IFBLR19ET1VZSU4NCiAgICAgICAgUGlja3VwU2hvcC5KRCAtPiBQS0dfSkQNCiAgICB9DQoNCiAgICBmdW4gc3VwcG9ydHNBcHBMaXN0UGVybWlzc2lvbihjb250ZXh0OiBDb250ZXh0KTogQm9vbGVhbiA9IHJ1bkNhdGNoaW5nIHsNCiAgICAgICAgY29udGV4dC5wYWNrYWdlTWFuYWdlci5nZXRQZXJtaXNzaW9uSW5mbyhQRVJNX0dFVF9JTlNUQUxMRURfQVBQUywgMCkNCiAgICAgICAgdHJ1ZQ0KICAgIH0uZ2V0T3JEZWZhdWx0KGZhbHNlKQ0KDQogICAgZnVuIG5lZWRzQXBwTGlzdFBlcm1pc3Npb24oY29udGV4dDogQ29udGV4dCk6IEJvb2xlYW4gew0KICAgICAgICBpZiAoIXN1cHBvcnRzQXBwTGlzdFBlcm1pc3Npb24oY29udGV4dCkpIHJldHVybiBmYWxzZQ0KICAgICAgICByZXR1cm4gQ29udGV4dENvbXBhdC5jaGVja1NlbGZQZXJtaXNzaW9uKGNvbnRleHQsIFBFUk1fR0VUX0lOU1RBTExFRF9BUFBTKSAhPQ0KICAgICAgICAgICAgUGFja2FnZU1hbmFnZXIuUEVSTUlTU0lPTl9HUkFOVEVEDQogICAgfQ0KDQogICAgLyoqDQogICAgICog55u05o6l6Lez6L2s5Yiw5pys5bqU55So55qE57O757uf5p2D6ZmQ566h55CG6aG177yaDQogICAgICog5LyY5YWI55u06L6+5bCP57GzL0h5cGVyT1Mg5p2D6ZmQ566h55CG6aG177yM5YW25LuW57O757uf6YCA5Zue5qCH5YeG5bqU55So6K+m5oOF6aG144CCDQogICAgICovDQogICAgZnVuIG9wZW5QZXJtaXNzaW9uU2V0dGluZ3MoY29udGV4dDogQ29udGV4dCkgew0KICAgICAgICB2YWwgcGtnID0gY29udGV4dC5wYWNrYWdlTmFtZQ0KICAgICAgICB2YWwgY2FuZGlkYXRlcyA9IGxpc3RPZigNCiAgICAgICAgICAgIEludGVudCgibWl1aS5pbnRlbnQuYWN0aW9uLkFQUF9QRVJNX0VESVRPUiIpLmFwcGx5IHsNCiAgICAgICAgICAgICAgICBwdXRFeHRyYSgiZXh0cmFfcGtnbmFtZSIsIHBrZykNCiAgICAgICAgICAgICAgICBhZGRGbGFncyhJbnRlbnQuRkxBR19BQ1RJVklUWV9ORVdfVEFTSykNCiAgICAgICAgICAgIH0sDQogICAgICAgICAgICBJbnRlbnQoDQogICAgICAgICAgICAgICAgU2V0dGluZ3MuQUNUSU9OX0FQUExJQ0FUSU9OX0RFVEFJTFNfU0VUVElOR1MsDQogICAgICAgICAgICAgICAgVXJpLmZyb21QYXJ0cygicGFja2FnZSIsIHBrZywgbnVsbCksDQogICAgICAgICAgICApLmFwcGx5IHsNCiAgICAgICAgICAgICAgICBhZGRGbGFncyhJbnRlbnQuRkxBR19BQ1RJVklUWV9ORVdfVEFTSykNCiAgICAgICAgICAgIH0sDQogICAgICAgICkNCiAgICAgICAgZm9yIChpbnRlbnQgaW4gY2FuZGlkYXRlcykgew0KICAgICAgICAgICAgaWYgKHJ1bkNhdGNoaW5nIHsgY29udGV4dC5zdGFydEFjdGl2aXR5KGludGVudCk7IHRydWUgfS5nZXRPckRlZmF1bHQoZmFsc2UpKSB7DQogICAgICAgICAgICAgICAgcmV0dXJuDQogICAgICAgICAgICB9DQogICAgICAgIH0NCiAgICB9DQoNCiAgICBmdW4gaW5zdGFsbGVkKGNvbnRleHQ6IENvbnRleHQsIHNob3A6IFBpY2t1cFNob3ApOiBCb29sZWFuID0gcnVuQ2F0Y2hpbmcgew0KICAgICAgICBjb250ZXh0LnBhY2thZ2VNYW5hZ2VyLmdldFBhY2thZ2VJbmZvKHBhY2thZ2VPZihzaG9wKSwgMCkNCiAgICAgICAgdHJ1ZQ0KICAgIH0uZ2V0T3JEZWZhdWx0KGZhbHNlKQ0KDQogICAgLyoqDQogICAgICog5LiN5YaN5ZugIGluc3RhbGxlZCgpIOivr+WIpOiAjOaLpuaIqueCueWHu++8jOebtOaOpeWwneivleaLiei1t+ebruaghyBBcHAg55qE6Lqr5Lu956CB6aG177ybDQogICAgICog6Iul5pyq5a6J6KOF5YiZ55SxIHN0YXJ0QWN0aXZpdHkg5aSx6LSl5bm26L+U5ZueIGZhbHNl44CCDQogICAgICovDQogICAgZnVuIG9wZW4oY29udGV4dDogQ29udGV4dCwgc2hvcDogUGlja3VwU2hvcCk6IEJvb2xlYW4gPSB3aGVuIChzaG9wKSB7DQogICAgICAgIFBpY2t1cFNob3AuQ0FJTklBTyAtPiBvcGVuQ2Fpbmlhbyhjb250ZXh0KQ0KICAgICAgICBlbHNlIC0+IHsNCiAgICAgICAgICAgIHZhbCBwa2cgPSBwYWNrYWdlT2Yoc2hvcCkNCiAgICAgICAgICAgIGZpcmUoY29udGV4dCwgVXJpLnBhcnNlKHVyaU9mKHNob3ApKSwgcGtnKSB8fCBsYXVuY2hNYWluKGNvbnRleHQsIHBrZykNCiAgICAgICAgfQ0KICAgIH0NCg0KICAgIHByaXZhdGUgZnVuIHVyaU9mKHNob3A6IFBpY2t1cFNob3ApOiBTdHJpbmcgPSB3aGVuIChzaG9wKSB7DQogICAgICAgIFBpY2t1cFNob3AuUElORFVPRFVPIC0+IFBJTkRVT0RVT19VUkkNCiAgICAgICAgUGlja3VwU2hvcC5UQU9CQU8gLT4gVEFPQkFPX1VSSQ0KICAgICAgICBQaWNrdXBTaG9wLkRPVVlJTiAtPiBET1VZSU5fVVJJDQogICAgICAgIFBpY2t1cFNob3AuSkQgLT4gSkRfVVJJDQogICAgICAgIFBpY2t1cFNob3AuQ0FJTklBTyAtPiBDQUlOSUFPX1VSSVMuZmlyc3QoKQ0KICAgIH0NCg0KICAgIHByaXZhdGUgZnVuIG9wZW5DYWluaWFvKGNvbnRleHQ6IENvbnRleHQpOiBCb29sZWFuIHsNCiAgICAgICAgZm9yICh1cmkgaW4gQ0FJTklBT19VUklTKSB7DQogICAgICAgICAgICBpZiAoZmlyZShjb250ZXh0LCBVcmkucGFyc2UodXJpKSwgUEtHX0NBSU5JQU8pKSByZXR1cm4gdHJ1ZQ0KICAgICAgICB9DQogICAgICAgIC8vIOa3semTvuS4jeiupOWwseaLiei1t+iPnOm4n+S4u+eVjOmdou+8jOiuqeeUqOaIt+eCueOAjOi6q+S7veeggeOAjQ0KICAgICAgICByZXR1cm4gbGF1bmNoTWFpbihjb250ZXh0LCBQS0dfQ0FJTklBTykNCiAgICB9DQoNCiAgICBwcml2YXRlIGZ1biBmaXJlKGNvbnRleHQ6IENvbnRleHQsIHVyaTogVXJpLCBwa2c6IFN0cmluZyk6IEJvb2xlYW4gew0KICAgICAgICBydW5DYXRjaGluZyB7DQogICAgICAgICAgICBjb250ZXh0LnN0YXJ0QWN0aXZpdHkoDQogICAgICAgICAgICAgICAgSW50ZW50KEludGVudC5BQ1RJT05fVklFVywgdXJpKS5hcHBseSB7DQogICAgICAgICAgICAgICAgICAgIHNldFBhY2thZ2UocGtnKQ0KICAgICAgICAgICAgICAgICAgICBhZGRGbGFncyhJbnRlbnQuRkxBR19BQ1RJVklUWV9ORVdfVEFTSyBvciBJbnRlbnQuRkxBR19BQ1RJVklUWV9DTEVBUl9UT1ApDQogICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgKQ0KICAgICAgICAgICAgcmV0dXJuIHRydWUNCiAgICAgICAgfQ0KICAgICAgICBydW5DYXRjaGluZyB7DQogICAgICAgICAgICBjb250ZXh0LnN0YXJ0QWN0aXZpdHkoDQogICAgICAgICAgICAgICAgSW50ZW50KEludGVudC5BQ1RJT05fVklFVywgdXJpKS5hcHBseSB7IGFkZEZsYWdzKEludGVudC5GTEFHX0FDVElWSVRZX05FV19UQVNLKSB9DQogICAgICAgICAgICApDQogICAgICAgICAgICByZXR1cm4gdHJ1ZQ0KICAgICAgICB9DQogICAgICAgIHJldHVybiBmYWxzZQ0KICAgIH0NCg0KICAgIHByaXZhdGUgZnVuIGxhdW5jaE1haW4oY29udGV4dDogQ29udGV4dCwgcGtnOiBTdHJpbmcpOiBCb29sZWFuIHsNCiAgICAgICAgcnVuQ2F0Y2hpbmcgew0KICAgICAgICAgICAgdmFsIGludGVudCA9IGNvbnRleHQucGFja2FnZU1hbmFnZXIuZ2V0TGF1bmNoSW50ZW50Rm9yUGFja2FnZShwa2cpDQogICAgICAgICAgICBpZiAoaW50ZW50ICE9IG51bGwpIHsNCiAgICAgICAgICAgICAgICBpbnRlbnQuYWRkRmxhZ3MoSW50ZW50LkZMQUdfQUNUSVZJVFlfTkVXX1RBU0spDQogICAgICAgICAgICAgICAgY29udGV4dC5zdGFydEFjdGl2aXR5KGludGVudCkNCiAgICAgICAgICAgICAgICByZXR1cm4gdHJ1ZQ0KICAgICAgICAgICAgfQ0KICAgICAgICB9DQogICAgICAgIC8vIOWFnOW6le+8mumDqOWIhuezu+e7n+mZkOWItiBnZXRMYXVuY2hJbnRlbnRGb3JQYWNrYWdlIOaXtu+8jOebtOaOpeWPkeW4puWMheWQjeeahCBMQVVOQ0hFUiBJbnRlbnQNCiAgICAgICAgcmV0dXJuIHJ1bkNhdGNoaW5nIHsNCiAgICAgICAgICAgIHZhbCBmYWxsYmFjayA9IEludGVudChJbnRlbnQuQUNUSU9OX01BSU4pLmFwcGx5IHsNCiAgICAgICAgICAgICAgICBhZGRDYXRlZ29yeShJbnRlbnQuQ0FURUdPUllfTEFVTkNIRVIpDQogICAgICAgICAgICAgICAgc2V0UGFja2FnZShwa2cpDQogICAgICAgICAgICAgICAgYWRkRmxhZ3MoSW50ZW50LkZMQUdfQUNUSVZJVFlfTkVXX1RBU0spDQogICAgICAgICAgICB9DQogICAgICAgICAgICBjb250ZXh0LnN0YXJ0QWN0aXZpdHkoZmFsbGJhY2spDQogICAgICAgICAgICB0cnVlDQogICAgICAgIH0uZ2V0T3JEZWZhdWx0KGZhbHNlKQ0KICAgIH0NCg0KICAgIGZ1biBvcGVuU3RvcmUoY29udGV4dDogQ29udGV4dCwgc2hvcDogUGlja3VwU2hvcCkgew0KICAgICAgICB2YWwgcGtnID0gcGFja2FnZU9mKHNob3ApDQogICAgICAgIHJ1bkNhdGNoaW5nIHsNCiAgICAgICAgICAgIGNvbnRleHQuc3RhcnRBY3Rpdml0eSgNCiAgICAgICAgICAgICAgICBJbnRlbnQoSW50ZW50LkFDVElPTl9WSUVXLCBVcmkucGFyc2UoIm1hcmtldDovL2RldGFpbHM/aWQ9JHBrZyIpKQ0KICAgICAgICAgICAgICAgICAgICAuYXBwbHkgeyBhZGRGbGFncyhJbnRlbnQuRkxBR19BQ1RJVklUWV9ORVdfVEFTSykgfQ0KICAgICAgICAgICAgKQ0KICAgICAgICB9Lm9uRmFpbHVyZSB7DQogICAgICAgICAgICBydW5DYXRjaGluZyB7DQogICAgICAgICAgICAgICAgY29udGV4dC5zdGFydEFjdGl2aXR5KA0KICAgICAgICAgICAgICAgICAgICBJbnRlbnQoDQogICAgICAgICAgICAgICAgICAgICAgICBJbnRlbnQuQUNUSU9OX1ZJRVcsDQogICAgICAgICAgICAgICAgICAgICAgICBVcmkucGFyc2UoImh0dHBzOi8vYXBwLm1pLmNvbS9kZXRhaWxzP2lkPSRwa2ciKSwNCiAgICAgICAgICAgICAgICAgICAgKS5hcHBseSB7IGFkZEZsYWdzKEludGVudC5GTEFHX0FDVElWSVRZX05FV19UQVNLKSB9DQogICAgICAgICAgICAgICAgKQ0KICAgICAgICAgICAgfQ0KICAgICAgICB9DQogICAgfQ0KDQogICAgZnVuIGFsaXBheUluc3RhbGxlZChjb250ZXh0OiBDb250ZXh0KTogQm9vbGVhbiA9IHJ1bkNhdGNoaW5nIHsNCiAgICAgICAgY29udGV4dC5wYWNrYWdlTWFuYWdlci5nZXRQYWNrYWdlSW5mbyhQS0dfQUxJUEFZLCAwKQ0KICAgICAgICB0cnVlDQogICAgfS5nZXRPckRlZmF1bHQoZmFsc2UpDQoNCiAgICAvKiog5pSv5LuY5a6d6YeM5pCc44CM6I+c6bif44CN5Lmf6IO95Ye66Lqr5Lu956CB77yM5L2c5Li66I+c6bifIEFwcCDmnKrlronoo4Xml7bnmoTlpIfpgInjgIIgKi8NCiAgICBmdW4gb3BlbkFsaXBheShjb250ZXh0OiBDb250ZXh0KTogQm9vbGVhbiA9IHJ1bkNhdGNoaW5nIHsNCiAgICAgICAgdmFsIGludGVudCA9IEludGVudChJbnRlbnQuQUNUSU9OX1ZJRVcsIFVyaS5wYXJzZSgiYWxpcGF5czovL3BsYXRmb3JtYXBpL3N0YXJ0YXBwP2FwcElkPTIwMDAwMDY3IikpDQogICAgICAgICAgICAuYXBwbHkgeyBhZGRGbGFncyhJbnRlbnQuRkxBR19BQ1RJVklUWV9ORVdfVEFTSykgfQ0KICAgICAgICBjb250ZXh0LnN0YXJ0QWN0aXZpdHkoaW50ZW50KQ0KICAgICAgICB0cnVlDQogICAgfS5nZXRPckRlZmF1bHQoZmFsc2UpDQp9DQoNCnByaXZhdGUgY2xhc3MgQW5kcm9pZFBpY2t1cElkZW50aXR5KA0KICAgIHByaXZhdGUgdmFsIGNvbnRleHQ6IENvbnRleHQsDQogICAgcHJpdmF0ZSB2YWwgcmVmcmVzaFRpY2tTdGF0ZTogSW50U3RhdGUsDQogICAgcHJpdmF0ZSB2YWwgb25SZXF1ZXN0UGVybWlzc2lvbjogKCkgLT4gVW5pdCwNCikgOiBQaWNrdXBJZGVudGl0eSB7DQoNCiAgICBvdmVycmlkZSB2YWwgcmVmcmVzaFRpY2s6IEludA0KICAgICAgICBnZXQoKSA9IHJlZnJlc2hUaWNrU3RhdGUuaW50VmFsdWUNCg0KICAgIG92ZXJyaWRlIGZ1biBpbnN0YWxsZWQoc2hvcDogUGlja3VwU2hvcCk6IEJvb2xlYW4gPSBQaWNrdXBSZXNvbHZlci5pbnN0YWxsZWQoY29udGV4dCwgc2hvcCkNCg0KICAgIG92ZXJyaWRlIGZ1biBuZWVkc0FwcExpc3RQZXJtaXNzaW9uKCk6IEJvb2xlYW4gPSBQaWNrdXBSZXNvbHZlci5uZWVkc0FwcExpc3RQZXJtaXNzaW9uKGNvbnRleHQpDQoNCiAgICBvdmVycmlkZSBmdW4gcmVxdWVzdEFwcExpc3RQZXJtaXNzaW9uKCkgPSBvblJlcXVlc3RQZXJtaXNzaW9uKCkNCg0KICAgIG92ZXJyaWRlIGZ1biBvcGVuUGVybWlzc2lvblNldHRpbmdzKCkgPSBQaWNrdXBSZXNvbHZlci5vcGVuUGVybWlzc2lvblNldHRpbmdzKGNvbnRleHQpDQoNCiAgICBvdmVycmlkZSBmdW4gb3BlbihzaG9wOiBQaWNrdXBTaG9wKTogQm9vbGVhbiA9IFBpY2t1cFJlc29sdmVyLm9wZW4oY29udGV4dCwgc2hvcCkNCg0KICAgIG92ZXJyaWRlIGZ1biBvcGVuU3RvcmUoc2hvcDogUGlja3VwU2hvcCkgPSBQaWNrdXBSZXNvbHZlci5vcGVuU3RvcmUoY29udGV4dCwgc2hvcCkNCg0KICAgIG92ZXJyaWRlIGZ1biBhbGlwYXlBdmFpbGFibGUoKTogQm9vbGVhbiA9IFBpY2t1cFJlc29sdmVyLmFsaXBheUluc3RhbGxlZChjb250ZXh0KQ0KDQogICAgb3ZlcnJpZGUgZnVuIG9wZW5BbGlwYXkoKTogQm9vbGVhbiA9IFBpY2t1cFJlc29sdmVyLm9wZW5BbGlwYXkoY29udGV4dCkNCn0NCg0KQENvbXBvc2FibGUNCmludGVybmFsIGFjdHVhbCBmdW4gcmVtZW1iZXJQaWNrdXBJZGVudGl0eSgpOiBQaWNrdXBJZGVudGl0eSB7DQogICAgdmFsIGNvbnRleHQgPSBMb2NhbENvbnRleHQuY3VycmVudC5hcHBsaWNhdGlvbkNvbnRleHQNCiAgICB2YWwgbGlmZWN5Y2xlT3duZXIgPSBMb2NhbExpZmVjeWNsZU93bmVyLmN1cnJlbnQNCiAgICB2YWwgcmVmcmVzaFRpY2tTdGF0ZSA9IHJlbWVtYmVyIHsgbXV0YWJsZUludFN0YXRlT2YoMCkgfQ0KDQogICAgRGlzcG9zYWJsZUVmZmVjdChsaWZlY3ljbGVPd25lcikgew0KICAgICAgICB2YWwgb2JzZXJ2ZXIgPSBMaWZlY3ljbGVFdmVudE9ic2VydmVyIHsgXywgZXZlbnQgLT4NCiAgICAgICAgICAgIGlmIChldmVudCA9PSBMaWZlY3ljbGUuRXZlbnQuT05fUkVTVU1FKSB7DQogICAgICAgICAgICAgICAgcmVmcmVzaFRpY2tTdGF0ZS5pbnRWYWx1ZSArPSAxDQogICAgICAgICAgICB9DQogICAgICAgIH0NCiAgICAgICAgbGlmZWN5Y2xlT3duZXIubGlmZWN5Y2xlLmFkZE9ic2VydmVyKG9ic2VydmVyKQ0KICAgICAgICBvbkRpc3Bvc2UgeyBsaWZlY3ljbGVPd25lci5saWZlY3ljbGUucmVtb3ZlT2JzZXJ2ZXIob2JzZXJ2ZXIpIH0NCiAgICB9DQoNCiAgICB2YWwgcGVybWlzc2lvbkxhdW5jaGVyID0gcmVtZW1iZXJMYXVuY2hlckZvckFjdGl2aXR5UmVzdWx0KA0KICAgICAgICBBY3Rpdml0eVJlc3VsdENvbnRyYWN0cy5SZXF1ZXN0UGVybWlzc2lvbigpDQogICAgKSB7IGdyYW50ZWQgLT4NCiAgICAgICAgcmVmcmVzaFRpY2tTdGF0ZS5pbnRWYWx1ZSArPSAxDQogICAgICAgIGlmICghZ3JhbnRlZCkgew0KICAgICAgICAgICAgUGlja3VwUmVzb2x2ZXIub3BlblBlcm1pc3Npb25TZXR0aW5ncyhjb250ZXh0KQ0KICAgICAgICB9DQogICAgfQ0KDQogICAgcmV0dXJuIHJlbWVtYmVyKGNvbnRleHQsIHBlcm1pc3Npb25MYXVuY2hlcikgew0KICAgICAgICBBbmRyb2lkUGlja3VwSWRlbnRpdHkoDQogICAgICAgICAgICBjb250ZXh0ID0gY29udGV4dCwNCiAgICAgICAgICAgIHJlZnJlc2hUaWNrU3RhdGUgPSByZWZyZXNoVGlja1N0YXRlLA0KICAgICAgICAgICAgb25SZXF1ZXN0UGVybWlzc2lvbiA9IHsNCiAgICAgICAgICAgICAgICBpZiAoUGlja3VwUmVzb2x2ZXIuc3VwcG9ydHNBcHBMaXN0UGVybWlzc2lvbihjb250ZXh0KSkgew0KICAgICAgICAgICAgICAgICAgICBydW5DYXRjaGluZyB7DQogICAgICAgICAgICAgICAgICAgICAgICBwZXJtaXNzaW9uTGF1bmNoZXIubGF1bmNoKFBpY2t1cFJlc29sdmVyLlBFUk1fR0VUX0lOU1RBTExFRF9BUFBTKQ0KICAgICAgICAgICAgICAgICAgICB9Lm9uRmFpbHVyZSB7DQogICAgICAgICAgICAgICAgICAgICAgICBQaWNrdXBSZXNvbHZlci5vcGVuUGVybWlzc2lvblNldHRpbmdzKGNvbnRleHQpDQogICAgICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICB9IGVsc2Ugew0KICAgICAgICAgICAgICAgICAgICBQaWNrdXBSZXNvbHZlci5vcGVuUGVybWlzc2lvblNldHRpbmdzKGNvbnRleHQpDQogICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgfSwNCiAgICAgICAgKQ0KICAgIH0NCn0NCg==
+package com.xingheyuzhuan.shiguangschedule.ui.campus.pickup
+
+import android.content.Context
+import android.content.Intent
+import android.content.pm.PackageManager
+import android.net.Uri
+import android.provider.Settings
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.contract.ActivityResultContracts
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.DisposableEffect
+import androidx.compose.runtime.IntState
+import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.ui.platform.LocalContext
+import androidx.core.content.ContextCompat
+import androidx.lifecycle.Lifecycle
+import androidx.lifecycle.LifecycleEventObserver
+import androidx.lifecycle.compose.LocalLifecycleOwner
+
+/**
+ * 唤起菜鸟 / 拼多多 / 淘宝的身份码页，并提供国产 ROM「读取应用列表」权限的直达授权入口。
+ *
+ * 身份码由对方 App 用自己的登录态渲染，第三方只能把那一页唤起；
+ * 开屏广告属于对方 App，外部无法跳过。
+ */
+private object PickupResolver {
+
+    const val PKG_CAINIAO = "com.cainiao.wireless"
+    const val PKG_PINDUODUO = "com.xunmeng.pinduoduo"
+    const val PKG_TAOBAO = "com.taobao.taobao"
+    const val PKG_DOUYIN = "com.ss.android.ugc.aweme"
+    const val PKG_JD = "com.jingdong.app.mall"
+    const val PKG_ALIPAY = "com.eg.android.AlipayGphone"
+
+    /** 工信部/泰尔标准定义的「读取应用列表」运行时权限（HyperOS/MIUI/ColorOS/OriginOS 等支持）。 */
+    const val PERM_GET_INSTALLED_APPS = "com.android.permission.GET_INSTALLED_APPS"
+
+    /** 淘宝要走 tbopen 中转，h5Url 必须整体 URL 编码，否则只打开首页。 */
+    private const val TAOBAO_URI =
+        "taobao://m.taobao.com/tbopen/index.html" +
+            "?h5Url=https%3A%2F%2Fpages-fast.m.taobao.com%2Fwow%2Fz%2Funiapp%2F1011717" +
+            "%2Flast-mile-fe%2Fend-collect-platform%2Fidentity-code%3Fx-ssr%3Dtrue"
+
+    /** tab=ID_CODE 直达身份码页；entry_source=11 标记外部唤起。 */
+    private const val PINDUODUO_URI =
+        "pinduoduo://com.xunmeng.pinduoduo/mdkd/package?tab=ID_CODE&entry_source=11"
+
+    /** 抖音商城「我的订单」列表，进待收货即可看快递取件码。 */
+    private const val DOUYIN_URI = "snssdk1128://ecom_order_list"
+
+    /** 京东订单列表页（JSON 参数做 URL 编码），进待收货即可看取件码。 */
+    private const val JD_URI =
+        "openapp.jdmobile://virtual?params=%7B%22category%22%3A%22jump%22%2C%22des%22%3A%22orderlist%22%7D"
+
+    /**
+     * 菜鸟的深链按常见形式依次尝试；
+     * 都不成就退回「把菜鸟拉起来」，由用户点一下身份码。
+     */
+    private val CAINIAO_URIS = listOf(
+        "cainiao://cainiao.com/identitycode",
+        "cainiao://identitycode",
+        "cainiaoglobal://identitycode",
+    )
+
+    fun packageOf(shop: PickupShop): String = when (shop) {
+        PickupShop.CAINIAO -> PKG_CAINIAO
+        PickupShop.PINDUODUO -> PKG_PINDUODUO
+        PickupShop.TAOBAO -> PKG_TAOBAO
+        PickupShop.DOUYIN -> PKG_DOUYIN
+        PickupShop.JD -> PKG_JD
+    }
+
+    fun supportsAppListPermission(context: Context): Boolean = runCatching {
+        context.packageManager.getPermissionInfo(PERM_GET_INSTALLED_APPS, 0)
+        true
+    }.getOrDefault(false)
+
+    fun needsAppListPermission(context: Context): Boolean {
+        if (!supportsAppListPermission(context)) return false
+        return ContextCompat.checkSelfPermission(context, PERM_GET_INSTALLED_APPS) !=
+            PackageManager.PERMISSION_GRANTED
+    }
+
+    /**
+     * 直接跳转到本应用的系统权限管理页：
+     * 优先直达小米/HyperOS 权限管理页，其他系统退回标准应用详情页。
+     */
+    fun openPermissionSettings(context: Context) {
+        val pkg = context.packageName
+        val candidates = listOf(
+            Intent("miui.intent.action.APP_PERM_EDITOR").apply {
+                putExtra("extra_pkgname", pkg)
+                addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+            },
+            Intent(
+                Settings.ACTION_APPLICATION_DETAILS_SETTINGS,
+                Uri.fromParts("package", pkg, null),
+            ).apply {
+                addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+            },
+        )
+        for (intent in candidates) {
+            if (runCatching { context.startActivity(intent); true }.getOrDefault(false)) {
+                return
+            }
+        }
+    }
+
+    fun installed(context: Context, shop: PickupShop): Boolean = runCatching {
+        context.packageManager.getPackageInfo(packageOf(shop), 0)
+        true
+    }.getOrDefault(false)
+
+    /**
+     * 不再因 installed() 误判而拦截点击，直接尝试拉起目标 App 的身份码页；
+     * 若未安装则由 startActivity 失败并返回 false。
+     */
+    fun open(context: Context, shop: PickupShop): Boolean = when (shop) {
+        PickupShop.CAINIAO -> openCainiao(context)
+        else -> {
+            val pkg = packageOf(shop)
+            fire(context, Uri.parse(uriOf(shop)), pkg) || launchMain(context, pkg)
+        }
+    }
+
+    private fun uriOf(shop: PickupShop): String = when (shop) {
+        PickupShop.PINDUODUO -> PINDUODUO_URI
+        PickupShop.TAOBAO -> TAOBAO_URI
+        PickupShop.DOUYIN -> DOUYIN_URI
+        PickupShop.JD -> JD_URI
+        PickupShop.CAINIAO -> CAINIAO_URIS.first()
+    }
+
+    private fun openCainiao(context: Context): Boolean {
+        for (uri in CAINIAO_URIS) {
+            if (fire(context, Uri.parse(uri), PKG_CAINIAO)) return true
+        }
+        // 深链不认就拉起菜鸟主界面，让用户点「身份码」
+        return launchMain(context, PKG_CAINIAO)
+    }
+
+    private fun fire(context: Context, uri: Uri, pkg: String): Boolean {
+        runCatching {
+            context.startActivity(
+                Intent(Intent.ACTION_VIEW, uri).apply {
+                    setPackage(pkg)
+                    addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TOP)
+                }
+            )
+            return true
+        }
+        runCatching {
+            context.startActivity(
+                Intent(Intent.ACTION_VIEW, uri).apply { addFlags(Intent.FLAG_ACTIVITY_NEW_TASK) }
+            )
+            return true
+        }
+        return false
+    }
+
+    private fun launchMain(context: Context, pkg: String): Boolean {
+        runCatching {
+            val intent = context.packageManager.getLaunchIntentForPackage(pkg)
+            if (intent != null) {
+                intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+                context.startActivity(intent)
+                return true
+            }
+        }
+        // 兜底：部分系统限制 getLaunchIntentForPackage 时，直接发带包名的 LAUNCHER Intent
+        return runCatching {
+            val fallback = Intent(Intent.ACTION_MAIN).apply {
+                addCategory(Intent.CATEGORY_LAUNCHER)
+                setPackage(pkg)
+                addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+            }
+            context.startActivity(fallback)
+            true
+        }.getOrDefault(false)
+    }
+
+    fun openStore(context: Context, shop: PickupShop) {
+        val pkg = packageOf(shop)
+        runCatching {
+            context.startActivity(
+                Intent(Intent.ACTION_VIEW, Uri.parse("market://details?id=$pkg"))
+                    .apply { addFlags(Intent.FLAG_ACTIVITY_NEW_TASK) }
+            )
+        }.onFailure {
+            runCatching {
+                context.startActivity(
+                    Intent(
+                        Intent.ACTION_VIEW,
+                        Uri.parse("https://app.mi.com/details?id=$pkg"),
+                    ).apply { addFlags(Intent.FLAG_ACTIVITY_NEW_TASK) }
+                )
+            }
+        }
+    }
+
+    fun alipayInstalled(context: Context): Boolean = runCatching {
+        context.packageManager.getPackageInfo(PKG_ALIPAY, 0)
+        true
+    }.getOrDefault(false)
+
+    /** 支付宝里搜「菜鸟」也能出身份码，作为菜鸟 App 未安装时的备选。 */
+    fun openAlipay(context: Context): Boolean = runCatching {
+        val intent = Intent(Intent.ACTION_VIEW, Uri.parse("alipays://platformapi/startapp?appId=20000067"))
+            .apply { addFlags(Intent.FLAG_ACTIVITY_NEW_TASK) }
+        context.startActivity(intent)
+        true
+    }.getOrDefault(false)
+}
+
+private class AndroidPickupIdentity(
+    private val context: Context,
+    private val refreshTickState: IntState,
+    private val onRequestPermission: () -> Unit,
+) : PickupIdentity {
+
+    override val refreshTick: Int
+        get() = refreshTickState.intValue
+
+    override fun installed(shop: PickupShop): Boolean = PickupResolver.installed(context, shop)
+
+    override fun needsAppListPermission(): Boolean = PickupResolver.needsAppListPermission(context)
+
+    override fun requestAppListPermission() = onRequestPermission()
+
+    override fun openPermissionSettings() = PickupResolver.openPermissionSettings(context)
+
+    override fun open(shop: PickupShop): Boolean = PickupResolver.open(context, shop)
+
+    override fun openStore(shop: PickupShop) = PickupResolver.openStore(context, shop)
+
+    override fun alipayAvailable(): Boolean = PickupResolver.alipayInstalled(context)
+
+    override fun openAlipay(): Boolean = PickupResolver.openAlipay(context)
+}
+
+@Composable
+internal actual fun rememberPickupIdentity(): PickupIdentity {
+    val context = LocalContext.current.applicationContext
+    val lifecycleOwner = LocalLifecycleOwner.current
+    val refreshTickState = remember { mutableIntStateOf(0) }
+
+    DisposableEffect(lifecycleOwner) {
+        val observer = LifecycleEventObserver { _, event ->
+            if (event == Lifecycle.Event.ON_RESUME) {
+                refreshTickState.intValue += 1
+            }
+        }
+        lifecycleOwner.lifecycle.addObserver(observer)
+        onDispose { lifecycleOwner.lifecycle.removeObserver(observer) }
+    }
+
+    val permissionLauncher = rememberLauncherForActivityResult(
+        ActivityResultContracts.RequestPermission()
+    ) { granted ->
+        refreshTickState.intValue += 1
+        if (!granted) {
+            PickupResolver.openPermissionSettings(context)
+        }
+    }
+
+    return remember(context, permissionLauncher) {
+        AndroidPickupIdentity(
+            context = context,
+            refreshTickState = refreshTickState,
+            onRequestPermission = {
+                if (PickupResolver.supportsAppListPermission(context)) {
+                    runCatching {
+                        permissionLauncher.launch(PickupResolver.PERM_GET_INSTALLED_APPS)
+                    }.onFailure {
+                        PickupResolver.openPermissionSettings(context)
+                    }
+                } else {
+                    PickupResolver.openPermissionSettings(context)
+                }
+            },
+        )
+    }
+}

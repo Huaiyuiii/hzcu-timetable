@@ -1,1 +1,45 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLndpZGdldA0KDQppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQNCmltcG9ydCBhbmRyb2lkLnV0aWwuTG9nDQppbXBvcnQgYW5kcm9pZHgud29yay5Db3JvdXRpbmVXb3JrZXINCmltcG9ydCBhbmRyb2lkeC53b3JrLldvcmtlclBhcmFtZXRlcnMNCmltcG9ydCBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEuc3luYy5XaWRnZXREYXRhU3luY2hyb25pemVyDQppbXBvcnQgb3JnLmtvaW4uYW5kcm9pZC5hbm5vdGF0aW9uLktvaW5Xb3JrZXINCg0KLyoqDQogKiDotJ/otKPmr48xNeWIhumSn+abtOaWsOS4gOasoeWwj+e7hOS7tlVJ55qEV29ya2Vy44CCDQogKiDlroPnm7TmjqXosIPnlKjmiYDmnInlsI/nu4Tku7bnmoRVSeabtOaWsO+8jOehruS/nVVJ5Y+K5pe25Yi35paw44CCDQogKi8NCkBLb2luV29ya2VyDQpjbGFzcyBXaWRnZXRVaVVwZGF0ZVdvcmtlcigNCiAgICBhcHBDb250ZXh0OiBDb250ZXh0LA0KICAgIHdvcmtlclBhcmFtczogV29ya2VyUGFyYW1ldGVycw0KKSA6IENvcm91dGluZVdvcmtlcihhcHBDb250ZXh0LCB3b3JrZXJQYXJhbXMpIHsNCiAgICBvdmVycmlkZSBzdXNwZW5kIGZ1biBkb1dvcmsoKTogUmVzdWx0IHsNCiAgICAgICAgTG9nLmQoIldpZGdldFN5bmMiLCAiV2lkZ2V0VWlVcGRhdGVXb3JrZXIg5byA5aeL5omn6KGMIikNCiAgICAgICAgdXBkYXRlQWxsV2lkZ2V0cyhhcHBsaWNhdGlvbkNvbnRleHQpDQogICAgICAgIHJldHVybiBSZXN1bHQuc3VjY2VzcygpDQogICAgfQ0KfQ0KDQovKioNCiAqIOi0n+i0o+avj+WkqeaJp+ihjOS4gOasoeWujOaVtOaVsOaNruWQjOatpeeahFdvcmtlcuOAgg0KICog5a6D6LCD55SoIFdpZGdldERhdGFTeW5jaHJvbml6ZXIg55qEIHN5bmNOb3coKSDmlrnms5XvvIzlkIzmraXkuLvmlbDmja7lupPmlbDmja7jgIINCiAqLw0KQEtvaW5Xb3JrZXINCmNsYXNzIEZ1bGxEYXRhU3luY1dvcmtlcigNCiAgICBhcHBDb250ZXh0OiBDb250ZXh0LA0KICAgIHdvcmtlclBhcmFtczogV29ya2VyUGFyYW1ldGVycywNCiAgICBwcml2YXRlIHZhbCB3aWRnZXREYXRhU3luY2hyb25pemVyOiBXaWRnZXREYXRhU3luY2hyb25pemVyDQopIDogQ29yb3V0aW5lV29ya2VyKGFwcENvbnRleHQsIHdvcmtlclBhcmFtcykgew0KICAgIG92ZXJyaWRlIHN1c3BlbmQgZnVuIGRvV29yaygpOiBSZXN1bHQgew0KICAgICAgICBMb2cuZCgiV2lkZ2V0U3luYyIsICJGdWxsRGF0YVN5bmNXb3JrZXIg5byA5aeL5omn6KGMIikNCiAgICAgICAgdHJ5IHsNCiAgICAgICAgICAgIHdpZGdldERhdGFTeW5jaHJvbml6ZXIuc3luY05vdygpDQogICAgICAgICAgICByZXR1cm4gUmVzdWx0LnN1Y2Nlc3MoKQ0KICAgICAgICB9IGNhdGNoIChlOiBFeGNlcHRpb24pIHsNCiAgICAgICAgICAgIHJldHVybiBSZXN1bHQuZmFpbHVyZSgpDQogICAgICAgIH0NCiAgICB9DQp9
+package com.xingheyuzhuan.shiguangschedule.widget
+
+import android.content.Context
+import android.util.Log
+import androidx.work.CoroutineWorker
+import androidx.work.WorkerParameters
+import com.xingheyuzhuan.shiguangschedule.data.sync.WidgetDataSynchronizer
+import org.koin.android.annotation.KoinWorker
+
+/**
+ * 负责每15分钟更新一次小组件UI的Worker。
+ * 它直接调用所有小组件的UI更新，确保UI及时刷新。
+ */
+@KoinWorker
+class WidgetUiUpdateWorker(
+    appContext: Context,
+    workerParams: WorkerParameters
+) : CoroutineWorker(appContext, workerParams) {
+    override suspend fun doWork(): Result {
+        Log.d("WidgetSync", "WidgetUiUpdateWorker 开始执行")
+        updateAllWidgets(applicationContext)
+        return Result.success()
+    }
+}
+
+/**
+ * 负责每天执行一次完整数据同步的Worker。
+ * 它调用 WidgetDataSynchronizer 的 syncNow() 方法，同步主数据库数据。
+ */
+@KoinWorker
+class FullDataSyncWorker(
+    appContext: Context,
+    workerParams: WorkerParameters,
+    private val widgetDataSynchronizer: WidgetDataSynchronizer
+) : CoroutineWorker(appContext, workerParams) {
+    override suspend fun doWork(): Result {
+        Log.d("WidgetSync", "FullDataSyncWorker 开始执行")
+        try {
+            widgetDataSynchronizer.syncNow()
+            return Result.success()
+        } catch (e: Exception) {
+            return Result.failure()
+        }
+    }
+}

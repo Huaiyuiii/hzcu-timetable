@@ -1,1 +1,75 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLnRoZW1lDQoNCmltcG9ydCBhbmRyb2lkLmFwcC5BY3Rpdml0eQ0KaW1wb3J0IGFuZHJvaWQub3MuQnVpbGQNCmltcG9ydCBhbmRyb2lkeC5hbm5vdGF0aW9uLkNoZWNrc1Nka0ludEF0TGVhc3QNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24uaXNTeXN0ZW1JbkRhcmtUaGVtZQ0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLkNvbG9yU2NoZW1lDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuZHluYW1pY0RhcmtDb2xvclNjaGVtZQ0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLmR5bmFtaWNMaWdodENvbG9yU2NoZW1lDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuU2lkZUVmZmVjdA0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ3JhcGhpY3MuQ29sb3INCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdyYXBoaWNzLnRvQXJnYg0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkucGxhdGZvcm0uTG9jYWxDb250ZXh0DQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5wbGF0Zm9ybS5Mb2NhbFZpZXcNCmltcG9ydCBhbmRyb2lkeC5jb3JlLmdyYXBoaWNzLmRyYXdhYmxlLnRvRHJhd2FibGUNCmltcG9ydCBhbmRyb2lkeC5jb3JlLnZpZXcuV2luZG93Q29tcGF0DQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS5kYXRhLm1vZGVsLkFwcFRoZW1lTW9kZQ0KDQpAQ29tcG9zYWJsZQ0KYWN0dWFsIGZ1biByZW1lbWJlclN5c3RlbURhcmsoKTogQm9vbGVhbiB7DQogICAgcmV0dXJuIGlzU3lzdGVtSW5EYXJrVGhlbWUoKQ0KfQ0KDQpAQ29tcG9zYWJsZQ0KYWN0dWFsIGZ1biByZW1lbWJlckNvbG9yU2NoZW1lKA0KICAgIGRhcmtUaGVtZTogQm9vbGVhbiwNCiAgICBkeW5hbWljQ29sb3I6IEJvb2xlYW4sDQogICAgY3VzdG9tTGlnaHRQcmltYXJ5OiBDb2xvciwNCiAgICBjdXN0b21EYXJrUHJpbWFyeTogQ29sb3INCik6IENvbG9yU2NoZW1lIHsNCiAgICB2YWwgY29udGV4dCA9IExvY2FsQ29udGV4dC5jdXJyZW50DQogICAgcmV0dXJuIHdoZW4gew0KICAgICAgICBkeW5hbWljQ29sb3IgJiYgQnVpbGQuVkVSU0lPTi5TREtfSU5UID49IEJ1aWxkLlZFUlNJT05fQ09ERVMuUyAtPiB7DQogICAgICAgICAgICBpZiAoZGFya1RoZW1lKSBkeW5hbWljRGFya0NvbG9yU2NoZW1lKGNvbnRleHQpIGVsc2UgZHluYW1pY0xpZ2h0Q29sb3JTY2hlbWUoY29udGV4dCkNCiAgICAgICAgfQ0KICAgICAgICBlbHNlIC0+IHsNCiAgICAgICAgICAgIHZhbCBzZWVkQ29sb3IgPSBpZiAoZGFya1RoZW1lKSBjdXN0b21EYXJrUHJpbWFyeSBlbHNlIGN1c3RvbUxpZ2h0UHJpbWFyeQ0KICAgICAgICAgICAgcmVtZW1iZXJNYXRlcmlhbEtvbG9yU2NoZW1lKA0KICAgICAgICAgICAgICAgIGRhcmtUaGVtZSA9IGRhcmtUaGVtZSwNCiAgICAgICAgICAgICAgICBzZWVkQ29sb3IgPSBzZWVkQ29sb3INCiAgICAgICAgICAgICkNCiAgICAgICAgfQ0KICAgIH0NCn0NCg0KQENvbXBvc2FibGUNCmFjdHVhbCBmdW4gU2V0dXBQbGF0Zm9ybVRoZW1lRWZmZWN0cygNCiAgICBjb2xvclNjaGVtZTogQ29sb3JTY2hlbWUsDQogICAgZGFya1RoZW1lOiBCb29sZWFuLA0KICAgIHRoZW1lTW9kZTogQXBwVGhlbWVNb2RlDQopIHsNCiAgICB2YWwgdmlldyA9IExvY2FsVmlldy5jdXJyZW50DQogICAgaWYgKCF2aWV3LmlzSW5FZGl0TW9kZSkgew0KICAgICAgICBTaWRlRWZmZWN0IHsNCiAgICAgICAgICAgIHZhbCB3aW5kb3cgPSAodmlldy5jb250ZXh0IGFzIEFjdGl2aXR5KS53aW5kb3cNCg0KICAgICAgICAgICAgdmFsIGJhY2tncm91bmRDb2xvciA9IGNvbG9yU2NoZW1lLmJhY2tncm91bmQudG9BcmdiKCkNCiAgICAgICAgICAgIHdpbmRvdy5zZXRCYWNrZ3JvdW5kRHJhd2FibGUoYmFja2dyb3VuZENvbG9yLnRvRHJhd2FibGUoKSkNCg0KICAgICAgICAgICAgQFN1cHByZXNzKCJERVBSRUNBVElPTiIpDQogICAgICAgICAgICB3aW5kb3cuc3RhdHVzQmFyQ29sb3IgPSBDb2xvci5UcmFuc3BhcmVudC50b0FyZ2IoKQ0KICAgICAgICAgICAgQFN1cHByZXNzKCJERVBSRUNBVElPTiIpDQogICAgICAgICAgICB3aW5kb3cubmF2aWdhdGlvbkJhckNvbG9yID0gQ29sb3IuVHJhbnNwYXJlbnQudG9BcmdiKCkNCg0KICAgICAgICAgICAgdmFsIGluc2V0c0NvbnRyb2xsZXIgPSBXaW5kb3dDb21wYXQuZ2V0SW5zZXRzQ29udHJvbGxlcih3aW5kb3csIHZpZXcpDQogICAgICAgICAgICBpbnNldHNDb250cm9sbGVyLmlzQXBwZWFyYW5jZUxpZ2h0U3RhdHVzQmFycyA9ICFkYXJrVGhlbWUNCiAgICAgICAgICAgIGluc2V0c0NvbnRyb2xsZXIuaXNBcHBlYXJhbmNlTGlnaHROYXZpZ2F0aW9uQmFycyA9ICFkYXJrVGhlbWUNCiAgICAgICAgfQ0KICAgIH0NCn0NCg0KQGdldDpDaGVja3NTZGtJbnRBdExlYXN0KGFwaSA9IEJ1aWxkLlZFUlNJT05fQ09ERVMuUykNCmFjdHVhbCB2YWwgc3VwcG9ydHNEeW5hbWljQ29sb3I6IEJvb2xlYW4NCiAgICBnZXQoKSA9IEJ1aWxkLlZFUlNJT04uU0RLX0lOVCA+PSBCdWlsZC5WRVJTSU9OX0NPREVTLlM=
+package com.xingheyuzhuan.shiguangschedule.ui.theme
+
+import android.app.Activity
+import android.os.Build
+import androidx.annotation.ChecksSdkIntAtLeast
+import androidx.compose.foundation.isSystemInDarkTheme
+import androidx.compose.material3.ColorScheme
+import androidx.compose.material3.dynamicDarkColorScheme
+import androidx.compose.material3.dynamicLightColorScheme
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.SideEffect
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.toArgb
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalView
+import androidx.core.graphics.drawable.toDrawable
+import androidx.core.view.WindowCompat
+import com.xingheyuzhuan.shiguangschedule.data.model.AppThemeMode
+
+@Composable
+actual fun rememberSystemDark(): Boolean {
+    return isSystemInDarkTheme()
+}
+
+@Composable
+actual fun rememberColorScheme(
+    darkTheme: Boolean,
+    dynamicColor: Boolean,
+    customLightPrimary: Color,
+    customDarkPrimary: Color
+): ColorScheme {
+    val context = LocalContext.current
+    return when {
+        dynamicColor && Build.VERSION.SDK_INT >= Build.VERSION_CODES.S -> {
+            if (darkTheme) dynamicDarkColorScheme(context) else dynamicLightColorScheme(context)
+        }
+        else -> {
+            val seedColor = if (darkTheme) customDarkPrimary else customLightPrimary
+            rememberMaterialKolorScheme(
+                darkTheme = darkTheme,
+                seedColor = seedColor
+            )
+        }
+    }
+}
+
+@Composable
+actual fun SetupPlatformThemeEffects(
+    colorScheme: ColorScheme,
+    darkTheme: Boolean,
+    themeMode: AppThemeMode
+) {
+    val view = LocalView.current
+    if (!view.isInEditMode) {
+        SideEffect {
+            val window = (view.context as Activity).window
+
+            val backgroundColor = colorScheme.background.toArgb()
+            window.setBackgroundDrawable(backgroundColor.toDrawable())
+
+            @Suppress("DEPRECATION")
+            window.statusBarColor = Color.Transparent.toArgb()
+            @Suppress("DEPRECATION")
+            window.navigationBarColor = Color.Transparent.toArgb()
+
+            val insetsController = WindowCompat.getInsetsController(window, view)
+            insetsController.isAppearanceLightStatusBars = !darkTheme
+            insetsController.isAppearanceLightNavigationBars = !darkTheme
+        }
+    }
+}
+
+@get:ChecksSdkIntAtLeast(api = Build.VERSION_CODES.S)
+actual val supportsDynamicColor: Boolean
+    get() = Build.VERSION.SDK_INT >= Build.VERSION_CODES.S

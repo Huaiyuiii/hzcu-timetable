@@ -1,1 +1,6 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4NCjxhZGFwdGl2ZS1pY29uIHhtbG5zOmFuZHJvaWQ9Imh0dHA6Ly9zY2hlbWFzLmFuZHJvaWQuY29tL2Fway9yZXMvYW5kcm9pZCI+DQogICAgPGJhY2tncm91bmQgYW5kcm9pZDpkcmF3YWJsZT0iQGNvbG9yL2ljX3hhdHVfYmFja2dyb3VuZCIvPg0KICAgIDxmb3JlZ3JvdW5kIGFuZHJvaWQ6ZHJhd2FibGU9IkBkcmF3YWJsZS9pY194YXR1X2ZvcmVncm91bmQiLz4NCiAgICA8bW9ub2Nocm9tZSBhbmRyb2lkOmRyYXdhYmxlPSJAZHJhd2FibGUvaWNfeGF0dV9mb3JlZ3JvdW5kIi8+DQo8L2FkYXB0aXZlLWljb24+DQo=
+<?xml version="1.0" encoding="utf-8"?>
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@color/ic_xatu_background"/>
+    <foreground android:drawable="@drawable/ic_xatu_foreground"/>
+    <monochrome android:drawable="@drawable/ic_xatu_foreground"/>
+</adaptive-icon>

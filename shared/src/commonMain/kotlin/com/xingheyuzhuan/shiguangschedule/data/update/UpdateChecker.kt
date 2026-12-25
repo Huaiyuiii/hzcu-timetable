@@ -1,1 +1,56 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEudXBkYXRlDQoNCmltcG9ydCBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLmNhbXB1cy5mcmVlcm9vbS5CdWlsZFNjaG9vbENvbmZpZw0KaW1wb3J0IGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUudWkuc2Nob29sc2VsZWN0aW9uLmxpc3QuU2Nob29sSW1wb3J0VXJsDQppbXBvcnQgaW8ua3Rvci5jbGllbnQuSHR0cENsaWVudA0KaW1wb3J0IGlvLmt0b3IuY2xpZW50LnJlcXVlc3QuZ2V0DQppbXBvcnQgaW8ua3Rvci5jbGllbnQuc3RhdGVtZW50LmJvZHlBc1RleHQNCmltcG9ydCBrb3RsaW54LnNlcmlhbGl6YXRpb24uanNvbi5Kc29uDQppbXBvcnQga290bGlueC5zZXJpYWxpemF0aW9uLmpzb24uSnNvbkFycmF5DQppbXBvcnQga290bGlueC5zZXJpYWxpemF0aW9uLmpzb24uSnNvbk9iamVjdA0KaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5qc29uLkpzb25QcmltaXRpdmUNCmltcG9ydCBrb3RsaW54LnNlcmlhbGl6YXRpb24uanNvbi5jb250ZW50T3JOdWxsDQoNCi8qKg0KICog5qOA5p+l5pu05paw77ya6K+75pyN5Yqh5Zmo5LiK55qEIHZlcnNpb24uanNvbu+8jOWSjOacrOacuuWuieijheWMheavlCB2ZXJzaW9uQ29kZeOAgg0KICoNCiAqIOWPquS4i+WPkeeJiOacrOS/oeaBr+S4juS4i+i9veWcsOWdgO+8jOS4jeaUtumbhuS7u+S9leaVsOaNruOAgg0KICovDQppbnRlcm5hbCBvYmplY3QgVXBkYXRlQ2hlY2tlciB7DQoNCiAgICBwcml2YXRlIHZhbCB2ZXJzaW9uVXJsID0gQnVpbGRTY2hvb2xDb25maWcuVVBEQVRFX1VSTA0KICAgICAgICAudGFrZUlmIHsgaXQuc3RhcnRzV2l0aCgiaHR0cHM6Ly8iLCBpZ25vcmVDYXNlID0gdHJ1ZSkgfQ0KICAgICAgICA/LmxldCB7IFNjaG9vbEltcG9ydFVybC5wYXJzZShpdCk/LmZ1bGxVcmwgfQ0KICAgIHZhbCBlbmFibGVkIGdldCgpID0gdmVyc2lvblVybCAhPSBudWxsDQoNCiAgICBwcml2YXRlIHZhbCBqc29uID0gSnNvbiB7IGlnbm9yZVVua25vd25LZXlzID0gdHJ1ZTsgaXNMZW5pZW50ID0gdHJ1ZSB9DQoNCiAgICBzdXNwZW5kIGZ1biBjaGVjayhjbGllbnQ6IEh0dHBDbGllbnQpOiBSZWxlYXNlSW5mbz8gew0KICAgICAgICB2YWwgdXJsID0gdmVyc2lvblVybCA/OiByZXR1cm4gbnVsbA0KICAgICAgICB2YWwgdGV4dCA9IHJ1bkNhdGNoaW5nIHsNCiAgICAgICAgICAgIGNsaWVudC5nZXQodXJsKS5ib2R5QXNUZXh0KCkNCiAgICAgICAgfS5nZXRPck51bGwoKSA/OiByZXR1cm4gbnVsbA0KICAgICAgICByZXR1cm4gcGFyc2UodGV4dCkNCiAgICB9DQoNCiAgICBmdW4gcGFyc2UodGV4dDogU3RyaW5nKTogUmVsZWFzZUluZm8/IHsNCiAgICAgICAgdmFsIHJvb3QgPSBydW5DYXRjaGluZyB7IGpzb24ucGFyc2VUb0pzb25FbGVtZW50KHRleHQpIH0uZ2V0T3JOdWxsKCkgYXM/IEpzb25PYmplY3QgPzogcmV0dXJuIG51bGwNCiAgICAgICAgZnVuIHN0cihrZXk6IFN0cmluZyk6IFN0cmluZyA9IChyb290W2tleV0gYXM/IEpzb25QcmltaXRpdmUpPy5jb250ZW50T3JOdWxsLm9yRW1wdHkoKQ0KICAgICAgICB2YWwgY29kZSA9IHN0cigidmVyc2lvbkNvZGUiKS50b0ludE9yTnVsbCgpID86IHJldHVybiBudWxsDQogICAgICAgIHZhbCBub3RlcyA9IChyb290WyJub3RlcyJdIGFzPyBKc29uQXJyYXkpDQogICAgICAgICAgICA/Lm1hcE5vdE51bGwgeyAoaXQgYXM/IEpzb25QcmltaXRpdmUpPy5jb250ZW50T3JOdWxsIH0NCiAgICAgICAgICAgIC5vckVtcHR5KCkNCiAgICAgICAgcmV0dXJuIFJlbGVhc2VJbmZvKA0KICAgICAgICAgICAgdmVyc2lvbkNvZGUgPSBjb2RlLA0KICAgICAgICAgICAgdmVyc2lvbk5hbWUgPSBzdHIoInZlcnNpb25OYW1lIiksDQogICAgICAgICAgICB1cmwgPSBzdHIoInVybCIpLA0KICAgICAgICAgICAgc2l6ZUJ5dGVzID0gc3RyKCJzaXplIikudG9Mb25nT3JOdWxsKCkgPzogMEwsDQogICAgICAgICAgICBzaGEyNTYgPSBzdHIoInNoYTI1NiIpLA0KICAgICAgICAgICAgbm90ZXMgPSBub3RlcywNCiAgICAgICAgKQ0KICAgIH0NCg0KICAgIC8qKiDmnI3liqHlmajniYjmnKzmr5TmnKzmnLrmlrDmiY3nrpfmnInmm7TmlrDjgIIgKi8NCiAgICBmdW4gaGFzVXBkYXRlKGxvY2FsOiBBcHBWZXJzaW9uLCByZW1vdGU6IFJlbGVhc2VJbmZvPyk6IEJvb2xlYW4gPQ0KICAgICAgICByZW1vdGUgIT0gbnVsbCAmJiByZW1vdGUudmVyc2lvbkNvZGUgPiBsb2NhbC5jb2RlDQp9DQo=
+package com.xingheyuzhuan.shiguangschedule.data.update
+
+import com.xingheyuzhuan.shiguangschedule.ui.campus.freeroom.BuildSchoolConfig
+import com.xingheyuzhuan.shiguangschedule.ui.schoolselection.list.SchoolImportUrl
+import io.ktor.client.HttpClient
+import io.ktor.client.request.get
+import io.ktor.client.statement.bodyAsText
+import kotlinx.serialization.json.Json
+import kotlinx.serialization.json.JsonArray
+import kotlinx.serialization.json.JsonObject
+import kotlinx.serialization.json.JsonPrimitive
+import kotlinx.serialization.json.contentOrNull
+
+/**
+ * 检查更新：读服务器上的 version.json，和本机安装包比 versionCode。
+ *
+ * 只下发版本信息与下载地址，不收集任何数据。
+ */
+internal object UpdateChecker {
+
+    private val versionUrl = BuildSchoolConfig.UPDATE_URL
+        .takeIf { it.startsWith("https://", ignoreCase = true) }
+        ?.let { SchoolImportUrl.parse(it)?.fullUrl }
+    val enabled get() = versionUrl != null
+
+    private val json = Json { ignoreUnknownKeys = true; isLenient = true }
+
+    suspend fun check(client: HttpClient): ReleaseInfo? {
+        val url = versionUrl ?: return null
+        val text = runCatching {
+            client.get(url).bodyAsText()
+        }.getOrNull() ?: return null
+        return parse(text)
+    }
+
+    fun parse(text: String): ReleaseInfo? {
+        val root = runCatching { json.parseToJsonElement(text) }.getOrNull() as? JsonObject ?: return null
+        fun str(key: String): String = (root[key] as? JsonPrimitive)?.contentOrNull.orEmpty()
+        val code = str("versionCode").toIntOrNull() ?: return null
+        val notes = (root["notes"] as? JsonArray)
+            ?.mapNotNull { (it as? JsonPrimitive)?.contentOrNull }
+            .orEmpty()
+        return ReleaseInfo(
+            versionCode = code,
+            versionName = str("versionName"),
+            url = str("url"),
+            sizeBytes = str("size").toLongOrNull() ?: 0L,
+            sha256 = str("sha256"),
+            notes = notes,
+        )
+    }
+
+    /** 服务器版本比本机新才算有更新。 */
+    fun hasUpdate(local: AppVersion, remote: ReleaseInfo?): Boolean =
+        remote != null && remote.versionCode > local.code
+}

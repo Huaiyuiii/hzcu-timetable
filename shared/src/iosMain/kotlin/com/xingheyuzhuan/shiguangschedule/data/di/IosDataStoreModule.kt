@@ -1,1 +1,29 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEuZGkNCg0KaW1wb3J0IGFuZHJvaWR4LmRhdGFzdG9yZS5jb3JlLkRhdGFTdG9yZQ0KaW1wb3J0IGFuZHJvaWR4LmRhdGFzdG9yZS5wcmVmZXJlbmNlcy5jb3JlLlByZWZlcmVuY2VEYXRhU3RvcmVGYWN0b3J5DQppbXBvcnQgYW5kcm9pZHguZGF0YXN0b3JlLnByZWZlcmVuY2VzLmNvcmUuUHJlZmVyZW5jZXMNCmltcG9ydCBva2lvLlBhdGgNCmltcG9ydCBvcmcua29pbi5jb3JlLmFubm90YXRpb24uQ29uZmlndXJhdGlvbg0KaW1wb3J0IG9yZy5rb2luLmNvcmUuYW5ub3RhdGlvbi5Nb2R1bGUNCmltcG9ydCBvcmcua29pbi5jb3JlLmFubm90YXRpb24uTmFtZWQNCmltcG9ydCBvcmcua29pbi5jb3JlLmFubm90YXRpb24uU2luZ2xlDQoNCkBNb2R1bGUNCkBDb25maWd1cmF0aW9uDQpAU3VwcHJlc3MoInVudXNlZCIpDQpjbGFzcyBJb3NEYXRhU3RvcmVNb2R1bGUgew0KDQogICAgLyoqDQogICAgICog5o+Q5L6bIGlPUyDkuJPnlKjnmoQgRGF0YVN0b3JlIOWunuS+iw0KICAgICAqLw0KICAgIEBTaW5nbGUNCiAgICBATmFtZWQoIklvc0FwcFNldHRpbmdzIikNCiAgICBmdW4gcHJvdmlkZUlvc0FwcFNldHRpbmdzRGF0YVN0b3JlKA0KICAgICAgICBATmFtZWQoIkZpbGVzRGlyIikgZmlsZXNEaXI6IFBhdGgNCiAgICApOiBEYXRhU3RvcmU8UHJlZmVyZW5jZXM+IHsNCiAgICAgICAgcmV0dXJuIFByZWZlcmVuY2VEYXRhU3RvcmVGYWN0b3J5LmNyZWF0ZVdpdGhQYXRoKA0KICAgICAgICAgICAgcHJvZHVjZUZpbGUgPSB7IGZpbGVzRGlyIC8gImRhdGFzdG9yZSIgLyAiaW9zX2FwcF9zZXR0aW5ncy5wcmVmZXJlbmNlc19wYiIgfQ0KICAgICAgICApDQogICAgfQ0KfQ==
+package com.xingheyuzhuan.shiguangschedule.data.di
+
+import androidx.datastore.core.DataStore
+import androidx.datastore.preferences.core.PreferenceDataStoreFactory
+import androidx.datastore.preferences.core.Preferences
+import okio.Path
+import org.koin.core.annotation.Configuration
+import org.koin.core.annotation.Module
+import org.koin.core.annotation.Named
+import org.koin.core.annotation.Single
+
+@Module
+@Configuration
+@Suppress("unused")
+class IosDataStoreModule {
+
+    /**
+     * 提供 iOS 专用的 DataStore 实例
+     */
+    @Single
+    @Named("IosAppSettings")
+    fun provideIosAppSettingsDataStore(
+        @Named("FilesDir") filesDir: Path
+    ): DataStore<Preferences> {
+        return PreferenceDataStoreFactory.createWithPath(
+            produceFile = { filesDir / "datastore" / "ios_app_settings.preferences_pb" }
+        )
+    }
+}

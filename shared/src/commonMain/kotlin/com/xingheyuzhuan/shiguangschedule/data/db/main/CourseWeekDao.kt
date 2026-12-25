@@ -1,1 +1,65 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEuZGIubWFpbg0KDQppbXBvcnQgYW5kcm9pZHgucm9vbTMuRGFvDQppbXBvcnQgYW5kcm9pZHgucm9vbTMuSW5zZXJ0DQppbXBvcnQgYW5kcm9pZHgucm9vbTMuT25Db25mbGljdFN0cmF0ZWd5DQppbXBvcnQgYW5kcm9pZHgucm9vbTMuUXVlcnkNCmltcG9ydCBhbmRyb2lkeC5yb29tMy5UcmFuc2FjdGlvbg0KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LkZsb3cNCg0KLyoqDQogKiBSb29tIOaVsOaNruiuv+mXruWvueixoSAoREFPKe+8jOeUqOS6juaTjeS9nOivvueoi+WRqOaVsCAoQ291cnNlV2Vlaykg5YWz6IGU5pWw5o2u6KGo44CCDQogKi8NCkBEYW8NCmludGVyZmFjZSBDb3Vyc2VXZWVrRGFvIHsNCg0KICAgIC8qKg0KICAgICAqIOiOt+WPluaJgOacieivvueoi+WRqOaVsOWFs+iBlOaVsOaNru+8iOeUqOS6juWFqOmHj+Wkh+S7ve+8iQ0KICAgICAqLw0KICAgIEBRdWVyeSgiU0VMRUNUICogRlJPTSBjb3Vyc2Vfd2Vla3MiKQ0KICAgIHN1c3BlbmQgZnVuIGdldEFsbCgpOiBMaXN0PENvdXJzZVdlZWs+DQoNCiAgICAvKioNCiAgICAgKiDmuIXnqbrmiYDmnInor77nqIvlkajmlbDlhbPogZTmlbDmja7vvIjnlKjkuo7lhajph4/mgaLlpI3vvIkNCiAgICAgKi8NCiAgICBAUXVlcnkoIkRFTEVURSBGUk9NIGNvdXJzZV93ZWVrcyIpDQogICAgc3VzcGVuZCBmdW4gY2xlYXJBbGwoKQ0KDQogICAgLyoqDQogICAgICog6I635Y+W5oyH5a6a6K++56iL55qE5omA5pyJ5ZGo5pWw44CCDQogICAgICovDQogICAgQFF1ZXJ5KCJTRUxFQ1QgKiBGUk9NIGNvdXJzZV93ZWVrcyBXSEVSRSBjb3Vyc2VJZCA9IDpjb3Vyc2VJZCBPUkRFUiBCWSB3ZWVrTnVtYmVyIEFTQyIpDQogICAgZnVuIGdldFdlZWtzQnlDb3Vyc2VJZChjb3Vyc2VJZDogU3RyaW5nKTogRmxvdzxMaXN0PENvdXJzZVdlZWs+Pg0KDQogICAgLyoqDQogICAgICog5om56YeP5o+S5YWl6K++56iL5ZGo5pWw44CCDQogICAgICovDQogICAgQEluc2VydChvbkNvbmZsaWN0ID0gT25Db25mbGljdFN0cmF0ZWd5LklHTk9SRSkNCiAgICBzdXNwZW5kIGZ1biBpbnNlcnRBbGwoY291cnNlV2Vla3M6IExpc3Q8Q291cnNlV2Vlaz4pDQoNCiAgICAvKioNCiAgICAgKiDmm7TmlrDmjIflrpror77nqIvnmoTlkajmlbDliJfooajjgIINCiAgICAgKiDov5nkuKrmlrnms5XlnKjkuIDkuKrkuovliqHkuK3miafooYzvvIznoa7kv53ljp/lrZDmk43kvZzjgIINCiAgICAgKiDmoLjlv4PpgLvovpHvvJrlhYjliKDpmaTor6Xor77nqIvmiYDmnInnmoTml6flkajmlbDvvIznhLblkI7mj5LlhaXmlrDnmoTlkajmlbDjgIINCiAgICAgKi8NCiAgICBAVHJhbnNhY3Rpb24NCiAgICBzdXNwZW5kIGZ1biB1cGRhdGVDb3Vyc2VXZWVrcyhjb3Vyc2VJZDogU3RyaW5nLCBjb3Vyc2VXZWVrczogTGlzdDxDb3Vyc2VXZWVrPikgew0KICAgICAgICAvLyDlhYjmuIXnkIbml6fnmoTlhbPns7sNCiAgICAgICAgZGVsZXRlQnlDb3Vyc2VJZChjb3Vyc2VJZCkNCiAgICAgICAgLy8g5o+S5YWl5paw55qE5YWz57O7DQogICAgICAgIGluc2VydEFsbChjb3Vyc2VXZWVrcykNCiAgICB9DQoNCiAgICAvKioNCiAgICAgKiDmoLnmja7or77nqItJROWIoOmZpOWFtuaJgOacieeahOWRqOaVsOiusOW9leOAgg0KICAgICAqLw0KICAgIEBRdWVyeSgiREVMRVRFIEZST00gY291cnNlX3dlZWtzIFdIRVJFIGNvdXJzZUlkID0gOmNvdXJzZUlkIikNCiAgICBzdXNwZW5kIGZ1biBkZWxldGVCeUNvdXJzZUlkKGNvdXJzZUlkOiBTdHJpbmcpDQoNCiAgICAvKioNCiAgICAgKiDmoLnmja7or77nqItJROWIl+ihqOWSjOWRqOasoe+8jOaJuemHj+WIoOmZpOWRqOasoeiusOW9leOAgg0KICAgICAqIOi/meaYr+iwg+ivvu+8iFR3ZWFrTW9kZe+8ieWcuuaZr+S4i+eahOaguOW/g+aWueazle+8muWPquWIh+aWreeJueWumuWRqOasoeeahOiBlOezu+OAgg0KICAgICAqLw0KICAgIEBRdWVyeSgiREVMRVRFIEZST00gY291cnNlX3dlZWtzIFdIRVJFIGNvdXJzZUlkIElOICg6Y291cnNlSWRzKSBBTkQgd2Vla051bWJlciA9IDp3ZWVrTnVtYmVyIikNCiAgICBzdXNwZW5kIGZ1biBkZWxldGVDb3Vyc2VXZWVrc0ZvckNvdXJzZUFuZFdlZWsoY291cnNlSWRzOiBMaXN0PFN0cmluZz4sIHdlZWtOdW1iZXI6IEludCkNCn0=
+package com.xingheyuzhuan.shiguangschedule.data.db.main
+
+import androidx.room3.Dao
+import androidx.room3.Insert
+import androidx.room3.OnConflictStrategy
+import androidx.room3.Query
+import androidx.room3.Transaction
+import kotlinx.coroutines.flow.Flow
+
+/**
+ * Room 数据访问对象 (DAO)，用于操作课程周数 (CourseWeek) 关联数据表。
+ */
+@Dao
+interface CourseWeekDao {
+
+    /**
+     * 获取所有课程周数关联数据（用于全量备份）
+     */
+    @Query("SELECT * FROM course_weeks")
+    suspend fun getAll(): List<CourseWeek>
+
+    /**
+     * 清空所有课程周数关联数据（用于全量恢复）
+     */
+    @Query("DELETE FROM course_weeks")
+    suspend fun clearAll()
+
+    /**
+     * 获取指定课程的所有周数。
+     */
+    @Query("SELECT * FROM course_weeks WHERE courseId = :courseId ORDER BY weekNumber ASC")
+    fun getWeeksByCourseId(courseId: String): Flow<List<CourseWeek>>
+
+    /**
+     * 批量插入课程周数。
+     */
+    @Insert(onConflict = OnConflictStrategy.IGNORE)
+    suspend fun insertAll(courseWeeks: List<CourseWeek>)
+
+    /**
+     * 更新指定课程的周数列表。
+     * 这个方法在一个事务中执行，确保原子操作。
+     * 核心逻辑：先删除该课程所有的旧周数，然后插入新的周数。
+     */
+    @Transaction
+    suspend fun updateCourseWeeks(courseId: String, courseWeeks: List<CourseWeek>) {
+        // 先清理旧的关系
+        deleteByCourseId(courseId)
+        // 插入新的关系
+        insertAll(courseWeeks)
+    }
+
+    /**
+     * 根据课程ID删除其所有的周数记录。
+     */
+    @Query("DELETE FROM course_weeks WHERE courseId = :courseId")
+    suspend fun deleteByCourseId(courseId: String)
+
+    /**
+     * 根据课程ID列表和周次，批量删除周次记录。
+     * 这是调课（TweakMode）场景下的核心方法：只切断特定周次的联系。
+     */
+    @Query("DELETE FROM course_weeks WHERE courseId IN (:courseIds) AND weekNumber = :weekNumber")
+    suspend fun deleteCourseWeeksForCourseAndWeek(courseIds: List<String>, weekNumber: Int)
+}

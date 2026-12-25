@@ -1,1 +1,81 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEuY2FtcHVzLndlYg0KDQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS5kYXRhLnJlcG9zaXRvcnkuR3JhZGVSZWNvcmQNCg0KLyoqDQogKiDku47mlZnliqEv5oiQ57up6aG16Z2i5aSN5Yi25Ye65p2l55qE5paH5a2X6YeM5oq95Y+W5oiQ57up6K6w5b2V44CCDQogKg0KICog6YCQ6KGM5Yy56YWN44CM6K++56iL5ZCNICsg5a2m5YiGICsg5oiQ57up44CN77yM5pSv5oyB77yaDQogKiAgIOekuuS+i+ivvueoi+eUsiAgIDQuMCAgIDkyDQogKiAgIOWkp+WtpuiLseivrSAgICAgMyAgICA4Ny41DQogKiAgIOS9k+iCsiAgICAgICAgIDEgICAg5LyYDQogKiDmsqHmnInlrabliIbmiJbmiJDnu6nnmoTooYzkvJrooqvot7Pov4fvvIzpgb/lhY3miorooajlpLTjgIHlpIfms6jmipPov5vmnaXjgIINCiAqLw0KaW50ZXJuYWwgb2JqZWN0IEdyYWRlVGV4dFBhcnNlciB7DQoNCiAgICBwcml2YXRlIHZhbCBTQ09SRV9OVU0gPSBSZWdleCgiIiIoPzpefFxzKShcZHsyLDN9KD86XC5cZCk/KSg/PVxzfCQpIiIiKQ0KICAgIHByaXZhdGUgdmFsIENSRURJVCA9IFJlZ2V4KCIiIig/Ol58XHMpKFxkezEsMn0oPzpcLlxkKT8pKD89XHN8JCkiIiIpDQogICAgcHJpdmF0ZSB2YWwgR1JBREVfV09SRCA9IFJlZ2V4KCIiIijkvJjnp4B86Imv5aW9fOS4reetiXzlj4rmoLx85LiN5Y+K5qC8fOS8mHzoia985LitfOWQiOagvHzkuI3lkIjmoLwpIiIiKQ0KDQogICAgLyoqIOaWh+Wtl+aIkOe7qeaKmOeul+aIkOWIhuaVsO+8jOeUqOS6jueul+WKoOadg+OAgiAqLw0KICAgIHByaXZhdGUgZnVuIHdvcmRUb1Njb3JlKHdvcmQ6IFN0cmluZyk6IERvdWJsZT8gPSB3aGVuICh3b3JkKSB7DQogICAgICAgICLkvJjnp4AiLCAi5LyYIiAtPiA5NS4wDQogICAgICAgICLoia/lpb0iLCAi6ImvIiAtPiA4NS4wDQogICAgICAgICLkuK3nrYkiLCAi5LitIiAtPiA3NS4wDQogICAgICAgICLlj4rmoLwiLCAi5ZCI5qC8IiAtPiA2NS4wDQogICAgICAgICLkuI3lj4rmoLwiLCAi5LiN5ZCI5qC8IiAtPiA1MC4wDQogICAgICAgIGVsc2UgLT4gbnVsbA0KICAgIH0NCg0KICAgIGZ1biBwYXJzZSh0ZXh0OiBTdHJpbmcsIHRlcm06IFN0cmluZyA9ICIiKTogTGlzdDxHcmFkZVJlY29yZD4gew0KICAgICAgICBpZiAodGV4dC5pc0JsYW5rKCkpIHJldHVybiBlbXB0eUxpc3QoKQ0KICAgICAgICB2YWwgcmVzdWx0cyA9IG11dGFibGVMaXN0T2Y8R3JhZGVSZWNvcmQ+KCkNCiAgICAgICAgdmFsIHNlZW4gPSBtdXRhYmxlU2V0T2Y8U3RyaW5nPigpDQoNCiAgICAgICAgdGV4dC5zcGxpdCgnXG4nLCAnXHInKS5mb3JFYWNoIHsgcmF3TGluZSAtPg0KICAgICAgICAgICAgdmFsIGxpbmUgPSByYXdMaW5lLnRyaW0oKS5yZXBsYWNlKFJlZ2V4KCJcXHN7Mix9IiksICIgIikNCiAgICAgICAgICAgIGlmIChsaW5lLmxlbmd0aCA8IDYpIHJldHVybkBmb3JFYWNoDQogICAgICAgICAgICAvLyDot7Pov4fmmI7mmL7mmK/ooajlpLQv6K+05piO55qE6KGMDQogICAgICAgICAgICBpZiAobGluZS5hbnkgeyBpdCBpbiAi6KGo6aG15p+l6K+i5a2m5pyf5oiQ57up5Y2V5a+85Ye65bqP5Y+3IiB9ICYmICFsaW5lLmFueSB7IGl0LmlzRGlnaXQoKSB9KSByZXR1cm5AZm9yRWFjaA0KDQogICAgICAgICAgICB2YWwgd29yZE1hdGNoID0gR1JBREVfV09SRC5maW5kKGxpbmUpDQogICAgICAgICAgICB2YWwgbnVtYmVycyA9IFNDT1JFX05VTS5maW5kQWxsKGxpbmUpLm1hcCB7IGl0Lmdyb3VwVmFsdWVzWzFdLnRvRG91YmxlT3JOdWxsKCkgfQ0KICAgICAgICAgICAgICAgIC5maWx0ZXJOb3ROdWxsKCkudG9MaXN0KCkNCg0KICAgICAgICAgICAgdmFsIGNyZWRpdDogRG91YmxlDQogICAgICAgICAgICB2YWwgc2NvcmU6IERvdWJsZQ0KICAgICAgICAgICAgaWYgKHdvcmRNYXRjaCAhPSBudWxsKSB7DQogICAgICAgICAgICAgICAgLy8g562J57qn5Yi277ya6K++56iL5ZCNIOWtpuWIhiDkvJgNCiAgICAgICAgICAgICAgICB2YWwgYyA9IG51bWJlcnMuZmlyc3RPck51bGwgeyBpdCBpbiAwLjUuLjEyLjAgfSA/OiByZXR1cm5AZm9yRWFjaA0KICAgICAgICAgICAgICAgIHZhbCBzID0gd29yZFRvU2NvcmUod29yZE1hdGNoLmdyb3VwVmFsdWVzWzFdKSA/OiByZXR1cm5AZm9yRWFjaA0KICAgICAgICAgICAgICAgIGNyZWRpdCA9IGMNCiAgICAgICAgICAgICAgICBzY29yZSA9IHMNCiAgICAgICAgICAgIH0gZWxzZSB7DQogICAgICAgICAgICAgICAgaWYgKG51bWJlcnMuc2l6ZSA8IDIpIHJldHVybkBmb3JFYWNoDQogICAgICAgICAgICAgICAgLy8g5Y+W5pyA5ZCO5LiA5LiqIDAuLjEwMCDnmoTlvZPmiJDnu6nvvIzliY3pnaLmu6HotrMgMC41Li4xMiDnmoTlvZPlrabliIYNCiAgICAgICAgICAgICAgICBzY29yZSA9IG51bWJlcnMubGFzdE9yTnVsbCB7IGl0IGluIDAuMC4uMTAwLjAgfSA/OiByZXR1cm5AZm9yRWFjaA0KICAgICAgICAgICAgICAgIGNyZWRpdCA9IG51bWJlcnMuZHJvcExhc3QoMSkubGFzdE9yTnVsbCB7IGl0IGluIDAuNS4uMTIuMCB9ID86IHJldHVybkBmb3JFYWNoDQogICAgICAgICAgICB9DQogICAgICAgICAgICBpZiAoc2NvcmUgPD0gMC4wKSByZXR1cm5AZm9yRWFjaA0KDQogICAgICAgICAgICAvLyDor77nqIvlkI3vvJrljrvmjonmlbDlrZfkuI7luLjop4HooajlpLTlrZfmrrXlkI7nmoTpppbmrrXmloflrZcNCiAgICAgICAgICAgIHZhbCBjb3Vyc2UgPSBsaW5lDQogICAgICAgICAgICAgICAgLnJlcGxhY2UoUmVnZXgoIiIiXGQrKD86XC5cZCk/IiIiKSwgIiAiKQ0KICAgICAgICAgICAgICAgIC5yZXBsYWNlKFJlZ2V4KCIiIijlrabliIZ85oiQ57upfOe7qeeCuXzlv4Xkv6586YCJ5L+ufOiAg+ivlXzogIPmn6V86ZmQ6YCJfOS7u+mAiSkiIiIpLCAiICIpDQogICAgICAgICAgICAgICAgLnJlcGxhY2UoUmVnZXgoIiIiXHMrIiIiKSwgIiAiKQ0KICAgICAgICAgICAgICAgIC50cmltKCkNCiAgICAgICAgICAgICAgICAudGFrZSgzMCkNCiAgICAgICAgICAgIGlmIChjb3Vyc2UubGVuZ3RoIDwgMikgcmV0dXJuQGZvckVhY2gNCiAgICAgICAgICAgIGlmICghc2Vlbi5hZGQoIiRjb3Vyc2VAJHNjb3JlIikpIHJldHVybkBmb3JFYWNoDQoNCiAgICAgICAgICAgIHJlc3VsdHMgKz0gR3JhZGVSZWNvcmQoDQogICAgICAgICAgICAgICAgaWQgPSAid2ViLSIgKyAoIiRjb3Vyc2VAJGNyZWRpdEAkc2NvcmUiKS5oYXNoQ29kZSgpLnRvVUludCgpLnRvU3RyaW5nKDE2KSwNCiAgICAgICAgICAgICAgICBjb3Vyc2UgPSBjb3Vyc2UsDQogICAgICAgICAgICAgICAgY3JlZGl0ID0gY3JlZGl0LA0KICAgICAgICAgICAgICAgIHNjb3JlID0gc2NvcmUsDQogICAgICAgICAgICAgICAgdGVybSA9IHRlcm0sDQogICAgICAgICAgICApDQogICAgICAgIH0NCiAgICAgICAgcmV0dXJuIHJlc3VsdHMNCiAgICB9DQp9DQo=
+package com.xingheyuzhuan.shiguangschedule.data.campus.web
+
+import com.xingheyuzhuan.shiguangschedule.data.repository.GradeRecord
+
+/**
+ * 从教务/成绩页面复制出来的文字里抽取成绩记录。
+ *
+ * 逐行匹配「课程名 + 学分 + 成绩」，支持：
+ *   示例课程甲   4.0   92
+ *   大学英语     3    87.5
+ *   体育         1    优
+ * 没有学分或成绩的行会被跳过，避免把表头、备注抓进来。
+ */
+internal object GradeTextParser {
+
+    private val SCORE_NUM = Regex("""(?:^|\s)(\d{2,3}(?:\.\d)?)(?=\s|$)""")
+    private val CREDIT = Regex("""(?:^|\s)(\d{1,2}(?:\.\d)?)(?=\s|$)""")
+    private val GRADE_WORD = Regex("""(优秀|良好|中等|及格|不及格|优|良|中|合格|不合格)""")
+
+    /** 文字成绩折算成分数，用于算加权。 */
+    private fun wordToScore(word: String): Double? = when (word) {
+        "优秀", "优" -> 95.0
+        "良好", "良" -> 85.0
+        "中等", "中" -> 75.0
+        "及格", "合格" -> 65.0
+        "不及格", "不合格" -> 50.0
+        else -> null
+    }
+
+    fun parse(text: String, term: String = ""): List<GradeRecord> {
+        if (text.isBlank()) return emptyList()
+        val results = mutableListOf<GradeRecord>()
+        val seen = mutableSetOf<String>()
+
+        text.split('\n', '\r').forEach { rawLine ->
+            val line = rawLine.trim().replace(Regex("\\s{2,}"), " ")
+            if (line.length < 6) return@forEach
+            // 跳过明显是表头/说明的行
+            if (line.any { it in "表页查询学期成绩单导出序号" } && !line.any { it.isDigit() }) return@forEach
+
+            val wordMatch = GRADE_WORD.find(line)
+            val numbers = SCORE_NUM.findAll(line).map { it.groupValues[1].toDoubleOrNull() }
+                .filterNotNull().toList()
+
+            val credit: Double
+            val score: Double
+            if (wordMatch != null) {
+                // 等级制：课程名 学分 优
+                val c = numbers.firstOrNull { it in 0.5..12.0 } ?: return@forEach
+                val s = wordToScore(wordMatch.groupValues[1]) ?: return@forEach
+                credit = c
+                score = s
+            } else {
+                if (numbers.size < 2) return@forEach
+                // 取最后一个 0..100 的当成绩，前面满足 0.5..12 的当学分
+                score = numbers.lastOrNull { it in 0.0..100.0 } ?: return@forEach
+                credit = numbers.dropLast(1).lastOrNull { it in 0.5..12.0 } ?: return@forEach
+            }
+            if (score <= 0.0) return@forEach
+
+            // 课程名：去掉数字与常见表头字段后的首段文字
+            val course = line
+                .replace(Regex("""\d+(?:\.\d)?"""), " ")
+                .replace(Regex("""(学分|成绩|绩点|必修|选修|考试|考查|限选|任选)"""), " ")
+                .replace(Regex("""\s+"""), " ")
+                .trim()
+                .take(30)
+            if (course.length < 2) return@forEach
+            if (!seen.add("$course@$score")) return@forEach
+
+            results += GradeRecord(
+                id = "web-" + ("$course@$credit@$score").hashCode().toUInt().toString(16),
+                course = course,
+                credit = credit,
+                score = score,
+                term = term,
+            )
+        }
+        return results
+    }
+}

@@ -1,1 +1,98 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLmNhbXB1cw0KDQppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5CaXRtYXANCmltcG9ydCBhbmRyb2lkLm5ldC5VcmkNCmltcG9ydCBhbmRyb2lkLm9zLkhhbmRsZXINCmltcG9ydCBhbmRyb2lkLm9zLkxvb3Blcg0KaW1wb3J0IGFuZHJvaWQub3MuTWVzc2FnZQ0KaW1wb3J0IGFuZHJvaWQudmlldy5WaWV3DQppbXBvcnQgYW5kcm9pZC53ZWJraXQuV2ViQ2hyb21lQ2xpZW50DQppbXBvcnQgYW5kcm9pZC53ZWJraXQuV2ViUmVzb3VyY2VSZXF1ZXN0DQppbXBvcnQgYW5kcm9pZC53ZWJraXQuV2ViVmlldw0KaW1wb3J0IGFuZHJvaWQud2Via2l0LldlYlZpZXdDbGllbnQNCg0KaW50ZXJuYWwgZnVuIGNlcnRpZmljYXRlRXJyb3JIb3N0KHZpZXc6IFdlYlZpZXc/LCBmYWlsaW5nVXJsOiBTdHJpbmc/KTogU3RyaW5nID0NCiAgICBVcmkucGFyc2UoZmFpbGluZ1VybD8udGFrZUlmIHsgaXQuaXNOb3RCbGFuaygpIH0gPzogdmlldz8udXJsLm9yRW1wdHkoKSkNCiAgICAgICAgLmhvc3Qub3JFbXB0eSgpDQoNCi8qKg0KICog5bCG55So5oi354K55Ye75omT5byA55qE5paw56qX5Y+j5Lit55qEIEhUVFAoUykg5a+86Iiq6L2s5Yiw5b2T5YmNIFdlYlZpZXfjgIINCiAqLw0KaW50ZXJuYWwgZnVuIFdlYlZpZXcuYXR0YWNoVW5pdmVyc2FsUG9wdXBDaHJvbWVDbGllbnQoKSB7DQogICAgc2V0dGluZ3MuamF2YVNjcmlwdENhbk9wZW5XaW5kb3dzQXV0b21hdGljYWxseSA9IGZhbHNlDQogICAgc2V0dGluZ3Muc2V0U3VwcG9ydE11bHRpcGxlV2luZG93cyh0cnVlKQ0KICAgIHZhbCBoYW5kbGVyID0gSGFuZGxlcihMb29wZXIuZ2V0TWFpbkxvb3BlcigpKQ0KICAgIHZhciBwZW5kaW5nUG9wdXA6IFdlYlZpZXc/ID0gbnVsbA0KICAgIHZhciB0aW1lb3V0OiBSdW5uYWJsZT8gPSBudWxsDQoNCiAgICBmdW4gY2xvc2VQb3B1cChwb3B1cDogV2ViVmlldykgew0KICAgICAgICBpZiAocGVuZGluZ1BvcHVwICE9PSBwb3B1cCkgcmV0dXJuDQogICAgICAgIHBlbmRpbmdQb3B1cCA9IG51bGwNCiAgICAgICAgdGltZW91dD8ubGV0KGhhbmRsZXI6OnJlbW92ZUNhbGxiYWNrcykNCiAgICAgICAgdGltZW91dCA9IG51bGwNCiAgICAgICAgcG9wdXAuc3RvcExvYWRpbmcoKQ0KICAgICAgICBwb3B1cC5kZXN0cm95KCkNCiAgICB9DQoNCiAgICBhZGRPbkF0dGFjaFN0YXRlQ2hhbmdlTGlzdGVuZXIob2JqZWN0IDogVmlldy5PbkF0dGFjaFN0YXRlQ2hhbmdlTGlzdGVuZXIgew0KICAgICAgICBvdmVycmlkZSBmdW4gb25WaWV3QXR0YWNoZWRUb1dpbmRvdyh2OiBWaWV3KSA9IFVuaXQNCg0KICAgICAgICBvdmVycmlkZSBmdW4gb25WaWV3RGV0YWNoZWRGcm9tV2luZG93KHY6IFZpZXcpIHsNCiAgICAgICAgICAgIHBlbmRpbmdQb3B1cD8ubGV0KDo6Y2xvc2VQb3B1cCkNCiAgICAgICAgfQ0KICAgIH0pDQoNCiAgICB3ZWJDaHJvbWVDbGllbnQgPSBvYmplY3QgOiBXZWJDaHJvbWVDbGllbnQoKSB7DQogICAgICAgIG92ZXJyaWRlIGZ1biBvbkNyZWF0ZVdpbmRvdygNCiAgICAgICAgICAgIHZpZXc6IFdlYlZpZXc/LA0KICAgICAgICAgICAgaXNEaWFsb2c6IEJvb2xlYW4sDQogICAgICAgICAgICBpc1VzZXJHZXN0dXJlOiBCb29sZWFuLA0KICAgICAgICAgICAgcmVzdWx0TXNnOiBNZXNzYWdlPywNCiAgICAgICAgKTogQm9vbGVhbiB7DQogICAgICAgICAgICBpZiAoIWlzVXNlckdlc3R1cmUgfHwgcGVuZGluZ1BvcHVwICE9IG51bGwpIHJldHVybiBmYWxzZQ0KICAgICAgICAgICAgdmFsIGhvc3RWaWV3ID0gdmlldyA/OiByZXR1cm4gZmFsc2UNCiAgICAgICAgICAgIHZhbCB0cmFuc3BvcnQgPSByZXN1bHRNc2c/Lm9iaiBhcz8gV2ViVmlldy5XZWJWaWV3VHJhbnNwb3J0ID86IHJldHVybiBmYWxzZQ0KICAgICAgICAgICAgdmFsIHBvcHVwID0gV2ViVmlldyhob3N0Vmlldy5jb250ZXh0KQ0KICAgICAgICAgICAgcG9wdXAuc2V0dGluZ3MuYWxsb3dGaWxlQWNjZXNzID0gZmFsc2UNCiAgICAgICAgICAgIHBvcHVwLnNldHRpbmdzLmFsbG93Q29udGVudEFjY2VzcyA9IGZhbHNlDQogICAgICAgICAgICBwZW5kaW5nUG9wdXAgPSBwb3B1cA0KICAgICAgICAgICAgdmFyIHF1ZXVlZCA9IGZhbHNlDQogICAgICAgICAgICBmdW4gcmVkaXJlY3QodGFyZ2V0VXJsOiBTdHJpbmc/KSB7DQogICAgICAgICAgICAgICAgaWYgKHBlbmRpbmdQb3B1cCAhPT0gcG9wdXAgfHwgcXVldWVkIHx8IHRhcmdldFVybC5pc051bGxPckJsYW5rKCkgfHwgdGFyZ2V0VXJsID09ICJhYm91dDpibGFuayIpIHJldHVybg0KICAgICAgICAgICAgICAgIHF1ZXVlZCA9IHRydWUNCiAgICAgICAgICAgICAgICB2YWwgdGFyZ2V0ID0gVXJpLnBhcnNlKHRhcmdldFVybCkNCiAgICAgICAgICAgICAgICB2YWwgc2NoZW1lID0gdGFyZ2V0LnNjaGVtZT8ubG93ZXJjYXNlKCkNCiAgICAgICAgICAgICAgICBoYW5kbGVyLnBvc3Qgew0KICAgICAgICAgICAgICAgICAgICBpZiAocGVuZGluZ1BvcHVwICE9PSBwb3B1cCkgcmV0dXJuQHBvc3QNCiAgICAgICAgICAgICAgICAgICAgY2xvc2VQb3B1cChwb3B1cCkNCiAgICAgICAgICAgICAgICAgICAgaWYgKGhvc3RWaWV3LmlzQXR0YWNoZWRUb1dpbmRvdyAmJg0KICAgICAgICAgICAgICAgICAgICAgICAgKHNjaGVtZSA9PSAiaHR0cHMiIHx8IHNjaGVtZSA9PSAiaHR0cCIpICYmDQogICAgICAgICAgICAgICAgICAgICAgICAhdGFyZ2V0Lmhvc3QuaXNOdWxsT3JCbGFuaygpICYmIHRhcmdldC51c2VySW5mbyA9PSBudWxsDQogICAgICAgICAgICAgICAgICAgICkgew0KICAgICAgICAgICAgICAgICAgICAgICAgaG9zdFZpZXcubG9hZFVybCh0YXJnZXRVcmwpDQogICAgICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICB9DQogICAgICAgICAgICBwb3B1cC53ZWJWaWV3Q2xpZW50ID0gb2JqZWN0IDogV2ViVmlld0NsaWVudCgpIHsNCiAgICAgICAgICAgICAgICBvdmVycmlkZSBmdW4gc2hvdWxkT3ZlcnJpZGVVcmxMb2FkaW5nKHY6IFdlYlZpZXc/LCByZXF1ZXN0OiBXZWJSZXNvdXJjZVJlcXVlc3Q/KTogQm9vbGVhbiB7DQogICAgICAgICAgICAgICAgICAgIGlmIChyZXF1ZXN0Py5pc0Zvck1haW5GcmFtZSA9PSB0cnVlICYmIHJlcXVlc3QubWV0aG9kLmVxdWFscygiR0VUIiwgaWdub3JlQ2FzZSA9IHRydWUpKSB7DQogICAgICAgICAgICAgICAgICAgICAgICByZWRpcmVjdChyZXF1ZXN0LnVybC50b1N0cmluZygpKQ0KICAgICAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgICAgIHJldHVybiB0cnVlDQogICAgICAgICAgICAgICAgfQ0KDQogICAgICAgICAgICAgICAgb3ZlcnJpZGUgZnVuIG9uUGFnZVN0YXJ0ZWQodjogV2ViVmlldz8sIHVybDogU3RyaW5nPywgZmF2aWNvbjogQml0bWFwPykgew0KICAgICAgICAgICAgICAgICAgICByZWRpcmVjdCh1cmwpDQogICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgfQ0KICAgICAgICAgICAgdHJhbnNwb3J0LndlYlZpZXcgPSBwb3B1cA0KICAgICAgICAgICAgcmVzdWx0TXNnLnNlbmRUb1RhcmdldCgpDQogICAgICAgICAgICB0aW1lb3V0ID0gUnVubmFibGUgeyBjbG9zZVBvcHVwKHBvcHVwKSB9LmFsc28geyBoYW5kbGVyLnBvc3REZWxheWVkKGl0LCA1XzAwMEwpIH0NCiAgICAgICAgICAgIHJldHVybiB0cnVlDQogICAgICAgIH0NCg0KICAgICAgICBvdmVycmlkZSBmdW4gb25DbG9zZVdpbmRvdyh3aW5kb3c6IFdlYlZpZXc/KSB7DQogICAgICAgICAgICB3aW5kb3c/LmxldCg6OmNsb3NlUG9wdXApDQogICAgICAgIH0NCiAgICB9DQp9DQo=
+package com.xingheyuzhuan.shiguangschedule.ui.campus
+
+import android.graphics.Bitmap
+import android.net.Uri
+import android.os.Handler
+import android.os.Looper
+import android.os.Message
+import android.view.View
+import android.webkit.WebChromeClient
+import android.webkit.WebResourceRequest
+import android.webkit.WebView
+import android.webkit.WebViewClient
+
+internal fun certificateErrorHost(view: WebView?, failingUrl: String?): String =
+    Uri.parse(failingUrl?.takeIf { it.isNotBlank() } ?: view?.url.orEmpty())
+        .host.orEmpty()
+
+/**
+ * 将用户点击打开的新窗口中的 HTTP(S) 导航转到当前 WebView。
+ */
+internal fun WebView.attachUniversalPopupChromeClient() {
+    settings.javaScriptCanOpenWindowsAutomatically = false
+    settings.setSupportMultipleWindows(true)
+    val handler = Handler(Looper.getMainLooper())
+    var pendingPopup: WebView? = null
+    var timeout: Runnable? = null
+
+    fun closePopup(popup: WebView) {
+        if (pendingPopup !== popup) return
+        pendingPopup = null
+        timeout?.let(handler::removeCallbacks)
+        timeout = null
+        popup.stopLoading()
+        popup.destroy()
+    }
+
+    addOnAttachStateChangeListener(object : View.OnAttachStateChangeListener {
+        override fun onViewAttachedToWindow(v: View) = Unit
+
+        override fun onViewDetachedFromWindow(v: View) {
+            pendingPopup?.let(::closePopup)
+        }
+    })
+
+    webChromeClient = object : WebChromeClient() {
+        override fun onCreateWindow(
+            view: WebView?,
+            isDialog: Boolean,
+            isUserGesture: Boolean,
+            resultMsg: Message?,
+        ): Boolean {
+            if (!isUserGesture || pendingPopup != null) return false
+            val hostView = view ?: return false
+            val transport = resultMsg?.obj as? WebView.WebViewTransport ?: return false
+            val popup = WebView(hostView.context)
+            popup.settings.allowFileAccess = false
+            popup.settings.allowContentAccess = false
+            pendingPopup = popup
+            var queued = false
+            fun redirect(targetUrl: String?) {
+                if (pendingPopup !== popup || queued || targetUrl.isNullOrBlank() || targetUrl == "about:blank") return
+                queued = true
+                val target = Uri.parse(targetUrl)
+                val scheme = target.scheme?.lowercase()
+                handler.post {
+                    if (pendingPopup !== popup) return@post
+                    closePopup(popup)
+                    if (hostView.isAttachedToWindow &&
+                        (scheme == "https" || scheme == "http") &&
+                        !target.host.isNullOrBlank() && target.userInfo == null
+                    ) {
+                        hostView.loadUrl(targetUrl)
+                    }
+                }
+            }
+            popup.webViewClient = object : WebViewClient() {
+                override fun shouldOverrideUrlLoading(v: WebView?, request: WebResourceRequest?): Boolean {
+                    if (request?.isForMainFrame == true && request.method.equals("GET", ignoreCase = true)) {
+                        redirect(request.url.toString())
+                    }
+                    return true
+                }
+
+                override fun onPageStarted(v: WebView?, url: String?, favicon: Bitmap?) {
+                    redirect(url)
+                }
+            }
+            transport.webView = popup
+            resultMsg.sendToTarget()
+            timeout = Runnable { closePopup(popup) }.also { handler.postDelayed(it, 5_000L) }
+            return true
+        }
+
+        override fun onCloseWindow(window: WebView?) {
+            window?.let(::closePopup)
+        }
+    }
+}

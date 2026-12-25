@@ -1,0 +1,21 @@
+{
+  "app_dev": [
+    {
+      "name": "XingHeYuZhuan（拾光课程表原作者）",
+      "url": "https://github.com/ShiGuangSchedule/shiguangschedule",
+      "avatar": ""
+    },
+    {
+      "name": "Huaiyuiii（城院课表二次开发）",
+      "url": "https://github.com/Huaiyuiii",
+      "avatar": ""
+    }
+  ],
+  "jiaowu_adapter": [
+    {
+      "name": "ShiGuangSchedule 教务适配数据",
+      "url": "https://github.com/ShiGuangSchedule/shiguang_warehouse",
+      "avatar": ""
+    }
+  ]
+}

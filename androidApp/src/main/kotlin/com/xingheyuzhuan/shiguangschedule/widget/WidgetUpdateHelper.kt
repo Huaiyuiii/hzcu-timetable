@@ -1,1 +1,179 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLndpZGdldA0KDQppbXBvcnQgYW5kcm9pZC5hcHB3aWRnZXQuQXBwV2lkZ2V0TWFuYWdlcg0KaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db21wb25lbnROYW1lDQppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQNCmltcG9ydCBhbmRyb2lkLnV0aWwuTG9nDQppbXBvcnQgYW5kcm9pZC53aWRnZXQuUmVtb3RlVmlld3MNCmltcG9ydCBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEubW9kZWwuU2NoZWR1bGVHcmlkU3R5bGUNCmltcG9ydCBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEubW9kZWwudG9Qcm90bw0KaW1wb3J0IGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUuZGF0YS5yZXBvc2l0b3J5LlN0eWxlU2V0dGluZ3NSZXBvc2l0b3J5DQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS5kYXRhLnJlcG9zaXRvcnkuV2lkZ2V0UmVwb3NpdG9yeQ0KaW1wb3J0IGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUud2lkZ2V0LmNvbXBhY3QuQ29tcGFjdE5hdGl2ZVByb3ZpZGVyDQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS53aWRnZXQuY29tcGFjdC5Db21wYWN0TmF0aXZlUmVuZGVyZXINCmltcG9ydCBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLndpZGdldC5kb3VibGVfZGF5cy5Eb3VibGVEYXlzTmF0aXZlUHJvdmlkZXINCmltcG9ydCBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLndpZGdldC5kb3VibGVfZGF5cy5Eb3VibGVEYXlzTmF0aXZlUmVuZGVyZXINCmltcG9ydCBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLndpZGdldC5saXN0X3ZlcnRpY2FsLkxpc3RWZXJ0aWNhbE5hdGl2ZVByb3ZpZGVyDQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS53aWRnZXQubGlzdF92ZXJ0aWNhbC5MaXN0VmVydGljYWxOYXRpdmVSZW5kZXJlcg0KaW1wb3J0IGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUud2lkZ2V0LnRpbnkuVGlueU5hdGl2ZVByb3ZpZGVyDQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS53aWRnZXQudGlueS5UaW55TmF0aXZlUmVuZGVyZXINCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuQ29yb3V0aW5lU2NvcGUNCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuRGlzcGF0Y2hlcnMNCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuSm9iDQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmRlbGF5DQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuZmlyc3QNCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMubGF1bmNoDQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLndpdGhUaW1lb3V0T3JOdWxsDQppbXBvcnQgb3JnLmtvaW4uY29yZS5jb21wb25lbnQuS29pbkNvbXBvbmVudA0KaW1wb3J0IG9yZy5rb2luLmNvcmUuY29tcG9uZW50LmluamVjdA0KaW1wb3J0IGphdmEudGltZS5Mb2NhbERhdGUNCmltcG9ydCBrb3RsaW4udGltZS5EdXJhdGlvbi5Db21wYW5pb24ubWlsbGlzZWNvbmRzDQppbXBvcnQga290bGluLnRpbWUuRHVyYXRpb24uQ29tcGFuaW9uLnNlY29uZHMNCg0KLy8gMS4g5a6a5LmJ5Zyo6aG25bGC77yM6YG/5YWNICJsb2NhbCB0eXBlIGFsaWFzZXMiIOWunumqjOaAp+eJueaAp+aKpemUmQ0KcHJpdmF0ZSB0eXBlYWxpYXMgUmVuZGVyRnVuYyA9IChDb250ZXh0LCBXaWRnZXRTbmFwc2hvdCwgSW50KSAtPiBSZW1vdGVWaWV3cw0KDQovLyDliJvlu7rkuIDkuKrlsYDpg6jnmoTms6jlhaXku6PnkIbkuK3lv4PvvIznlKjkuo7lnKjlhajlsYDpobblsYLmlrnms5XkuK3lronlhajmj5Dlj5bms6jlhaXlrp7kvosNCnByaXZhdGUgb2JqZWN0IFdpZGdldERlcGVuZGVuY3lDb250YWluZXIgOiBLb2luQ29tcG9uZW50IHsNCiAgICB2YWwgcmVwb3NpdG9yeTogV2lkZ2V0UmVwb3NpdG9yeSBieSBpbmplY3QoKQ0KICAgIHZhbCBzdHlsZVNldHRpbmdzUmVwb3NpdG9yeTogU3R5bGVTZXR0aW5nc1JlcG9zaXRvcnkgYnkgaW5qZWN0KCkNCn0NCg0KLyoqDQogKiDlhajlsYDpmLLmipbnrqHnkIbkuK3lv4MNCiAqIOeUqOS6juaLpuaIquaLluWKqOa7keWdl+OAgemikee5geaVsOaNruebkeWQrOW8lei1t+eahOWvhumbhiB1cGRhdGVBcHBXaWRnZXQg6LCD55SoDQogKi8NCm9iamVjdCBXaWRnZXRVcGRhdGVEZWJvdW5jZXIgew0KICAgIHByaXZhdGUgdmFyIHVwZGF0ZUpvYjogSm9iPyA9IG51bGwNCiAgICBwcml2YXRlIHZhbCBzY29wZSA9IENvcm91dGluZVNjb3BlKERpc3BhdGNoZXJzLkRlZmF1bHQpDQoNCiAgICAvKioNCiAgICAgKiDop6blj5HluKbpmLLmipblip/og73nmoTmm7TmlrANCiAgICAgKiBAcGFyYW0gZGVsYXlNaWxsaXMg6Kem5Y+R562J5b6F6Ze06ZqU77yM6buY6K6kIDMwMG1zDQogICAgICovDQogICAgZnVuIHJlcXVlc3RVcGRhdGUoY29udGV4dDogQ29udGV4dCwgZGVsYXlNaWxsaXM6IExvbmcgPSAzMDBMKSB7DQogICAgICAgIHVwZGF0ZUpvYj8uY2FuY2VsKCkgLy8g5Y+W5raI5pyq5a6M5oiQ55qE5o6S6Zif5Lu75YqhDQogICAgICAgIHVwZGF0ZUpvYiA9IHNjb3BlLmxhdW5jaCB7DQogICAgICAgICAgICBkZWxheShkZWxheU1pbGxpcy5taWxsaXNlY29uZHMpDQogICAgICAgICAgICByZWFsVXBkYXRlQWxsV2lkZ2V0cyhjb250ZXh0KQ0KICAgICAgICB9DQogICAgfQ0KfQ0KDQovKioNCiAqIOWwj+e7hOS7tue7n+S4gOWIhuWPkeS4reW/g+WvueWkluWFrOW8gOWHveaVsA0KICog5L+d5oyB5YW85a655Y6f5pys55qE6aG25bGC6LCD55So5o6l5Y+j77yM5YaF6YOo5byV5YWl6Ziy5oqW6YC76L6RDQogKi8NCnN1c3BlbmQgZnVuIHVwZGF0ZUFsbFdpZGdldHMoY29udGV4dDogQ29udGV4dCkgew0KICAgIFdpZGdldFVwZGF0ZURlYm91bmNlci5yZXF1ZXN0VXBkYXRlKGNvbnRleHQpDQp9DQoNCi8qKg0KICog5a6e6ZmF5omn6KGM5YWo6YeP5pu05paw55qE56eB5pyJ5qC45b+D5pa55rOVDQogKi8NCnByaXZhdGUgc3VzcGVuZCBmdW4gcmVhbFVwZGF0ZUFsbFdpZGdldHMoY29udGV4dDogQ29udGV4dCkgew0KICAgIHRyeSB7DQogICAgICAgIC8vIDEuIOS7jiBLb2luIOWuueWZqOS4reWKqOaAgeiOt+WPluWNleS+i+WMlueahOS7k+W6kw0KICAgICAgICB2YWwgcmVwb3NpdG9yeSA9IFdpZGdldERlcGVuZGVuY3lDb250YWluZXIucmVwb3NpdG9yeQ0KICAgICAgICB2YWwgc3R5bGVTZXR0aW5nc1JlcG9zaXRvcnkgPSBXaWRnZXREZXBlbmRlbmN5Q29udGFpbmVyLnN0eWxlU2V0dGluZ3NSZXBvc2l0b3J5DQoNCiAgICAgICAgLy8gMi4g5YeG5aSH5Z+656GA5pWw5o2uDQogICAgICAgIHZhbCB0b2RheSA9IExvY2FsRGF0ZS5ub3coKQ0KICAgICAgICB2YWwgdG9tb3Jyb3cgPSB0b2RheS5wbHVzRGF5cygxKQ0KDQogICAgICAgIHZhbCBkYkNvdXJzZXMgPSB3aXRoVGltZW91dE9yTnVsbCgzLnNlY29uZHMpIHsNCiAgICAgICAgICAgIHJlcG9zaXRvcnkuZ2V0V2lkZ2V0Q291cnNlc0J5RGF0ZVJhbmdlKHRvZGF5LnRvU3RyaW5nKCksIHRvbW9ycm93LnRvU3RyaW5nKCkpLmZpcnN0KCkNCiAgICAgICAgfSA/OiBlbXB0eUxpc3QoKQ0KDQogICAgICAgIHZhbCBjdXJyZW50V2VlayA9IHdpdGhUaW1lb3V0T3JOdWxsKDIuc2Vjb25kcykgew0KICAgICAgICAgICAgcmVwb3NpdG9yeS5nZXRDdXJyZW50V2Vla0Zsb3coKS5maXJzdCgpDQogICAgICAgIH0gPzogMA0KDQogICAgICAgIC8vIOiOt+WPluWwj+e7hOS7tuiuvue9ru+8iOWMheWQq+W8gOWtpuaXpeacn+WSjOWRqOi1t+Wni+aXpe+8iQ0KICAgICAgICB2YWwgYXBwU2V0dGluZ3MgPSB3aXRoVGltZW91dE9yTnVsbCgyLnNlY29uZHMpIHsNCiAgICAgICAgICAgIHJlcG9zaXRvcnkuZ2V0QXBwU2V0dGluZ3NGbG93KCkuZmlyc3QoKQ0KICAgICAgICB9DQoNCiAgICAgICAgdmFsIGN1cnJlbnRTdHlsZSA9IHdpdGhUaW1lb3V0T3JOdWxsKDIuc2Vjb25kcykgew0KICAgICAgICAgICAgc3R5bGVTZXR0aW5nc1JlcG9zaXRvcnkuZ2V0U3R5bGVPbmNlKCkNCiAgICAgICAgfQ0KDQogICAgICAgIHZhbCBmaW5hbFN0eWxlVG9TeW5jID0gY3VycmVudFN0eWxlPy50b1Byb3RvKCkgPzogU2NoZWR1bGVHcmlkU3R5bGUuREVGQVVMVC50b1Byb3RvKCkNCg0KICAgICAgICAvLyDorqHnrpflvIDlrablgJLorqHml7blpKnmlbANCiAgICAgICAgdmFsIHNlbWVzdGVyU3RhcnREYXRlU3RyID0gYXBwU2V0dGluZ3M/LnNlbWVzdGVyU3RhcnREYXRlDQogICAgICAgIHZhbCBkYXlzVW50aWxUZXJtU3RhcnQgPSBpZiAoIXNlbWVzdGVyU3RhcnREYXRlU3RyLmlzTnVsbE9yRW1wdHkoKSkgew0KICAgICAgICAgICAgdHJ5IHsNCiAgICAgICAgICAgICAgICB2YWwgc3RhcnREYXRlID0gTG9jYWxEYXRlLnBhcnNlKHNlbWVzdGVyU3RhcnREYXRlU3RyKQ0KICAgICAgICAgICAgICAgIGphdmEudGltZS50ZW1wb3JhbC5DaHJvbm9Vbml0LkRBWVMuYmV0d2Vlbih0b2RheSwgc3RhcnREYXRlKS50b0ludCgpDQogICAgICAgICAgICB9IGNhdGNoIChfOiBFeGNlcHRpb24pIHsNCiAgICAgICAgICAgICAgICAwDQogICAgICAgICAgICB9DQogICAgICAgIH0gZWxzZSB7DQogICAgICAgICAgICAwDQogICAgICAgIH0NCg0KICAgICAgICAvLyDojrflj5blkajotbflp4vml6XvvIjoi6Xmi7/kuI3liLDliJnlhZzlupXkuLogMe+8jOWNs+WRqOS4gO+8iQ0KICAgICAgICB2YWwgZmlyc3REYXlPZldlZWsgPSBhcHBTZXR0aW5ncz8uZmlyc3REYXlPZldlZWsgPzogMQ0KDQogICAgICAgIC8vIDMuIOaehOmAoOaVsOaNruW/q+eFpyAoUHJvdG9idWYpDQogICAgICAgIHZhbCBjb3Vyc2VQcm90b0xpc3QgPSBkYkNvdXJzZXMubWFwIHsgY291cnNlIC0+DQogICAgICAgICAgICBXaWRnZXRDb3Vyc2VQcm90bygNCiAgICAgICAgICAgICAgICBpZCA9IGNvdXJzZS5pZCwNCiAgICAgICAgICAgICAgICBuYW1lID0gY291cnNlLm5hbWUsDQogICAgICAgICAgICAgICAgdGVhY2hlciA9IGNvdXJzZS50ZWFjaGVyLA0KICAgICAgICAgICAgICAgIHBvc2l0aW9uID0gY291cnNlLnBvc2l0aW9uLA0KICAgICAgICAgICAgICAgIHN0YXJ0X3RpbWUgPSBjb3Vyc2Uuc3RhcnRUaW1lLA0KICAgICAgICAgICAgICAgIGVuZF90aW1lID0gY291cnNlLmVuZFRpbWUsDQogICAgICAgICAgICAgICAgY29sb3JfaW50ID0gY291cnNlLmNvbG9ySW50LA0KICAgICAgICAgICAgICAgIGlzX3NraXBwZWQgPSBjb3Vyc2UuaXNTa2lwcGVkLA0KICAgICAgICAgICAgICAgIGRhdGUgPSBjb3Vyc2UuZGF0ZQ0KICAgICAgICAgICAgKQ0KICAgICAgICB9DQoNCiAgICAgICAgdmFsIHNuYXBzaG90ID0gV2lkZ2V0U25hcHNob3QoDQogICAgICAgICAgICBjdXJyZW50X3dlZWsgPSBjdXJyZW50V2VlaywNCiAgICAgICAgICAgIHN0eWxlID0gZmluYWxTdHlsZVRvU3luYywNCiAgICAgICAgICAgIGNvdXJzZXMgPSBjb3Vyc2VQcm90b0xpc3QsDQogICAgICAgICAgICBkYXlzX3VudGlsX3Rlcm1fc3RhcnQgPSBkYXlzVW50aWxUZXJtU3RhcnQsDQogICAgICAgICAgICBmaXJzdF9kYXlfb2Zfd2VlayA9IGZpcnN0RGF5T2ZXZWVrDQogICAgICAgICkNCg0KICAgICAgICAvLyA0LiDlrprkuYnmiYDmnInljp/nlJ/lsLrlr7jnmoTmmKDlsITliJfooagNCiAgICAgICAgdmFsIGFwcFdpZGdldE1hbmFnZXIgPSBBcHBXaWRnZXRNYW5hZ2VyLmdldEluc3RhbmNlKGNvbnRleHQpDQoNCiAgICAgICAgdmFsIG5hdGl2ZUNvbmZpZ3M6IExpc3Q8UGFpcjxDbGFzczwqPiwgUmVuZGVyRnVuYz4+ID0gbGlzdE9mKA0KICAgICAgICAgICAgVGlueU5hdGl2ZVByb3ZpZGVyOjpjbGFzcy5qYXZhIHRvIHsgY3R4LCBzbmFwLCBpZCAtPiBUaW55TmF0aXZlUmVuZGVyZXIucmVuZGVyKGN0eCwgc25hcCwgaWQpIH0sDQogICAgICAgICAgICBDb21wYWN0TmF0aXZlUHJvdmlkZXI6OmNsYXNzLmphdmEgdG8geyBjdHgsIHNuYXAsIGlkIC0+IENvbXBhY3ROYXRpdmVSZW5kZXJlci5yZW5kZXIoY3R4LCBzbmFwLCBpZCkgfSwNCiAgICAgICAgICAgIERvdWJsZURheXNOYXRpdmVQcm92aWRlcjo6Y2xhc3MuamF2YSB0byB7IGN0eCwgc25hcCwgaWQgLT4gRG91YmxlRGF5c05hdGl2ZVJlbmRlcmVyLnJlbmRlcihjdHgsIHNuYXAsIGlkKSB9LA0KICAgICAgICAgICAgTGlzdFZlcnRpY2FsTmF0aXZlUHJvdmlkZXI6OmNsYXNzLmphdmEgdG8geyBjdHgsIHNuYXAsIGlkIC0+IExpc3RWZXJ0aWNhbE5hdGl2ZVJlbmRlcmVyLnJlbmRlcihjdHgsIHNuYXAsIGlkKSB9DQogICAgICAgICkNCg0KICAgICAgICAvLyA1LiDnu5/kuIDliIblj5Hmm7TmlrANCiAgICAgICAgbmF0aXZlQ29uZmlncy5mb3JFYWNoSW5kZXhlZCB7IGluZGV4LCAocHJvdmlkZXJDbGFzcywgcmVuZGVyRnVuYykgLT4NCiAgICAgICAgICAgIHZhbCBjb21wb25lbnROYW1lID0gQ29tcG9uZW50TmFtZShjb250ZXh0LCBwcm92aWRlckNsYXNzKQ0KICAgICAgICAgICAgdmFsIGlkcyA9IGFwcFdpZGdldE1hbmFnZXIuZ2V0QXBwV2lkZ2V0SWRzKGNvbXBvbmVudE5hbWUpDQoNCiAgICAgICAgICAgIGlmIChpZHMuaXNOb3RFbXB0eSgpKSB7DQogICAgICAgICAgICAgICAgaWYgKGluZGV4ID4gMCkgew0KICAgICAgICAgICAgICAgICAgICBkZWxheSgzMDAubWlsbGlzZWNvbmRzKQ0KICAgICAgICAgICAgICAgIH0NCg0KICAgICAgICAgICAgICAgIHRyeSB7DQogICAgICAgICAgICAgICAgICAgIC8vIOmAkOS4quabtOaWsOWvueW6lOeahCBhcHBXaWRnZXRJZA0KICAgICAgICAgICAgICAgICAgICBmb3IgKGFwcFdpZGdldElkIGluIGlkcykgew0KICAgICAgICAgICAgICAgICAgICAgICAgdmFsIHJlbW90ZVZpZXdzID0gcmVuZGVyRnVuYyhjb250ZXh0LCBzbmFwc2hvdCwgYXBwV2lkZ2V0SWQpDQogICAgICAgICAgICAgICAgICAgICAgICBhcHBXaWRnZXRNYW5hZ2VyLnVwZGF0ZUFwcFdpZGdldChhcHBXaWRnZXRJZCwgcmVtb3RlVmlld3MpDQogICAgICAgICAgICAgICAgICAgIH0NCg0KICAgICAgICAgICAgICAgICAgICBMb2cuZCgiV2lkZ2V0VXBkYXRlSGVscGVyIiwgIuaIkOWKn+WIt+aWsOinhOagvCAke3Byb3ZpZGVyQ2xhc3Muc2ltcGxlTmFtZX0iKQ0KICAgICAgICAgICAgICAgIH0gY2F0Y2ggKGU6IEV4Y2VwdGlvbikgew0KICAgICAgICAgICAgICAgICAgICBMb2cuZSgiV2lkZ2V0VXBkYXRlSGVscGVyIiwgIuinhOagvCAke3Byb3ZpZGVyQ2xhc3Muc2ltcGxlTmFtZX0g5riy5p+T5aSx6LSlIiwgZSkNCiAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICB9DQogICAgICAgIH0NCg0KICAgIH0gY2F0Y2ggKGU6IEV4Y2VwdGlvbikgew0KICAgICAgICBMb2cuZSgiV2lkZ2V0VXBkYXRlSGVscGVyIiwgIuabtOaWsOa1geeoi+W8guW4uDogJHtlLnN0YWNrVHJhY2VUb1N0cmluZygpfSIpDQogICAgfQ0KfQ==
+package com.xingheyuzhuan.shiguangschedule.widget
+
+import android.appwidget.AppWidgetManager
+import android.content.ComponentName
+import android.content.Context
+import android.util.Log
+import android.widget.RemoteViews
+import com.xingheyuzhuan.shiguangschedule.data.model.ScheduleGridStyle
+import com.xingheyuzhuan.shiguangschedule.data.model.toProto
+import com.xingheyuzhuan.shiguangschedule.data.repository.StyleSettingsRepository
+import com.xingheyuzhuan.shiguangschedule.data.repository.WidgetRepository
+import com.xingheyuzhuan.shiguangschedule.widget.compact.CompactNativeProvider
+import com.xingheyuzhuan.shiguangschedule.widget.compact.CompactNativeRenderer
+import com.xingheyuzhuan.shiguangschedule.widget.double_days.DoubleDaysNativeProvider
+import com.xingheyuzhuan.shiguangschedule.widget.double_days.DoubleDaysNativeRenderer
+import com.xingheyuzhuan.shiguangschedule.widget.list_vertical.ListVerticalNativeProvider
+import com.xingheyuzhuan.shiguangschedule.widget.list_vertical.ListVerticalNativeRenderer
+import com.xingheyuzhuan.shiguangschedule.widget.tiny.TinyNativeProvider
+import com.xingheyuzhuan.shiguangschedule.widget.tiny.TinyNativeRenderer
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.Job
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withTimeoutOrNull
+import org.koin.core.component.KoinComponent
+import org.koin.core.component.inject
+import java.time.LocalDate
+import kotlin.time.Duration.Companion.milliseconds
+import kotlin.time.Duration.Companion.seconds
+
+// 1. 定义在顶层，避免 "local type aliases" 实验性特性报错
+private typealias RenderFunc = (Context, WidgetSnapshot, Int) -> RemoteViews
+
+// 创建一个局部的注入代理中心，用于在全局顶层方法中安全提取注入实例
+private object WidgetDependencyContainer : KoinComponent {
+    val repository: WidgetRepository by inject()
+    val styleSettingsRepository: StyleSettingsRepository by inject()
+}
+
+/**
+ * 全局防抖管理中心
+ * 用于拦截拖动滑块、频繁数据监听引起的密集 updateAppWidget 调用
+ */
+object WidgetUpdateDebouncer {
+    private var updateJob: Job? = null
+    private val scope = CoroutineScope(Dispatchers.Default)
+
+    /**
+     * 触发带防抖功能的更新
+     * @param delayMillis 触发等待间隔，默认 300ms
+     */
+    fun requestUpdate(context: Context, delayMillis: Long = 300L) {
+        updateJob?.cancel() // 取消未完成的排队任务
+        updateJob = scope.launch {
+            delay(delayMillis.milliseconds)
+            realUpdateAllWidgets(context)
+        }
+    }
+}
+
+/**
+ * 小组件统一分发中心对外公开函数
+ * 保持兼容原本的顶层调用接口，内部引入防抖逻辑
+ */
+suspend fun updateAllWidgets(context: Context) {
+    WidgetUpdateDebouncer.requestUpdate(context)
+}
+
+/**
+ * 实际执行全量更新的私有核心方法
+ */
+private suspend fun realUpdateAllWidgets(context: Context) {
+    try {
+        // 1. 从 Koin 容器中动态获取单例化的仓库
+        val repository = WidgetDependencyContainer.repository
+        val styleSettingsRepository = WidgetDependencyContainer.styleSettingsRepository
+
+        // 2. 准备基础数据
+        val today = LocalDate.now()
+        val tomorrow = today.plusDays(1)
+
+        val dbCourses = withTimeoutOrNull(3.seconds) {
+            repository.getWidgetCoursesByDateRange(today.toString(), tomorrow.toString()).first()
+        } ?: emptyList()
+
+        val currentWeek = withTimeoutOrNull(2.seconds) {
+            repository.getCurrentWeekFlow().first()
+        } ?: 0
+
+        // 获取小组件设置（包含开学日期和周起始日）
+        val appSettings = withTimeoutOrNull(2.seconds) {
+            repository.getAppSettingsFlow().first()
+        }
+
+        val currentStyle = withTimeoutOrNull(2.seconds) {
+            styleSettingsRepository.getStyleOnce()
+        }
+
+        val finalStyleToSync = currentStyle?.toProto() ?: ScheduleGridStyle.DEFAULT.toProto()
+
+        // 计算开学倒计时天数
+        val semesterStartDateStr = appSettings?.semesterStartDate
+        val daysUntilTermStart = if (!semesterStartDateStr.isNullOrEmpty()) {
+            try {
+                val startDate = LocalDate.parse(semesterStartDateStr)
+                java.time.temporal.ChronoUnit.DAYS.between(today, startDate).toInt()
+            } catch (_: Exception) {
+                0
+            }
+        } else {
+            0
+        }
+
+        // 获取周起始日（若拿不到则兜底为 1，即周一）
+        val firstDayOfWeek = appSettings?.firstDayOfWeek ?: 1
+
+        // 3. 构造数据快照 (Protobuf)
+        val courseProtoList = dbCourses.map { course ->
+            WidgetCourseProto(
+                id = course.id,
+                name = course.name,
+                teacher = course.teacher,
+                position = course.position,
+                start_time = course.startTime,
+                end_time = course.endTime,
+                color_int = course.colorInt,
+                is_skipped = course.isSkipped,
+                date = course.date
+            )
+        }
+
+        val snapshot = WidgetSnapshot(
+            current_week = currentWeek,
+            style = finalStyleToSync,
+            courses = courseProtoList,
+            days_until_term_start = daysUntilTermStart,
+            first_day_of_week = firstDayOfWeek
+        )
+
+        // 4. 定义所有原生尺寸的映射列表
+        val appWidgetManager = AppWidgetManager.getInstance(context)
+
+        val nativeConfigs: List<Pair<Class<*>, RenderFunc>> = listOf(
+            TinyNativeProvider::class.java to { ctx, snap, id -> TinyNativeRenderer.render(ctx, snap, id) },
+            CompactNativeProvider::class.java to { ctx, snap, id -> CompactNativeRenderer.render(ctx, snap, id) },
+            DoubleDaysNativeProvider::class.java to { ctx, snap, id -> DoubleDaysNativeRenderer.render(ctx, snap, id) },
+            ListVerticalNativeProvider::class.java to { ctx, snap, id -> ListVerticalNativeRenderer.render(ctx, snap, id) }
+        )
+
+        // 5. 统一分发更新
+        nativeConfigs.forEachIndexed { index, (providerClass, renderFunc) ->
+            val componentName = ComponentName(context, providerClass)
+            val ids = appWidgetManager.getAppWidgetIds(componentName)
+
+            if (ids.isNotEmpty()) {
+                if (index > 0) {
+                    delay(300.milliseconds)
+                }
+
+                try {
+                    // 逐个更新对应的 appWidgetId
+                    for (appWidgetId in ids) {
+                        val remoteViews = renderFunc(context, snapshot, appWidgetId)
+                        appWidgetManager.updateAppWidget(appWidgetId, remoteViews)
+                    }
+
+                    Log.d("WidgetUpdateHelper", "成功刷新规格 ${providerClass.simpleName}")
+                } catch (e: Exception) {
+                    Log.e("WidgetUpdateHelper", "规格 ${providerClass.simpleName} 渲染失败", e)
+                }
+            }
+        }
+
+    } catch (e: Exception) {
+        Log.e("WidgetUpdateHelper", "更新流程异常: ${e.stackTraceToString()}")
+    }
+}

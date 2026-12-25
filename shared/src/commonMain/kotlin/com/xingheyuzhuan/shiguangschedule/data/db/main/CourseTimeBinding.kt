@@ -1,1 +1,39 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEuZGIubWFpbg0KDQppbXBvcnQgYW5kcm9pZHgucm9vbTMuRW50aXR5DQppbXBvcnQgYW5kcm9pZHgucm9vbTMuRm9yZWlnbktleQ0KaW1wb3J0IGFuZHJvaWR4LnJvb20zLlByaW1hcnlLZXkNCmltcG9ydCBrb3RsaW54LnNlcmlhbGl6YXRpb24uU2VyaWFsaXphYmxlDQoNCi8qKg0KICog6K++6KGo5LiO5L2c5oGv5pa55qGI55qE57uR5a6a5YWz57O76KGoDQogKiAtIGNvdXJzZVRhYmxlSWQg5Li65Li76ZSu77yM56Gu5L+d5q+P5Liq6K++6KGo5pyJ5LiU5LuF5pyJ5LiA5p2h6K6w5b2VDQogKiAtIHRhcmdldElkIOaUr+aMgeWkmuWvueS4gO+8iOWkmuS4quivvuihqOWPr+WkjeeUqOWQjOS4gOS4quWFrOWFsS/nu4TlkIjkvZzmga/vvIkNCiAqLw0KQFNlcmlhbGl6YWJsZQ0KQEVudGl0eSgNCiAgICB0YWJsZU5hbWUgPSAiY291cnNlX3RpbWVfYmluZGluZ3MiLA0KICAgIGZvcmVpZ25LZXlzID0gWw0KICAgICAgICBGb3JlaWduS2V5KA0KICAgICAgICAgICAgZW50aXR5ID0gQ291cnNlVGFibGU6OmNsYXNzLA0KICAgICAgICAgICAgcGFyZW50Q29sdW1ucyA9IFsiaWQiXSwNCiAgICAgICAgICAgIGNoaWxkQ29sdW1ucyA9IFsiY291cnNlVGFibGVJZCJdLA0KICAgICAgICAgICAgb25EZWxldGUgPSBGb3JlaWduS2V5LkNBU0NBREUNCiAgICAgICAgKQ0KICAgIF0NCikNCmRhdGEgY2xhc3MgQ291cnNlVGltZUJpbmRpbmcoDQogICAgQFByaW1hcnlLZXkNCiAgICB2YWwgY291cnNlVGFibGVJZDogU3RyaW5nLCAgICAgICAgICAvLyDor77ooaggSUQNCiAgICB2YWwgdGFyZ2V0VHlwZTogVGFyZ2V0VHlwZSA9IFRhcmdldFR5cGUuU0lOR0xFLCAvLyDmnprkuL7lrZfmrrXvvIzpu5jorqQgU0lOR0xFDQogICAgdmFsIHRhcmdldElkOiBTdHJpbmcgICAgICAgICAgICAgICAgLy8g5b2T562J5LqOIGNvdXJzZVRhYmxlSWQg5pe25Y2z5Li65LiT5bGe5L2c5oGvDQopIHsNCiAgICAvKioNCiAgICAgKiDkvZzmga/nm67moIfnsbvlnosNCiAgICAgKi8NCiAgICBAU2VyaWFsaXphYmxlDQogICAgZW51bSBjbGFzcyBUYXJnZXRUeXBlIHsNCiAgICAgICAgU0lOR0xFLCAvLyDljZXkuIDkvZzmga8NCiAgICAgICAgQ09NQk8gICAvLyDnu4TlkIjkvZzmga8NCiAgICB9DQp9
+package com.xingheyuzhuan.shiguangschedule.data.db.main
+
+import androidx.room3.Entity
+import androidx.room3.ForeignKey
+import androidx.room3.PrimaryKey
+import kotlinx.serialization.Serializable
+
+/**
+ * 课表与作息方案的绑定关系表
+ * - courseTableId 为主键，确保每个课表有且仅有一条记录
+ * - targetId 支持多对一（多个课表可复用同一个公共/组合作息）
+ */
+@Serializable
+@Entity(
+    tableName = "course_time_bindings",
+    foreignKeys = [
+        ForeignKey(
+            entity = CourseTable::class,
+            parentColumns = ["id"],
+            childColumns = ["courseTableId"],
+            onDelete = ForeignKey.CASCADE
+        )
+    ]
+)
+data class CourseTimeBinding(
+    @PrimaryKey
+    val courseTableId: String,          // 课表 ID
+    val targetType: TargetType = TargetType.SINGLE, // 枚举字段，默认 SINGLE
+    val targetId: String                // 当等于 courseTableId 时即为专属作息
+) {
+    /**
+     * 作息目标类型
+     */
+    @Serializable
+    enum class TargetType {
+        SINGLE, // 单一作息
+        COMBO   // 组合作息
+    }
+}

@@ -1,1 +1,16 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEuZGIubWFpbg0KDQppbXBvcnQgYW5kcm9pZHgucm9vbTMuUm9vbQ0KaW1wb3J0IGFuZHJvaWR4LnNxbGl0ZS5kcml2ZXIuYnVuZGxlZC5CdW5kbGVkU1FMaXRlRHJpdmVyDQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS5kYXRhLmRpLkFwcFN0b3JhZ2UNCg0KYWN0dWFsIGZ1biBjcmVhdGVNYWluRGF0YWJhc2UoYXBwU3RvcmFnZTogQXBwU3RvcmFnZSk6IE1haW5BcHBEYXRhYmFzZSB7DQogICAgdmFsIGRiUGF0aCA9IGFwcFN0b3JhZ2UuZ2V0RGF0YWJhc2VQYXRoKCJtYWluX2FwcF9kYXRhYmFzZSIpDQogICAgcmV0dXJuIFJvb20uZGF0YWJhc2VCdWlsZGVyPE1haW5BcHBEYXRhYmFzZT4oDQogICAgICAgIG5hbWUgPSBkYlBhdGgsDQogICAgICAgIGZhY3RvcnkgPSB7IE1haW5BcHBEYXRhYmFzZUNvbnN0cnVjdG9yLmluaXRpYWxpemUoKSB9DQogICAgKQ0KICAgICAgICAuYWRkTWlncmF0aW9ucygqQUxMX01JR1JBVElPTlMpDQogICAgICAgIC5zZXREcml2ZXIoQnVuZGxlZFNRTGl0ZURyaXZlcigpKQ0KICAgICAgICAuYnVpbGQoKQ0KfQ==
+package com.xingheyuzhuan.shiguangschedule.data.db.main
+
+import androidx.room3.Room
+import androidx.sqlite.driver.bundled.BundledSQLiteDriver
+import com.xingheyuzhuan.shiguangschedule.data.di.AppStorage
+
+actual fun createMainDatabase(appStorage: AppStorage): MainAppDatabase {
+    val dbPath = appStorage.getDatabasePath("main_app_database")
+    return Room.databaseBuilder<MainAppDatabase>(
+        name = dbPath,
+        factory = { MainAppDatabaseConstructor.initialize() }
+    )
+        .addMigrations(*ALL_MIGRATIONS)
+        .setDriver(BundledSQLiteDriver())
+        .build()
+}

@@ -1,1 +1,32 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEubW9kZWwNCg0KaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5TZXJpYWxOYW1lDQppbXBvcnQga290bGlueC5zZXJpYWxpemF0aW9uLlNlcmlhbGl6YWJsZQ0KDQovKioNCiAqIOi0oeeMruiAheWIl+ihqOeahOmhtue6p+aVsOaNrue7k+aehOOAgg0KICog5a+55bqU5pW05LiqIEpTT04g5qC55a+56LGh44CCDQogKi8NCkBTZXJpYWxpemFibGUNCmRhdGEgY2xhc3MgQ29udHJpYnV0aW9uTGlzdCgNCiAgICBAU2VyaWFsTmFtZSgiYXBwX2RldiIpDQogICAgdmFsIGFwcERldjogTGlzdDxDb250cmlidXRvcj4sDQoNCiAgICBAU2VyaWFsTmFtZSgiamlhb3d1X2FkYXB0ZXIiKQ0KICAgIHZhbCBqaWFvd3VhZGFwdGVyOiBMaXN0PENvbnRyaWJ1dG9yPg0KKSB7DQogICAgLyoqDQogICAgICog5Y2V5Liq6LSh54yu6ICF5Z+656GA5L+h5oGv5pWw5o2u57uT5p6E44CCDQogICAgICovDQogICAgQFNlcmlhbGl6YWJsZSAvLyA0LiDltYzlpZfnsbvkuZ/lv4Xpobvmt7vliqDmraTms6jop6MNCiAgICBkYXRhIGNsYXNzIENvbnRyaWJ1dG9yKA0KICAgICAgICBAU2VyaWFsTmFtZSgibmFtZSIpDQogICAgICAgIHZhbCBuYW1lOiBTdHJpbmcsDQoNCiAgICAgICAgQFNlcmlhbE5hbWUoInVybCIpDQogICAgICAgIHZhbCB1cmw6IFN0cmluZywNCg0KICAgICAgICBAU2VyaWFsTmFtZSgiYXZhdGFyIikNCiAgICAgICAgdmFsIGF2YXRhcjogU3RyaW5nDQogICAgKQ0KfQ==
+package com.xingheyuzhuan.shiguangschedule.data.model
+
+import kotlinx.serialization.SerialName
+import kotlinx.serialization.Serializable
+
+/**
+ * 贡献者列表的顶级数据结构。
+ * 对应整个 JSON 根对象。
+ */
+@Serializable
+data class ContributionList(
+    @SerialName("app_dev")
+    val appDev: List<Contributor>,
+
+    @SerialName("jiaowu_adapter")
+    val jiaowuadapter: List<Contributor>
+) {
+    /**
+     * 单个贡献者基础信息数据结构。
+     */
+    @Serializable // 4. 嵌套类也必须添加此注解
+    data class Contributor(
+        @SerialName("name")
+        val name: String,
+
+        @SerialName("url")
+        val url: String,
+
+        @SerialName("avatar")
+        val avatar: String
+    )
+}

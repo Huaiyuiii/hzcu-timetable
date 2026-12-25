@@ -1,1 +1,39 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEucmVwb3NpdG9yeQ0KDQppbXBvcnQgYW5kcm9pZHguZGF0YXN0b3JlLmNvcmUuRGF0YVN0b3JlDQppbXBvcnQgYW5kcm9pZHguZGF0YXN0b3JlLnByZWZlcmVuY2VzLmNvcmUuUHJlZmVyZW5jZXMNCmltcG9ydCBhbmRyb2lkeC5kYXRhc3RvcmUucHJlZmVyZW5jZXMuY29yZS5lZGl0DQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS5kYXRhLm1vZGVsLkp2bUFwcFNldHRpbmdzTW9kZWwNCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5GbG93DQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cubWFwDQppbXBvcnQgb3JnLmtvaW4uY29yZS5hbm5vdGF0aW9uLk5hbWVkDQppbXBvcnQgb3JnLmtvaW4uY29yZS5hbm5vdGF0aW9uLlNpbmdsZQ0KDQovKioNCiAqIEpWTSAvIOahjOmdouW5s+WPsOS4k+WxnumFjee9rumihuWfn+S7k+W6kw0KICovDQpAU2luZ2xlDQpjbGFzcyBKdm1BcHBTZXR0aW5nc1JlcG9zaXRvcnkoDQogICAgQE5hbWVkKCJKdm1BcHBTZXR0aW5ncyIpIHByaXZhdGUgdmFsIGRhdGFTdG9yZTogRGF0YVN0b3JlPFByZWZlcmVuY2VzPg0KKSB7DQogICAgLyoqDQogICAgICog6I635Y+WIEpWTSDorr7nva7mlbDmja7mtYENCiAgICAgKi8NCiAgICBmdW4gZ2V0U2V0dGluZ3MoKTogRmxvdzxKdm1BcHBTZXR0aW5nc01vZGVsPiB7DQogICAgICAgIHJldHVybiBkYXRhU3RvcmUuZGF0YS5tYXAgeyBwcmVmcyAtPg0KICAgICAgICAgICAgSnZtQXBwU2V0dGluZ3NNb2RlbC5mcm9tUHJlZmVyZW5jZXMocHJlZnMpDQogICAgICAgIH0NCiAgICB9DQoNCiAgICAvKioNCiAgICAgKiDmm7TmlrAgSlZNIOiuvue9rueahOmAmueUqOeuoemBkw0KICAgICAqLw0KICAgIHN1c3BlbmQgZnVuIHVwZGF0ZVNldHRpbmdzKHRyYW5zZm9ybTogKEp2bUFwcFNldHRpbmdzTW9kZWwpIC0+IEp2bUFwcFNldHRpbmdzTW9kZWwpIHsNCiAgICAgICAgZGF0YVN0b3JlLmVkaXQgeyBwcmVmcyAtPg0KICAgICAgICAgICAgdmFsIGN1cnJlbnQgPSBKdm1BcHBTZXR0aW5nc01vZGVsLmZyb21QcmVmZXJlbmNlcyhwcmVmcykNCiAgICAgICAgICAgIHZhbCB1cGRhdGVkID0gdHJhbnNmb3JtKGN1cnJlbnQpDQoNCiAgICAgICAgICAgIHByZWZzW0p2bUFwcFNldHRpbmdzTW9kZWwuS0VZX0xBTkdVQUdFX1RBR10gPSB1cGRhdGVkLmxhbmd1YWdlVGFnDQogICAgICAgIH0NCiAgICB9DQp9
+package com.xingheyuzhuan.shiguangschedule.data.repository
+
+import androidx.datastore.core.DataStore
+import androidx.datastore.preferences.core.Preferences
+import androidx.datastore.preferences.core.edit
+import com.xingheyuzhuan.shiguangschedule.data.model.JvmAppSettingsModel
+import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.map
+import org.koin.core.annotation.Named
+import org.koin.core.annotation.Single
+
+/**
+ * JVM / 桌面平台专属配置领域仓库
+ */
+@Single
+class JvmAppSettingsRepository(
+    @Named("JvmAppSettings") private val dataStore: DataStore<Preferences>
+) {
+    /**
+     * 获取 JVM 设置数据流
+     */
+    fun getSettings(): Flow<JvmAppSettingsModel> {
+        return dataStore.data.map { prefs ->
+            JvmAppSettingsModel.fromPreferences(prefs)
+        }
+    }
+
+    /**
+     * 更新 JVM 设置的通用管道
+     */
+    suspend fun updateSettings(transform: (JvmAppSettingsModel) -> JvmAppSettingsModel) {
+        dataStore.edit { prefs ->
+            val current = JvmAppSettingsModel.fromPreferences(prefs)
+            val updated = transform(current)
+
+            prefs[JvmAppSettingsModel.KEY_LANGUAGE_TAG] = updated.languageTag
+        }
+    }
+}

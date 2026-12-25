@@ -1,1 +1,55 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4NCjxGcmFtZUxheW91dCB4bWxuczphbmRyb2lkPSJodHRwOi8vc2NoZW1hcy5hbmRyb2lkLmNvbS9hcGsvcmVzL2FuZHJvaWQiDQogICAgYW5kcm9pZDppZD0iQCtpZC93aWRnZXRfcm9vdCINCiAgICBhbmRyb2lkOmxheW91dF93aWR0aD0ibWF0Y2hfcGFyZW50Ig0KICAgIGFuZHJvaWQ6bGF5b3V0X2hlaWdodD0ibWF0Y2hfcGFyZW50Ij4NCg0KICAgIDwhLS0g5a6e6ZmF6K++56iL5YiX6KGo77yI5pyJ6K++5pe25pi+56S677yJIC0tPg0KICAgIDxTdGFja1ZpZXcNCiAgICAgICAgYW5kcm9pZDppZD0iQCtpZC9zdGFja192aWV3Ig0KICAgICAgICBhbmRyb2lkOmxheW91dF93aWR0aD0ibWF0Y2hfcGFyZW50Ig0KICAgICAgICBhbmRyb2lkOmxheW91dF9oZWlnaHQ9Im1hdGNoX3BhcmVudCINCiAgICAgICAgYW5kcm9pZDpncmF2aXR5PSJjZW50ZXIiDQogICAgICAgIGFuZHJvaWQ6bG9vcFZpZXdzPSJ0cnVlIiAvPg0KDQogICAgPCEtLSDnirbmgIHop4blm77vvJrml6Dor74gLyDlgYfmnJ/kuK3vvIjml6Dor77ml7bmmL7npLrvvIkgLS0+DQogICAgPEZyYW1lTGF5b3V0DQogICAgICAgIGFuZHJvaWQ6aWQ9IkAraWQvY29udGFpbmVyX3N0YXR1cyINCiAgICAgICAgYW5kcm9pZDpsYXlvdXRfd2lkdGg9Im1hdGNoX3BhcmVudCINCiAgICAgICAgYW5kcm9pZDpsYXlvdXRfaGVpZ2h0PSJtYXRjaF9wYXJlbnQiDQogICAgICAgIGFuZHJvaWQ6dmlzaWJpbGl0eT0iZ29uZSI+DQoNCiAgICAgICAgPEltYWdlVmlldw0KICAgICAgICAgICAgYW5kcm9pZDppZD0iQCtpZC9zdGF0dXNfYmdfaW1hZ2UiDQogICAgICAgICAgICBhbmRyb2lkOmxheW91dF93aWR0aD0ibWF0Y2hfcGFyZW50Ig0KICAgICAgICAgICAgYW5kcm9pZDpsYXlvdXRfaGVpZ2h0PSJtYXRjaF9wYXJlbnQiDQogICAgICAgICAgICBhbmRyb2lkOnNyYz0iQGRyYXdhYmxlL3dpZGdldF9iZ19yb3VuZGVkIiAvPg0KDQogICAgICAgIDwhLS0g5bGF5Lit55qE5o+Q56S65paH5pys5YaF5a65IC0tPg0KICAgICAgICA8TGluZWFyTGF5b3V0DQogICAgICAgICAgICBhbmRyb2lkOmxheW91dF93aWR0aD0ibWF0Y2hfcGFyZW50Ig0KICAgICAgICAgICAgYW5kcm9pZDpsYXlvdXRfaGVpZ2h0PSJtYXRjaF9wYXJlbnQiDQogICAgICAgICAgICBhbmRyb2lkOmdyYXZpdHk9ImNlbnRlciINCiAgICAgICAgICAgIGFuZHJvaWQ6b3JpZW50YXRpb249InZlcnRpY2FsIg0KICAgICAgICAgICAgYW5kcm9pZDpwYWRkaW5nPSIxMGRwIj4NCg0KICAgICAgICAgICAgPFRleHRWaWV3DQogICAgICAgICAgICAgICAgYW5kcm9pZDppZD0iQCtpZC90dl9zdGF0dXNfdGl0bGUiDQogICAgICAgICAgICAgICAgYW5kcm9pZDpsYXlvdXRfd2lkdGg9IndyYXBfY29udGVudCINCiAgICAgICAgICAgICAgICBhbmRyb2lkOmxheW91dF9oZWlnaHQ9IndyYXBfY29udGVudCINCiAgICAgICAgICAgICAgICBhbmRyb2lkOnRleHRDb2xvcj0iQGNvbG9yL3dpZGdldF90ZXh0X3ByaW1hcnkiDQogICAgICAgICAgICAgICAgYW5kcm9pZDp0ZXh0U2l6ZT0iMTVkcCINCiAgICAgICAgICAgICAgICBhbmRyb2lkOnRleHRTdHlsZT0iYm9sZCIgLz4NCg0KICAgICAgICAgICAgPFRleHRWaWV3DQogICAgICAgICAgICAgICAgYW5kcm9pZDppZD0iQCtpZC90dl9zdGF0dXNfbXNnIg0KICAgICAgICAgICAgICAgIGFuZHJvaWQ6bGF5b3V0X3dpZHRoPSJ3cmFwX2NvbnRlbnQiDQogICAgICAgICAgICAgICAgYW5kcm9pZDpsYXlvdXRfaGVpZ2h0PSJ3cmFwX2NvbnRlbnQiDQogICAgICAgICAgICAgICAgYW5kcm9pZDpsYXlvdXRfbWFyZ2luVG9wPSI0ZHAiDQogICAgICAgICAgICAgICAgYW5kcm9pZDp0ZXh0Q29sb3I9IkBjb2xvci93aWRnZXRfdGV4dF9zZWNvbmRhcnkiDQogICAgICAgICAgICAgICAgYW5kcm9pZDp0ZXh0U2l6ZT0iMTFkcCINCiAgICAgICAgICAgICAgICBhbmRyb2lkOnZpc2liaWxpdHk9ImdvbmUiIC8+DQogICAgICAgIDwvTGluZWFyTGF5b3V0Pg0KICAgIDwvRnJhbWVMYXlvdXQ+DQoNCjwvRnJhbWVMYXlvdXQ+
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- 实际课程列表（有课时显示） -->
+    <StackView
+        android:id="@+id/stack_view"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:loopViews="true" />
+
+    <!-- 状态视图：无课 / 假期中（无课时显示） -->
+    <FrameLayout
+        android:id="@+id/container_status"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="gone">
+
+        <ImageView
+            android:id="@+id/status_bg_image"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:src="@drawable/widget_bg_rounded" />
+
+        <!-- 居中的提示文本内容 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="10dp">
+
+            <TextView
+                android:id="@+id/tv_status_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/widget_text_primary"
+                android:textSize="15dp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tv_status_msg"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:textColor="@color/widget_text_secondary"
+                android:textSize="11dp"
+                android:visibility="gone" />
+        </LinearLayout>
+    </FrameLayout>
+
+</FrameLayout>

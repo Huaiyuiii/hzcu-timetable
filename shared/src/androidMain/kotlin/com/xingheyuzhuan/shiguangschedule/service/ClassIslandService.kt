@@ -1,1 +1,234 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnNlcnZpY2UNCg0KaW1wb3J0IGFuZHJvaWQuYXBwLk5vdGlmaWNhdGlvbg0KaW1wb3J0IGFuZHJvaWQuYXBwLlBlbmRpbmdJbnRlbnQNCmltcG9ydCBhbmRyb2lkLmFwcC5Ob3RpZmljYXRpb25DaGFubmVsDQppbXBvcnQgYW5kcm9pZC5hcHAuTm90aWZpY2F0aW9uTWFuYWdlcg0KaW1wb3J0IGFuZHJvaWQuYXBwLlNlcnZpY2UNCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ29udGV4dA0KaW1wb3J0IGFuZHJvaWQuY29udGVudC5JbnRlbnQNCmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLkNvbG9yDQppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5kcmF3YWJsZS5HcmFkaWVudERyYXdhYmxlDQppbXBvcnQgYW5kcm9pZC5vcy5CdWlsZA0KaW1wb3J0IGFuZHJvaWQub3MuSGFuZGxlcg0KaW1wb3J0IGFuZHJvaWQub3MuSUJpbmRlcg0KaW1wb3J0IGFuZHJvaWQub3MuTG9vcGVyDQppbXBvcnQgYW5kcm9pZC5wcm92aWRlci5TZXR0aW5ncw0KaW1wb3J0IGFuZHJvaWQudXRpbC5UeXBlZFZhbHVlDQppbXBvcnQgYW5kcm9pZC52aWV3LkdyYXZpdHkNCmltcG9ydCBhbmRyb2lkLnZpZXcuVmlldw0KaW1wb3J0IGFuZHJvaWQudmlldy5XaW5kb3dNYW5hZ2VyDQppbXBvcnQgYW5kcm9pZC53aWRnZXQuTGluZWFyTGF5b3V0DQppbXBvcnQgYW5kcm9pZC53aWRnZXQuVGV4dFZpZXcNCg0KLyoqDQogKiDor77liY3jgIzngbXliqjlspvjgI3mj5DphpLvvJrlnKjlsY/luZXpobbpg6jkuK3pl7TlvLnkuIDpopfpu5HoibLog7blm4rvvIzmmL7npLror77nqIvkuI7lgJLorqHml7bvvIzlh6Dnp5LlkI7oh6rliqjmtojlpLHjgIINCiAqDQogKiDpnIDopoHmgqzmta7nqpfmnYPpmZDvvIhTWVNURU1fQUxFUlRfV0lORE9X77yJ44CC5rKh5o6I5p2D5pe26Z2Z6buY6Lez6L+H77yM5pmu6YCa6YCa55+l54Wn5pen44CCDQogKi8NCmNsYXNzIENsYXNzSXNsYW5kU2VydmljZSA6IFNlcnZpY2UoKSB7DQoNCiAgICBjb21wYW5pb24gb2JqZWN0IHsNCiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgQ0hBTk5FTF9JRCA9ICJjbGFzc19pc2xhbmQiDQogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIEZPUkVHUk9VTkRfSUQgPSA4MDIxDQogICAgICAgIGNvbnN0IHZhbCBFWFRSQV9USVRMRSA9ICJpc2xhbmRfdGl0bGUiDQogICAgICAgIGNvbnN0IHZhbCBFWFRSQV9TVUJUSVRMRSA9ICJpc2xhbmRfc3VidGl0bGUiDQogICAgICAgIGNvbnN0IHZhbCBFWFRSQV9IT0xEX01TID0gImlzbGFuZF9ob2xkX21zIg0KDQogICAgICAgIC8qKiDmgqzmta7nqpfmnYPpmZDmmK/lkKblt7LmjojkuojjgIIgKi8NCiAgICAgICAgZnVuIGNhblNob3coY29udGV4dDogQ29udGV4dCk6IEJvb2xlYW4gPQ0KICAgICAgICAgICAgU2V0dGluZ3MuY2FuRHJhd092ZXJsYXlzKGNvbnRleHQpDQoNCiAgICAgICAgZnVuIHN0YXJ0KGNvbnRleHQ6IENvbnRleHQsIHRpdGxlOiBTdHJpbmcsIHN1YnRpdGxlOiBTdHJpbmcsIGhvbGRNczogTG9uZyA9IDkwMDBMKSB7DQogICAgICAgICAgICB2YWwgaW50ZW50ID0gSW50ZW50KGNvbnRleHQsIENsYXNzSXNsYW5kU2VydmljZTo6Y2xhc3MuamF2YSkuYXBwbHkgew0KICAgICAgICAgICAgICAgIHB1dEV4dHJhKEVYVFJBX1RJVExFLCB0aXRsZSkNCiAgICAgICAgICAgICAgICBwdXRFeHRyYShFWFRSQV9TVUJUSVRMRSwgc3VidGl0bGUpDQogICAgICAgICAgICAgICAgcHV0RXh0cmEoRVhUUkFfSE9MRF9NUywgaG9sZE1zKQ0KICAgICAgICAgICAgfQ0KICAgICAgICAgICAgcnVuQ2F0Y2hpbmcgew0KICAgICAgICAgICAgICAgIGlmIChCdWlsZC5WRVJTSU9OLlNES19JTlQgPj0gQnVpbGQuVkVSU0lPTl9DT0RFUy5PKSB7DQogICAgICAgICAgICAgICAgICAgIGNvbnRleHQuc3RhcnRGb3JlZ3JvdW5kU2VydmljZShpbnRlbnQpDQogICAgICAgICAgICAgICAgfSBlbHNlIHsNCiAgICAgICAgICAgICAgICAgICAgY29udGV4dC5zdGFydFNlcnZpY2UoaW50ZW50KQ0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KICAgIH0NCg0KICAgIHByaXZhdGUgdmFyIHZpZXc6IFZpZXc/ID0gbnVsbA0KICAgIHByaXZhdGUgdmFsIGhhbmRsZXIgPSBIYW5kbGVyKExvb3Blci5nZXRNYWluTG9vcGVyKCkpDQogICAgcHJpdmF0ZSB2YWwgZGlzbWlzcyA9IFJ1bm5hYmxlIHsgZmluaXNoU2VsZigpIH0NCg0KICAgIG92ZXJyaWRlIGZ1biBvbkJpbmQoaW50ZW50OiBJbnRlbnQ/KTogSUJpbmRlcj8gPSBudWxsDQoNCiAgICBvdmVycmlkZSBmdW4gb25TdGFydENvbW1hbmQoaW50ZW50OiBJbnRlbnQ/LCBmbGFnczogSW50LCBzdGFydElkOiBJbnQpOiBJbnQgew0KICAgICAgICBzdGFydEFzRm9yZWdyb3VuZCgpDQogICAgICAgIHZhbCB0aXRsZSA9IGludGVudD8uZ2V0U3RyaW5nRXh0cmEoRVhUUkFfVElUTEUpLm9yRW1wdHkoKQ0KICAgICAgICB2YWwgc3VidGl0bGUgPSBpbnRlbnQ/LmdldFN0cmluZ0V4dHJhKEVYVFJBX1NVQlRJVExFKS5vckVtcHR5KCkNCiAgICAgICAgdmFsIGhvbGQgPSBpbnRlbnQ/LmdldExvbmdFeHRyYShFWFRSQV9IT0xEX01TLCA5MDAwTCkgPzogOTAwMEwNCiAgICAgICAgc2hvd0lzbGFuZCh0aXRsZSwgc3VidGl0bGUsIGhvbGQpDQogICAgICAgIHJldHVybiBTVEFSVF9OT1RfU1RJQ0tZDQogICAgfQ0KDQogICAgLyoqIOWJjeWPsOacjeWKoeaJjeWFgeiuuOWcqOWQjuWPsOWQr+WKqO+8jOmAmuefpeacrOi6q+WwvemHj+S9juiwg+OAgiAqLw0KICAgIHByaXZhdGUgZnVuIHN0YXJ0QXNGb3JlZ3JvdW5kKCkgew0KICAgICAgICB2YWwgbm0gPSBnZXRTeXN0ZW1TZXJ2aWNlKENvbnRleHQuTk9USUZJQ0FUSU9OX1NFUlZJQ0UpIGFzIE5vdGlmaWNhdGlvbk1hbmFnZXINCiAgICAgICAgaWYgKEJ1aWxkLlZFUlNJT04uU0RLX0lOVCA+PSBCdWlsZC5WRVJTSU9OX0NPREVTLk8pIHsNCiAgICAgICAgICAgIHZhbCBjaGFubmVsID0gTm90aWZpY2F0aW9uQ2hhbm5lbCgNCiAgICAgICAgICAgICAgICBDSEFOTkVMX0lELCAi6K++5YmN54G15Yqo5bKbIiwgTm90aWZpY2F0aW9uTWFuYWdlci5JTVBPUlRBTkNFX01JTg0KICAgICAgICAgICAgKS5hcHBseSB7IHNldFNob3dCYWRnZShmYWxzZSkgfQ0KICAgICAgICAgICAgbm0uY3JlYXRlTm90aWZpY2F0aW9uQ2hhbm5lbChjaGFubmVsKQ0KICAgICAgICB9DQogICAgICAgIHZhbCBncmFudGVkID0gY2FuU2hvdyh0aGlzKQ0KICAgICAgICB2YWwgYnVpbGRlciA9IGlmIChCdWlsZC5WRVJTSU9OLlNES19JTlQgPj0gQnVpbGQuVkVSU0lPTl9DT0RFUy5PKSB7DQogICAgICAgICAgICBOb3RpZmljYXRpb24uQnVpbGRlcih0aGlzLCBDSEFOTkVMX0lEKQ0KICAgICAgICB9IGVsc2Ugew0KICAgICAgICAgICAgQFN1cHByZXNzKCJERVBSRUNBVElPTiIpIE5vdGlmaWNhdGlvbi5CdWlsZGVyKHRoaXMpDQogICAgICAgIH0NCiAgICAgICAgdmFsIG5vdGlmaWNhdGlvbiA9IGJ1aWxkZXINCiAgICAgICAgICAgIC5zZXRDb250ZW50VGl0bGUoaWYgKGdyYW50ZWQpICLor77liY3mj5DphpIiIGVsc2UgIuivvuWJjeaPkOmGku+8iOeBteWKqOWym+acquW8gOWQr++8iSIpDQogICAgICAgICAgICAuc2V0Q29udGVudFRleHQoaWYgKGdyYW50ZWQpICLmraPlnKjmmL7npLrngbXliqjlspsiIGVsc2UgIueCuei/memHjOW8gOWQr+aCrOa1rueql+adg+mZkO+8jOaJjeiDveaYvuekuueBteWKqOWymyIpDQogICAgICAgICAgICAuc2V0U21hbGxJY29uKGFuZHJvaWQuUi5kcmF3YWJsZS5pY19kaWFsb2dfaW5mbykNCiAgICAgICAgICAgIC5zZXRPbmdvaW5nKHRydWUpDQogICAgICAgICAgICAuc2V0Q29udGVudEludGVudCgNCiAgICAgICAgICAgICAgICBQZW5kaW5nSW50ZW50LmdldEFjdGl2aXR5KA0KICAgICAgICAgICAgICAgICAgICB0aGlzLA0KICAgICAgICAgICAgICAgICAgICAwLA0KICAgICAgICAgICAgICAgICAgICBpZiAoZ3JhbnRlZCkgSW50ZW50KHRoaXMsIGFuZHJvaWQuYXBwLkFjdGl2aXR5OjpjbGFzcy5qYXZhKQ0KICAgICAgICAgICAgICAgICAgICBlbHNlIEludGVudCgNCiAgICAgICAgICAgICAgICAgICAgICAgIFNldHRpbmdzLkFDVElPTl9NQU5BR0VfT1ZFUkxBWV9QRVJNSVNTSU9OLA0KICAgICAgICAgICAgICAgICAgICAgICAgYW5kcm9pZC5uZXQuVXJpLnBhcnNlKCJwYWNrYWdlOiRwYWNrYWdlTmFtZSIpDQogICAgICAgICAgICAgICAgICAgICksDQogICAgICAgICAgICAgICAgICAgIFBlbmRpbmdJbnRlbnQuRkxBR19JTU1VVEFCTEUgb3IgUGVuZGluZ0ludGVudC5GTEFHX1VQREFURV9DVVJSRU5UDQogICAgICAgICAgICAgICAgKQ0KICAgICAgICAgICAgKQ0KICAgICAgICAgICAgLmFwcGx5IHsNCiAgICAgICAgICAgICAgICBpZiAoQnVpbGQuVkVSU0lPTi5TREtfSU5UID49IEJ1aWxkLlZFUlNJT05fQ09ERVMuTykgew0KICAgICAgICAgICAgICAgICAgICBzZXRWaWJyYXRlKGxvbmdBcnJheU9mKDAsIDkwLCA2MCwgOTApKQ0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgIH0NCiAgICAgICAgICAgIC5idWlsZCgpDQogICAgICAgIHJ1bkNhdGNoaW5nIHsgc3RhcnRGb3JlZ3JvdW5kKEZPUkVHUk9VTkRfSUQsIG5vdGlmaWNhdGlvbikgfQ0KICAgIH0NCg0KICAgIHByaXZhdGUgZnVuIGRwKHZhbHVlOiBJbnQpOiBJbnQgPQ0KICAgICAgICBUeXBlZFZhbHVlLmFwcGx5RGltZW5zaW9uKFR5cGVkVmFsdWUuQ09NUExFWF9VTklUX0RJUCwgdmFsdWUudG9GbG9hdCgpLCByZXNvdXJjZXMuZGlzcGxheU1ldHJpY3MpLnRvSW50KCkNCg0KICAgIHByaXZhdGUgZnVuIHNob3dJc2xhbmQodGl0bGU6IFN0cmluZywgc3VidGl0bGU6IFN0cmluZywgaG9sZE1zOiBMb25nKSB7DQogICAgICAgIHZpYnJhdGUoKQ0KICAgICAgICBpZiAoIWNhblNob3codGhpcykpIHsNCiAgICAgICAgICAgIC8vIOayoeaCrOa1rueql+adg+mZkO+8muS/neeVmemCo+adoeaPkOekuumAmuefpe+8jOiuqeeUqOaIt+iHquW3seWOu+W8gO+8m+WQjOaXtumch+WKqOaPkOmGkuW3suWIsOeCuQ0KICAgICAgICAgICAgaGFuZGxlci5wb3N0RGVsYXllZCh7IHN0b3BTZWxmKCkgfSwgaG9sZE1zKQ0KICAgICAgICAgICAgcmV0dXJuDQogICAgICAgIH0NCiAgICAgICAgdmFsIHdtID0gZ2V0U3lzdGVtU2VydmljZShDb250ZXh0LldJTkRPV19TRVJWSUNFKSBhcyBXaW5kb3dNYW5hZ2VyDQoNCiAgICAgICAgdmFsIHBpbGwgPSBMaW5lYXJMYXlvdXQodGhpcykuYXBwbHkgew0KICAgICAgICAgICAgb3JpZW50YXRpb24gPSBMaW5lYXJMYXlvdXQuSE9SSVpPTlRBTA0KICAgICAgICAgICAgZ3Jhdml0eSA9IEdyYXZpdHkuQ0VOVEVSX1ZFUlRJQ0FMDQogICAgICAgICAgICBzZXRQYWRkaW5nKGRwKDE4KSwgZHAoMTApLCBkcCgxOCksIGRwKDEwKSkNCiAgICAgICAgICAgIGJhY2tncm91bmQgPSBHcmFkaWVudERyYXdhYmxlKCkuYXBwbHkgew0KICAgICAgICAgICAgICAgIGNvcm5lclJhZGl1cyA9IGRwKDI4KS50b0Zsb2F0KCkNCiAgICAgICAgICAgICAgICBzZXRDb2xvcihDb2xvci5wYXJzZUNvbG9yKCIjMEIwQjBCIikpDQogICAgICAgICAgICB9DQogICAgICAgIH0NCg0KICAgICAgICB2YWwgZG90ID0gVGV4dFZpZXcodGhpcykuYXBwbHkgew0KICAgICAgICAgICAgdGV4dCA9ICLil48iDQogICAgICAgICAgICBzZXRUZXh0Q29sb3IoQ29sb3IucGFyc2VDb2xvcigiIzdDRTM4QiIpKQ0KICAgICAgICAgICAgc2V0VGV4dFNpemUoVHlwZWRWYWx1ZS5DT01QTEVYX1VOSVRfU1AsIDEyZikNCiAgICAgICAgfQ0KDQogICAgICAgIHZhbCB0ZXh0cyA9IExpbmVhckxheW91dCh0aGlzKS5hcHBseSB7DQogICAgICAgICAgICBvcmllbnRhdGlvbiA9IExpbmVhckxheW91dC5WRVJUSUNBTA0KICAgICAgICAgICAgc2V0UGFkZGluZyhkcCgxMCksIDAsIDAsIDApDQogICAgICAgIH0NCiAgICAgICAgdGV4dHMuYWRkVmlldyhUZXh0Vmlldyh0aGlzKS5hcHBseSB7DQogICAgICAgICAgICB0ZXh0ID0gdGl0bGUNCiAgICAgICAgICAgIHNldFRleHRDb2xvcihDb2xvci5XSElURSkNCiAgICAgICAgICAgIHNldFRleHRTaXplKFR5cGVkVmFsdWUuQ09NUExFWF9VTklUX1NQLCAxNGYpDQogICAgICAgICAgICBtYXhMaW5lcyA9IDENCiAgICAgICAgfSkNCiAgICAgICAgaWYgKHN1YnRpdGxlLmlzTm90QmxhbmsoKSkgew0KICAgICAgICAgICAgdGV4dHMuYWRkVmlldyhUZXh0Vmlldyh0aGlzKS5hcHBseSB7DQogICAgICAgICAgICAgICAgdGV4dCA9IHN1YnRpdGxlDQogICAgICAgICAgICAgICAgc2V0VGV4dENvbG9yKENvbG9yLnBhcnNlQ29sb3IoIiNCOUMyQkQiKSkNCiAgICAgICAgICAgICAgICBzZXRUZXh0U2l6ZShUeXBlZFZhbHVlLkNPTVBMRVhfVU5JVF9TUCwgMTFmKQ0KICAgICAgICAgICAgICAgIG1heExpbmVzID0gMQ0KICAgICAgICAgICAgfSkNCiAgICAgICAgfQ0KDQogICAgICAgIHBpbGwuYWRkVmlldyhkb3QpDQogICAgICAgIHBpbGwuYWRkVmlldyh0ZXh0cykNCiAgICAgICAgcGlsbC5zZXRPbkNsaWNrTGlzdGVuZXIgeyBmaW5pc2hTZWxmKCkgfQ0KDQogICAgICAgIHZhbCBwYXJhbXMgPSBXaW5kb3dNYW5hZ2VyLkxheW91dFBhcmFtcygNCiAgICAgICAgICAgIFdpbmRvd01hbmFnZXIuTGF5b3V0UGFyYW1zLldSQVBfQ09OVEVOVCwNCiAgICAgICAgICAgIFdpbmRvd01hbmFnZXIuTGF5b3V0UGFyYW1zLldSQVBfQ09OVEVOVCwNCiAgICAgICAgICAgIGlmIChCdWlsZC5WRVJTSU9OLlNES19JTlQgPj0gQnVpbGQuVkVSU0lPTl9DT0RFUy5PKQ0KICAgICAgICAgICAgICAgIFdpbmRvd01hbmFnZXIuTGF5b3V0UGFyYW1zLlRZUEVfQVBQTElDQVRJT05fT1ZFUkxBWQ0KICAgICAgICAgICAgZWxzZQ0KICAgICAgICAgICAgICAgIEBTdXBwcmVzcygiREVQUkVDQVRJT04iKSBXaW5kb3dNYW5hZ2VyLkxheW91dFBhcmFtcy5UWVBFX1BIT05FLA0KICAgICAgICAgICAgV2luZG93TWFuYWdlci5MYXlvdXRQYXJhbXMuRkxBR19OT1RfRk9DVVNBQkxFIG9yDQogICAgICAgICAgICAgICAgV2luZG93TWFuYWdlci5MYXlvdXRQYXJhbXMuRkxBR19OT1RfVE9VQ0hfTU9EQUwgb3INCiAgICAgICAgICAgICAgICBXaW5kb3dNYW5hZ2VyLkxheW91dFBhcmFtcy5GTEFHX0xBWU9VVF9OT19MSU1JVFMsDQogICAgICAgICAgICBhbmRyb2lkLmdyYXBoaWNzLlBpeGVsRm9ybWF0LlRSQU5TTFVDRU5UDQogICAgICAgICkuYXBwbHkgew0KICAgICAgICAgICAgZ3Jhdml0eSA9IEdyYXZpdHkuVE9QIG9yIEdyYXZpdHkuQ0VOVEVSX0hPUklaT05UQUwNCiAgICAgICAgICAgIHkgPSBkcCg1OCkNCiAgICAgICAgfQ0KDQogICAgICAgIHJ1bkNhdGNoaW5nIHsgd20uYWRkVmlldyhwaWxsLCBwYXJhbXMpIH0NCiAgICAgICAgICAgIC5vblN1Y2Nlc3Mgew0KICAgICAgICAgICAgICAgIHZpZXcgPSBwaWxsDQogICAgICAgICAgICAgICAgLy8g5LuOIC02MGRwIOa7keWFpeWIsOmhtumDqA0KICAgICAgICAgICAgICAgIHBpbGwudHJhbnNsYXRpb25ZID0gLWRwKDYwKS50b0Zsb2F0KCkNCiAgICAgICAgICAgICAgICBwaWxsLmFscGhhID0gMGYNCiAgICAgICAgICAgICAgICBwaWxsLmFuaW1hdGUoKS50cmFuc2xhdGlvblkoMGYpLmFscGhhKDFmKS5zZXREdXJhdGlvbigyNDBMKS5zdGFydCgpDQogICAgICAgICAgICAgICAgaGFuZGxlci5wb3N0RGVsYXllZChkaXNtaXNzLCBob2xkTXMpDQogICAgICAgICAgICB9DQogICAgICAgICAgICAub25GYWlsdXJlIHsgc3RvcFNlbGYoKSB9DQogICAgfQ0KDQogICAgLyoqIOivvuWJjeaPkOmGkueahOinpuinieWPjemmiO+8muS4pOefreS4gOmVv++8jOiDveaEn+inieWIsOS9huS4jeWQteOAgiAqLw0KICAgIHByaXZhdGUgZnVuIHZpYnJhdGUoKSB7DQogICAgICAgIHJ1bkNhdGNoaW5nIHsNCiAgICAgICAgICAgIHZhbCB2aWJyYXRvciA9IGlmIChCdWlsZC5WRVJTSU9OLlNES19JTlQgPj0gQnVpbGQuVkVSU0lPTl9DT0RFUy5TKSB7DQogICAgICAgICAgICAgICAgdmFsIG1hbmFnZXIgPSBnZXRTeXN0ZW1TZXJ2aWNlKENvbnRleHQuVklCUkFUT1JfTUFOQUdFUl9TRVJWSUNFKSBhcyBhbmRyb2lkLm9zLlZpYnJhdG9yTWFuYWdlcg0KICAgICAgICAgICAgICAgIG1hbmFnZXIuZGVmYXVsdFZpYnJhdG9yDQogICAgICAgICAgICB9IGVsc2Ugew0KICAgICAgICAgICAgICAgIEBTdXBwcmVzcygiREVQUkVDQVRJT04iKQ0KICAgICAgICAgICAgICAgIGdldFN5c3RlbVNlcnZpY2UoQ29udGV4dC5WSUJSQVRPUl9TRVJWSUNFKSBhcyBhbmRyb2lkLm9zLlZpYnJhdG9yDQogICAgICAgICAgICB9DQogICAgICAgICAgICBpZiAoIXZpYnJhdG9yLmhhc1ZpYnJhdG9yKCkpIHJldHVybg0KICAgICAgICAgICAgaWYgKEJ1aWxkLlZFUlNJT04uU0RLX0lOVCA+PSBCdWlsZC5WRVJTSU9OX0NPREVTLk8pIHsNCiAgICAgICAgICAgICAgICB2aWJyYXRvci52aWJyYXRlKA0KICAgICAgICAgICAgICAgICAgICBhbmRyb2lkLm9zLlZpYnJhdGlvbkVmZmVjdC5jcmVhdGVXYXZlZm9ybShsb25nQXJyYXlPZigwLCAxMTAsIDcwLCAxMTAsIDcwLCAyMjApLCAtMSkNCiAgICAgICAgICAgICAgICApDQogICAgICAgICAgICB9IGVsc2Ugew0KICAgICAgICAgICAgICAgIEBTdXBwcmVzcygiREVQUkVDQVRJT04iKQ0KICAgICAgICAgICAgICAgIHZpYnJhdG9yLnZpYnJhdGUobG9uZ0FycmF5T2YoMCwgMTEwLCA3MCwgMTEwLCA3MCwgMjIwKSwgLTEpDQogICAgICAgICAgICB9DQogICAgICAgIH0NCiAgICB9DQoNCiAgICBwcml2YXRlIGZ1biBmaW5pc2hTZWxmKCkgew0KICAgICAgICBoYW5kbGVyLnJlbW92ZUNhbGxiYWNrcyhkaXNtaXNzKQ0KICAgICAgICB2aWV3Py5sZXQgeyB2IC0+DQogICAgICAgICAgICB2YWwgd20gPSBnZXRTeXN0ZW1TZXJ2aWNlKENvbnRleHQuV0lORE9XX1NFUlZJQ0UpIGFzIFdpbmRvd01hbmFnZXINCiAgICAgICAgICAgIHJ1bkNhdGNoaW5nIHsgd20ucmVtb3ZlVmlldyh2KSB9DQogICAgICAgIH0NCiAgICAgICAgdmlldyA9IG51bGwNCiAgICAgICAgc3RvcFNlbGYoKQ0KICAgIH0NCg0KICAgIG92ZXJyaWRlIGZ1biBvbkRlc3Ryb3koKSB7DQogICAgICAgIGhhbmRsZXIucmVtb3ZlQ2FsbGJhY2tzKGRpc21pc3MpDQogICAgICAgIHZpZXc/LmxldCB7IHYgLT4NCiAgICAgICAgICAgIHZhbCB3bSA9IGdldFN5c3RlbVNlcnZpY2UoQ29udGV4dC5XSU5ET1dfU0VSVklDRSkgYXMgV2luZG93TWFuYWdlcg0KICAgICAgICAgICAgcnVuQ2F0Y2hpbmcgeyB3bS5yZW1vdmVWaWV3KHYpIH0NCiAgICAgICAgfQ0KICAgICAgICB2aWV3ID0gbnVsbA0KICAgICAgICBzdXBlci5vbkRlc3Ryb3koKQ0KICAgIH0NCn0NCg==
+package com.xingheyuzhuan.shiguangschedule.service
+
+import android.app.Notification
+import android.app.PendingIntent
+import android.app.NotificationChannel
+import android.app.NotificationManager
+import android.app.Service
+import android.content.Context
+import android.content.Intent
+import android.graphics.Color
+import android.graphics.drawable.GradientDrawable
+import android.os.Build
+import android.os.Handler
+import android.os.IBinder
+import android.os.Looper
+import android.provider.Settings
+import android.util.TypedValue
+import android.view.Gravity
+import android.view.View
+import android.view.WindowManager
+import android.widget.LinearLayout
+import android.widget.TextView
+
+/**
+ * 课前「灵动岛」提醒：在屏幕顶部中间弹一颗黑色胶囊，显示课程与倒计时，几秒后自动消失。
+ *
+ * 需要悬浮窗权限（SYSTEM_ALERT_WINDOW）。没授权时静默跳过，普通通知照旧。
+ */
+class ClassIslandService : Service() {
+
+    companion object {
+        private const val CHANNEL_ID = "class_island"
+        private const val FOREGROUND_ID = 8021
+        const val EXTRA_TITLE = "island_title"
+        const val EXTRA_SUBTITLE = "island_subtitle"
+        const val EXTRA_HOLD_MS = "island_hold_ms"
+
+        /** 悬浮窗权限是否已授予。 */
+        fun canShow(context: Context): Boolean =
+            Settings.canDrawOverlays(context)
+
+        fun start(context: Context, title: String, subtitle: String, holdMs: Long = 9000L) {
+            val intent = Intent(context, ClassIslandService::class.java).apply {
+                putExtra(EXTRA_TITLE, title)
+                putExtra(EXTRA_SUBTITLE, subtitle)
+                putExtra(EXTRA_HOLD_MS, holdMs)
+            }
+            runCatching {
+                if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+                    context.startForegroundService(intent)
+                } else {
+                    context.startService(intent)
+                }
+            }
+        }
+    }
+
+    private var view: View? = null
+    private val handler = Handler(Looper.getMainLooper())
+    private val dismiss = Runnable { finishSelf() }
+
+    override fun onBind(intent: Intent?): IBinder? = null
+
+    override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
+        startAsForeground()
+        val title = intent?.getStringExtra(EXTRA_TITLE).orEmpty()
+        val subtitle = intent?.getStringExtra(EXTRA_SUBTITLE).orEmpty()
+        val hold = intent?.getLongExtra(EXTRA_HOLD_MS, 9000L) ?: 9000L
+        showIsland(title, subtitle, hold)
+        return START_NOT_STICKY
+    }
+
+    /** 前台服务才允许在后台启动，通知本身尽量低调。 */
+    private fun startAsForeground() {
+        val nm = getSystemService(Context.NOTIFICATION_SERVICE) as NotificationManager
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+            val channel = NotificationChannel(
+                CHANNEL_ID, "课前灵动岛", NotificationManager.IMPORTANCE_MIN
+            ).apply { setShowBadge(false) }
+            nm.createNotificationChannel(channel)
+        }
+        val granted = canShow(this)
+        val builder = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+            Notification.Builder(this, CHANNEL_ID)
+        } else {
+            @Suppress("DEPRECATION") Notification.Builder(this)
+        }
+        val notification = builder
+            .setContentTitle(if (granted) "课前提醒" else "课前提醒（灵动岛未开启）")
+            .setContentText(if (granted) "正在显示灵动岛" else "点这里开启悬浮窗权限，才能显示灵动岛")
+            .setSmallIcon(android.R.drawable.ic_dialog_info)
+            .setOngoing(true)
+            .setContentIntent(
+                PendingIntent.getActivity(
+                    this,
+                    0,
+                    if (granted) Intent(this, android.app.Activity::class.java)
+                    else Intent(
+                        Settings.ACTION_MANAGE_OVERLAY_PERMISSION,
+                        android.net.Uri.parse("package:$packageName")
+                    ),
+                    PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT
+                )
+            )
+            .apply {
+                if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+                    setVibrate(longArrayOf(0, 90, 60, 90))
+                }
+            }
+            .build()
+        runCatching { startForeground(FOREGROUND_ID, notification) }
+    }
+
+    private fun dp(value: Int): Int =
+        TypedValue.applyDimension(TypedValue.COMPLEX_UNIT_DIP, value.toFloat(), resources.displayMetrics).toInt()
+
+    private fun showIsland(title: String, subtitle: String, holdMs: Long) {
+        vibrate()
+        if (!canShow(this)) {
+            // 没悬浮窗权限：保留那条提示通知，让用户自己去开；同时震动提醒已到点
+            handler.postDelayed({ stopSelf() }, holdMs)
+            return
+        }
+        val wm = getSystemService(Context.WINDOW_SERVICE) as WindowManager
+
+        val pill = LinearLayout(this).apply {
+            orientation = LinearLayout.HORIZONTAL
+            gravity = Gravity.CENTER_VERTICAL
+            setPadding(dp(18), dp(10), dp(18), dp(10))
+            background = GradientDrawable().apply {
+                cornerRadius = dp(28).toFloat()
+                setColor(Color.parseColor("#0B0B0B"))
+            }
+        }
+
+        val dot = TextView(this).apply {
+            text = "●"
+            setTextColor(Color.parseColor("#7CE38B"))
+            setTextSize(TypedValue.COMPLEX_UNIT_SP, 12f)
+        }
+
+        val texts = LinearLayout(this).apply {
+            orientation = LinearLayout.VERTICAL
+            setPadding(dp(10), 0, 0, 0)
+        }
+        texts.addView(TextView(this).apply {
+            text = title
+            setTextColor(Color.WHITE)
+            setTextSize(TypedValue.COMPLEX_UNIT_SP, 14f)
+            maxLines = 1
+        })
+        if (subtitle.isNotBlank()) {
+            texts.addView(TextView(this).apply {
+                text = subtitle
+                setTextColor(Color.parseColor("#B9C2BD"))
+                setTextSize(TypedValue.COMPLEX_UNIT_SP, 11f)
+                maxLines = 1
+            })
+        }
+
+        pill.addView(dot)
+        pill.addView(texts)
+        pill.setOnClickListener { finishSelf() }
+
+        val params = WindowManager.LayoutParams(
+            WindowManager.LayoutParams.WRAP_CONTENT,
+            WindowManager.LayoutParams.WRAP_CONTENT,
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O)
+                WindowManager.LayoutParams.TYPE_APPLICATION_OVERLAY
+            else
+                @Suppress("DEPRECATION") WindowManager.LayoutParams.TYPE_PHONE,
+            WindowManager.LayoutParams.FLAG_NOT_FOCUSABLE or
+                WindowManager.LayoutParams.FLAG_NOT_TOUCH_MODAL or
+                WindowManager.LayoutParams.FLAG_LAYOUT_NO_LIMITS,
+            android.graphics.PixelFormat.TRANSLUCENT
+        ).apply {
+            gravity = Gravity.TOP or Gravity.CENTER_HORIZONTAL
+            y = dp(58)
+        }
+
+        runCatching { wm.addView(pill, params) }
+            .onSuccess {
+                view = pill
+                // 从 -60dp 滑入到顶部
+                pill.translationY = -dp(60).toFloat()
+                pill.alpha = 0f
+                pill.animate().translationY(0f).alpha(1f).setDuration(240L).start()
+                handler.postDelayed(dismiss, holdMs)
+            }
+            .onFailure { stopSelf() }
+    }
+
+    /** 课前提醒的触觉反馈：两短一长，能感觉到但不吵。 */
+    private fun vibrate() {
+        runCatching {
+            val vibrator = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
+                val manager = getSystemService(Context.VIBRATOR_MANAGER_SERVICE) as android.os.VibratorManager
+                manager.defaultVibrator
+            } else {
+                @Suppress("DEPRECATION")
+                getSystemService(Context.VIBRATOR_SERVICE) as android.os.Vibrator
+            }
+            if (!vibrator.hasVibrator()) return
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+                vibrator.vibrate(
+                    android.os.VibrationEffect.createWaveform(longArrayOf(0, 110, 70, 110, 70, 220), -1)
+                )
+            } else {
+                @Suppress("DEPRECATION")
+                vibrator.vibrate(longArrayOf(0, 110, 70, 110, 70, 220), -1)
+            }
+        }
+    }
+
+    private fun finishSelf() {
+        handler.removeCallbacks(dismiss)
+        view?.let { v ->
+            val wm = getSystemService(Context.WINDOW_SERVICE) as WindowManager
+            runCatching { wm.removeView(v) }
+        }
+        view = null
+        stopSelf()
+    }
+
+    override fun onDestroy() {
+        handler.removeCallbacks(dismiss)
+        view?.let { v ->
+            val wm = getSystemService(Context.WINDOW_SERVICE) as WindowManager
+            runCatching { wm.removeView(v) }
+        }
+        view = null
+        super.onDestroy()
+    }
+}

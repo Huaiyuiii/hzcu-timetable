@@ -1,1 +1,34 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEuY2FtcHVzLmRldmljZQ0KDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUucmVtZW1iZXINCmltcG9ydCBqYXZhLnV0aWwucHJlZnMuUHJlZmVyZW5jZXMNCg0KcHJpdmF0ZSBjbGFzcyBEZXNrdG9wQ3JlZGVudGlhbFN0b3JlIDogQ2FtcHVzQ3JlZGVudGlhbFN0b3JlIHsNCg0KICAgIHByaXZhdGUgdmFsIHByZWZzOiBQcmVmZXJlbmNlcyA9IFByZWZlcmVuY2VzLnVzZXJSb290KCkubm9kZSgiY29tL3hpbmdoZXl1emh1YW4vYnJhdmUvY2FtcHVzIikNCg0KICAgIG92ZXJyaWRlIGZ1biByZWFkKHByb3ZpZGVyOiBTdHJpbmcpOiBNYXA8U3RyaW5nLCBTdHJpbmc+IHsNCiAgICAgICAgdmFsIHByZWZpeCA9ICIkcHJvdmlkZXIuIg0KICAgICAgICB2YWwga2V5cyA9IHJ1bkNhdGNoaW5nIHsgcHJlZnMua2V5cygpIH0uZ2V0T3JOdWxsKCkgPzogcmV0dXJuIGVtcHR5TWFwKCkNCiAgICAgICAgcmV0dXJuIGtleXMuZmlsdGVyIHsgaXQuc3RhcnRzV2l0aChwcmVmaXgpIH0uYXNzb2NpYXRlIHsga2V5IC0+DQogICAgICAgICAgICBrZXkucmVtb3ZlUHJlZml4KHByZWZpeCkgdG8gKHByZWZzLmdldChrZXksICIiKSA/OiAiIikNCiAgICAgICAgfQ0KICAgIH0NCg0KICAgIG92ZXJyaWRlIGZ1biB3cml0ZShwcm92aWRlcjogU3RyaW5nLCB2YWx1ZXM6IE1hcDxTdHJpbmcsIFN0cmluZz4pIHsNCiAgICAgICAgdmFsdWVzLmZvckVhY2ggeyAoa2V5LCB2YWx1ZSkgLT4gcHJlZnMucHV0KCIkcHJvdmlkZXIuJGtleSIsIHZhbHVlKSB9DQogICAgICAgIHJ1bkNhdGNoaW5nIHsgcHJlZnMuZmx1c2goKSB9DQogICAgfQ0KDQogICAgb3ZlcnJpZGUgZnVuIGNsZWFyKHByb3ZpZGVyOiBTdHJpbmcpIHsNCiAgICAgICAgdmFsIHByZWZpeCA9ICIkcHJvdmlkZXIuIg0KICAgICAgICB2YWwga2V5cyA9IHJ1bkNhdGNoaW5nIHsgcHJlZnMua2V5cygpIH0uZ2V0T3JOdWxsKCkgPzogcmV0dXJuDQogICAgICAgIGtleXMuZmlsdGVyIHsgaXQuc3RhcnRzV2l0aChwcmVmaXgpIH0uZm9yRWFjaCB7IHByZWZzLnJlbW92ZShpdCkgfQ0KICAgICAgICBydW5DYXRjaGluZyB7IHByZWZzLmZsdXNoKCkgfQ0KICAgIH0NCn0NCg0KQENvbXBvc2FibGUNCmludGVybmFsIGFjdHVhbCBmdW4gcmVtZW1iZXJDYW1wdXNDcmVkZW50aWFsU3RvcmUoKTogQ2FtcHVzQ3JlZGVudGlhbFN0b3JlID0NCiAgICByZW1lbWJlciB7IERlc2t0b3BDcmVkZW50aWFsU3RvcmUoKSB9DQo=
+package com.xingheyuzhuan.shiguangschedule.data.campus.device
+
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.remember
+import java.util.prefs.Preferences
+
+private class DesktopCredentialStore : CampusCredentialStore {
+
+    private val prefs: Preferences = Preferences.userRoot().node("com/xingheyuzhuan/brave/campus")
+
+    override fun read(provider: String): Map<String, String> {
+        val prefix = "$provider."
+        val keys = runCatching { prefs.keys() }.getOrNull() ?: return emptyMap()
+        return keys.filter { it.startsWith(prefix) }.associate { key ->
+            key.removePrefix(prefix) to (prefs.get(key, "") ?: "")
+        }
+    }
+
+    override fun write(provider: String, values: Map<String, String>) {
+        values.forEach { (key, value) -> prefs.put("$provider.$key", value) }
+        runCatching { prefs.flush() }
+    }
+
+    override fun clear(provider: String) {
+        val prefix = "$provider."
+        val keys = runCatching { prefs.keys() }.getOrNull() ?: return
+        keys.filter { it.startsWith(prefix) }.forEach { prefs.remove(it) }
+        runCatching { prefs.flush() }
+    }
+}
+
+@Composable
+internal actual fun rememberCampusCredentialStore(): CampusCredentialStore =
+    remember { DesktopCredentialStore() }

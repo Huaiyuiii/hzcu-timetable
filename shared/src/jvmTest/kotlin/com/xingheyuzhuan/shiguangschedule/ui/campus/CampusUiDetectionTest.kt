@@ -1,1 +1,61 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLmNhbXB1cw0KDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuTWF0ZXJpYWxUaGVtZQ0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudGVzdC5FeHBlcmltZW50YWxUZXN0QXBpDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS50ZXN0LmFzc2VydElzRGlzcGxheWVkDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS50ZXN0Lm9uTm9kZVdpdGhUYWcNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnRlc3Qub25Ob2RlV2l0aFRleHQNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnRlc3QucGVyZm9ybUNsaWNrDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS50ZXN0LnJ1bkNvbXBvc2VVaVRlc3QNCmltcG9ydCBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLmNhbXB1cy5kaWFnbm9zdGljLkNhbXB1c1VpVGVzdFRhZ3MNCmltcG9ydCBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLmNhbXB1cy5kaWFnbm9zdGljLlVpU2VsZkNoZWNrRGlhbG9nDQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS51aS5jYW1wdXMuc2VydmljZXMuU2VydmljZVNob3J0Y3V0c0NhcmQNCmltcG9ydCBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLmNhbXB1cy5zZXJ2aWNlcy5kZWZhdWx0U2hvcnRjdXRzDQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS51aS5zY2hlZHVsZS5jb21wb25lbnRzLlNjaGVkdWxlUGV0T3ZlcmxheQ0KaW1wb3J0IGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUudWkuc2NoZWR1bGUuY29tcG9uZW50cy5TY2hlZHVsZVBldFRlc3RUYWdzDQppbXBvcnQga290bGluLnRlc3QuVGVzdA0KDQpAT3B0SW4oRXhwZXJpbWVudGFsVGVzdEFwaTo6Y2xhc3MpDQpjbGFzcyBDYW1wdXNVaURldGVjdGlvblRlc3Qgew0KDQogICAgQFRlc3QNCiAgICBmdW4gc2VydmljZVNob3J0Y3V0c0NhcmRfcmVuZGVyc0FsbFNob3J0Y3V0cygpID0gcnVuQ29tcG9zZVVpVGVzdCB7DQogICAgICAgIHNldENvbnRlbnQgew0KICAgICAgICAgICAgTWF0ZXJpYWxUaGVtZSB7DQogICAgICAgICAgICAgICAgU2VydmljZVNob3J0Y3V0c0NhcmQoKQ0KICAgICAgICAgICAgfQ0KICAgICAgICB9DQogICAgICAgIG9uTm9kZVdpdGhUYWcoQ2FtcHVzVWlUZXN0VGFncy5TSE9SVENVVFNfQ0FSRCkuYXNzZXJ0SXNEaXNwbGF5ZWQoKQ0KICAgICAgICBkZWZhdWx0U2hvcnRjdXRzLmZvckVhY2ggeyBzaG9ydGN1dCAtPg0KICAgICAgICAgICAgb25Ob2RlV2l0aFRhZyhDYW1wdXNVaVRlc3RUYWdzLnNob3J0Y3V0KHNob3J0Y3V0LmlkKSkuYXNzZXJ0SXNEaXNwbGF5ZWQoKQ0KICAgICAgICB9DQogICAgfQ0KDQogICAgQFRlc3QNCiAgICBmdW4gdWlTZWxmQ2hlY2tEaWFsb2dfcmVuZGVyc1doZW5PcGVuZWREaXJlY3RseSgpID0gcnVuQ29tcG9zZVVpVGVzdCB7DQogICAgICAgIHNldENvbnRlbnQgew0KICAgICAgICAgICAgTWF0ZXJpYWxUaGVtZSB7DQogICAgICAgICAgICAgICAgVWlTZWxmQ2hlY2tEaWFsb2cob25EaXNtaXNzID0ge30pDQogICAgICAgICAgICB9DQogICAgICAgIH0NCiAgICAgICAgb25Ob2RlV2l0aFRhZyhDYW1wdXNVaVRlc3RUYWdzLlNFTEZfQ0hFQ0tfRElBTE9HKS5hc3NlcnRJc0Rpc3BsYXllZCgpDQogICAgfQ0KDQogICAgQFRlc3QNCiAgICBmdW4gc2NoZWR1bGVQZXRPdmVybGF5X3JlbmRlcnNBbmRDeWNsZXNPblRhcCgpID0gcnVuQ29tcG9zZVVpVGVzdCB7DQogICAgICAgIHNldENvbnRlbnQgew0KICAgICAgICAgICAgTWF0ZXJpYWxUaGVtZSB7DQogICAgICAgICAgICAgICAgU2NoZWR1bGVQZXRPdmVybGF5KA0KICAgICAgICAgICAgICAgICAgICBjdXJyZW50V2VlayA9IDE0LA0KICAgICAgICAgICAgICAgICAgICB0b2RheUNvdXJzZUNvdW50ID0gMywNCiAgICAgICAgICAgICAgICAgICAgaXNTZW1lc3RlclNldCA9IHRydWUNCiAgICAgICAgICAgICAgICApDQogICAgICAgICAgICB9DQogICAgICAgIH0NCiAgICAgICAgb25Ob2RlV2l0aFRhZyhTY2hlZHVsZVBldFRlc3RUYWdzLk9WRVJMQVkpLmFzc2VydElzRGlzcGxheWVkKCkNCiAgICAgICAgb25Ob2RlV2l0aFRhZyhTY2hlZHVsZVBldFRlc3RUYWdzLkFWQVRBUiwgdXNlVW5tZXJnZWRUcmVlID0gdHJ1ZSkuYXNzZXJ0SXNEaXNwbGF5ZWQoKQ0KICAgICAgICBvbk5vZGVXaXRoVGV4dCgi5LuK5aSp5pyJIDMg6IqC6K++5ZOmIikuYXNzZXJ0SXNEaXNwbGF5ZWQoKQ0KICAgICAgICBvbk5vZGVXaXRoVGFnKFNjaGVkdWxlUGV0VGVzdFRhZ3MuQVZBVEFSLCB1c2VVbm1lcmdlZFRyZWUgPSB0cnVlKS5wZXJmb3JtQ2xpY2soKQ0KICAgICAgICBvbk5vZGVXaXRoVGV4dCgi56ysIDE0IOWRqOWKoOayue+8gSIpLmFzc2VydElzRGlzcGxheWVkKCkNCiAgICB9DQp9DQo=
+package com.xingheyuzhuan.shiguangschedule.ui.campus
+
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.ui.test.ExperimentalTestApi
+import androidx.compose.ui.test.assertIsDisplayed
+import androidx.compose.ui.test.onNodeWithTag
+import androidx.compose.ui.test.onNodeWithText
+import androidx.compose.ui.test.performClick
+import androidx.compose.ui.test.runComposeUiTest
+import com.xingheyuzhuan.shiguangschedule.ui.campus.diagnostic.CampusUiTestTags
+import com.xingheyuzhuan.shiguangschedule.ui.campus.diagnostic.UiSelfCheckDialog
+import com.xingheyuzhuan.shiguangschedule.ui.campus.services.ServiceShortcutsCard
+import com.xingheyuzhuan.shiguangschedule.ui.campus.services.defaultShortcuts
+import com.xingheyuzhuan.shiguangschedule.ui.schedule.components.SchedulePetOverlay
+import com.xingheyuzhuan.shiguangschedule.ui.schedule.components.SchedulePetTestTags
+import kotlin.test.Test
+
+@OptIn(ExperimentalTestApi::class)
+class CampusUiDetectionTest {
+
+    @Test
+    fun serviceShortcutsCard_rendersAllShortcuts() = runComposeUiTest {
+        setContent {
+            MaterialTheme {
+                ServiceShortcutsCard()
+            }
+        }
+        onNodeWithTag(CampusUiTestTags.SHORTCUTS_CARD).assertIsDisplayed()
+        defaultShortcuts.forEach { shortcut ->
+            onNodeWithTag(CampusUiTestTags.shortcut(shortcut.id)).assertIsDisplayed()
+        }
+    }
+
+    @Test
+    fun uiSelfCheckDialog_rendersWhenOpenedDirectly() = runComposeUiTest {
+        setContent {
+            MaterialTheme {
+                UiSelfCheckDialog(onDismiss = {})
+            }
+        }
+        onNodeWithTag(CampusUiTestTags.SELF_CHECK_DIALOG).assertIsDisplayed()
+    }
+
+    @Test
+    fun schedulePetOverlay_rendersAndCyclesOnTap() = runComposeUiTest {
+        setContent {
+            MaterialTheme {
+                SchedulePetOverlay(
+                    currentWeek = 14,
+                    todayCourseCount = 3,
+                    isSemesterSet = true
+                )
+            }
+        }
+        onNodeWithTag(SchedulePetTestTags.OVERLAY).assertIsDisplayed()
+        onNodeWithTag(SchedulePetTestTags.AVATAR, useUnmergedTree = true).assertIsDisplayed()
+        onNodeWithText("今天有 3 节课哦").assertIsDisplayed()
+        onNodeWithTag(SchedulePetTestTags.AVATAR, useUnmergedTree = true).performClick()
+        onNodeWithText("第 14 周加油！").assertIsDisplayed()
+    }
+}

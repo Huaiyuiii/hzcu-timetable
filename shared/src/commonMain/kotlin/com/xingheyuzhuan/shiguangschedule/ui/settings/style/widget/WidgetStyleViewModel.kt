@@ -1,1 +1,78 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLnNldHRpbmdzLnN0eWxlLndpZGdldA0KDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5ncmFwaGljcy5Db2xvcg0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ3JhcGhpY3MudG9BcmdiDQppbXBvcnQgYW5kcm9pZHgubGlmZWN5Y2xlLlZpZXdNb2RlbA0KaW1wb3J0IGFuZHJvaWR4LmxpZmVjeWNsZS52aWV3TW9kZWxTY29wZQ0KaW1wb3J0IGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUuZGF0YS5tb2RlbC5XaWRnZXRTdHlsZQ0KaW1wb3J0IGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUuZGF0YS5tb2RlbC5zY2hlZHVsZV9zdHlsZS5XaWRnZXRUaGVtZU1vZGVQcm90bw0KaW1wb3J0IGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUuZGF0YS5yZXBvc2l0b3J5LlN0eWxlU2V0dGluZ3NSZXBvc2l0b3J5DQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuU2hhcmluZ1N0YXJ0ZWQNCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5TdGF0ZUZsb3cNCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5tYXANCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5zdGF0ZUluDQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmxhdW5jaA0KaW1wb3J0IG9yZy5rb2luLmNvcmUuYW5ub3RhdGlvbi5Lb2luVmlld01vZGVsDQoNCg0KQEtvaW5WaWV3TW9kZWwNCmNsYXNzIFdpZGdldFN0eWxlVmlld01vZGVsKA0KICAgIHByaXZhdGUgdmFsIHJlcG9zaXRvcnk6IFN0eWxlU2V0dGluZ3NSZXBvc2l0b3J5DQopIDogVmlld01vZGVsKCkgew0KDQogICAgdmFsIHdpZGdldFN0eWxlOiBTdGF0ZUZsb3c8V2lkZ2V0U3R5bGU+ID0gcmVwb3NpdG9yeS5zdHlsZUZsb3cNCiAgICAgICAgLm1hcCB7IGl0LndpZGdldFN0eWxlIH0NCiAgICAgICAgLnN0YXRlSW4oDQogICAgICAgICAgICBzY29wZSA9IHZpZXdNb2RlbFNjb3BlLA0KICAgICAgICAgICAgc3RhcnRlZCA9IFNoYXJpbmdTdGFydGVkLldoaWxlU3Vic2NyaWJlZCg1MDAwKSwNCiAgICAgICAgICAgIGluaXRpYWxWYWx1ZSA9IFdpZGdldFN0eWxlLkRFRkFVTFQNCiAgICAgICAgKQ0KDQogICAgZnVuIHVwZGF0ZUZvbnRTY2FsZShzY2FsZTogRmxvYXQpIHsNCiAgICAgICAgdmlld01vZGVsU2NvcGUubGF1bmNoIHsNCiAgICAgICAgICAgIHJlcG9zaXRvcnkuc2V0V2lkZ2V0Rm9udFNjYWxlKHNjYWxlKQ0KICAgICAgICB9DQogICAgfQ0KDQogICAgZnVuIHVwZGF0ZUJhY2tncm91bmRBbHBoYShhbHBoYTogRmxvYXQpIHsNCiAgICAgICAgdmlld01vZGVsU2NvcGUubGF1bmNoIHsNCiAgICAgICAgICAgIHJlcG9zaXRvcnkuc2V0V2lkZ2V0QmFja2dyb3VuZEFscGhhKGFscGhhKQ0KICAgICAgICB9DQogICAgfQ0KDQogICAgZnVuIHVwZGF0ZUhpZGVUZWFjaGVyKGhpZGU6IEJvb2xlYW4pIHsNCiAgICAgICAgdmlld01vZGVsU2NvcGUubGF1bmNoIHsNCiAgICAgICAgICAgIHJlcG9zaXRvcnkuc2V0V2lkZ2V0SGlkZVRlYWNoZXIoaGlkZSkNCiAgICAgICAgfQ0KICAgIH0NCg0KICAgIGZ1biB1cGRhdGVIaWRlTG9jYXRpb24oaGlkZTogQm9vbGVhbikgew0KICAgICAgICB2aWV3TW9kZWxTY29wZS5sYXVuY2ggew0KICAgICAgICAgICAgcmVwb3NpdG9yeS5zZXRXaWRnZXRIaWRlTG9jYXRpb24oaGlkZSkNCiAgICAgICAgfQ0KICAgIH0NCg0KICAgIGZ1biB1cGRhdGVIaWRlRGF0ZShoaWRlOiBCb29sZWFuKSB7DQogICAgICAgIHZpZXdNb2RlbFNjb3BlLmxhdW5jaCB7DQogICAgICAgICAgICByZXBvc2l0b3J5LnNldFdpZGdldEhpZGVEYXRlKGhpZGUpDQogICAgICAgIH0NCiAgICB9DQoNCiAgICBmdW4gdXBkYXRlVGhlbWVNb2RlKG1vZGU6IFdpZGdldFRoZW1lTW9kZVByb3RvKSB7DQogICAgICAgIHZpZXdNb2RlbFNjb3BlLmxhdW5jaCB7DQogICAgICAgICAgICByZXBvc2l0b3J5LnNldFdpZGdldFRoZW1lTW9kZShtb2RlKQ0KICAgICAgICB9DQogICAgfQ0KDQogICAgZnVuIHVwZGF0ZVNlZWRDb2xvcihjb2xvcjogQ29sb3I/KSB7DQogICAgICAgIHZpZXdNb2RlbFNjb3BlLmxhdW5jaCB7DQogICAgICAgICAgICByZXBvc2l0b3J5LnNldFdpZGdldFNlZWRDb2xvcihjb2xvcj8udG9BcmdiKCk/LnRvTG9uZygpKQ0KICAgICAgICB9DQogICAgfQ0KDQogICAgZnVuIHJlc2V0V2lkZ2V0U3R5bGUoKSB7DQogICAgICAgIHZpZXdNb2RlbFNjb3BlLmxhdW5jaCB7DQogICAgICAgICAgICByZXBvc2l0b3J5LnJlc2V0V2lkZ2V0U3R5bGVTZXR0aW5ncygpDQogICAgICAgIH0NCiAgICB9DQp9
+package com.xingheyuzhuan.shiguangschedule.ui.settings.style.widget
+
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.toArgb
+import androidx.lifecycle.ViewModel
+import androidx.lifecycle.viewModelScope
+import com.xingheyuzhuan.shiguangschedule.data.model.WidgetStyle
+import com.xingheyuzhuan.shiguangschedule.data.model.schedule_style.WidgetThemeModeProto
+import com.xingheyuzhuan.shiguangschedule.data.repository.StyleSettingsRepository
+import kotlinx.coroutines.flow.SharingStarted
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.map
+import kotlinx.coroutines.flow.stateIn
+import kotlinx.coroutines.launch
+import org.koin.core.annotation.KoinViewModel
+
+
+@KoinViewModel
+class WidgetStyleViewModel(
+    private val repository: StyleSettingsRepository
+) : ViewModel() {
+
+    val widgetStyle: StateFlow<WidgetStyle> = repository.styleFlow
+        .map { it.widgetStyle }
+        .stateIn(
+            scope = viewModelScope,
+            started = SharingStarted.WhileSubscribed(5000),
+            initialValue = WidgetStyle.DEFAULT
+        )
+
+    fun updateFontScale(scale: Float) {
+        viewModelScope.launch {
+            repository.setWidgetFontScale(scale)
+        }
+    }
+
+    fun updateBackgroundAlpha(alpha: Float) {
+        viewModelScope.launch {
+            repository.setWidgetBackgroundAlpha(alpha)
+        }
+    }
+
+    fun updateHideTeacher(hide: Boolean) {
+        viewModelScope.launch {
+            repository.setWidgetHideTeacher(hide)
+        }
+    }
+
+    fun updateHideLocation(hide: Boolean) {
+        viewModelScope.launch {
+            repository.setWidgetHideLocation(hide)
+        }
+    }
+
+    fun updateHideDate(hide: Boolean) {
+        viewModelScope.launch {
+            repository.setWidgetHideDate(hide)
+        }
+    }
+
+    fun updateThemeMode(mode: WidgetThemeModeProto) {
+        viewModelScope.launch {
+            repository.setWidgetThemeMode(mode)
+        }
+    }
+
+    fun updateSeedColor(color: Color?) {
+        viewModelScope.launch {
+            repository.setWidgetSeedColor(color?.toArgb()?.toLong())
+        }
+    }
+
+    fun resetWidgetStyle() {
+        viewModelScope.launch {
+            repository.resetWidgetStyleSettings()
+        }
+    }
+}

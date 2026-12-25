@@ -1,1 +1,70 @@
-IyDln47pmaLor77ooagg4oCU4oCUIOa1meWkp+WfjuW4guWtpumZouS4k+WxnuWumuWItueJiO+8iOS6jOasoeW8gOWPke+8iQ0KDQo+IOacrOmhueebruS4uuOAiuS6uuW3peaZuuiDveW6lOeUqOS4juWIm+aWsOOAi+ivvueoi+acn+acq+S9nOWTge+8jOWfuuS6juaKlumfs+WNmuS4u+W8gOa6kOmhueebrg0KPiBbY3JoMjAwNzUzMC9icmF2ZS10aW1ldGFibGUtdW5pdmVyc2FsXShodHRwczovL2dpdGh1Yi5jb20vY3JoMjAwNzUzMC9icmF2ZS10aW1ldGFibGUtdW5pdmVyc2FsKQ0KPiDvvIhBcGFjaGUtMi4w77yMQ29weXJpZ2h0IChDKSAyMDI1IFhpbmdIZVl1Wmh1YW7vvInov5vooYzkuozmrKHlvIDlj5HvvIzlubbnu6fmib8gQXBhY2hlLTIuMCDorrjlj6/or4HjgIINCj4gKirlvIDmupDmnaXmupDjgIHmnKzkurrotKHnjK7muIXljZXkuI7kv67mlLnmlofku7bmoIfms6jor6bop4HmoLnnm67lvZUgW2BOT1RJQ0UubWRgXShOT1RJQ0UubWQpKirvvJsNCj4g5Y6f6K645Y+v6K+B6KeBIFtgTElDRU5TRWBdKExJQ0VOU0Up77yM56ys5LiJ5pa557uE5Lu25aOw5piO6KeBIFtgQ1JFRElUUy5tZGBdKENSRURJVFMubWQpIOS4jiBbYFRISVJEX1BBUlRZX05PVElDRVMubWRgXShUSElSRF9QQVJUWV9OT1RJQ0VTLm1kKeOAgg0KDQotLS0NCg0KIyBCcmF2ZSDor77ooaggwrcg5YWo5Zu96auY5qCh6YCa55So5a6a5Yi254mI77yI5LiK5ri45Y6fIFJFQURNRe+8iQ0KDQo+IPCfjJAgKirlnKjnur/kuIfog73pq5jmoKHlrprliLYgJiDpgILphY3lt6XkvZzlj7DvvIjlhY3nmbvlvZXnm7TmjqXnlKjvvIkqKu+8mmh0dHBzOi8vY3JoMjAwNzUzMC5naXRodWIuaW8vYnJhdmUtdGltZXRhYmxlLXVuaXZlcnNhbC8NCj4g5oqK5L2g5Lus5a2m5qCh55qE5pWZ5Yqh5aSE44CB5p+l6K++6KGo44CB5p+l6ICD6K+V44CB56m65pWZ5a6k5LiO5qCh5Zut5YWl5Y+j572R5Z2A5aGr6L+b5Y6777yM5LiA6ZSu55Sf5oiQICoq6LGG5YyF5bel5L2c54mI5LiH6IO95a6a5Yi25YWs5byP77yI5pSv5oyB5rex5bqm5a6a5ZCR6YCC6YWN77yJKirjgIEqKuacrOagoemFjee9ruWMhSBKU09OKirjgIEqKmBzY2hvb2wuanNvbmAqKu+8jOi/mOacieS4k+ayu+Wlh+iRqeaVmeWKoeWvvOS4jei/m+WOu+eahCAqKuS4h+iDveivvuihqCBKU09OIOi9rOaNouWZqCoq77yBDQoNCuWfuuS6juW8gOa6kOi3qOW5s+WPsOivvuihqOaetuaehOaJk+mAoOeahCoq57qv5YeA6YCa55So54mI6auY5qCh6K++6KGoKirvvIjlt7LlvbvlupXmuIXnkIbljZXkuIDpq5jmoKHkuJPlsZ7nmoTmtJfmtbQv5rSX6KGjL+mlruawtC/nlLXotLnlrqLmiLfnq6/kuI7moKHlhoXnoaznvJbnoIHpgLvovpHvvInvvIzmoLjlv4Pog73lipvvvJoNCi0gKirlhajlip/og73or77nqIvooaggJiDmoYzpnaLlsI/nu4Tku7YgJiDkuIror77mj5DphpIqKu+8muWRqOivvuihqOOAgeS7iuaXpeivvuihqOOAgTQg5qy+5qGM6Z2i5bCP57uE5Lu244CB5pys5Zyw5LiK6K++5o+Q6YaS44CCDQotICoqNSDlpKflubPlj7Dlv6vpgJLlj5bku7bnoIEgJiDouqvku73noIEqKu+8muiPnOm4nyAvIOaLvOWkmuWkmiAvIOa3mOWunSAvIOaKlumfsyAvIOS6rOS4nO+8jOWFqOacrOWcsOino+aekOS4jeS4iuS8oOOAgg0KLSAqKumAmueUqOWkmuaVmeWKoeepuumXsuaVmeWupOafpeivoioq77ya6Ieq5Yqo6K+G5Yir5paw5q2j5pa5IGAvandnbHh0YOOAgeagkee7tCBgL2VhbXNg44CB5by65pm6IGAvanN4c2RgIOWKqOaAgeaLieWPluacrOagoeaVmeWtpualvO+8jOW5tuWGhee9ruS4h+iDvee9kemhteaooeW8j+S4juihqOagvOaPkOWPluOAgg0KLSAqKumAmueUqOiAg+ivleWvvOWFpeOAgeW4uOeUqOacjeWKoeS4jue9keivvuaIquatouaXtumXtCoq77ya5YaF572u5rWP6KeI5Zmo5bim5Y+v57yW6L6R5Zyw5Z2A5qCP44CB5a2m5qCh5ZCN5pCc57Si5LiO55S16ISR54mI5YiH5o2i44CCDQotICoq5aSa6YCa6YGT6K++6KGo5a+85YWl5LiO5pWw5o2u5Lqk5o2iKirvvJrmlK/mjIHlhoXnva4gNTAwKyDpq5jmoKHlupPjgIHnvZHpobXnvZHmoLwv5piO57uG5oqT5Y+W44CB6KGo5qC8L0pTT04g57KY6LS05a+85YWl77yM5Lul5Y+KICoqSlNPTiDlr7zlhaXkuI7lr7zlh7rjgIFJQ1Mg5pel5Y6G5a+85Ye6KirjgIINCg0KLS0tDQoNCiMjIOS4uuacrOagoeeUn+aIkOS4k+WxniBBUEsNCg0K5pys5LuT5bqT6YeH55SoICoq5Y2V5paH5Lu26YWN572u5rOo5YWl77yIYHNjaG9vbC5qc29uYO+8iSoq77yMKirkuI3pnIDopoHmlLnku7vkvZXkuIDooYzku6PnoIEqKu+8jOahjOmdouWbvuagh+WQjeWtl+OAgeeLrOeri+WMheWQje+8iGBjb20uYnJhdmUudGltZXRhYmxlLjxpZD5g77yJ5ZKM6buY6K6k5pWZ5Yqh5YWl5Y+j5YWo6YOo5Zyo57yW6K+R5pyf6Ieq5Yqo5rOo5YWl44CCDQoNCiMjIyDmlrnlvI8gMe+8mkdpdEh1YiDnvZHpobXkuIDplK7kupHnq6/nlJ/miJAgKyDlhY3nmbvlvZXnm7Tpk77vvIjmjqjojZDvvIkNCjEuIOeCueWHu+WPs+S4iuinkiAqKkZvcmsqKiDlpI3liLbmnKzku5PlupPliLDkvaDoh6rlt7HnmoQgR2l0SHViIOi0puWPt+OAgg0KMi4g5Zyo5L2g55qEIEZvcmsg5LuT5bqT54K55Ye7ICoqQWN0aW9ucyDihpIgQnVpbGQgU2Nob29sIEFQSyDihpIgUnVuIHdvcmtmbG93KirjgIINCjMuIOWhq+WFpeWtpuagoeS7o+WPt++8iOWmgiBganh1dGNtYO+8ieOAgUFwcCDlkI3lrZfjgIHlrabmoKHlhajnp7DjgIHmlZnliqHnvZHlnYDvvIzli77pgIkgKirlj5HluIPlhazlvIAgUmVsZWFzZSoqIOW5tui/kOihjOOAgg0KNC4g5p6E5bu65a6M5oiQ5ZCO77yM5YWs5byA5LuT5bqT55qEICoqUmVsZWFzZXMqKiDpobXpnaLkvJrmj5Dkvpvlj6/liIbkuqvnmoQgQVBLIOS4i+i9vemTvuaOpeOAguS7heWGhemDqOa1i+ivleaXtu+8jOWPr+S7peWPquS4i+i9veivpeasoei/kOihjOeahCAqKkFydGlmYWN0cyoq44CCDQoNCiMjIyDmlrnlvI8gMu+8mueUqOixhuWMheW3peS9nOWPsO+8iERvdWJhbyBXb3Jr77yJ6Ieq5Yqo5pON5L2cDQoxLiBGb3JrIOacrOS7k+W6k+WQju+8jOWcqOixhuWMheW3peS9nOWPsOWPkemAge+8mg0KICAgPiDjgIzmiormiJHnmoTov5nkuKogR2l0SHViIOS7k+W6k+aLieS4i+adpe+8jOaMiemHjOmdoueahCBgQUdFTlRfR1VJREUubWRgIOaTjeS9nO+8jOaKiuWtpuagoeaUueaIkCAqKlhY5aSn5a2mKirvvIjmlZnliqHnvZHlnYDvvJpgaHR0cHM6Ly8uLi5g77yJ77yM5o6o6YCB6Kem5Y+R5LqR56uv5omT5YyF77yI5oiW5aaC5p6c5oiR55S16ISR5pyJIEFuZHJvaWQgU0RLIOWwseebtOaOpeacrOWcsOaJk+WMhe+8ieOAguOAjQ0KMi4g5o6o6YCB5L+u5pS55ZCO55qEIGBzY2hvb2wuanNvbmAg5Lya6Ieq5Yqo6Kem5Y+R5LqR56uv57yW6K+R44CCDQoNCumcgOimgeeUn+aIkOWFrOW8gOS4i+i9vemTvuaOpeaXtu+8jOWcqOacieWGmeadg+mZkOeahOWFrOW8gOS7k+W6k+aJi+WKqOi/kOihjOW3peS9nOa1geW5tuWLvumAieOAjOWPkeW4gyBHaXRIdWIgUmVsZWFzZeOAjeOAguaOqOmAgeinpuWPkeeahOaehOW7uuS6p+eJqeWcqCBBY3Rpb25zIOeahOi/kOihjOivpuaDhemhtemihuWPluOAgg0KDQojIyMg5pa55byPIDPvvJrmnKzlnLDlt7LmnIkgSkRLIDIxICsgQW5kcm9pZCBTREsNCuS/ruaUueagueebruW9lSBgc2Nob29sLmpzb25gIOWQjuaJp+ihjO+8mg0KYGBgcG93ZXJzaGVsbA0KIyBXaW5kb3dzDQouXGJ1aWxkLW15LXNjaG9vbC5wczENCmBgYA0KYGBgYmFzaA0KIyBtYWNPUyAvIExpbnV4DQouL2J1aWxkLW15LXNjaG9vbC5zaA0KYGBgDQoNCi0tLQ0KDQojIyDwn5SQIOmVv+acn+WIhuWPkeWbuuWumuetvuWQje+8iOimhuebluWNh+e6p+S4jeS4ouaVsOaNru+8iQ0K5pyq6YWN572u562+5ZCN5a+G6ZKl5pe277yM5bel5L2c5rWB6buY6K6k5Lqn5Ye6IERlYnVnIOa1i+ivleWMhe+8iOWMheWQjeWQjue8gCBgLmRldmDvvInjgILlpoLpnIDplb/mnJ/pnaLlkJHlhajmoKHlkIzlrabmjIHnu63lj5HluIPlj6/opobnm5bljYfnuqfnmoTmraPlvI8gUmVsZWFzZSDljIXvvIzor7fnlJ/miJDkuIDmiorkuJPlsZ7lr4bpkqXvvIjku4XpnIDkuIDmrKHvvInvvJoNCmBgYGJhc2gNCmtleXRvb2wgLWdlbmtleSAtdiAta2V5c3RvcmUgcmVsZWFzZS5qa3MgLWtleWFsZyBSU0EgLWtleXNpemUgMjA0OCAtdmFsaWRpdHkgMTAwMDAgLWFsaWFzIGJyYXZlDQpgYGANCueEtuWQjuWcqCBHaXRIdWIg5LuT5bqTICoqU2V0dGluZ3Mg4oaSIFNlY3JldHMgYW5kIHZhcmlhYmxlcyDihpIgQWN0aW9ucyoqIOS4rea3u+WKoCA0IOS4qiBTZWNyZXTvvJoNCi0gYEFORFJPSURfS0VZU1RPUkVfQkFTRTY0YO+8iGBiYXNlNjQgLXcgMCByZWxlYXNlLmprc2Ag55qE57uT5p6c77yJDQotIGBBTkRST0lEX0tFWVNUT1JFX1BBU1NXT1JEYA0KLSBgQU5EUk9JRF9LRVlfQUxJQVNgDQotIGBBTkRST0lEX0tFWV9QQVNTV09SRGANCg0K6YWN572u5ZCO77yMYEJ1aWxkIFNjaG9vbCBBUEtgIOW3peS9nOa1geS8muiHquWKqOWIh+aNouS4uioq5Zu65a6a562+5ZCN55qE5q2j5byPIFJlbGVhc2Ug5YyFKirjgIINCg0KIyMg6Ieq5bu65pu05paw5LiO5Y+N6aaI5pyN5YqhDQoNCumAmueUqOeJiOm7mOiupOWFs+mXreiHquW7uuabtOaWsOWSjOWPjemmiOOAgumcgOimgeaOpeWFpeaXtu+8jOWcqCBgc2Nob29sLmpzb25gIOWKoOWFpSBgdXBkYXRlVXJsYO+8iOeJiOacrCBKU09OIOWcsOWdgO+8ieaIliBgZmVlZGJhY2tVcmxg77yI5Y+N6aaI5o6l5Y+j5Zyw5Z2A77yJ77yM5L2/55So6Ieq5bex55qEIEhUVFBTIOacjeWKoeOAgg0K
+# 城院课表 —— 浙大城市学院专属定制版（二次开发）
+
+> 本项目为《人工智能应用与创新》课程期末作品，基于抖音博主开源项目
+> [crh2007530/brave-timetable-universal](https://github.com/crh2007530/brave-timetable-universal)
+> （Apache-2.0，Copyright (C) 2025 XingHeYuZhuan）进行二次开发，并继承 Apache-2.0 许可证。
+> **开源来源、本人贡献清单与修改文件标注详见根目录 [`NOTICE.md`](NOTICE.md)**；
+> 原许可证见 [`LICENSE`](LICENSE)，第三方组件声明见 [`CREDITS.md`](CREDITS.md) 与 [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md)。
+
+---
+
+# Brave 课表 · 全国高校通用定制版（上游原 README）
+
+> 🌐 **在线万能高校定制 & 适配工作台（免登录直接用）**：https://crh2007530.github.io/brave-timetable-universal/
+> 把你们学校的教务处、查课表、查考试、空教室与校园入口网址填进去，一键生成 **豆包工作版万能定制公式（支持深度定向适配）**、**本校配置包 JSON**、**`school.json`**，还有专治奇葩教务导不进去的 **万能课表 JSON 转换器**！
+
+基于开源跨平台课表架构打造的**纯净通用版高校课表**（已彻底清理单一高校专属的洗浴/洗衣/饮水/电费客户端与校内硬编码逻辑），核心能力：
+- **全功能课程表 & 桌面小组件 & 上课提醒**：周课表、今日课表、4 款桌面小组件、本地上课提醒。
+- **5 大平台快递取件码 & 身份码**：菜鸟 / 拼多多 / 淘宝 / 抖音 / 京东，全本地解析不上传。
+- **通用多教务空闲教室查询**：自动识别新正方 `/jwglxt`、树维 `/eams`、强智 `/jsxsd` 动态拉取本校教学楼，并内置万能网页模式与表格提取。
+- **通用考试导入、常用服务与网课截止时间**：内置浏览器带可编辑地址栏、学校名搜索与电脑版切换。
+- **多通道课表导入与数据交换**：支持内置 500+ 高校库、网页网格/明细抓取、表格/JSON 粘贴导入，以及 **JSON 导入与导出、ICS 日历导出**。
+
+---
+
+## 为本校生成专属 APK
+
+本仓库采用 **单文件配置注入（`school.json`）**，**不需要改任何一行代码**，桌面图标名字、独立包名（`com.brave.timetable.<id>`）和默认教务入口全部在编译期自动注入。
+
+### 方式 1：GitHub 网页一键云端生成 + 免登录直链（推荐）
+1. 点击右上角 **Fork** 复制本仓库到你自己的 GitHub 账号。
+2. 在你的 Fork 仓库点击 **Actions → Build School APK → Run workflow**。
+3. 填入学校代号（如 `jxutcm`）、App 名字、学校全称、教务网址，勾选 **发布公开 Release** 并运行。
+4. 构建完成后，公开仓库的 **Releases** 页面会提供可分享的 APK 下载链接。仅内部测试时，可以只下载该次运行的 **Artifacts**。
+
+### 方式 2：用豆包工作台（Doubao Work）自动操作
+1. Fork 本仓库后，在豆包工作台发送：
+   > 「把我的这个 GitHub 仓库拉下来，按里面的 `AGENT_GUIDE.md` 操作，把学校改成 **XX大学**（教务网址：`https://...`），推送触发云端打包（或如果我电脑有 Android SDK 就直接本地打包）。」
+2. 推送修改后的 `school.json` 会自动触发云端编译。
+
+需要生成公开下载链接时，在有写权限的公开仓库手动运行工作流并勾选「发布 GitHub Release」。推送触发的构建产物在 Actions 的运行详情页领取。
+
+### 方式 3：本地已有 JDK 21 + Android SDK
+修改根目录 `school.json` 后执行：
+```powershell
+# Windows
+.\build-my-school.ps1
+```
+```bash
+# macOS / Linux
+./build-my-school.sh
+```
+
+---
+
+## 🔐 长期分发固定签名（覆盖升级不丢数据）
+未配置签名密钥时，工作流默认产出 Debug 测试包（包名后缀 `.dev`）。如需长期面向全校同学持续发布可覆盖升级的正式 Release 包，请生成一把专属密钥（仅需一次）：
+```bash
+keytool -genkey -v -keystore release.jks -keyalg RSA -keysize 2048 -validity 10000 -alias brave
+```
+然后在 GitHub 仓库 **Settings → Secrets and variables → Actions** 中添加 4 个 Secret：
+- `ANDROID_KEYSTORE_BASE64`（`base64 -w 0 release.jks` 的结果）
+- `ANDROID_KEYSTORE_PASSWORD`
+- `ANDROID_KEY_ALIAS`
+- `ANDROID_KEY_PASSWORD`
+
+配置后，`Build School APK` 工作流会自动切换为**固定签名的正式 Release 包**。
+
+## 自建更新与反馈服务
+
+通用版默认关闭自建更新和反馈。需要接入时，在 `school.json` 加入 `updateUrl`（版本 JSON 地址）或 `feedbackUrl`（反馈接口地址），使用自己的 HTTPS 服务。

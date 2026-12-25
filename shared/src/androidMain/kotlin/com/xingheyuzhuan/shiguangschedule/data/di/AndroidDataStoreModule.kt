@@ -1,1 +1,29 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEuZGkNCg0KaW1wb3J0IGFuZHJvaWR4LmRhdGFzdG9yZS5jb3JlLkRhdGFTdG9yZQ0KaW1wb3J0IGFuZHJvaWR4LmRhdGFzdG9yZS5wcmVmZXJlbmNlcy5jb3JlLlByZWZlcmVuY2VEYXRhU3RvcmVGYWN0b3J5DQppbXBvcnQgYW5kcm9pZHguZGF0YXN0b3JlLnByZWZlcmVuY2VzLmNvcmUuUHJlZmVyZW5jZXMNCmltcG9ydCBva2lvLlBhdGgNCmltcG9ydCBvcmcua29pbi5jb3JlLmFubm90YXRpb24uQ29uZmlndXJhdGlvbg0KaW1wb3J0IG9yZy5rb2luLmNvcmUuYW5ub3RhdGlvbi5Nb2R1bGUNCmltcG9ydCBvcmcua29pbi5jb3JlLmFubm90YXRpb24uTmFtZWQNCmltcG9ydCBvcmcua29pbi5jb3JlLmFubm90YXRpb24uU2luZ2xlDQoNCkBNb2R1bGUNCkBDb25maWd1cmF0aW9uDQpAU3VwcHJlc3MoInVudXNlZCIpDQpjbGFzcyBBbmRyb2lkRGF0YVN0b3JlTW9kdWxlIHsNCg0KICAgIC8qKg0KICAgICAqIOaPkOS+myBBbmRyb2lkIOS4k+eUqOeahCBEYXRhU3RvcmUg5a6e5L6LDQogICAgICovDQogICAgQFNpbmdsZQ0KICAgIEBOYW1lZCgiQW5kcm9pZEFwcFNldHRpbmdzIikNCiAgICBmdW4gcHJvdmlkZUFuZHJvaWRBcHBTZXR0aW5nc0RhdGFTdG9yZSgNCiAgICAgICAgQE5hbWVkKCJGaWxlc0RpciIpIGZpbGVzRGlyOiBQYXRoDQogICAgKTogRGF0YVN0b3JlPFByZWZlcmVuY2VzPiB7DQogICAgICAgIHJldHVybiBQcmVmZXJlbmNlRGF0YVN0b3JlRmFjdG9yeS5jcmVhdGVXaXRoUGF0aCgNCiAgICAgICAgICAgIHByb2R1Y2VGaWxlID0geyBmaWxlc0RpciAvICJkYXRhc3RvcmUiIC8gImFuZHJvaWRfYXBwX3NldHRpbmdzLnByZWZlcmVuY2VzX3BiIiB9DQogICAgICAgICkNCiAgICB9DQp9
+package com.xingheyuzhuan.shiguangschedule.data.di
+
+import androidx.datastore.core.DataStore
+import androidx.datastore.preferences.core.PreferenceDataStoreFactory
+import androidx.datastore.preferences.core.Preferences
+import okio.Path
+import org.koin.core.annotation.Configuration
+import org.koin.core.annotation.Module
+import org.koin.core.annotation.Named
+import org.koin.core.annotation.Single
+
+@Module
+@Configuration
+@Suppress("unused")
+class AndroidDataStoreModule {
+
+    /**
+     * 提供 Android 专用的 DataStore 实例
+     */
+    @Single
+    @Named("AndroidAppSettings")
+    fun provideAndroidAppSettingsDataStore(
+        @Named("FilesDir") filesDir: Path
+    ): DataStore<Preferences> {
+        return PreferenceDataStoreFactory.createWithPath(
+            produceFile = { filesDir / "datastore" / "android_app_settings.preferences_pb" }
+        )
+    }
+}

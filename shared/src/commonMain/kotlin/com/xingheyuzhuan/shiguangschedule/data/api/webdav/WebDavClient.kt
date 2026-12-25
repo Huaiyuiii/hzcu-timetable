@@ -1,1 +1,138 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEuYXBpLndlYmRhdg0KDQppbXBvcnQgaW8ua3Rvci5jbGllbnQuKg0KaW1wb3J0IGlvLmt0b3IuY2xpZW50LnBsdWdpbnMuKg0KaW1wb3J0IGlvLmt0b3IuY2xpZW50LnBsdWdpbnMuYXV0aC5BdXRoDQppbXBvcnQgaW8ua3Rvci5jbGllbnQucGx1Z2lucy5hdXRoLnByb3ZpZGVycy5CYXNpY0F1dGhDcmVkZW50aWFscw0KaW1wb3J0IGlvLmt0b3IuY2xpZW50LnBsdWdpbnMuYXV0aC5wcm92aWRlcnMuYmFzaWMNCmltcG9ydCBpby5rdG9yLmNsaWVudC5yZXF1ZXN0LioNCmltcG9ydCBpby5rdG9yLmNsaWVudC5zdGF0ZW1lbnQuKg0KaW1wb3J0IGlvLmt0b3IuaHR0cC4qDQppbXBvcnQgaW8ua3Rvci51dGlscy5pby5yZWFkQXZhaWxhYmxlDQppbXBvcnQgb2tpby5GaWxlU3lzdGVtDQppbXBvcnQgb2tpby5QYXRoDQppbXBvcnQgb2tpby5TWVNURU0NCg0KLyoqDQogKiBXZWJEQVYg5Y2P6K6u6YCa5L+h5a6i5oi356uvDQogKiDogYzotKPvvJrlpITnkIbniannkIbmlofku7bkuI7nm67lvZXnmoTkvKDovpPvvIzmlK/mjIHlpJrnuqfnm67lvZXnuqfogZTliJvlu7rjgIINCiAqLw0KY2xhc3MgV2ViRGF2Q2xpZW50KA0KICAgIHByaXZhdGUgdmFsIGNvbmZpZzogV2ViRGF2Q29uZmlnDQopIHsNCg0KICAgIHByaXZhdGUgdmFsIGNsaWVudCBieSBsYXp5IHsNCiAgICAgICAgSHR0cENsaWVudCB7DQogICAgICAgICAgICBpbnN0YWxsKEF1dGgpIHsNCiAgICAgICAgICAgICAgICBiYXNpYyB7DQogICAgICAgICAgICAgICAgICAgIGNyZWRlbnRpYWxzIHsNCiAgICAgICAgICAgICAgICAgICAgICAgIEJhc2ljQXV0aENyZWRlbnRpYWxzKHVzZXJuYW1lID0gY29uZmlnLnVzZXJuYW1lLCBwYXNzd29yZCA9IGNvbmZpZy5wYXNzd29yZCkNCiAgICAgICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgICAgICAgICBzZW5kV2l0aG91dFJlcXVlc3QgeyB0cnVlIH0NCiAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICB9DQogICAgICAgICAgICBpbnN0YWxsKEh0dHBUaW1lb3V0KSB7DQogICAgICAgICAgICAgICAgcmVxdWVzdFRpbWVvdXRNaWxsaXMgPSAzMDAwMA0KICAgICAgICAgICAgICAgIGNvbm5lY3RUaW1lb3V0TWlsbGlzID0gMTUwMDANCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KICAgIH0NCg0KICAgIHByaXZhdGUgdmFsIG5vcm1hbGl6ZWRCYXNlVXJsOiBTdHJpbmcNCiAgICAgICAgZ2V0KCkgPSBpZiAoY29uZmlnLmJhc2VVcmwuZW5kc1dpdGgoIi8iKSkgY29uZmlnLmJhc2VVcmwgZWxzZSAiJHtjb25maWcuYmFzZVVybH0vIg0KDQogICAgcHJpdmF0ZSBmdW4gYnVpbGRGdWxsVXJsKHJlbGF0aXZlUGF0aDogU3RyaW5nKTogU3RyaW5nIHsNCiAgICAgICAgdmFsIHJvb3QgPSBjb25maWcuZ2V0Q2xlYW5Sb290UGF0aCgpDQogICAgICAgIHZhbCByZWxhdGl2ZSA9IHJlbGF0aXZlUGF0aC50cmltKCcvJykNCiAgICAgICAgcmV0dXJuICIkbm9ybWFsaXplZEJhc2VVcmwkcm9vdCRyZWxhdGl2ZSINCiAgICB9DQoNCiAgICBzdXNwZW5kIGZ1biBlbnN1cmVSb290RGlyZWN0b3J5RXhpc3RzKCk6IEJvb2xlYW4gew0KICAgICAgICB2YWwgcm9vdERpciA9IGNvbmZpZy5nZXRDbGVhblJvb3RQYXRoKCkudHJpbSgnLycpDQogICAgICAgIHJldHVybiBlbnN1cmVSZW1vdGVEaXJDaGFpbkV4aXN0cyhyb290RGlyKQ0KICAgIH0NCg0KICAgIHByaXZhdGUgc3VzcGVuZCBmdW4gZW5zdXJlUmVtb3RlRGlyQ2hhaW5FeGlzdHMocmVsYXRpdmVEaXJDaGFpbjogU3RyaW5nKTogQm9vbGVhbiB7DQogICAgICAgIGlmIChyZWxhdGl2ZURpckNoYWluLmlzRW1wdHkoKSkgcmV0dXJuIHRydWUNCg0KICAgICAgICB2YWwgcGF0aFNlZ21lbnRzID0gcmVsYXRpdmVEaXJDaGFpbi5zcGxpdCgnLycpLmZpbHRlciB7IGl0LmlzTm90RW1wdHkoKSB9DQogICAgICAgIHZhciBjdXJyZW50UGF0aCA9ICIiDQoNCiAgICAgICAgdHJ5IHsNCiAgICAgICAgICAgIGZvciAoc2VnbWVudCBpbiBwYXRoU2VnbWVudHMpIHsNCiAgICAgICAgICAgICAgICBjdXJyZW50UGF0aCA9IGlmIChjdXJyZW50UGF0aC5pc0VtcHR5KCkpIHNlZ21lbnQgZWxzZSAiJGN1cnJlbnRQYXRoLyRzZWdtZW50Ig0KICAgICAgICAgICAgICAgIHZhbCBmdWxsVXJsID0gIiRub3JtYWxpemVkQmFzZVVybCRjdXJyZW50UGF0aC8iDQoNCiAgICAgICAgICAgICAgICB2YWwgcmVzcG9uc2UgPSBjbGllbnQucmVxdWVzdChmdWxsVXJsKSB7DQogICAgICAgICAgICAgICAgICAgIG1ldGhvZCA9IEh0dHBNZXRob2QoIk1LQ09MIikNCiAgICAgICAgICAgICAgICB9DQoNCiAgICAgICAgICAgICAgICB2YWwgaXNTdWNjZXNzID0gcmVzcG9uc2Uuc3RhdHVzID09IEh0dHBTdGF0dXNDb2RlLkNyZWF0ZWQgfHwNCiAgICAgICAgICAgICAgICAgICAgICAgIHJlc3BvbnNlLnN0YXR1cyA9PSBIdHRwU3RhdHVzQ29kZS5NZXRob2ROb3RBbGxvd2VkDQoNCiAgICAgICAgICAgICAgICBpZiAoIWlzU3VjY2VzcykgcmV0dXJuIGZhbHNlDQogICAgICAgICAgICB9DQogICAgICAgICAgICByZXR1cm4gdHJ1ZQ0KICAgICAgICB9IGNhdGNoIChlOiBFeGNlcHRpb24pIHsNCiAgICAgICAgICAgIHJldHVybiBmYWxzZQ0KICAgICAgICB9DQogICAgfQ0KDQogICAgLyoqDQogICAgICog5LiK5Lyg5pys5Zyw5paH5Lu2IChQVVQpDQogICAgICovDQogICAgc3VzcGVuZCBmdW4gdXBsb2FkRmlsZShsb2NhbFBhdGg6IFBhdGgsIHJlbW90ZUZpbGVOYW1lOiBTdHJpbmcpOiBCb29sZWFuIHsNCiAgICAgICAgaWYgKCFGaWxlU3lzdGVtLlNZU1RFTS5leGlzdHMobG9jYWxQYXRoKSkgcmV0dXJuIGZhbHNlDQoNCiAgICAgICAgdmFsIHJvb3RQcmVmaXggPSBjb25maWcuZ2V0Q2xlYW5Sb290UGF0aCgpDQogICAgICAgIHZhbCBmaWxlUmVsYXRpdmVEaXIgPSByZW1vdGVGaWxlTmFtZS5zdWJzdHJpbmdCZWZvcmVMYXN0KCcvJywgIiIpDQoNCiAgICAgICAgdmFsIGZ1bGxSZWxhdGl2ZURpckNoYWluID0gaWYgKGZpbGVSZWxhdGl2ZURpci5pc0VtcHR5KCkpIHsNCiAgICAgICAgICAgIHJvb3RQcmVmaXgudHJpbSgnLycpDQogICAgICAgIH0gZWxzZSB7DQogICAgICAgICAgICAiJHtyb290UHJlZml4LnRyaW0oJy8nKX0vJHtmaWxlUmVsYXRpdmVEaXIudHJpbSgnLycpfSINCiAgICAgICAgfQ0KDQogICAgICAgIGlmICghZW5zdXJlUmVtb3RlRGlyQ2hhaW5FeGlzdHMoZnVsbFJlbGF0aXZlRGlyQ2hhaW4pKSByZXR1cm4gZmFsc2UNCg0KICAgICAgICByZXR1cm4gdHJ5IHsNCiAgICAgICAgICAgIHZhbCBieXRlcyA9IEZpbGVTeXN0ZW0uU1lTVEVNLnJlYWQobG9jYWxQYXRoKSB7IHJlYWRCeXRlQXJyYXkoKSB9DQogICAgICAgICAgICB2YWwgZnVsbFVybCA9IGJ1aWxkRnVsbFVybChyZW1vdGVGaWxlTmFtZSkNCiAgICAgICAgICAgIHZhbCByZXNwb25zZSA9IGNsaWVudC5wdXQoZnVsbFVybCkgew0KICAgICAgICAgICAgICAgIHNldEJvZHkoYnl0ZXMpDQogICAgICAgICAgICB9DQogICAgICAgICAgICByZXNwb25zZS5zdGF0dXMuaXNTdWNjZXNzKCkNCiAgICAgICAgfSBjYXRjaCAoZTogRXhjZXB0aW9uKSB7DQogICAgICAgICAgICBmYWxzZQ0KICAgICAgICB9DQogICAgfQ0KDQogICAgLyoqDQogICAgICog5LiL6L296L+c56uv5paH5Lu2IChHRVQpDQogICAgICovDQogICAgc3VzcGVuZCBmdW4gZG93bmxvYWRGaWxlKHJlbW90ZUZpbGVOYW1lOiBTdHJpbmcsIHRhcmdldExvY2FsUGF0aDogUGF0aCk6IEJvb2xlYW4gew0KICAgICAgICByZXR1cm4gdHJ5IHsNCiAgICAgICAgICAgIHZhbCBmdWxsVXJsID0gYnVpbGRGdWxsVXJsKHJlbW90ZUZpbGVOYW1lKQ0KICAgICAgICAgICAgdmFsIHJlc3BvbnNlID0gY2xpZW50LmdldChmdWxsVXJsKQ0KDQogICAgICAgICAgICBpZiAocmVzcG9uc2Uuc3RhdHVzLmlzU3VjY2VzcygpKSB7DQogICAgICAgICAgICAgICAgdmFsIGJ5dGVDaGFubmVsID0gcmVzcG9uc2UuYm9keUFzQ2hhbm5lbCgpDQogICAgICAgICAgICAgICAgdmFsIGJ1ZmZlciA9IEJ5dGVBcnJheSg4MTkyKQ0KICAgICAgICAgICAgICAgIEZpbGVTeXN0ZW0uU1lTVEVNLndyaXRlKHRhcmdldExvY2FsUGF0aCkgew0KICAgICAgICAgICAgICAgICAgICB3aGlsZSAoIWJ5dGVDaGFubmVsLmlzQ2xvc2VkRm9yUmVhZCkgew0KICAgICAgICAgICAgICAgICAgICAgICAgdmFsIHJlYWQgPSBieXRlQ2hhbm5lbC5yZWFkQXZhaWxhYmxlKGJ1ZmZlcikNCiAgICAgICAgICAgICAgICAgICAgICAgIGlmIChyZWFkIDw9IDApIGJyZWFrDQogICAgICAgICAgICAgICAgICAgICAgICB3cml0ZShidWZmZXIsIDAsIHJlYWQpDQogICAgICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgdHJ1ZQ0KICAgICAgICAgICAgfSBlbHNlIHsNCiAgICAgICAgICAgICAgICBmYWxzZQ0KICAgICAgICAgICAgfQ0KICAgICAgICB9IGNhdGNoIChlOiBFeGNlcHRpb24pIHsNCiAgICAgICAgICAgIGZhbHNlDQogICAgICAgIH0NCiAgICB9DQoNCiAgICBmdW4gY2xvc2UoKSA9IGNsaWVudC5jbG9zZSgpDQp9
+package com.xingheyuzhuan.shiguangschedule.data.api.webdav
+
+import io.ktor.client.*
+import io.ktor.client.plugins.*
+import io.ktor.client.plugins.auth.Auth
+import io.ktor.client.plugins.auth.providers.BasicAuthCredentials
+import io.ktor.client.plugins.auth.providers.basic
+import io.ktor.client.request.*
+import io.ktor.client.statement.*
+import io.ktor.http.*
+import io.ktor.utils.io.readAvailable
+import okio.FileSystem
+import okio.Path
+import okio.SYSTEM
+
+/**
+ * WebDAV 协议通信客户端
+ * 职责：处理物理文件与目录的传输，支持多级目录级联创建。
+ */
+class WebDavClient(
+    private val config: WebDavConfig
+) {
+
+    private val client by lazy {
+        HttpClient {
+            install(Auth) {
+                basic {
+                    credentials {
+                        BasicAuthCredentials(username = config.username, password = config.password)
+                    }
+                    sendWithoutRequest { true }
+                }
+            }
+            install(HttpTimeout) {
+                requestTimeoutMillis = 30000
+                connectTimeoutMillis = 15000
+            }
+        }
+    }
+
+    private val normalizedBaseUrl: String
+        get() = if (config.baseUrl.endsWith("/")) config.baseUrl else "${config.baseUrl}/"
+
+    private fun buildFullUrl(relativePath: String): String {
+        val root = config.getCleanRootPath()
+        val relative = relativePath.trim('/')
+        return "$normalizedBaseUrl$root$relative"
+    }
+
+    suspend fun ensureRootDirectoryExists(): Boolean {
+        val rootDir = config.getCleanRootPath().trim('/')
+        return ensureRemoteDirChainExists(rootDir)
+    }
+
+    private suspend fun ensureRemoteDirChainExists(relativeDirChain: String): Boolean {
+        if (relativeDirChain.isEmpty()) return true
+
+        val pathSegments = relativeDirChain.split('/').filter { it.isNotEmpty() }
+        var currentPath = ""
+
+        try {
+            for (segment in pathSegments) {
+                currentPath = if (currentPath.isEmpty()) segment else "$currentPath/$segment"
+                val fullUrl = "$normalizedBaseUrl$currentPath/"
+
+                val response = client.request(fullUrl) {
+                    method = HttpMethod("MKCOL")
+                }
+
+                val isSuccess = response.status == HttpStatusCode.Created ||
+                        response.status == HttpStatusCode.MethodNotAllowed
+
+                if (!isSuccess) return false
+            }
+            return true
+        } catch (e: Exception) {
+            return false
+        }
+    }
+
+    /**
+     * 上传本地文件 (PUT)
+     */
+    suspend fun uploadFile(localPath: Path, remoteFileName: String): Boolean {
+        if (!FileSystem.SYSTEM.exists(localPath)) return false
+
+        val rootPrefix = config.getCleanRootPath()
+        val fileRelativeDir = remoteFileName.substringBeforeLast('/', "")
+
+        val fullRelativeDirChain = if (fileRelativeDir.isEmpty()) {
+            rootPrefix.trim('/')
+        } else {
+            "${rootPrefix.trim('/')}/${fileRelativeDir.trim('/')}"
+        }
+
+        if (!ensureRemoteDirChainExists(fullRelativeDirChain)) return false
+
+        return try {
+            val bytes = FileSystem.SYSTEM.read(localPath) { readByteArray() }
+            val fullUrl = buildFullUrl(remoteFileName)
+            val response = client.put(fullUrl) {
+                setBody(bytes)
+            }
+            response.status.isSuccess()
+        } catch (e: Exception) {
+            false
+        }
+    }
+
+    /**
+     * 下载远端文件 (GET)
+     */
+    suspend fun downloadFile(remoteFileName: String, targetLocalPath: Path): Boolean {
+        return try {
+            val fullUrl = buildFullUrl(remoteFileName)
+            val response = client.get(fullUrl)
+
+            if (response.status.isSuccess()) {
+                val byteChannel = response.bodyAsChannel()
+                val buffer = ByteArray(8192)
+                FileSystem.SYSTEM.write(targetLocalPath) {
+                    while (!byteChannel.isClosedForRead) {
+                        val read = byteChannel.readAvailable(buffer)
+                        if (read <= 0) break
+                        write(buffer, 0, read)
+                    }
+                }
+                true
+            } else {
+                false
+            }
+        } catch (e: Exception) {
+            false
+        }
+    }
+
+    fun close() = client.close()
+}

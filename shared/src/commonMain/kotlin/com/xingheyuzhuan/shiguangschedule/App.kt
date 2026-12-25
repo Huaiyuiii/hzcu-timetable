@@ -1,1 +1,317 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlDQoNCmltcG9ydCBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLmV4YW1zLk15RXhhbXNTY3JlZW4NCmltcG9ydCBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLmNhbXB1cy5DYW1wdXNMaWZlU2NyZWVuDQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS51aS5jYW1wdXMuQ291cnNlRGVhZGxpbmVzU2NyZWVuDQoNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmFuaW1hdGlvbi5FbnRlclRyYW5zaXRpb24NCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmFuaW1hdGlvbi5FeGl0VHJhbnNpdGlvbg0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuYW5pbWF0aW9uLmNvcmUudHdlZW4NCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmFuaW1hdGlvbi5mYWRlSW4NCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmFuaW1hdGlvbi5mYWRlT3V0DQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5hbmltYXRpb24uc2xpZGVJbkhvcml6b250YWxseQ0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuYW5pbWF0aW9uLnNsaWRlT3V0SG9yaXpvbnRhbGx5DQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5hbmltYXRpb24udG9nZXRoZXJXaXRoDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5maWxsTWF4U2l6ZQ0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlN1cmZhY2UNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5hZGFwdGl2ZS5jdXJyZW50V2luZG93QWRhcHRpdmVJbmZvVjINCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5hZGFwdGl2ZS5uYXZpZ2F0aW9uc3VpdGUuTmF2aWdhdGlvblN1aXRlU2NhZmZvbGREZWZhdWx0cw0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLmFkYXB0aXZlLm5hdmlnYXRpb25zdWl0ZS5OYXZpZ2F0aW9uU3VpdGVUeXBlDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuQ29tcG9zaXRpb25Mb2NhbFByb3ZpZGVyDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkxhdW5jaGVkRWZmZWN0DQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLmNvbGxlY3RBc1N0YXRlDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLmdldFZhbHVlDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLm11dGFibGVGbG9hdFN0YXRlT2YNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUucmVtZW1iZXINCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuc2V0VmFsdWUNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuc25hcHNob3RzLlNuYXBzaG90DQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5Nb2RpZmllcg0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5JbnRPZmZzZXQNCmltcG9ydCBhbmRyb2lkeC5saWZlY3ljbGUudmlld21vZGVsLm5hdmlnYXRpb24zLnJlbWVtYmVyVmlld01vZGVsU3RvcmVOYXZFbnRyeURlY29yYXRvcg0KaW1wb3J0IGFuZHJvaWR4Lm5hdmlnYXRpb24zLnJ1bnRpbWUuTmF2RW50cnkNCmltcG9ydCBhbmRyb2lkeC5uYXZpZ2F0aW9uMy5ydW50aW1lLm1ldGFkYXRhDQppbXBvcnQgYW5kcm9pZHgubmF2aWdhdGlvbjMucnVudGltZS5yZW1lbWJlck5hdkJhY2tTdGFjaw0KaW1wb3J0IGFuZHJvaWR4Lm5hdmlnYXRpb24zLnJ1bnRpbWUucmVtZW1iZXJTYXZlYWJsZVN0YXRlSG9sZGVyTmF2RW50cnlEZWNvcmF0b3INCmltcG9ydCBhbmRyb2lkeC5uYXZpZ2F0aW9uMy51aS5OYXZEaXNwbGF5DQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS5kYXRhLm1vZGVsLlN0YXJ0U2NyZWVuDQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS50b29sLkV4dGVybmFsRmlsZU1hbmFnZXINCmltcG9ydCBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLmNvbXBvbmVudHMuQWRhcHRpdmVOYXZpZ2F0aW9uU2NhZmZvbGQNCmltcG9ydCBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLmNvbXBvbmVudHMuTG9jYWxTY2FmZm9sZFBhZGRpbmcNCmltcG9ydCBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLnNjaGVkdWxlLldlZWtseVNjaGVkdWxlU2NyZWVuDQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS51aS5zY2hvb2xzZWxlY3Rpb24ubGlzdC5BZGFwdGVyU2VsZWN0aW9uU2NyZWVuDQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS51aS5zY2hvb2xzZWxlY3Rpb24ubGlzdC5TY2hvb2xTZWxlY3Rpb25MaXN0U2NyZWVuDQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS51aS5zY2hvb2xzZWxlY3Rpb24ud2ViLldlYlZpZXdTY3JlZW4NCmltcG9ydCBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLnNldHRpbmdzLlNldHRpbmdzU2NyZWVuDQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS51aS5zZXR0aW5ncy5TZXR0aW5nc1ZpZXdNb2RlbA0KaW1wb3J0IGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUudWkuc2V0dGluZ3MuYWRkaXRpb25hbC5MYW5ndWFnZVNldHRpbmdTY3JlZW4NCmltcG9ydCBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLnNldHRpbmdzLmFkZGl0aW9uYWwuTW9yZU9wdGlvbnNTY3JlZW4NCmltcG9ydCBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLnNldHRpbmdzLmFkZGl0aW9uYWwuT3BlblNvdXJjZUxpY2Vuc2VzU2NyZWVuDQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS51aS5zZXR0aW5ncy5iYWNrdXAuQmFja3VwU2NyZWVuDQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS51aS5zZXR0aW5ncy5jb250cmlidXRpb24uQ29udHJpYnV0aW9uU2NyZWVuDQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS51aS5zZXR0aW5ncy5jb252ZXJzaW9uLkNvdXJzZVRhYmxlQ29udmVyc2lvblNjcmVlbg0KaW1wb3J0IGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUudWkuc2V0dGluZ3MuY291cnNlLkFkZEVkaXRDb3Vyc2VTY3JlZW4NCmltcG9ydCBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLnNldHRpbmdzLmNvdXJzZW1hbmFnZW1lbnQuQ291cnNlSW5zdGFuY2VMaXN0U2NyZWVuDQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS51aS5zZXR0aW5ncy5jb3Vyc2VtYW5hZ2VtZW50LkNvdXJzZU5hbWVMaXN0U2NyZWVuDQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS51aS5zZXR0aW5ncy5jb3Vyc2V0YWJsZXMuTWFuYWdlQ291cnNlVGFibGVzU2NyZWVuDQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS51aS5zZXR0aW5ncy5ob2xpZGF5LkhvbGlkYXlNYW5hZ2VtZW50U2NyZWVuDQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS51aS5zZXR0aW5ncy5xdWlja2FjdGlvbnMuUXVpY2tBY3Rpb25zU2NyZWVuDQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS51aS5zZXR0aW5ncy5xdWlja2FjdGlvbnMuZGVsZXRlLlF1aWNrRGVsZXRlU2NyZWVuDQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS51aS5zZXR0aW5ncy5xdWlja2FjdGlvbnMudHdlYWtzLlR3ZWFrU2NoZWR1bGVTY3JlZW4NCmltcG9ydCBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLnNldHRpbmdzLnN0eWxlLlN0eWxlU2V0dGluZ3NTY3JlZW4NCmltcG9ydCBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLnNldHRpbmdzLnN0eWxlLndpZGdldC5XaWRnZXRTdHlsZVNldHRpbmdzU2NyZWVuDQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS51aS5zZXR0aW5ncy50aGVtZXNldHRpbmdzLlRoZW1lU2V0dGluZ3NTY3JlZW4NCmltcG9ydCBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLnNldHRpbmdzLnRpbWUuQ29tYm9TY2hlZHVsZUVkaXRTY3JlZW4NCmltcG9ydCBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLnNldHRpbmdzLnRpbWUuU2luZ2xlU2NoZWR1bGVFZGl0U2NyZWVuDQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS51aS5zZXR0aW5ncy50aW1lLlRpbWVTY2hlZHVsZU1hbmFnZW1lbnRTY3JlZW4NCmltcG9ydCBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLnNldHRpbmdzLnVwZGF0ZS5VcGRhdGVSZXBvU2NyZWVuDQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS51aS50aGVtZS5TaGlndWFuZ1NjaGVkdWxlVGhlbWUNCmltcG9ydCBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLnRvZGF5LlRvZGF5U2NoZWR1bGVTY3JlZW4NCmltcG9ydCBvcmcua29pbi5jb21wb3NlLnZpZXdtb2RlbC5rb2luVmlld01vZGVsDQoNCkBDb21wb3NhYmxlDQpmdW4gQXBwKCkgew0KICAgIHZhbCB2aWV3TW9kZWw6IFNldHRpbmdzVmlld01vZGVsID0ga29pblZpZXdNb2RlbCgpDQogICAgdmFsIHN0YXRlIGJ5IHZpZXdNb2RlbC51aVN0YXRlLmNvbGxlY3RBc1N0YXRlKCkNCg0KICAgIGlmIChzdGF0ZS5pc1JlYWR5KSB7DQogICAgICAgIFNoaWd1YW5nU2NoZWR1bGVUaGVtZShzZXR0aW5ncyA9IHN0YXRlLmFwcFNldHRpbmdzKSB7DQogICAgICAgICAgICB2YWwgc3RhcnREZXN0ID0gcmVtZW1iZXIoc3RhdGUuYXBwU2V0dGluZ3Muc3RhcnRTY3JlZW4pIHsNCiAgICAgICAgICAgICAgICB3aGVuIChzdGF0ZS5hcHBTZXR0aW5ncy5zdGFydFNjcmVlbikgew0KICAgICAgICAgICAgICAgICAgICBTdGFydFNjcmVlbi5DT1VSU0VfU0NIRURVTEUgLT4gRGVzdGluYXRpb24uQ291cnNlU2NoZWR1bGUNCiAgICAgICAgICAgICAgICAgICAgU3RhcnRTY3JlZW4uVE9EQVlfU0NIRURVTEUgLT4gRGVzdGluYXRpb24uVG9kYXlTY2hlZHVsZQ0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgIH0NCiAgICAgICAgICAgIEFwcE5hdmlnYXRpb24oc3RhcnREZXN0aW5hdGlvbiA9IHN0YXJ0RGVzdCkNCiAgICAgICAgfQ0KICAgIH0gZWxzZSB7DQogICAgICAgIFN1cmZhY2UobW9kaWZpZXIgPSBNb2RpZmllci5maWxsTWF4U2l6ZSgpKSB7fQ0KICAgIH0NCn0NCg0KQENvbXBvc2FibGUNCmZ1biBBcHBOYXZpZ2F0aW9uKHN0YXJ0RGVzdGluYXRpb246IERlc3RpbmF0aW9uKSB7DQogICAgdmFsIGJhY2tTdGFjayA9IHJlbWVtYmVyTmF2QmFja1N0YWNrKA0KICAgICAgICBjb25maWd1cmF0aW9uID0gbmF2U2F2ZWRTdGF0ZUNvbmZpZywNCiAgICAgICAgc3RhcnREZXN0aW5hdGlvbg0KICAgICkNCg0KICAgIHZhbCBjdXJyZW50RGVzdGluYXRpb24gPSBiYWNrU3RhY2subGFzdE9yTnVsbCgpIGFzPyBEZXN0aW5hdGlvbiA/OiBzdGFydERlc3RpbmF0aW9uDQoNCiAgICB2YXIgbmF2SGlkZUZyYWN0aW9uIGJ5IHJlbWVtYmVyIHsgbXV0YWJsZUZsb2F0U3RhdGVPZigwZikgfQ0KDQogICAgdmFsIHBlbmRpbmdGaWxlIGJ5IEV4dGVybmFsRmlsZU1hbmFnZXIucGVuZGluZ0ZpbGUuY29sbGVjdEFzU3RhdGUoKQ0KDQogICAgdmFsIG9uTmF2aWdhdGU6IChEZXN0aW5hdGlvbikgLT4gVW5pdCA9IHJlbWVtYmVyKGJhY2tTdGFjaykgew0KICAgICAgICB7IGRlc3QgLT4NCiAgICAgICAgICAgIGlmIChkZXN0LmlzTWFpblNjcmVlbikgew0KICAgICAgICAgICAgICAgIGlmIChiYWNrU3RhY2subGFzdE9yTnVsbCgpICE9IGRlc3QpIHsNCiAgICAgICAgICAgICAgICAgICAgU25hcHNob3Qud2l0aE11dGFibGVTbmFwc2hvdCB7DQogICAgICAgICAgICAgICAgICAgICAgICBiYWNrU3RhY2suY2xlYXIoKQ0KICAgICAgICAgICAgICAgICAgICAgICAgYmFja1N0YWNrLmFkZChkZXN0KQ0KICAgICAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgfSBlbHNlIHsNCiAgICAgICAgICAgICAgICBpZiAoYmFja1N0YWNrLmxhc3RPck51bGwoKSAhPSBkZXN0KSB7DQogICAgICAgICAgICAgICAgICAgIGJhY2tTdGFjay5hZGQoZGVzdCkNCiAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICB9DQogICAgICAgIH0NCiAgICB9DQoNCiAgICBMYXVuY2hlZEVmZmVjdChwZW5kaW5nRmlsZSkgew0KICAgICAgICB2YWwgdGFyZ2V0ID0gcGVuZGluZ0ZpbGU/LnRhcmdldERlc3RpbmF0aW9uDQogICAgICAgIGlmICh0YXJnZXQgIT0gbnVsbCAmJiBiYWNrU3RhY2subGFzdE9yTnVsbCgpICE9IHRhcmdldCkgew0KICAgICAgICAgICAgb25OYXZpZ2F0ZSh0YXJnZXQpDQogICAgICAgIH0NCiAgICB9DQoNCiAgICB2YWwgb25CYWNrOiAoKSAtPiBVbml0ID0gcmVtZW1iZXIoYmFja1N0YWNrKSB7DQogICAgICAgIHsNCiAgICAgICAgICAgIGlmIChiYWNrU3RhY2suc2l6ZSA+IDEpIHsNCiAgICAgICAgICAgICAgICBiYWNrU3RhY2sucmVtb3ZlQXQoYmFja1N0YWNrLmxhc3RJbmRleCkNCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KICAgIH0NCg0KICAgIC8vIOWIpOaWreW9k+WJjeaYr+WQpuS4uuenu+WKqOerr+eqhOWxj++8iE5hdmlnYXRpb25CYXIg5qih5byP77yJDQogICAgdmFsIGxheW91dFR5cGUgPSBOYXZpZ2F0aW9uU3VpdGVTY2FmZm9sZERlZmF1bHRzLmNhbGN1bGF0ZUZyb21BZGFwdGl2ZUluZm8oY3VycmVudFdpbmRvd0FkYXB0aXZlSW5mb1YyKCkpDQogICAgdmFsIGlzQ29tcGFjdCA9IGxheW91dFR5cGUgPT0gTmF2aWdhdGlvblN1aXRlVHlwZS5OYXZpZ2F0aW9uQmFyDQoNCiAgICB2YWwgc2hvd05hdmlnYXRpb24gPSAhaXNDb21wYWN0IHx8IGN1cnJlbnREZXN0aW5hdGlvbi5pc01haW5TY3JlZW4NCg0KICAgIC8vIOWKqOeUu+inhOagvOWumuS5iQ0KICAgIHZhbCBzbGlkZUFuaW1TcGVjID0gdHdlZW48SW50T2Zmc2V0PigzMDApDQoNCiAgICB2YWwgdHJhbnNpdGlvblNwZWMgPSByZW1lbWJlcihpc0NvbXBhY3QsIGN1cnJlbnREZXN0aW5hdGlvbi5pc01haW5TY3JlZW4pIHsNCiAgICAgICAgaWYgKGN1cnJlbnREZXN0aW5hdGlvbi5pc01haW5TY3JlZW4pIHsNCiAgICAgICAgICAgIEVudGVyVHJhbnNpdGlvbi5Ob25lIHRvZ2V0aGVyV2l0aCBFeGl0VHJhbnNpdGlvbi5Ob25lDQogICAgICAgIH0gZWxzZSBpZiAoaXNDb21wYWN0KSB7DQogICAgICAgICAgICBzbGlkZUluSG9yaXpvbnRhbGx5KGluaXRpYWxPZmZzZXRYID0geyBpdCB9LCBhbmltYXRpb25TcGVjID0gc2xpZGVBbmltU3BlYykgdG9nZXRoZXJXaXRoDQogICAgICAgICAgICAgICAgICAgIHNsaWRlT3V0SG9yaXpvbnRhbGx5KHRhcmdldE9mZnNldFggPSB7IC1pdCAvIDMgfSwgYW5pbWF0aW9uU3BlYyA9IHNsaWRlQW5pbVNwZWMpICsgZmFkZU91dCgpDQogICAgICAgIH0gZWxzZSB7DQogICAgICAgICAgICBmYWRlSW4oYW5pbWF0aW9uU3BlYyA9IHR3ZWVuKDE1MCkpIHRvZ2V0aGVyV2l0aCBFeGl0VHJhbnNpdGlvbi5Ob25lDQogICAgICAgIH0NCiAgICB9DQoNCiAgICB2YWwgcG9wVHJhbnNpdGlvblNwZWMgPSByZW1lbWJlcihpc0NvbXBhY3QpIHsNCiAgICAgICAgaWYgKGlzQ29tcGFjdCkgew0KICAgICAgICAgICAgc2xpZGVJbkhvcml6b250YWxseShpbml0aWFsT2Zmc2V0WCA9IHsgLWl0IC8gMyB9LCBhbmltYXRpb25TcGVjID0gc2xpZGVBbmltU3BlYykgKyBmYWRlSW4oKSB0b2dldGhlcldpdGgNCiAgICAgICAgICAgICAgICAgICAgc2xpZGVPdXRIb3Jpem9udGFsbHkodGFyZ2V0T2Zmc2V0WCA9IHsgaXQgfSwgYW5pbWF0aW9uU3BlYyA9IHNsaWRlQW5pbVNwZWMpDQogICAgICAgIH0gZWxzZSB7DQogICAgICAgICAgICBmYWRlSW4oYW5pbWF0aW9uU3BlYyA9IHR3ZWVuKDE1MCkpIHRvZ2V0aGVyV2l0aCBFeGl0VHJhbnNpdGlvbi5Ob25lDQogICAgICAgIH0NCiAgICB9DQoNCiAgICB2YWwgcHJlZGljdGl2ZVBvcFRyYW5zaXRpb25TcGVjID0gcmVtZW1iZXIoaXNDb21wYWN0KSB7DQogICAgICAgIGlmIChpc0NvbXBhY3QpIHsNCiAgICAgICAgICAgIHNsaWRlSW5Ib3Jpem9udGFsbHkoaW5pdGlhbE9mZnNldFggPSB7IC1pdCAvIDMgfSwgYW5pbWF0aW9uU3BlYyA9IHNsaWRlQW5pbVNwZWMpICsgZmFkZUluKCkgdG9nZXRoZXJXaXRoDQogICAgICAgICAgICAgICAgICAgIHNsaWRlT3V0SG9yaXpvbnRhbGx5KHRhcmdldE9mZnNldFggPSB7IGl0IH0sIGFuaW1hdGlvblNwZWMgPSBzbGlkZUFuaW1TcGVjKQ0KICAgICAgICB9IGVsc2Ugew0KICAgICAgICAgICAgZmFkZUluKGFuaW1hdGlvblNwZWMgPSB0d2VlbigxNTApKSB0b2dldGhlcldpdGggRXhpdFRyYW5zaXRpb24uTm9uZQ0KICAgICAgICB9DQogICAgfQ0KDQogICAgQWRhcHRpdmVOYXZpZ2F0aW9uU2NhZmZvbGQoDQogICAgICAgIGN1cnJlbnREZXN0aW5hdGlvbiA9IGN1cnJlbnREZXN0aW5hdGlvbiwNCiAgICAgICAgb25UYWJTZWxlY3RlZCA9IG9uTmF2aWdhdGUsDQogICAgICAgIHNob3dOYXZpZ2F0aW9uID0gc2hvd05hdmlnYXRpb24sDQogICAgICAgIG5hdkhpZGVGcmFjdGlvblByb3ZpZGVyID0geyBuYXZIaWRlRnJhY3Rpb24gfQ0KICAgICkgeyBpbm5lclBhZGRpbmcgLT4NCiAgICAgICAgQ29tcG9zaXRpb25Mb2NhbFByb3ZpZGVyKExvY2FsU2NhZmZvbGRQYWRkaW5nIHByb3ZpZGVzIGlubmVyUGFkZGluZykgew0KICAgICAgICAgICAgTmF2RGlzcGxheSgNCiAgICAgICAgICAgICAgICBiYWNrU3RhY2sgPSBiYWNrU3RhY2ssDQogICAgICAgICAgICAgICAgb25CYWNrID0gb25CYWNrLA0KICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIuZmlsbE1heFNpemUoKSwNCiAgICAgICAgICAgICAgICB0cmFuc2l0aW9uU3BlYyA9IHsgdHJhbnNpdGlvblNwZWMgfSwNCiAgICAgICAgICAgICAgICBwb3BUcmFuc2l0aW9uU3BlYyA9IHsgcG9wVHJhbnNpdGlvblNwZWMgfSwNCiAgICAgICAgICAgICAgICBwcmVkaWN0aXZlUG9wVHJhbnNpdGlvblNwZWMgPSB7IHByZWRpY3RpdmVQb3BUcmFuc2l0aW9uU3BlYyB9LA0KICAgICAgICAgICAgICAgIGVudHJ5RGVjb3JhdG9ycyA9IGxpc3RPZigNCiAgICAgICAgICAgICAgICAgICAgcmVtZW1iZXJTYXZlYWJsZVN0YXRlSG9sZGVyTmF2RW50cnlEZWNvcmF0b3IoKSwNCiAgICAgICAgICAgICAgICAgICAgcmVtZW1iZXJWaWV3TW9kZWxTdG9yZU5hdkVudHJ5RGVjb3JhdG9yKCkNCiAgICAgICAgICAgICAgICApDQogICAgICAgICAgICApIHsga2V5IC0+DQogICAgICAgICAgICAgICAgdmFsIGRlc3RpbmF0aW9uID0ga2V5IGFzIERlc3RpbmF0aW9uDQoNCiAgICAgICAgICAgICAgICBOYXZFbnRyeSgNCiAgICAgICAgICAgICAgICAgICAga2V5ID0ga2V5LA0KICAgICAgICAgICAgICAgICAgICBtZXRhZGF0YSA9IG1ldGFkYXRhIHsNCiAgICAgICAgICAgICAgICAgICAgICAgIHB1dChTaGlndWFuZ05hdk1ldGFkYXRhLklzTWFpblNjcmVlbktleSwgZGVzdGluYXRpb24uaXNNYWluU2NyZWVuKQ0KICAgICAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgKSB7DQogICAgICAgICAgICAgICAgICAgIFN1cmZhY2UobW9kaWZpZXIgPSBNb2RpZmllci5maWxsTWF4U2l6ZSgpKSB7DQogICAgICAgICAgICAgICAgICAgICAgICBTY3JlZW5Db250ZW50KA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIHRhcmdldERlc3QgPSBkZXN0aW5hdGlvbiwNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBvbk5hdmlnYXRlID0gb25OYXZpZ2F0ZSwNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBvbkJhY2sgPSBvbkJhY2ssDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgb25OYXZIaWRlRnJhY3Rpb25DaGFuZ2VkID0geyBuYXZIaWRlRnJhY3Rpb24gPSBpdCB9DQogICAgICAgICAgICAgICAgICAgICAgICApDQogICAgICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICB9DQogICAgICAgIH0NCiAgICB9DQp9DQoNCi8qKg0KICog6Leo5bmz5Y+w6Lev55Sx5YiG5Y+R5o6l5Y+jDQogKi8NCmV4cGVjdCBvYmplY3QgUGxhdGZvcm1TY3JlZW5Sb3V0ZXIgew0KICAgIEBDb21wb3NhYmxlDQogICAgZnVuIENvbnRlbnQoDQogICAgICAgIGRlc3RpbmF0aW9uOiBEZXN0aW5hdGlvbiwNCiAgICAgICAgb25OYXZpZ2F0ZTogKERlc3RpbmF0aW9uKSAtPiBVbml0LA0KICAgICAgICBvbkJhY2s6ICgpIC0+IFVuaXQNCiAgICApOiBCb29sZWFuDQp9DQoNCkBDb21wb3NhYmxlDQpmdW4gU2NyZWVuQ29udGVudCgNCiAgICB0YXJnZXREZXN0OiBEZXN0aW5hdGlvbiwNCiAgICBvbk5hdmlnYXRlOiAoRGVzdGluYXRpb24pIC0+IFVuaXQsDQogICAgb25CYWNrOiAoKSAtPiBVbml0LA0KICAgIG9uTmF2SGlkZUZyYWN0aW9uQ2hhbmdlZDogKEZsb2F0KSAtPiBVbml0DQopIHsNCiAgICB3aGVuICh0YXJnZXREZXN0KSB7DQogICAgICAgIERlc3RpbmF0aW9uLkNvdXJzZVNjaGVkdWxlIC0+IFdlZWtseVNjaGVkdWxlU2NyZWVuKA0KICAgICAgICAgICAgb25OYXZpZ2F0ZSA9IG9uTmF2aWdhdGUsDQogICAgICAgICAgICBvbkJhY2sgPSBvbkJhY2ssDQogICAgICAgICAgICBvbk5hdkhpZGVGcmFjdGlvbkNoYW5nZWQgPSBvbk5hdkhpZGVGcmFjdGlvbkNoYW5nZWQNCiAgICAgICAgKQ0KICAgICAgICBEZXN0aW5hdGlvbi5TZXR0aW5ncyAtPiBTZXR0aW5nc1NjcmVlbihvbk5hdmlnYXRlLCBvbkJhY2spDQogICAgICAgIERlc3RpbmF0aW9uLlRvZGF5U2NoZWR1bGUgLT4gVG9kYXlTY2hlZHVsZVNjcmVlbihvbk5hdmlnYXRlLCBvbkJhY2spDQogICAgICAgIERlc3RpbmF0aW9uLk1hbmFnZUNvdXJzZVRhYmxlcyAtPiBNYW5hZ2VDb3Vyc2VUYWJsZXNTY3JlZW4ob25CYWNrKQ0KICAgICAgICBEZXN0aW5hdGlvbi5TY2hvb2xTZWxlY3Rpb25MaXN0U2NyZWVuIC0+IFNjaG9vbFNlbGVjdGlvbkxpc3RTY3JlZW4ob25OYXZpZ2F0ZSwgb25CYWNrKQ0KICAgICAgICBEZXN0aW5hdGlvbi5Db3Vyc2VUYWJsZUNvbnZlcnNpb24gLT4gQ291cnNlVGFibGVDb252ZXJzaW9uU2NyZWVuKG9uTmF2aWdhdGUsIG9uQmFjaykNCiAgICAgICAgRGVzdGluYXRpb24uTW9yZU9wdGlvbnMgLT4gTW9yZU9wdGlvbnNTY3JlZW4ob25OYXZpZ2F0ZSwgb25CYWNrKQ0KICAgICAgICBEZXN0aW5hdGlvbi5PcGVuU291cmNlTGljZW5zZXMgLT4gT3BlblNvdXJjZUxpY2Vuc2VzU2NyZWVuKG9uQmFjaykNCiAgICAgICAgRGVzdGluYXRpb24uVXBkYXRlUmVwbyAtPiBVcGRhdGVSZXBvU2NyZWVuKG9uQmFjaykNCiAgICAgICAgRGVzdGluYXRpb24uUXVpY2tBY3Rpb25zIC0+IFF1aWNrQWN0aW9uc1NjcmVlbihvbk5hdmlnYXRlLCBvbkJhY2spDQogICAgICAgIERlc3RpbmF0aW9uLlR3ZWFrU2NoZWR1bGUgLT4gVHdlYWtTY2hlZHVsZVNjcmVlbihvbkJhY2spDQogICAgICAgIERlc3RpbmF0aW9uLkNvbnRyaWJ1dGlvbkxpc3QgLT4gQ29udHJpYnV0aW9uU2NyZWVuKG9uQmFjaykNCiAgICAgICAgRGVzdGluYXRpb24uQ291cnNlTWFuYWdlbWVudExpc3QgLT4gQ291cnNlTmFtZUxpc3RTY3JlZW4ob25OYXZpZ2F0ZSwgb25CYWNrKQ0KICAgICAgICBEZXN0aW5hdGlvbi5TdHlsZVNldHRpbmdzIC0+IFN0eWxlU2V0dGluZ3NTY3JlZW4ob25OYXZpZ2F0ZSxvbkJhY2spDQogICAgICAgIERlc3RpbmF0aW9uLlF1aWNrRGVsZXRlIC0+IFF1aWNrRGVsZXRlU2NyZWVuKG9uQmFjaykNCiAgICAgICAgRGVzdGluYXRpb24uVGhlbWVTZXR0aW5ncyAtPiBUaGVtZVNldHRpbmdzU2NyZWVuKG9uQmFjaykNCiAgICAgICAgRGVzdGluYXRpb24uQmFja3VwQW5kUmVzdG9yZSAtPiBCYWNrdXBTY3JlZW4ob25CYWNrKQ0KICAgICAgICBEZXN0aW5hdGlvbi5MYW5ndWFnZVNldHRpbmdzIC0+IExhbmd1YWdlU2V0dGluZ1NjcmVlbihvbkJhY2spDQogICAgICAgIERlc3RpbmF0aW9uLldpZGdldFN0eWxlU2V0dGluZ3MgLT4gV2lkZ2V0U3R5bGVTZXR0aW5nc1NjcmVlbihvbkJhY2spDQogICAgICAgIERlc3RpbmF0aW9uLkhvbGlkYXlNYW5hZ2VtZW50IC0+IEhvbGlkYXlNYW5hZ2VtZW50U2NyZWVuKG9uQmFjayA9IG9uQmFjaykNCiAgICAgICAgRGVzdGluYXRpb24uTXlFeGFtcyAtPiBNeUV4YW1zU2NyZWVuKG9uTmF2aWdhdGUgPSBvbk5hdmlnYXRlKQ0KICAgICAgICBEZXN0aW5hdGlvbi5DYW1wdXNMaWZlIC0+IENhbXB1c0xpZmVTY3JlZW4ob25PcGVuRGVhZGxpbmVzID0geyBvbk5hdmlnYXRlKERlc3RpbmF0aW9uLkNvdXJzZURlYWRsaW5lcykgfSkNCiAgICAgICAgRGVzdGluYXRpb24uQ291cnNlRGVhZGxpbmVzIC0+IENvdXJzZURlYWRsaW5lc1NjcmVlbihvbkJhY2spDQoNCiAgICAgICAgRGVzdGluYXRpb24uVGltZVNjaGVkdWxlTWFuYWdlbWVudCAtPiBUaW1lU2NoZWR1bGVNYW5hZ2VtZW50U2NyZWVuKA0KICAgICAgICAgICAgb25CYWNrID0gb25CYWNrLA0KICAgICAgICAgICAgb25FZGl0U2luZ2xlU2NoZWR1bGUgPSB7IHRhYmxlSWQsIGlzUHVibGljLCBjb3B5RnJvbUlkIC0+DQogICAgICAgICAgICAgICAgb25OYXZpZ2F0ZShEZXN0aW5hdGlvbi5TaW5nbGVTY2hlZHVsZUVkaXQodGFibGVJZCwgaXNQdWJsaWMsIGNvcHlGcm9tSWQpKQ0KICAgICAgICAgICAgfSwNCiAgICAgICAgICAgIG9uRWRpdENvbWJvU2NoZWR1bGUgPSB7IGNvbWJvSWQsIGNvcHlGcm9tSWQgLT4NCiAgICAgICAgICAgICAgICBvbk5hdmlnYXRlKERlc3RpbmF0aW9uLkNvbWJvU2NoZWR1bGVFZGl0KGNvbWJvSWQsIGNvcHlGcm9tSWQpKQ0KICAgICAgICAgICAgfQ0KICAgICAgICApDQoNCiAgICAgICAgLy8g5Y2V5LiAL+WFrOWFseS9nOaBr+e8lui+kemhtemdoui3r+eUsQ0KICAgICAgICBpcyBEZXN0aW5hdGlvbi5TaW5nbGVTY2hlZHVsZUVkaXQgLT4gU2luZ2xlU2NoZWR1bGVFZGl0U2NyZWVuKA0KICAgICAgICAgICAgdGFibGVJZCA9IHRhcmdldERlc3QudGFibGVJZCwNCiAgICAgICAgICAgIGlzUHVibGljID0gdGFyZ2V0RGVzdC5pc1B1YmxpYywNCiAgICAgICAgICAgIGNvcHlGcm9tSWQgPSB0YXJnZXREZXN0LmNvcHlGcm9tSWQsDQogICAgICAgICAgICBvbkJhY2sgPSBvbkJhY2sNCiAgICAgICAgKQ0KDQogICAgICAgIC8vIOe7hOWQiOS9nOaBr+e8lui+kemhtemdoui3r+eUsQ0KICAgICAgICBpcyBEZXN0aW5hdGlvbi5Db21ib1NjaGVkdWxlRWRpdCAtPiBDb21ib1NjaGVkdWxlRWRpdFNjcmVlbigNCiAgICAgICAgICAgIGNvbWJvSWQgPSB0YXJnZXREZXN0LmNvbWJvSWQsDQogICAgICAgICAgICBjb3B5RnJvbUlkID0gdGFyZ2V0RGVzdC5jb3B5RnJvbUlkLA0KICAgICAgICAgICAgb25CYWNrID0gb25CYWNrDQogICAgICAgICkNCg0KICAgICAgICBpcyBEZXN0aW5hdGlvbi5BZGFwdGVyU2VsZWN0aW9uIC0+IEFkYXB0ZXJTZWxlY3Rpb25TY3JlZW4oDQogICAgICAgICAgICBvbk5hdmlnYXRlLCBvbkJhY2ssIHRhcmdldERlc3Quc2Nob29sSWQsIHRhcmdldERlc3Quc2Nob29sTmFtZSwgdGFyZ2V0RGVzdC5jYXRlZ29yeU51bWJlciwgdGFyZ2V0RGVzdC5yZXNvdXJjZUZvbGRlcg0KICAgICAgICApDQogICAgICAgIGlzIERlc3RpbmF0aW9uLldlYlZpZXcgLT4gV2ViVmlld1NjcmVlbigNCiAgICAgICAgICAgIG9uTmF2aWdhdGUsIG9uQmFjaywgdGFyZ2V0RGVzdC5pbml0aWFsVXJsLCB0YXJnZXREZXN0LmFzc2V0SnNQYXRoDQogICAgICAgICkNCiAgICAgICAgaXMgRGVzdGluYXRpb24uQWRkRWRpdENvdXJzZSAtPiBBZGRFZGl0Q291cnNlU2NyZWVuKA0KICAgICAgICAgICAgb25CYWNrLCB0YXJnZXREZXN0LmNvdXJzZUlkDQogICAgICAgICkNCiAgICAgICAgaXMgRGVzdGluYXRpb24uQ291cnNlTWFuYWdlbWVudERldGFpbCAtPiBDb3Vyc2VJbnN0YW5jZUxpc3RTY3JlZW4oDQogICAgICAgICAgICB0YXJnZXREZXN0LmNvdXJzZU5hbWUsIG9uQmFjaywgb25OYXZpZ2F0ZQ0KICAgICAgICApDQoNCiAgICAgICAgaXMgRGVzdGluYXRpb24uQW5kcm9pZERlc3RpbmF0aW9uLA0KICAgICAgICBpcyBEZXN0aW5hdGlvbi5Jb3NEZXN0aW5hdGlvbiwNCiAgICAgICAgaXMgRGVzdGluYXRpb24uRGVza3RvcERlc3RpbmF0aW9uIC0+IHsNCiAgICAgICAgICAgIHZhbCBoYW5kbGVkID0gUGxhdGZvcm1TY3JlZW5Sb3V0ZXIuQ29udGVudCgNCiAgICAgICAgICAgICAgICBkZXN0aW5hdGlvbiA9IHRhcmdldERlc3QsDQogICAgICAgICAgICAgICAgb25OYXZpZ2F0ZSA9IG9uTmF2aWdhdGUsDQogICAgICAgICAgICAgICAgb25CYWNrID0gb25CYWNrDQogICAgICAgICAgICApDQogICAgICAgICAgICBpZiAoIWhhbmRsZWQpIHsNCiAgICAgICAgICAgICAgICBMYXVuY2hlZEVmZmVjdCh0YXJnZXREZXN0KSB7DQogICAgICAgICAgICAgICAgICAgIG9uQmFjaygpDQogICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgfQ0KICAgICAgICB9DQogICAgfQ0KfQ0K
+package com.xingheyuzhuan.shiguangschedule
+
+import com.xingheyuzhuan.shiguangschedule.ui.exams.MyExamsScreen
+import com.xingheyuzhuan.shiguangschedule.ui.campus.CampusLifeScreen
+import com.xingheyuzhuan.shiguangschedule.ui.campus.CourseDeadlinesScreen
+
+import androidx.compose.animation.EnterTransition
+import androidx.compose.animation.ExitTransition
+import androidx.compose.animation.core.tween
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
+import androidx.compose.animation.slideInHorizontally
+import androidx.compose.animation.slideOutHorizontally
+import androidx.compose.animation.togetherWith
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.material3.Surface
+import androidx.compose.material3.adaptive.currentWindowAdaptiveInfoV2
+import androidx.compose.material3.adaptive.navigationsuite.NavigationSuiteScaffoldDefaults
+import androidx.compose.material3.adaptive.navigationsuite.NavigationSuiteType
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableFloatStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.runtime.snapshots.Snapshot
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.unit.IntOffset
+import androidx.lifecycle.viewmodel.navigation3.rememberViewModelStoreNavEntryDecorator
+import androidx.navigation3.runtime.NavEntry
+import androidx.navigation3.runtime.metadata
+import androidx.navigation3.runtime.rememberNavBackStack
+import androidx.navigation3.runtime.rememberSaveableStateHolderNavEntryDecorator
+import androidx.navigation3.ui.NavDisplay
+import com.xingheyuzhuan.shiguangschedule.data.model.StartScreen
+import com.xingheyuzhuan.shiguangschedule.tool.ExternalFileManager
+import com.xingheyuzhuan.shiguangschedule.ui.components.AdaptiveNavigationScaffold
+import com.xingheyuzhuan.shiguangschedule.ui.components.LocalScaffoldPadding
+import com.xingheyuzhuan.shiguangschedule.ui.schedule.WeeklyScheduleScreen
+import com.xingheyuzhuan.shiguangschedule.ui.schoolselection.list.AdapterSelectionScreen
+import com.xingheyuzhuan.shiguangschedule.ui.schoolselection.list.SchoolSelectionListScreen
+import com.xingheyuzhuan.shiguangschedule.ui.schoolselection.web.WebViewScreen
+import com.xingheyuzhuan.shiguangschedule.ui.settings.SettingsScreen
+import com.xingheyuzhuan.shiguangschedule.ui.settings.SettingsViewModel
+import com.xingheyuzhuan.shiguangschedule.ui.settings.additional.LanguageSettingScreen
+import com.xingheyuzhuan.shiguangschedule.ui.settings.additional.MoreOptionsScreen
+import com.xingheyuzhuan.shiguangschedule.ui.settings.additional.OpenSourceLicensesScreen
+import com.xingheyuzhuan.shiguangschedule.ui.settings.backup.BackupScreen
+import com.xingheyuzhuan.shiguangschedule.ui.settings.contribution.ContributionScreen
+import com.xingheyuzhuan.shiguangschedule.ui.settings.conversion.CourseTableConversionScreen
+import com.xingheyuzhuan.shiguangschedule.ui.settings.course.AddEditCourseScreen
+import com.xingheyuzhuan.shiguangschedule.ui.settings.coursemanagement.CourseInstanceListScreen
+import com.xingheyuzhuan.shiguangschedule.ui.settings.coursemanagement.CourseNameListScreen
+import com.xingheyuzhuan.shiguangschedule.ui.settings.coursetables.ManageCourseTablesScreen
+import com.xingheyuzhuan.shiguangschedule.ui.settings.holiday.HolidayManagementScreen
+import com.xingheyuzhuan.shiguangschedule.ui.settings.quickactions.QuickActionsScreen
+import com.xingheyuzhuan.shiguangschedule.ui.settings.quickactions.delete.QuickDeleteScreen
+import com.xingheyuzhuan.shiguangschedule.ui.settings.quickactions.tweaks.TweakScheduleScreen
+import com.xingheyuzhuan.shiguangschedule.ui.settings.style.StyleSettingsScreen
+import com.xingheyuzhuan.shiguangschedule.ui.settings.style.widget.WidgetStyleSettingsScreen
+import com.xingheyuzhuan.shiguangschedule.ui.settings.themesettings.ThemeSettingsScreen
+import com.xingheyuzhuan.shiguangschedule.ui.settings.time.ComboScheduleEditScreen
+import com.xingheyuzhuan.shiguangschedule.ui.settings.time.SingleScheduleEditScreen
+import com.xingheyuzhuan.shiguangschedule.ui.settings.time.TimeScheduleManagementScreen
+import com.xingheyuzhuan.shiguangschedule.ui.settings.update.UpdateRepoScreen
+import com.xingheyuzhuan.shiguangschedule.ui.theme.ShiguangScheduleTheme
+import com.xingheyuzhuan.shiguangschedule.ui.today.TodayScheduleScreen
+import org.koin.compose.viewmodel.koinViewModel
+
+@Composable
+fun App() {
+    val viewModel: SettingsViewModel = koinViewModel()
+    val state by viewModel.uiState.collectAsState()
+
+    if (state.isReady) {
+        ShiguangScheduleTheme(settings = state.appSettings) {
+            val startDest = remember(state.appSettings.startScreen) {
+                when (state.appSettings.startScreen) {
+                    StartScreen.COURSE_SCHEDULE -> Destination.CourseSchedule
+                    StartScreen.TODAY_SCHEDULE -> Destination.TodaySchedule
+                }
+            }
+            AppNavigation(startDestination = startDest)
+        }
+    } else {
+        Surface(modifier = Modifier.fillMaxSize()) {}
+    }
+}
+
+@Composable
+fun AppNavigation(startDestination: Destination) {
+    val backStack = rememberNavBackStack(
+        configuration = navSavedStateConfig,
+        startDestination
+    )
+
+    val currentDestination = backStack.lastOrNull() as? Destination ?: startDestination
+
+    var navHideFraction by remember { mutableFloatStateOf(0f) }
+
+    val pendingFile by ExternalFileManager.pendingFile.collectAsState()
+
+    val onNavigate: (Destination) -> Unit = remember(backStack) {
+        { dest ->
+            if (dest.isMainScreen) {
+                if (backStack.lastOrNull() != dest) {
+                    Snapshot.withMutableSnapshot {
+                        backStack.clear()
+                        backStack.add(dest)
+                    }
+                }
+            } else {
+                if (backStack.lastOrNull() != dest) {
+                    backStack.add(dest)
+                }
+            }
+        }
+    }
+
+    LaunchedEffect(pendingFile) {
+        val target = pendingFile?.targetDestination
+        if (target != null && backStack.lastOrNull() != target) {
+            onNavigate(target)
+        }
+    }
+
+    val onBack: () -> Unit = remember(backStack) {
+        {
+            if (backStack.size > 1) {
+                backStack.removeAt(backStack.lastIndex)
+            }
+        }
+    }
+
+    // 判断当前是否为移动端窄屏（NavigationBar 模式）
+    val layoutType = NavigationSuiteScaffoldDefaults.calculateFromAdaptiveInfo(currentWindowAdaptiveInfoV2())
+    val isCompact = layoutType == NavigationSuiteType.NavigationBar
+
+    val showNavigation = !isCompact || currentDestination.isMainScreen
+
+    // 动画规格定义
+    val slideAnimSpec = tween<IntOffset>(300)
+
+    val transitionSpec = remember(isCompact, currentDestination.isMainScreen) {
+        if (currentDestination.isMainScreen) {
+            EnterTransition.None togetherWith ExitTransition.None
+        } else if (isCompact) {
+            slideInHorizontally(initialOffsetX = { it }, animationSpec = slideAnimSpec) togetherWith
+                    slideOutHorizontally(targetOffsetX = { -it / 3 }, animationSpec = slideAnimSpec) + fadeOut()
+        } else {
+            fadeIn(animationSpec = tween(150)) togetherWith ExitTransition.None
+        }
+    }
+
+    val popTransitionSpec = remember(isCompact) {
+        if (isCompact) {
+            slideInHorizontally(initialOffsetX = { -it / 3 }, animationSpec = slideAnimSpec) + fadeIn() togetherWith
+                    slideOutHorizontally(targetOffsetX = { it }, animationSpec = slideAnimSpec)
+        } else {
+            fadeIn(animationSpec = tween(150)) togetherWith ExitTransition.None
+        }
+    }
+
+    val predictivePopTransitionSpec = remember(isCompact) {
+        if (isCompact) {
+            slideInHorizontally(initialOffsetX = { -it / 3 }, animationSpec = slideAnimSpec) + fadeIn() togetherWith
+                    slideOutHorizontally(targetOffsetX = { it }, animationSpec = slideAnimSpec)
+        } else {
+            fadeIn(animationSpec = tween(150)) togetherWith ExitTransition.None
+        }
+    }
+
+    AdaptiveNavigationScaffold(
+        currentDestination = currentDestination,
+        onTabSelected = onNavigate,
+        showNavigation = showNavigation,
+        navHideFractionProvider = { navHideFraction }
+    ) { innerPadding ->
+        CompositionLocalProvider(LocalScaffoldPadding provides innerPadding) {
+            NavDisplay(
+                backStack = backStack,
+                onBack = onBack,
+                modifier = Modifier.fillMaxSize(),
+                transitionSpec = { transitionSpec },
+                popTransitionSpec = { popTransitionSpec },
+                predictivePopTransitionSpec = { predictivePopTransitionSpec },
+                entryDecorators = listOf(
+                    rememberSaveableStateHolderNavEntryDecorator(),
+                    rememberViewModelStoreNavEntryDecorator()
+                )
+            ) { key ->
+                val destination = key as Destination
+
+                NavEntry(
+                    key = key,
+                    metadata = metadata {
+                        put(ShiguangNavMetadata.IsMainScreenKey, destination.isMainScreen)
+                    }
+                ) {
+                    Surface(modifier = Modifier.fillMaxSize()) {
+                        ScreenContent(
+                            targetDest = destination,
+                            onNavigate = onNavigate,
+                            onBack = onBack,
+                            onNavHideFractionChanged = { navHideFraction = it }
+                        )
+                    }
+                }
+            }
+        }
+    }
+}
+
+/**
+ * 跨平台路由分发接口
+ */
+expect object PlatformScreenRouter {
+    @Composable
+    fun Content(
+        destination: Destination,
+        onNavigate: (Destination) -> Unit,
+        onBack: () -> Unit
+    ): Boolean
+}
+
+@Composable
+fun ScreenContent(
+    targetDest: Destination,
+    onNavigate: (Destination) -> Unit,
+    onBack: () -> Unit,
+    onNavHideFractionChanged: (Float) -> Unit
+) {
+    when (targetDest) {
+        Destination.CourseSchedule -> WeeklyScheduleScreen(
+            onNavigate = onNavigate,
+            onBack = onBack,
+            onNavHideFractionChanged = onNavHideFractionChanged
+        )
+        Destination.Settings -> SettingsScreen(onNavigate, onBack)
+        Destination.TodaySchedule -> TodayScheduleScreen(onNavigate, onBack)
+        Destination.ManageCourseTables -> ManageCourseTablesScreen(onBack)
+        Destination.SchoolSelectionListScreen -> SchoolSelectionListScreen(onNavigate, onBack)
+        Destination.CourseTableConversion -> CourseTableConversionScreen(onNavigate, onBack)
+        Destination.MoreOptions -> MoreOptionsScreen(onNavigate, onBack)
+        Destination.OpenSourceLicenses -> OpenSourceLicensesScreen(onBack)
+        Destination.UpdateRepo -> UpdateRepoScreen(onBack)
+        Destination.QuickActions -> QuickActionsScreen(onNavigate, onBack)
+        Destination.TweakSchedule -> TweakScheduleScreen(onBack)
+        Destination.ContributionList -> ContributionScreen(onBack)
+        Destination.CourseManagementList -> CourseNameListScreen(onNavigate, onBack)
+        Destination.StyleSettings -> StyleSettingsScreen(onNavigate,onBack)
+        Destination.QuickDelete -> QuickDeleteScreen(onBack)
+        Destination.ThemeSettings -> ThemeSettingsScreen(onBack)
+        Destination.BackupAndRestore -> BackupScreen(onBack)
+        Destination.LanguageSettings -> LanguageSettingScreen(onBack)
+        Destination.WidgetStyleSettings -> WidgetStyleSettingsScreen(onBack)
+        Destination.HolidayManagement -> HolidayManagementScreen(onBack = onBack)
+        Destination.MyExams -> MyExamsScreen(onNavigate = onNavigate)
+        Destination.CampusLife -> CampusLifeScreen(onOpenDeadlines = { onNavigate(Destination.CourseDeadlines) })
+        Destination.CourseDeadlines -> CourseDeadlinesScreen(onBack)
+
+        Destination.TimeScheduleManagement -> TimeScheduleManagementScreen(
+            onBack = onBack,
+            onEditSingleSchedule = { tableId, isPublic, copyFromId ->
+                onNavigate(Destination.SingleScheduleEdit(tableId, isPublic, copyFromId))
+            },
+            onEditComboSchedule = { comboId, copyFromId ->
+                onNavigate(Destination.ComboScheduleEdit(comboId, copyFromId))
+            }
+        )
+
+        // 单一/公共作息编辑页面路由
+        is Destination.SingleScheduleEdit -> SingleScheduleEditScreen(
+            tableId = targetDest.tableId,
+            isPublic = targetDest.isPublic,
+            copyFromId = targetDest.copyFromId,
+            onBack = onBack
+        )
+
+        // 组合作息编辑页面路由
+        is Destination.ComboScheduleEdit -> ComboScheduleEditScreen(
+            comboId = targetDest.comboId,
+            copyFromId = targetDest.copyFromId,
+            onBack = onBack
+        )
+
+        is Destination.AdapterSelection -> AdapterSelectionScreen(
+            onNavigate, onBack, targetDest.schoolId, targetDest.schoolName, targetDest.categoryNumber, targetDest.resourceFolder
+        )
+        is Destination.WebView -> WebViewScreen(
+            onNavigate, onBack, targetDest.initialUrl, targetDest.assetJsPath
+        )
+        is Destination.AddEditCourse -> AddEditCourseScreen(
+            onBack, targetDest.courseId
+        )
+        is Destination.CourseManagementDetail -> CourseInstanceListScreen(
+            targetDest.courseName, onBack, onNavigate
+        )
+
+        is Destination.AndroidDestination,
+        is Destination.IosDestination,
+        is Destination.DesktopDestination -> {
+            val handled = PlatformScreenRouter.Content(
+                destination = targetDest,
+                onNavigate = onNavigate,
+                onBack = onBack
+            )
+            if (!handled) {
+                LaunchedEffect(targetDest) {
+                    onBack()
+                }
+            }
+        }
+    }
+}

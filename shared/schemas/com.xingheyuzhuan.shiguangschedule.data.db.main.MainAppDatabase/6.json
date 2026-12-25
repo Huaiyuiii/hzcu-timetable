@@ -1,1 +1,570 @@
-ew0KICAiZm9ybWF0VmVyc2lvbiI6IDEsDQogICJkYXRhYmFzZSI6IHsNCiAgICAidmVyc2lvbiI6IDYsDQogICAgImlkZW50aXR5SGFzaCI6ICIzMGFiZDE3ZjY2MWU4NTZmNTZhNjgxMjIwNjBjOWYxMCIsDQogICAgImVudGl0aWVzIjogWw0KICAgICAgew0KICAgICAgICAidGFibGVOYW1lIjogImNvdXJzZV90YWJsZXMiLA0KICAgICAgICAiY3JlYXRlU3FsIjogIkNSRUFURSBUQUJMRSBJRiBOT1QgRVhJU1RTIGAke1RBQkxFX05BTUV9YCAoYGlkYCBURVhUIE5PVCBOVUxMLCBgbmFtZWAgVEVYVCBOT1QgTlVMTCwgYGNyZWF0ZWRBdGAgSU5URUdFUiBOT1QgTlVMTCwgUFJJTUFSWSBLRVkoYGlkYCkpIiwNCiAgICAgICAgImZpZWxkcyI6IFsNCiAgICAgICAgICB7DQogICAgICAgICAgICAiZmllbGRQYXRoIjogImlkIiwNCiAgICAgICAgICAgICJjb2x1bW5OYW1lIjogImlkIiwNCiAgICAgICAgICAgICJhZmZpbml0eSI6ICJURVhUIiwNCiAgICAgICAgICAgICJub3ROdWxsIjogdHJ1ZQ0KICAgICAgICAgIH0sDQogICAgICAgICAgew0KICAgICAgICAgICAgImZpZWxkUGF0aCI6ICJuYW1lIiwNCiAgICAgICAgICAgICJjb2x1bW5OYW1lIjogIm5hbWUiLA0KICAgICAgICAgICAgImFmZmluaXR5IjogIlRFWFQiLA0KICAgICAgICAgICAgIm5vdE51bGwiOiB0cnVlDQogICAgICAgICAgfSwNCiAgICAgICAgICB7DQogICAgICAgICAgICAiZmllbGRQYXRoIjogImNyZWF0ZWRBdCIsDQogICAgICAgICAgICAiY29sdW1uTmFtZSI6ICJjcmVhdGVkQXQiLA0KICAgICAgICAgICAgImFmZmluaXR5IjogIklOVEVHRVIiLA0KICAgICAgICAgICAgIm5vdE51bGwiOiB0cnVlDQogICAgICAgICAgfQ0KICAgICAgICBdLA0KICAgICAgICAicHJpbWFyeUtleSI6IHsNCiAgICAgICAgICAiYXV0b0dlbmVyYXRlIjogZmFsc2UsDQogICAgICAgICAgImNvbHVtbk5hbWVzIjogWw0KICAgICAgICAgICAgImlkIg0KICAgICAgICAgIF0NCiAgICAgICAgfQ0KICAgICAgfSwNCiAgICAgIHsNCiAgICAgICAgInRhYmxlTmFtZSI6ICJjb3Vyc2VzIiwNCiAgICAgICAgImNyZWF0ZVNxbCI6ICJDUkVBVEUgVEFCTEUgSUYgTk9UIEVYSVNUUyBgJHtUQUJMRV9OQU1FfWAgKGBpZGAgVEVYVCBOT1QgTlVMTCwgYGNvdXJzZVRhYmxlSWRgIFRFWFQgTk9UIE5VTEwsIGBuYW1lYCBURVhUIE5PVCBOVUxMLCBgdGVhY2hlcmAgVEVYVCBOT1QgTlVMTCwgYHBvc2l0aW9uYCBURVhUIE5PVCBOVUxMLCBgZGF5YCBJTlRFR0VSIE5PVCBOVUxMLCBgc3RhcnRTZWN0aW9uYCBJTlRFR0VSLCBgZW5kU2VjdGlvbmAgSU5URUdFUiwgYGlzQ3VzdG9tVGltZWAgSU5URUdFUiBOT1QgTlVMTCwgYGN1c3RvbVN0YXJ0VGltZWAgVEVYVCwgYGN1c3RvbUVuZFRpbWVgIFRFWFQsIGBjb2xvckludGAgSU5URUdFUiBOT1QgTlVMTCwgYHJlbWFya2AgVEVYVCwgUFJJTUFSWSBLRVkoYGlkYCksIEZPUkVJR04gS0VZKGBjb3Vyc2VUYWJsZUlkYCkgUkVGRVJFTkNFUyBgY291cnNlX3RhYmxlc2AoYGlkYCkgT04gVVBEQVRFIE5PIEFDVElPTiBPTiBERUxFVEUgQ0FTQ0FERSApIiwNCiAgICAgICAgImZpZWxkcyI6IFsNCiAgICAgICAgICB7DQogICAgICAgICAgICAiZmllbGRQYXRoIjogImlkIiwNCiAgICAgICAgICAgICJjb2x1bW5OYW1lIjogImlkIiwNCiAgICAgICAgICAgICJhZmZpbml0eSI6ICJURVhUIiwNCiAgICAgICAgICAgICJub3ROdWxsIjogdHJ1ZQ0KICAgICAgICAgIH0sDQogICAgICAgICAgew0KICAgICAgICAgICAgImZpZWxkUGF0aCI6ICJjb3Vyc2VUYWJsZUlkIiwNCiAgICAgICAgICAgICJjb2x1bW5OYW1lIjogImNvdXJzZVRhYmxlSWQiLA0KICAgICAgICAgICAgImFmZmluaXR5IjogIlRFWFQiLA0KICAgICAgICAgICAgIm5vdE51bGwiOiB0cnVlDQogICAgICAgICAgfSwNCiAgICAgICAgICB7DQogICAgICAgICAgICAiZmllbGRQYXRoIjogIm5hbWUiLA0KICAgICAgICAgICAgImNvbHVtbk5hbWUiOiAibmFtZSIsDQogICAgICAgICAgICAiYWZmaW5pdHkiOiAiVEVYVCIsDQogICAgICAgICAgICAibm90TnVsbCI6IHRydWUNCiAgICAgICAgICB9LA0KICAgICAgICAgIHsNCiAgICAgICAgICAgICJmaWVsZFBhdGgiOiAidGVhY2hlciIsDQogICAgICAgICAgICAiY29sdW1uTmFtZSI6ICJ0ZWFjaGVyIiwNCiAgICAgICAgICAgICJhZmZpbml0eSI6ICJURVhUIiwNCiAgICAgICAgICAgICJub3ROdWxsIjogdHJ1ZQ0KICAgICAgICAgIH0sDQogICAgICAgICAgew0KICAgICAgICAgICAgImZpZWxkUGF0aCI6ICJwb3NpdGlvbiIsDQogICAgICAgICAgICAiY29sdW1uTmFtZSI6ICJwb3NpdGlvbiIsDQogICAgICAgICAgICAiYWZmaW5pdHkiOiAiVEVYVCIsDQogICAgICAgICAgICAibm90TnVsbCI6IHRydWUNCiAgICAgICAgICB9LA0KICAgICAgICAgIHsNCiAgICAgICAgICAgICJmaWVsZFBhdGgiOiAiZGF5IiwNCiAgICAgICAgICAgICJjb2x1bW5OYW1lIjogImRheSIsDQogICAgICAgICAgICAiYWZmaW5pdHkiOiAiSU5URUdFUiIsDQogICAgICAgICAgICAibm90TnVsbCI6IHRydWUNCiAgICAgICAgICB9LA0KICAgICAgICAgIHsNCiAgICAgICAgICAgICJmaWVsZFBhdGgiOiAic3RhcnRTZWN0aW9uIiwNCiAgICAgICAgICAgICJjb2x1bW5OYW1lIjogInN0YXJ0U2VjdGlvbiIsDQogICAgICAgICAgICAiYWZmaW5pdHkiOiAiSU5URUdFUiINCiAgICAgICAgICB9LA0KICAgICAgICAgIHsNCiAgICAgICAgICAgICJmaWVsZFBhdGgiOiAiZW5kU2VjdGlvbiIsDQogICAgICAgICAgICAiY29sdW1uTmFtZSI6ICJlbmRTZWN0aW9uIiwNCiAgICAgICAgICAgICJhZmZpbml0eSI6ICJJTlRFR0VSIg0KICAgICAgICAgIH0sDQogICAgICAgICAgew0KICAgICAgICAgICAgImZpZWxkUGF0aCI6ICJpc0N1c3RvbVRpbWUiLA0KICAgICAgICAgICAgImNvbHVtbk5hbWUiOiAiaXNDdXN0b21UaW1lIiwNCiAgICAgICAgICAgICJhZmZpbml0eSI6ICJJTlRFR0VSIiwNCiAgICAgICAgICAgICJub3ROdWxsIjogdHJ1ZQ0KICAgICAgICAgIH0sDQogICAgICAgICAgew0KICAgICAgICAgICAgImZpZWxkUGF0aCI6ICJjdXN0b21TdGFydFRpbWUiLA0KICAgICAgICAgICAgImNvbHVtbk5hbWUiOiAiY3VzdG9tU3RhcnRUaW1lIiwNCiAgICAgICAgICAgICJhZmZpbml0eSI6ICJURVhUIg0KICAgICAgICAgIH0sDQogICAgICAgICAgew0KICAgICAgICAgICAgImZpZWxkUGF0aCI6ICJjdXN0b21FbmRUaW1lIiwNCiAgICAgICAgICAgICJjb2x1bW5OYW1lIjogImN1c3RvbUVuZFRpbWUiLA0KICAgICAgICAgICAgImFmZmluaXR5IjogIlRFWFQiDQogICAgICAgICAgfSwNCiAgICAgICAgICB7DQogICAgICAgICAgICAiZmllbGRQYXRoIjogImNvbG9ySW50IiwNCiAgICAgICAgICAgICJjb2x1bW5OYW1lIjogImNvbG9ySW50IiwNCiAgICAgICAgICAgICJhZmZpbml0eSI6ICJJTlRFR0VSIiwNCiAgICAgICAgICAgICJub3ROdWxsIjogdHJ1ZQ0KICAgICAgICAgIH0sDQogICAgICAgICAgew0KICAgICAgICAgICAgImZpZWxkUGF0aCI6ICJyZW1hcmsiLA0KICAgICAgICAgICAgImNvbHVtbk5hbWUiOiAicmVtYXJrIiwNCiAgICAgICAgICAgICJhZmZpbml0eSI6ICJURVhUIg0KICAgICAgICAgIH0NCiAgICAgICAgXSwNCiAgICAgICAgInByaW1hcnlLZXkiOiB7DQogICAgICAgICAgImF1dG9HZW5lcmF0ZSI6IGZhbHNlLA0KICAgICAgICAgICJjb2x1bW5OYW1lcyI6IFsNCiAgICAgICAgICAgICJpZCINCiAgICAgICAgICBdDQogICAgICAgIH0sDQogICAgICAgICJpbmRpY2VzIjogWw0KICAgICAgICAgIHsNCiAgICAgICAgICAgICJuYW1lIjogImluZGV4X2NvdXJzZXNfY291cnNlVGFibGVJZCIsDQogICAgICAgICAgICAidW5pcXVlIjogZmFsc2UsDQogICAgICAgICAgICAiY29sdW1uTmFtZXMiOiBbDQogICAgICAgICAgICAgICJjb3Vyc2VUYWJsZUlkIg0KICAgICAgICAgICAgXSwNCiAgICAgICAgICAgICJvcmRlcnMiOiBbXSwNCiAgICAgICAgICAgICJjcmVhdGVTcWwiOiAiQ1JFQVRFIElOREVYIElGIE5PVCBFWElTVFMgYGluZGV4X2NvdXJzZXNfY291cnNlVGFibGVJZGAgT04gYCR7VEFCTEVfTkFNRX1gIChgY291cnNlVGFibGVJZGApIg0KICAgICAgICAgIH0NCiAgICAgICAgXSwNCiAgICAgICAgImZvcmVpZ25LZXlzIjogWw0KICAgICAgICAgIHsNCiAgICAgICAgICAgICJ0YWJsZSI6ICJjb3Vyc2VfdGFibGVzIiwNCiAgICAgICAgICAgICJvbkRlbGV0ZSI6ICJDQVNDQURFIiwNCiAgICAgICAgICAgICJvblVwZGF0ZSI6ICJOTyBBQ1RJT04iLA0KICAgICAgICAgICAgImNvbHVtbnMiOiBbDQogICAgICAgICAgICAgICJjb3Vyc2VUYWJsZUlkIg0KICAgICAgICAgICAgXSwNCiAgICAgICAgICAgICJyZWZlcmVuY2VkQ29sdW1ucyI6IFsNCiAgICAgICAgICAgICAgImlkIg0KICAgICAgICAgICAgXQ0KICAgICAgICAgIH0NCiAgICAgICAgXQ0KICAgICAgfSwNCiAgICAgIHsNCiAgICAgICAgInRhYmxlTmFtZSI6ICJjb3Vyc2Vfd2Vla3MiLA0KICAgICAgICAiY3JlYXRlU3FsIjogIkNSRUFURSBUQUJMRSBJRiBOT1QgRVhJU1RTIGAke1RBQkxFX05BTUV9YCAoYGNvdXJzZUlkYCBURVhUIE5PVCBOVUxMLCBgd2Vla051bWJlcmAgSU5URUdFUiBOT1QgTlVMTCwgUFJJTUFSWSBLRVkoYGNvdXJzZUlkYCwgYHdlZWtOdW1iZXJgKSwgRk9SRUlHTiBLRVkoYGNvdXJzZUlkYCkgUkVGRVJFTkNFUyBgY291cnNlc2AoYGlkYCkgT04gVVBEQVRFIE5PIEFDVElPTiBPTiBERUxFVEUgQ0FTQ0FERSApIiwNCiAgICAgICAgImZpZWxkcyI6IFsNCiAgICAgICAgICB7DQogICAgICAgICAgICAiZmllbGRQYXRoIjogImNvdXJzZUlkIiwNCiAgICAgICAgICAgICJjb2x1bW5OYW1lIjogImNvdXJzZUlkIiwNCiAgICAgICAgICAgICJhZmZpbml0eSI6ICJURVhUIiwNCiAgICAgICAgICAgICJub3ROdWxsIjogdHJ1ZQ0KICAgICAgICAgIH0sDQogICAgICAgICAgew0KICAgICAgICAgICAgImZpZWxkUGF0aCI6ICJ3ZWVrTnVtYmVyIiwNCiAgICAgICAgICAgICJjb2x1bW5OYW1lIjogIndlZWtOdW1iZXIiLA0KICAgICAgICAgICAgImFmZmluaXR5IjogIklOVEVHRVIiLA0KICAgICAgICAgICAgIm5vdE51bGwiOiB0cnVlDQogICAgICAgICAgfQ0KICAgICAgICBdLA0KICAgICAgICAicHJpbWFyeUtleSI6IHsNCiAgICAgICAgICAiYXV0b0dlbmVyYXRlIjogZmFsc2UsDQogICAgICAgICAgImNvbHVtbk5hbWVzIjogWw0KICAgICAgICAgICAgImNvdXJzZUlkIiwNCiAgICAgICAgICAgICJ3ZWVrTnVtYmVyIg0KICAgICAgICAgIF0NCiAgICAgICAgfSwNCiAgICAgICAgImluZGljZXMiOiBbDQogICAgICAgICAgew0KICAgICAgICAgICAgIm5hbWUiOiAiaW5kZXhfY291cnNlX3dlZWtzX2NvdXJzZUlkIiwNCiAgICAgICAgICAgICJ1bmlxdWUiOiBmYWxzZSwNCiAgICAgICAgICAgICJjb2x1bW5OYW1lcyI6IFsNCiAgICAgICAgICAgICAgImNvdXJzZUlkIg0KICAgICAgICAgICAgXSwNCiAgICAgICAgICAgICJvcmRlcnMiOiBbXSwNCiAgICAgICAgICAgICJjcmVhdGVTcWwiOiAiQ1JFQVRFIElOREVYIElGIE5PVCBFWElTVFMgYGluZGV4X2NvdXJzZV93ZWVrc19jb3Vyc2VJZGAgT04gYCR7VEFCTEVfTkFNRX1gIChgY291cnNlSWRgKSINCiAgICAgICAgICB9LA0KICAgICAgICAgIHsNCiAgICAgICAgICAgICJuYW1lIjogImluZGV4X2NvdXJzZV93ZWVrc193ZWVrTnVtYmVyIiwNCiAgICAgICAgICAgICJ1bmlxdWUiOiBmYWxzZSwNCiAgICAgICAgICAgICJjb2x1bW5OYW1lcyI6IFsNCiAgICAgICAgICAgICAgIndlZWtOdW1iZXIiDQogICAgICAgICAgICBdLA0KICAgICAgICAgICAgIm9yZGVycyI6IFtdLA0KICAgICAgICAgICAgImNyZWF0ZVNxbCI6ICJDUkVBVEUgSU5ERVggSUYgTk9UIEVYSVNUUyBgaW5kZXhfY291cnNlX3dlZWtzX3dlZWtOdW1iZXJgIE9OIGAke1RBQkxFX05BTUV9YCAoYHdlZWtOdW1iZXJgKSINCiAgICAgICAgICB9DQogICAgICAgIF0sDQogICAgICAgICJmb3JlaWduS2V5cyI6IFsNCiAgICAgICAgICB7DQogICAgICAgICAgICAidGFibGUiOiAiY291cnNlcyIsDQogICAgICAgICAgICAib25EZWxldGUiOiAiQ0FTQ0FERSIsDQogICAgICAgICAgICAib25VcGRhdGUiOiAiTk8gQUNUSU9OIiwNCiAgICAgICAgICAgICJjb2x1bW5zIjogWw0KICAgICAgICAgICAgICAiY291cnNlSWQiDQogICAgICAgICAgICBdLA0KICAgICAgICAgICAgInJlZmVyZW5jZWRDb2x1bW5zIjogWw0KICAgICAgICAgICAgICAiaWQiDQogICAgICAgICAgICBdDQogICAgICAgICAgfQ0KICAgICAgICBdDQogICAgICB9LA0KICAgICAgew0KICAgICAgICAidGFibGVOYW1lIjogInRpbWVfc2xvdHMiLA0KICAgICAgICAiY3JlYXRlU3FsIjogIkNSRUFURSBUQUJMRSBJRiBOT1QgRVhJU1RTIGAke1RBQkxFX05BTUV9YCAoYHRpbWVUYWJsZUlkYCBURVhUIE5PVCBOVUxMLCBgbnVtYmVyYCBJTlRFR0VSIE5PVCBOVUxMLCBgc3RhcnRUaW1lYCBURVhUIE5PVCBOVUxMLCBgZW5kVGltZWAgVEVYVCBOT1QgTlVMTCwgYGFsaWFzYCBURVhULCBQUklNQVJZIEtFWShgdGltZVRhYmxlSWRgLCBgbnVtYmVyYCksIEZPUkVJR04gS0VZKGB0aW1lVGFibGVJZGApIFJFRkVSRU5DRVMgYHRpbWVfdGFibGVzYChgaWRgKSBPTiBVUERBVEUgTk8gQUNUSU9OIE9OIERFTEVURSBDQVNDQURFICkiLA0KICAgICAgICAiZmllbGRzIjogWw0KICAgICAgICAgIHsNCiAgICAgICAgICAgICJmaWVsZFBhdGgiOiAidGltZVRhYmxlSWQiLA0KICAgICAgICAgICAgImNvbHVtbk5hbWUiOiAidGltZVRhYmxlSWQiLA0KICAgICAgICAgICAgImFmZmluaXR5IjogIlRFWFQiLA0KICAgICAgICAgICAgIm5vdE51bGwiOiB0cnVlDQogICAgICAgICAgfSwNCiAgICAgICAgICB7DQogICAgICAgICAgICAiZmllbGRQYXRoIjogIm51bWJlciIsDQogICAgICAgICAgICAiY29sdW1uTmFtZSI6ICJudW1iZXIiLA0KICAgICAgICAgICAgImFmZmluaXR5IjogIklOVEVHRVIiLA0KICAgICAgICAgICAgIm5vdE51bGwiOiB0cnVlDQogICAgICAgICAgfSwNCiAgICAgICAgICB7DQogICAgICAgICAgICAiZmllbGRQYXRoIjogInN0YXJ0VGltZSIsDQogICAgICAgICAgICAiY29sdW1uTmFtZSI6ICJzdGFydFRpbWUiLA0KICAgICAgICAgICAgImFmZmluaXR5IjogIlRFWFQiLA0KICAgICAgICAgICAgIm5vdE51bGwiOiB0cnVlDQogICAgICAgICAgfSwNCiAgICAgICAgICB7DQogICAgICAgICAgICAiZmllbGRQYXRoIjogImVuZFRpbWUiLA0KICAgICAgICAgICAgImNvbHVtbk5hbWUiOiAiZW5kVGltZSIsDQogICAgICAgICAgICAiYWZmaW5pdHkiOiAiVEVYVCIsDQogICAgICAgICAgICAibm90TnVsbCI6IHRydWUNCiAgICAgICAgICB9LA0KICAgICAgICAgIHsNCiAgICAgICAgICAgICJmaWVsZFBhdGgiOiAiYWxpYXMiLA0KICAgICAgICAgICAgImNvbHVtbk5hbWUiOiAiYWxpYXMiLA0KICAgICAgICAgICAgImFmZmluaXR5IjogIlRFWFQiDQogICAgICAgICAgfQ0KICAgICAgICBdLA0KICAgICAgICAicHJpbWFyeUtleSI6IHsNCiAgICAgICAgICAiYXV0b0dlbmVyYXRlIjogZmFsc2UsDQogICAgICAgICAgImNvbHVtbk5hbWVzIjogWw0KICAgICAgICAgICAgInRpbWVUYWJsZUlkIiwNCiAgICAgICAgICAgICJudW1iZXIiDQogICAgICAgICAgXQ0KICAgICAgICB9LA0KICAgICAgICAiaW5kaWNlcyI6IFsNCiAgICAgICAgICB7DQogICAgICAgICAgICAibmFtZSI6ICJpbmRleF90aW1lX3Nsb3RzX3RpbWVUYWJsZUlkIiwNCiAgICAgICAgICAgICJ1bmlxdWUiOiBmYWxzZSwNCiAgICAgICAgICAgICJjb2x1bW5OYW1lcyI6IFsNCiAgICAgICAgICAgICAgInRpbWVUYWJsZUlkIg0KICAgICAgICAgICAgXSwNCiAgICAgICAgICAgICJvcmRlcnMiOiBbXSwNCiAgICAgICAgICAgICJjcmVhdGVTcWwiOiAiQ1JFQVRFIElOREVYIElGIE5PVCBFWElTVFMgYGluZGV4X3RpbWVfc2xvdHNfdGltZVRhYmxlSWRgIE9OIGAke1RBQkxFX05BTUV9YCAoYHRpbWVUYWJsZUlkYCkiDQogICAgICAgICAgfQ0KICAgICAgICBdLA0KICAgICAgICAiZm9yZWlnbktleXMiOiBbDQogICAgICAgICAgew0KICAgICAgICAgICAgInRhYmxlIjogInRpbWVfdGFibGVzIiwNCiAgICAgICAgICAgICJvbkRlbGV0ZSI6ICJDQVNDQURFIiwNCiAgICAgICAgICAgICJvblVwZGF0ZSI6ICJOTyBBQ1RJT04iLA0KICAgICAgICAgICAgImNvbHVtbnMiOiBbDQogICAgICAgICAgICAgICJ0aW1lVGFibGVJZCINCiAgICAgICAgICAgIF0sDQogICAgICAgICAgICAicmVmZXJlbmNlZENvbHVtbnMiOiBbDQogICAgICAgICAgICAgICJpZCINCiAgICAgICAgICAgIF0NCiAgICAgICAgICB9DQogICAgICAgIF0NCiAgICAgIH0sDQogICAgICB7DQogICAgICAgICJ0YWJsZU5hbWUiOiAiY291cnNlX3RhYmxlX2NvbmZpZyIsDQogICAgICAgICJjcmVhdGVTcWwiOiAiQ1JFQVRFIFRBQkxFIElGIE5PVCBFWElTVFMgYCR7VEFCTEVfTkFNRX1gIChgY291cnNlVGFibGVJZGAgVEVYVCBOT1QgTlVMTCwgYHNob3dXZWVrZW5kc2AgSU5URUdFUiBOT1QgTlVMTCwgYHNlbWVzdGVyU3RhcnREYXRlYCBURVhULCBgc2VtZXN0ZXJUb3RhbFdlZWtzYCBJTlRFR0VSIE5PVCBOVUxMLCBgZmlyc3REYXlPZldlZWtgIElOVEVHRVIgTk9UIE5VTEwsIFBSSU1BUlkgS0VZKGBjb3Vyc2VUYWJsZUlkYCksIEZPUkVJR04gS0VZKGBjb3Vyc2VUYWJsZUlkYCkgUkVGRVJFTkNFUyBgY291cnNlX3RhYmxlc2AoYGlkYCkgT04gVVBEQVRFIE5PIEFDVElPTiBPTiBERUxFVEUgQ0FTQ0FERSApIiwNCiAgICAgICAgImZpZWxkcyI6IFsNCiAgICAgICAgICB7DQogICAgICAgICAgICAiZmllbGRQYXRoIjogImNvdXJzZVRhYmxlSWQiLA0KICAgICAgICAgICAgImNvbHVtbk5hbWUiOiAiY291cnNlVGFibGVJZCIsDQogICAgICAgICAgICAiYWZmaW5pdHkiOiAiVEVYVCIsDQogICAgICAgICAgICAibm90TnVsbCI6IHRydWUNCiAgICAgICAgICB9LA0KICAgICAgICAgIHsNCiAgICAgICAgICAgICJmaWVsZFBhdGgiOiAic2hvd1dlZWtlbmRzIiwNCiAgICAgICAgICAgICJjb2x1bW5OYW1lIjogInNob3dXZWVrZW5kcyIsDQogICAgICAgICAgICAiYWZmaW5pdHkiOiAiSU5URUdFUiIsDQogICAgICAgICAgICAibm90TnVsbCI6IHRydWUNCiAgICAgICAgICB9LA0KICAgICAgICAgIHsNCiAgICAgICAgICAgICJmaWVsZFBhdGgiOiAic2VtZXN0ZXJTdGFydERhdGUiLA0KICAgICAgICAgICAgImNvbHVtbk5hbWUiOiAic2VtZXN0ZXJTdGFydERhdGUiLA0KICAgICAgICAgICAgImFmZmluaXR5IjogIlRFWFQiDQogICAgICAgICAgfSwNCiAgICAgICAgICB7DQogICAgICAgICAgICAiZmllbGRQYXRoIjogInNlbWVzdGVyVG90YWxXZWVrcyIsDQogICAgICAgICAgICAiY29sdW1uTmFtZSI6ICJzZW1lc3RlclRvdGFsV2Vla3MiLA0KICAgICAgICAgICAgImFmZmluaXR5IjogIklOVEVHRVIiLA0KICAgICAgICAgICAgIm5vdE51bGwiOiB0cnVlDQogICAgICAgICAgfSwNCiAgICAgICAgICB7DQogICAgICAgICAgICAiZmllbGRQYXRoIjogImZpcnN0RGF5T2ZXZWVrIiwNCiAgICAgICAgICAgICJjb2x1bW5OYW1lIjogImZpcnN0RGF5T2ZXZWVrIiwNCiAgICAgICAgICAgICJhZmZpbml0eSI6ICJJTlRFR0VSIiwNCiAgICAgICAgICAgICJub3ROdWxsIjogdHJ1ZQ0KICAgICAgICAgIH0NCiAgICAgICAgXSwNCiAgICAgICAgInByaW1hcnlLZXkiOiB7DQogICAgICAgICAgImF1dG9HZW5lcmF0ZSI6IGZhbHNlLA0KICAgICAgICAgICJjb2x1bW5OYW1lcyI6IFsNCiAgICAgICAgICAgICJjb3Vyc2VUYWJsZUlkIg0KICAgICAgICAgIF0NCiAgICAgICAgfSwNCiAgICAgICAgImluZGljZXMiOiBbDQogICAgICAgICAgew0KICAgICAgICAgICAgIm5hbWUiOiAiaW5kZXhfY291cnNlX3RhYmxlX2NvbmZpZ19jb3Vyc2VUYWJsZUlkIiwNCiAgICAgICAgICAgICJ1bmlxdWUiOiB0cnVlLA0KICAgICAgICAgICAgImNvbHVtbk5hbWVzIjogWw0KICAgICAgICAgICAgICAiY291cnNlVGFibGVJZCINCiAgICAgICAgICAgIF0sDQogICAgICAgICAgICAib3JkZXJzIjogW10sDQogICAgICAgICAgICAiY3JlYXRlU3FsIjogIkNSRUFURSBVTklRVUUgSU5ERVggSUYgTk9UIEVYSVNUUyBgaW5kZXhfY291cnNlX3RhYmxlX2NvbmZpZ19jb3Vyc2VUYWJsZUlkYCBPTiBgJHtUQUJMRV9OQU1FfWAgKGBjb3Vyc2VUYWJsZUlkYCkiDQogICAgICAgICAgfQ0KICAgICAgICBdLA0KICAgICAgICAiZm9yZWlnbktleXMiOiBbDQogICAgICAgICAgew0KICAgICAgICAgICAgInRhYmxlIjogImNvdXJzZV90YWJsZXMiLA0KICAgICAgICAgICAgIm9uRGVsZXRlIjogIkNBU0NBREUiLA0KICAgICAgICAgICAgIm9uVXBkYXRlIjogIk5PIEFDVElPTiIsDQogICAgICAgICAgICAiY29sdW1ucyI6IFsNCiAgICAgICAgICAgICAgImNvdXJzZVRhYmxlSWQiDQogICAgICAgICAgICBdLA0KICAgICAgICAgICAgInJlZmVyZW5jZWRDb2x1bW5zIjogWw0KICAgICAgICAgICAgICAiaWQiDQogICAgICAgICAgICBdDQogICAgICAgICAgfQ0KICAgICAgICBdDQogICAgICB9LA0KICAgICAgew0KICAgICAgICAidGFibGVOYW1lIjogInRpbWVfdGFibGVzIiwNCiAgICAgICAgImNyZWF0ZVNxbCI6ICJDUkVBVEUgVEFCTEUgSUYgTk9UIEVYSVNUUyBgJHtUQUJMRV9OQU1FfWAgKGBpZGAgVEVYVCBOT1QgTlVMTCwgYG5hbWVgIFRFWFQsIGBjcmVhdGVkQXRgIElOVEVHRVIgTk9UIE5VTEwsIGBkZWZhdWx0Q2xhc3NEdXJhdGlvbmAgSU5URUdFUiBOT1QgTlVMTCwgYGRlZmF1bHRCcmVha0R1cmF0aW9uYCBJTlRFR0VSIE5PVCBOVUxMLCBQUklNQVJZIEtFWShgaWRgKSkiLA0KICAgICAgICAiZmllbGRzIjogWw0KICAgICAgICAgIHsNCiAgICAgICAgICAgICJmaWVsZFBhdGgiOiAiaWQiLA0KICAgICAgICAgICAgImNvbHVtbk5hbWUiOiAiaWQiLA0KICAgICAgICAgICAgImFmZmluaXR5IjogIlRFWFQiLA0KICAgICAgICAgICAgIm5vdE51bGwiOiB0cnVlDQogICAgICAgICAgfSwNCiAgICAgICAgICB7DQogICAgICAgICAgICAiZmllbGRQYXRoIjogIm5hbWUiLA0KICAgICAgICAgICAgImNvbHVtbk5hbWUiOiAibmFtZSIsDQogICAgICAgICAgICAiYWZmaW5pdHkiOiAiVEVYVCINCiAgICAgICAgICB9LA0KICAgICAgICAgIHsNCiAgICAgICAgICAgICJmaWVsZFBhdGgiOiAiY3JlYXRlZEF0IiwNCiAgICAgICAgICAgICJjb2x1bW5OYW1lIjogImNyZWF0ZWRBdCIsDQogICAgICAgICAgICAiYWZmaW5pdHkiOiAiSU5URUdFUiIsDQogICAgICAgICAgICAibm90TnVsbCI6IHRydWUNCiAgICAgICAgICB9LA0KICAgICAgICAgIHsNCiAgICAgICAgICAgICJmaWVsZFBhdGgiOiAiZGVmYXVsdENsYXNzRHVyYXRpb24iLA0KICAgICAgICAgICAgImNvbHVtbk5hbWUiOiAiZGVmYXVsdENsYXNzRHVyYXRpb24iLA0KICAgICAgICAgICAgImFmZmluaXR5IjogIklOVEVHRVIiLA0KICAgICAgICAgICAgIm5vdE51bGwiOiB0cnVlDQogICAgICAgICAgfSwNCiAgICAgICAgICB7DQogICAgICAgICAgICAiZmllbGRQYXRoIjogImRlZmF1bHRCcmVha0R1cmF0aW9uIiwNCiAgICAgICAgICAgICJjb2x1bW5OYW1lIjogImRlZmF1bHRCcmVha0R1cmF0aW9uIiwNCiAgICAgICAgICAgICJhZmZpbml0eSI6ICJJTlRFR0VSIiwNCiAgICAgICAgICAgICJub3ROdWxsIjogdHJ1ZQ0KICAgICAgICAgIH0NCiAgICAgICAgXSwNCiAgICAgICAgInByaW1hcnlLZXkiOiB7DQogICAgICAgICAgImF1dG9HZW5lcmF0ZSI6IGZhbHNlLA0KICAgICAgICAgICJjb2x1bW5OYW1lcyI6IFsNCiAgICAgICAgICAgICJpZCINCiAgICAgICAgICBdDQogICAgICAgIH0NCiAgICAgIH0sDQogICAgICB7DQogICAgICAgICJ0YWJsZU5hbWUiOiAiY291cnNlX3RpbWVfYmluZGluZ3MiLA0KICAgICAgICAiY3JlYXRlU3FsIjogIkNSRUFURSBUQUJMRSBJRiBOT1QgRVhJU1RTIGAke1RBQkxFX05BTUV9YCAoYGNvdXJzZVRhYmxlSWRgIFRFWFQgTk9UIE5VTEwsIGB0YXJnZXRUeXBlYCBURVhUIE5PVCBOVUxMLCBgdGFyZ2V0SWRgIFRFWFQgTk9UIE5VTEwsIFBSSU1BUlkgS0VZKGBjb3Vyc2VUYWJsZUlkYCksIEZPUkVJR04gS0VZKGBjb3Vyc2VUYWJsZUlkYCkgUkVGRVJFTkNFUyBgY291cnNlX3RhYmxlc2AoYGlkYCkgT04gVVBEQVRFIE5PIEFDVElPTiBPTiBERUxFVEUgQ0FTQ0FERSApIiwNCiAgICAgICAgImZpZWxkcyI6IFsNCiAgICAgICAgICB7DQogICAgICAgICAgICAiZmllbGRQYXRoIjogImNvdXJzZVRhYmxlSWQiLA0KICAgICAgICAgICAgImNvbHVtbk5hbWUiOiAiY291cnNlVGFibGVJZCIsDQogICAgICAgICAgICAiYWZmaW5pdHkiOiAiVEVYVCIsDQogICAgICAgICAgICAibm90TnVsbCI6IHRydWUNCiAgICAgICAgICB9LA0KICAgICAgICAgIHsNCiAgICAgICAgICAgICJmaWVsZFBhdGgiOiAidGFyZ2V0VHlwZSIsDQogICAgICAgICAgICAiY29sdW1uTmFtZSI6ICJ0YXJnZXRUeXBlIiwNCiAgICAgICAgICAgICJhZmZpbml0eSI6ICJURVhUIiwNCiAgICAgICAgICAgICJub3ROdWxsIjogdHJ1ZQ0KICAgICAgICAgIH0sDQogICAgICAgICAgew0KICAgICAgICAgICAgImZpZWxkUGF0aCI6ICJ0YXJnZXRJZCIsDQogICAgICAgICAgICAiY29sdW1uTmFtZSI6ICJ0YXJnZXRJZCIsDQogICAgICAgICAgICAiYWZmaW5pdHkiOiAiVEVYVCIsDQogICAgICAgICAgICAibm90TnVsbCI6IHRydWUNCiAgICAgICAgICB9DQogICAgICAgIF0sDQogICAgICAgICJwcmltYXJ5S2V5Ijogew0KICAgICAgICAgICJhdXRvR2VuZXJhdGUiOiBmYWxzZSwNCiAgICAgICAgICAiY29sdW1uTmFtZXMiOiBbDQogICAgICAgICAgICAiY291cnNlVGFibGVJZCINCiAgICAgICAgICBdDQogICAgICAgIH0sDQogICAgICAgICJmb3JlaWduS2V5cyI6IFsNCiAgICAgICAgICB7DQogICAgICAgICAgICAidGFibGUiOiAiY291cnNlX3RhYmxlcyIsDQogICAgICAgICAgICAib25EZWxldGUiOiAiQ0FTQ0FERSIsDQogICAgICAgICAgICAib25VcGRhdGUiOiAiTk8gQUNUSU9OIiwNCiAgICAgICAgICAgICJjb2x1bW5zIjogWw0KICAgICAgICAgICAgICAiY291cnNlVGFibGVJZCINCiAgICAgICAgICAgIF0sDQogICAgICAgICAgICAicmVmZXJlbmNlZENvbHVtbnMiOiBbDQogICAgICAgICAgICAgICJpZCINCiAgICAgICAgICAgIF0NCiAgICAgICAgICB9DQogICAgICAgIF0NCiAgICAgIH0sDQogICAgICB7DQogICAgICAgICJ0YWJsZU5hbWUiOiAidGltZV90YWJsZV9jb21ib3MiLA0KICAgICAgICAiY3JlYXRlU3FsIjogIkNSRUFURSBUQUJMRSBJRiBOT1QgRVhJU1RTIGAke1RBQkxFX05BTUV9YCAoYGlkYCBURVhUIE5PVCBOVUxMLCBgbmFtZWAgVEVYVCBOT1QgTlVMTCwgYGJhc2VUaW1lVGFibGVJZGAgVEVYVCwgYGNyZWF0ZWRBdGAgSU5URUdFUiBOT1QgTlVMTCwgUFJJTUFSWSBLRVkoYGlkYCksIEZPUkVJR04gS0VZKGBiYXNlVGltZVRhYmxlSWRgKSBSRUZFUkVOQ0VTIGB0aW1lX3RhYmxlc2AoYGlkYCkgT04gVVBEQVRFIE5PIEFDVElPTiBPTiBERUxFVEUgU0VUIE5VTEwgKSIsDQogICAgICAgICJmaWVsZHMiOiBbDQogICAgICAgICAgew0KICAgICAgICAgICAgImZpZWxkUGF0aCI6ICJpZCIsDQogICAgICAgICAgICAiY29sdW1uTmFtZSI6ICJpZCIsDQogICAgICAgICAgICAiYWZmaW5pdHkiOiAiVEVYVCIsDQogICAgICAgICAgICAibm90TnVsbCI6IHRydWUNCiAgICAgICAgICB9LA0KICAgICAgICAgIHsNCiAgICAgICAgICAgICJmaWVsZFBhdGgiOiAibmFtZSIsDQogICAgICAgICAgICAiY29sdW1uTmFtZSI6ICJuYW1lIiwNCiAgICAgICAgICAgICJhZmZpbml0eSI6ICJURVhUIiwNCiAgICAgICAgICAgICJub3ROdWxsIjogdHJ1ZQ0KICAgICAgICAgIH0sDQogICAgICAgICAgew0KICAgICAgICAgICAgImZpZWxkUGF0aCI6ICJiYXNlVGltZVRhYmxlSWQiLA0KICAgICAgICAgICAgImNvbHVtbk5hbWUiOiAiYmFzZVRpbWVUYWJsZUlkIiwNCiAgICAgICAgICAgICJhZmZpbml0eSI6ICJURVhUIg0KICAgICAgICAgIH0sDQogICAgICAgICAgew0KICAgICAgICAgICAgImZpZWxkUGF0aCI6ICJjcmVhdGVkQXQiLA0KICAgICAgICAgICAgImNvbHVtbk5hbWUiOiAiY3JlYXRlZEF0IiwNCiAgICAgICAgICAgICJhZmZpbml0eSI6ICJJTlRFR0VSIiwNCiAgICAgICAgICAgICJub3ROdWxsIjogdHJ1ZQ0KICAgICAgICAgIH0NCiAgICAgICAgXSwNCiAgICAgICAgInByaW1hcnlLZXkiOiB7DQogICAgICAgICAgImF1dG9HZW5lcmF0ZSI6IGZhbHNlLA0KICAgICAgICAgICJjb2x1bW5OYW1lcyI6IFsNCiAgICAgICAgICAgICJpZCINCiAgICAgICAgICBdDQogICAgICAgIH0sDQogICAgICAgICJpbmRpY2VzIjogWw0KICAgICAgICAgIHsNCiAgICAgICAgICAgICJuYW1lIjogImluZGV4X3RpbWVfdGFibGVfY29tYm9zX2Jhc2VUaW1lVGFibGVJZCIsDQogICAgICAgICAgICAidW5pcXVlIjogZmFsc2UsDQogICAgICAgICAgICAiY29sdW1uTmFtZXMiOiBbDQogICAgICAgICAgICAgICJiYXNlVGltZVRhYmxlSWQiDQogICAgICAgICAgICBdLA0KICAgICAgICAgICAgIm9yZGVycyI6IFtdLA0KICAgICAgICAgICAgImNyZWF0ZVNxbCI6ICJDUkVBVEUgSU5ERVggSUYgTk9UIEVYSVNUUyBgaW5kZXhfdGltZV90YWJsZV9jb21ib3NfYmFzZVRpbWVUYWJsZUlkYCBPTiBgJHtUQUJMRV9OQU1FfWAgKGBiYXNlVGltZVRhYmxlSWRgKSINCiAgICAgICAgICB9DQogICAgICAgIF0sDQogICAgICAgICJmb3JlaWduS2V5cyI6IFsNCiAgICAgICAgICB7DQogICAgICAgICAgICAidGFibGUiOiAidGltZV90YWJsZXMiLA0KICAgICAgICAgICAgIm9uRGVsZXRlIjogIlNFVCBOVUxMIiwNCiAgICAgICAgICAgICJvblVwZGF0ZSI6ICJOTyBBQ1RJT04iLA0KICAgICAgICAgICAgImNvbHVtbnMiOiBbDQogICAgICAgICAgICAgICJiYXNlVGltZVRhYmxlSWQiDQogICAgICAgICAgICBdLA0KICAgICAgICAgICAgInJlZmVyZW5jZWRDb2x1bW5zIjogWw0KICAgICAgICAgICAgICAiaWQiDQogICAgICAgICAgICBdDQogICAgICAgICAgfQ0KICAgICAgICBdDQogICAgICB9LA0KICAgICAgew0KICAgICAgICAidGFibGVOYW1lIjogInRpbWVfdGFibGVfY29tYm9fcnVsZXMiLA0KICAgICAgICAiY3JlYXRlU3FsIjogIkNSRUFURSBUQUJMRSBJRiBOT1QgRVhJU1RTIGAke1RBQkxFX05BTUV9YCAoYGlkYCBURVhUIE5PVCBOVUxMLCBgY29tYm9JZGAgVEVYVCBOT1QgTlVMTCwgYHRhcmdldFRpbWVUYWJsZUlkYCBURVhUIE5PVCBOVUxMLCBgc3RhcnREYXRlYCBURVhUIE5PVCBOVUxMLCBgZW5kRGF0ZWAgVEVYVCBOT1QgTlVMTCwgUFJJTUFSWSBLRVkoYGlkYCksIEZPUkVJR04gS0VZKGBjb21ib0lkYCkgUkVGRVJFTkNFUyBgdGltZV90YWJsZV9jb21ib3NgKGBpZGApIE9OIFVQREFURSBOTyBBQ1RJT04gT04gREVMRVRFIENBU0NBREUgLCBGT1JFSUdOIEtFWShgdGFyZ2V0VGltZVRhYmxlSWRgKSBSRUZFUkVOQ0VTIGB0aW1lX3RhYmxlc2AoYGlkYCkgT04gVVBEQVRFIE5PIEFDVElPTiBPTiBERUxFVEUgUkVTVFJJQ1QgKSIsDQogICAgICAgICJmaWVsZHMiOiBbDQogICAgICAgICAgew0KICAgICAgICAgICAgImZpZWxkUGF0aCI6ICJpZCIsDQogICAgICAgICAgICAiY29sdW1uTmFtZSI6ICJpZCIsDQogICAgICAgICAgICAiYWZmaW5pdHkiOiAiVEVYVCIsDQogICAgICAgICAgICAibm90TnVsbCI6IHRydWUNCiAgICAgICAgICB9LA0KICAgICAgICAgIHsNCiAgICAgICAgICAgICJmaWVsZFBhdGgiOiAiY29tYm9JZCIsDQogICAgICAgICAgICAiY29sdW1uTmFtZSI6ICJjb21ib0lkIiwNCiAgICAgICAgICAgICJhZmZpbml0eSI6ICJURVhUIiwNCiAgICAgICAgICAgICJub3ROdWxsIjogdHJ1ZQ0KICAgICAgICAgIH0sDQogICAgICAgICAgew0KICAgICAgICAgICAgImZpZWxkUGF0aCI6ICJ0YXJnZXRUaW1lVGFibGVJZCIsDQogICAgICAgICAgICAiY29sdW1uTmFtZSI6ICJ0YXJnZXRUaW1lVGFibGVJZCIsDQogICAgICAgICAgICAiYWZmaW5pdHkiOiAiVEVYVCIsDQogICAgICAgICAgICAibm90TnVsbCI6IHRydWUNCiAgICAgICAgICB9LA0KICAgICAgICAgIHsNCiAgICAgICAgICAgICJmaWVsZFBhdGgiOiAic3RhcnREYXRlIiwNCiAgICAgICAgICAgICJjb2x1bW5OYW1lIjogInN0YXJ0RGF0ZSIsDQogICAgICAgICAgICAiYWZmaW5pdHkiOiAiVEVYVCIsDQogICAgICAgICAgICAibm90TnVsbCI6IHRydWUNCiAgICAgICAgICB9LA0KICAgICAgICAgIHsNCiAgICAgICAgICAgICJmaWVsZFBhdGgiOiAiZW5kRGF0ZSIsDQogICAgICAgICAgICAiY29sdW1uTmFtZSI6ICJlbmREYXRlIiwNCiAgICAgICAgICAgICJhZmZpbml0eSI6ICJURVhUIiwNCiAgICAgICAgICAgICJub3ROdWxsIjogdHJ1ZQ0KICAgICAgICAgIH0NCiAgICAgICAgXSwNCiAgICAgICAgInByaW1hcnlLZXkiOiB7DQogICAgICAgICAgImF1dG9HZW5lcmF0ZSI6IGZhbHNlLA0KICAgICAgICAgICJjb2x1bW5OYW1lcyI6IFsNCiAgICAgICAgICAgICJpZCINCiAgICAgICAgICBdDQogICAgICAgIH0sDQogICAgICAgICJpbmRpY2VzIjogWw0KICAgICAgICAgIHsNCiAgICAgICAgICAgICJuYW1lIjogImluZGV4X3RpbWVfdGFibGVfY29tYm9fcnVsZXNfY29tYm9JZCIsDQogICAgICAgICAgICAidW5pcXVlIjogZmFsc2UsDQogICAgICAgICAgICAiY29sdW1uTmFtZXMiOiBbDQogICAgICAgICAgICAgICJjb21ib0lkIg0KICAgICAgICAgICAgXSwNCiAgICAgICAgICAgICJvcmRlcnMiOiBbXSwNCiAgICAgICAgICAgICJjcmVhdGVTcWwiOiAiQ1JFQVRFIElOREVYIElGIE5PVCBFWElTVFMgYGluZGV4X3RpbWVfdGFibGVfY29tYm9fcnVsZXNfY29tYm9JZGAgT04gYCR7VEFCTEVfTkFNRX1gIChgY29tYm9JZGApIg0KICAgICAgICAgIH0sDQogICAgICAgICAgew0KICAgICAgICAgICAgIm5hbWUiOiAiaW5kZXhfdGltZV90YWJsZV9jb21ib19ydWxlc190YXJnZXRUaW1lVGFibGVJZCIsDQogICAgICAgICAgICAidW5pcXVlIjogZmFsc2UsDQogICAgICAgICAgICAiY29sdW1uTmFtZXMiOiBbDQogICAgICAgICAgICAgICJ0YXJnZXRUaW1lVGFibGVJZCINCiAgICAgICAgICAgIF0sDQogICAgICAgICAgICAib3JkZXJzIjogW10sDQogICAgICAgICAgICAiY3JlYXRlU3FsIjogIkNSRUFURSBJTkRFWCBJRiBOT1QgRVhJU1RTIGBpbmRleF90aW1lX3RhYmxlX2NvbWJvX3J1bGVzX3RhcmdldFRpbWVUYWJsZUlkYCBPTiBgJHtUQUJMRV9OQU1FfWAgKGB0YXJnZXRUaW1lVGFibGVJZGApIg0KICAgICAgICAgIH0NCiAgICAgICAgXSwNCiAgICAgICAgImZvcmVpZ25LZXlzIjogWw0KICAgICAgICAgIHsNCiAgICAgICAgICAgICJ0YWJsZSI6ICJ0aW1lX3RhYmxlX2NvbWJvcyIsDQogICAgICAgICAgICAib25EZWxldGUiOiAiQ0FTQ0FERSIsDQogICAgICAgICAgICAib25VcGRhdGUiOiAiTk8gQUNUSU9OIiwNCiAgICAgICAgICAgICJjb2x1bW5zIjogWw0KICAgICAgICAgICAgICAiY29tYm9JZCINCiAgICAgICAgICAgIF0sDQogICAgICAgICAgICAicmVmZXJlbmNlZENvbHVtbnMiOiBbDQogICAgICAgICAgICAgICJpZCINCiAgICAgICAgICAgIF0NCiAgICAgICAgICB9LA0KICAgICAgICAgIHsNCiAgICAgICAgICAgICJ0YWJsZSI6ICJ0aW1lX3RhYmxlcyIsDQogICAgICAgICAgICAib25EZWxldGUiOiAiUkVTVFJJQ1QiLA0KICAgICAgICAgICAgIm9uVXBkYXRlIjogIk5PIEFDVElPTiIsDQogICAgICAgICAgICAiY29sdW1ucyI6IFsNCiAgICAgICAgICAgICAgInRhcmdldFRpbWVUYWJsZUlkIg0KICAgICAgICAgICAgXSwNCiAgICAgICAgICAgICJyZWZlcmVuY2VkQ29sdW1ucyI6IFsNCiAgICAgICAgICAgICAgImlkIg0KICAgICAgICAgICAgXQ0KICAgICAgICAgIH0NCiAgICAgICAgXQ0KICAgICAgfQ0KICAgIF0sDQogICAgInNldHVwUXVlcmllcyI6IFsNCiAgICAgICJDUkVBVEUgVEFCTEUgSUYgTk9UIEVYSVNUUyByb29tX21hc3Rlcl90YWJsZSAoaWQgSU5URUdFUiBQUklNQVJZIEtFWSxpZGVudGl0eV9oYXNoIFRFWFQpIiwNCiAgICAgICJJTlNFUlQgT1IgUkVQTEFDRSBJTlRPIHJvb21fbWFzdGVyX3RhYmxlIChpZCxpZGVudGl0eV9oYXNoKSBWQUxVRVMoNDIsICczMGFiZDE3ZjY2MWU4NTZmNTZhNjgxMjIwNjBjOWYxMCcpIg0KICAgIF0NCiAgfQ0KfQ==
+{
+  "formatVersion": 1,
+  "database": {
+    "version": 6,
+    "identityHash": "30abd17f661e856f56a68122060c9f10",
+    "entities": [
+      {
+        "tableName": "course_tables",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` TEXT NOT NULL, `name` TEXT NOT NULL, `createdAt` INTEGER NOT NULL, PRIMARY KEY(`id`))",
+        "fields": [
+          {
+            "fieldPath": "id",
+            "columnName": "id",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "name",
+            "columnName": "name",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "createdAt",
+            "columnName": "createdAt",
+            "affinity": "INTEGER",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "id"
+          ]
+        }
+      },
+      {
+        "tableName": "courses",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` TEXT NOT NULL, `courseTableId` TEXT NOT NULL, `name` TEXT NOT NULL, `teacher` TEXT NOT NULL, `position` TEXT NOT NULL, `day` INTEGER NOT NULL, `startSection` INTEGER, `endSection` INTEGER, `isCustomTime` INTEGER NOT NULL, `customStartTime` TEXT, `customEndTime` TEXT, `colorInt` INTEGER NOT NULL, `remark` TEXT, PRIMARY KEY(`id`), FOREIGN KEY(`courseTableId`) REFERENCES `course_tables`(`id`) ON UPDATE NO ACTION ON DELETE CASCADE )",
+        "fields": [
+          {
+            "fieldPath": "id",
+            "columnName": "id",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "courseTableId",
+            "columnName": "courseTableId",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "name",
+            "columnName": "name",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "teacher",
+            "columnName": "teacher",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "position",
+            "columnName": "position",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "day",
+            "columnName": "day",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "startSection",
+            "columnName": "startSection",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "endSection",
+            "columnName": "endSection",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "isCustomTime",
+            "columnName": "isCustomTime",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "customStartTime",
+            "columnName": "customStartTime",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "customEndTime",
+            "columnName": "customEndTime",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "colorInt",
+            "columnName": "colorInt",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "remark",
+            "columnName": "remark",
+            "affinity": "TEXT"
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "id"
+          ]
+        },
+        "indices": [
+          {
+            "name": "index_courses_courseTableId",
+            "unique": false,
+            "columnNames": [
+              "courseTableId"
+            ],
+            "orders": [],
+            "createSql": "CREATE INDEX IF NOT EXISTS `index_courses_courseTableId` ON `${TABLE_NAME}` (`courseTableId`)"
+          }
+        ],
+        "foreignKeys": [
+          {
+            "table": "course_tables",
+            "onDelete": "CASCADE",
+            "onUpdate": "NO ACTION",
+            "columns": [
+              "courseTableId"
+            ],
+            "referencedColumns": [
+              "id"
+            ]
+          }
+        ]
+      },
+      {
+        "tableName": "course_weeks",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`courseId` TEXT NOT NULL, `weekNumber` INTEGER NOT NULL, PRIMARY KEY(`courseId`, `weekNumber`), FOREIGN KEY(`courseId`) REFERENCES `courses`(`id`) ON UPDATE NO ACTION ON DELETE CASCADE )",
+        "fields": [
+          {
+            "fieldPath": "courseId",
+            "columnName": "courseId",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "weekNumber",
+            "columnName": "weekNumber",
+            "affinity": "INTEGER",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "courseId",
+            "weekNumber"
+          ]
+        },
+        "indices": [
+          {
+            "name": "index_course_weeks_courseId",
+            "unique": false,
+            "columnNames": [
+              "courseId"
+            ],
+            "orders": [],
+            "createSql": "CREATE INDEX IF NOT EXISTS `index_course_weeks_courseId` ON `${TABLE_NAME}` (`courseId`)"
+          },
+          {
+            "name": "index_course_weeks_weekNumber",
+            "unique": false,
+            "columnNames": [
+              "weekNumber"
+            ],
+            "orders": [],
+            "createSql": "CREATE INDEX IF NOT EXISTS `index_course_weeks_weekNumber` ON `${TABLE_NAME}` (`weekNumber`)"
+          }
+        ],
+        "foreignKeys": [
+          {
+            "table": "courses",
+            "onDelete": "CASCADE",
+            "onUpdate": "NO ACTION",
+            "columns": [
+              "courseId"
+            ],
+            "referencedColumns": [
+              "id"
+            ]
+          }
+        ]
+      },
+      {
+        "tableName": "time_slots",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`timeTableId` TEXT NOT NULL, `number` INTEGER NOT NULL, `startTime` TEXT NOT NULL, `endTime` TEXT NOT NULL, `alias` TEXT, PRIMARY KEY(`timeTableId`, `number`), FOREIGN KEY(`timeTableId`) REFERENCES `time_tables`(`id`) ON UPDATE NO ACTION ON DELETE CASCADE )",
+        "fields": [
+          {
+            "fieldPath": "timeTableId",
+            "columnName": "timeTableId",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "number",
+            "columnName": "number",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "startTime",
+            "columnName": "startTime",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "endTime",
+            "columnName": "endTime",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "alias",
+            "columnName": "alias",
+            "affinity": "TEXT"
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "timeTableId",
+            "number"
+          ]
+        },
+        "indices": [
+          {
+            "name": "index_time_slots_timeTableId",
+            "unique": false,
+            "columnNames": [
+              "timeTableId"
+            ],
+            "orders": [],
+            "createSql": "CREATE INDEX IF NOT EXISTS `index_time_slots_timeTableId` ON `${TABLE_NAME}` (`timeTableId`)"
+          }
+        ],
+        "foreignKeys": [
+          {
+            "table": "time_tables",
+            "onDelete": "CASCADE",
+            "onUpdate": "NO ACTION",
+            "columns": [
+              "timeTableId"
+            ],
+            "referencedColumns": [
+              "id"
+            ]
+          }
+        ]
+      },
+      {
+        "tableName": "course_table_config",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`courseTableId` TEXT NOT NULL, `showWeekends` INTEGER NOT NULL, `semesterStartDate` TEXT, `semesterTotalWeeks` INTEGER NOT NULL, `firstDayOfWeek` INTEGER NOT NULL, PRIMARY KEY(`courseTableId`), FOREIGN KEY(`courseTableId`) REFERENCES `course_tables`(`id`) ON UPDATE NO ACTION ON DELETE CASCADE )",
+        "fields": [
+          {
+            "fieldPath": "courseTableId",
+            "columnName": "courseTableId",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "showWeekends",
+            "columnName": "showWeekends",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "semesterStartDate",
+            "columnName": "semesterStartDate",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "semesterTotalWeeks",
+            "columnName": "semesterTotalWeeks",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "firstDayOfWeek",
+            "columnName": "firstDayOfWeek",
+            "affinity": "INTEGER",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "courseTableId"
+          ]
+        },
+        "indices": [
+          {
+            "name": "index_course_table_config_courseTableId",
+            "unique": true,
+            "columnNames": [
+              "courseTableId"
+            ],
+            "orders": [],
+            "createSql": "CREATE UNIQUE INDEX IF NOT EXISTS `index_course_table_config_courseTableId` ON `${TABLE_NAME}` (`courseTableId`)"
+          }
+        ],
+        "foreignKeys": [
+          {
+            "table": "course_tables",
+            "onDelete": "CASCADE",
+            "onUpdate": "NO ACTION",
+            "columns": [
+              "courseTableId"
+            ],
+            "referencedColumns": [
+              "id"
+            ]
+          }
+        ]
+      },
+      {
+        "tableName": "time_tables",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` TEXT NOT NULL, `name` TEXT, `createdAt` INTEGER NOT NULL, `defaultClassDuration` INTEGER NOT NULL, `defaultBreakDuration` INTEGER NOT NULL, PRIMARY KEY(`id`))",
+        "fields": [
+          {
+            "fieldPath": "id",
+            "columnName": "id",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "name",
+            "columnName": "name",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "createdAt",
+            "columnName": "createdAt",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "defaultClassDuration",
+            "columnName": "defaultClassDuration",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "defaultBreakDuration",
+            "columnName": "defaultBreakDuration",
+            "affinity": "INTEGER",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "id"
+          ]
+        }
+      },
+      {
+        "tableName": "course_time_bindings",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`courseTableId` TEXT NOT NULL, `targetType` TEXT NOT NULL, `targetId` TEXT NOT NULL, PRIMARY KEY(`courseTableId`), FOREIGN KEY(`courseTableId`) REFERENCES `course_tables`(`id`) ON UPDATE NO ACTION ON DELETE CASCADE )",
+        "fields": [
+          {
+            "fieldPath": "courseTableId",
+            "columnName": "courseTableId",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "targetType",
+            "columnName": "targetType",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "targetId",
+            "columnName": "targetId",
+            "affinity": "TEXT",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "courseTableId"
+          ]
+        },
+        "foreignKeys": [
+          {
+            "table": "course_tables",
+            "onDelete": "CASCADE",
+            "onUpdate": "NO ACTION",
+            "columns": [
+              "courseTableId"
+            ],
+            "referencedColumns": [
+              "id"
+            ]
+          }
+        ]
+      },
+      {
+        "tableName": "time_table_combos",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` TEXT NOT NULL, `name` TEXT NOT NULL, `baseTimeTableId` TEXT, `createdAt` INTEGER NOT NULL, PRIMARY KEY(`id`), FOREIGN KEY(`baseTimeTableId`) REFERENCES `time_tables`(`id`) ON UPDATE NO ACTION ON DELETE SET NULL )",
+        "fields": [
+          {
+            "fieldPath": "id",
+            "columnName": "id",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "name",
+            "columnName": "name",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "baseTimeTableId",
+            "columnName": "baseTimeTableId",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "createdAt",
+            "columnName": "createdAt",
+            "affinity": "INTEGER",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "id"
+          ]
+        },
+        "indices": [
+          {
+            "name": "index_time_table_combos_baseTimeTableId",
+            "unique": false,
+            "columnNames": [
+              "baseTimeTableId"
+            ],
+            "orders": [],
+            "createSql": "CREATE INDEX IF NOT EXISTS `index_time_table_combos_baseTimeTableId` ON `${TABLE_NAME}` (`baseTimeTableId`)"
+          }
+        ],
+        "foreignKeys": [
+          {
+            "table": "time_tables",
+            "onDelete": "SET NULL",
+            "onUpdate": "NO ACTION",
+            "columns": [
+              "baseTimeTableId"
+            ],
+            "referencedColumns": [
+              "id"
+            ]
+          }
+        ]
+      },
+      {
+        "tableName": "time_table_combo_rules",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` TEXT NOT NULL, `comboId` TEXT NOT NULL, `targetTimeTableId` TEXT NOT NULL, `startDate` TEXT NOT NULL, `endDate` TEXT NOT NULL, PRIMARY KEY(`id`), FOREIGN KEY(`comboId`) REFERENCES `time_table_combos`(`id`) ON UPDATE NO ACTION ON DELETE CASCADE , FOREIGN KEY(`targetTimeTableId`) REFERENCES `time_tables`(`id`) ON UPDATE NO ACTION ON DELETE RESTRICT )",
+        "fields": [
+          {
+            "fieldPath": "id",
+            "columnName": "id",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "comboId",
+            "columnName": "comboId",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "targetTimeTableId",
+            "columnName": "targetTimeTableId",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "startDate",
+            "columnName": "startDate",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "endDate",
+            "columnName": "endDate",
+            "affinity": "TEXT",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "id"
+          ]
+        },
+        "indices": [
+          {
+            "name": "index_time_table_combo_rules_comboId",
+            "unique": false,
+            "columnNames": [
+              "comboId"
+            ],
+            "orders": [],
+            "createSql": "CREATE INDEX IF NOT EXISTS `index_time_table_combo_rules_comboId` ON `${TABLE_NAME}` (`comboId`)"
+          },
+          {
+            "name": "index_time_table_combo_rules_targetTimeTableId",
+            "unique": false,
+            "columnNames": [
+              "targetTimeTableId"
+            ],
+            "orders": [],
+            "createSql": "CREATE INDEX IF NOT EXISTS `index_time_table_combo_rules_targetTimeTableId` ON `${TABLE_NAME}` (`targetTimeTableId`)"
+          }
+        ],
+        "foreignKeys": [
+          {
+            "table": "time_table_combos",
+            "onDelete": "CASCADE",
+            "onUpdate": "NO ACTION",
+            "columns": [
+              "comboId"
+            ],
+            "referencedColumns": [
+              "id"
+            ]
+          },
+          {
+            "table": "time_tables",
+            "onDelete": "RESTRICT",
+            "onUpdate": "NO ACTION",
+            "columns": [
+              "targetTimeTableId"
+            ],
+            "referencedColumns": [
+              "id"
+            ]
+          }
+        ]
+      }
+    ],
+    "setupQueries": [
+      "CREATE TABLE IF NOT EXISTS room_master_table (id INTEGER PRIMARY KEY,identity_hash TEXT)",
+      "INSERT OR REPLACE INTO room_master_table (id,identity_hash) VALUES(42, '30abd17f661e856f56a68122060c9f10')"
+    ]
+  }
+}

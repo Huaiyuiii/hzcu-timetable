@@ -1,1 +1,99 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4NCjxMaW5lYXJMYXlvdXQgeG1sbnM6YW5kcm9pZD0iaHR0cDovL3NjaGVtYXMuYW5kcm9pZC5jb20vYXBrL3Jlcy9hbmRyb2lkIg0KICAgIHhtbG5zOnRvb2xzPSJodHRwOi8vc2NoZW1hcy5hbmRyb2lkLmNvbS90b29scyINCiAgICBhbmRyb2lkOmlkPSJAK2lkL2l0ZW1fcm9vdF9jb3Vyc2UiDQogICAgYW5kcm9pZDpsYXlvdXRfd2lkdGg9Im1hdGNoX3BhcmVudCINCiAgICBhbmRyb2lkOmxheW91dF9oZWlnaHQ9IndyYXBfY29udGVudCINCiAgICBhbmRyb2lkOm1pbkhlaWdodD0iNjBkcCINCiAgICBhbmRyb2lkOm9yaWVudGF0aW9uPSJ2ZXJ0aWNhbCINCiAgICBhbmRyb2lkOnBhZGRpbmdIb3Jpem9udGFsPSI0ZHAiDQogICAgYW5kcm9pZDpwYWRkaW5nVmVydGljYWw9IjhkcCI+DQoNCiAgICA8TGluZWFyTGF5b3V0DQogICAgICAgIGFuZHJvaWQ6bGF5b3V0X3dpZHRoPSJtYXRjaF9wYXJlbnQiDQogICAgICAgIGFuZHJvaWQ6bGF5b3V0X2hlaWdodD0id3JhcF9jb250ZW50Ig0KICAgICAgICBhbmRyb2lkOmdyYXZpdHk9ImNlbnRlcl92ZXJ0aWNhbCINCiAgICAgICAgYW5kcm9pZDpvcmllbnRhdGlvbj0iaG9yaXpvbnRhbCI+DQoNCiAgICAgICAgPEltYWdlVmlldw0KICAgICAgICAgICAgYW5kcm9pZDppZD0iQCtpZC9jb3Vyc2VfaW5kaWNhdG9yIg0KICAgICAgICAgICAgYW5kcm9pZDpsYXlvdXRfd2lkdGg9IjRkcCINCiAgICAgICAgICAgIGFuZHJvaWQ6bGF5b3V0X2hlaWdodD0ibWF0Y2hfcGFyZW50Ig0KICAgICAgICAgICAgYW5kcm9pZDpzcmM9IkBkcmF3YWJsZS93aWRnZXRfaW5kaWNhdG9yX3NoYXBlIiAvPg0KDQogICAgICAgIDwhLS0g5pe26Ze05Yy65Z+fIC0tPg0KICAgICAgICA8TGluZWFyTGF5b3V0DQogICAgICAgICAgICBhbmRyb2lkOmlkPSJAK2lkL2NvbnRhaW5lcl90aW1lX3ZlcnRpY2FsIg0KICAgICAgICAgICAgYW5kcm9pZDpsYXlvdXRfd2lkdGg9IndyYXBfY29udGVudCINCiAgICAgICAgICAgIGFuZHJvaWQ6bGF5b3V0X2hlaWdodD0id3JhcF9jb250ZW50Ig0KICAgICAgICAgICAgYW5kcm9pZDpsYXlvdXRfbWFyZ2luU3RhcnQ9IjZkcCINCiAgICAgICAgICAgIGFuZHJvaWQ6Z3Jhdml0eT0iY2VudGVyIg0KICAgICAgICAgICAgYW5kcm9pZDpvcmllbnRhdGlvbj0idmVydGljYWwiPg0KDQogICAgICAgICAgICA8VGV4dFZpZXcNCiAgICAgICAgICAgICAgICBhbmRyb2lkOmlkPSJAK2lkL3R2X2NvdXJzZV9zdGFydF90aW1lIg0KICAgICAgICAgICAgICAgIGFuZHJvaWQ6bGF5b3V0X3dpZHRoPSJ3cmFwX2NvbnRlbnQiDQogICAgICAgICAgICAgICAgYW5kcm9pZDpsYXlvdXRfaGVpZ2h0PSJ3cmFwX2NvbnRlbnQiDQogICAgICAgICAgICAgICAgYW5kcm9pZDppbmNsdWRlRm9udFBhZGRpbmc9ImZhbHNlIg0KICAgICAgICAgICAgICAgIGFuZHJvaWQ6dGV4dENvbG9yPSJAY29sb3Ivd2lkZ2V0X3RleHRfcHJpbWFyeSINCiAgICAgICAgICAgICAgICBhbmRyb2lkOnRleHRTaXplPSIxMC41ZHAiDQogICAgICAgICAgICAgICAgYW5kcm9pZDp0ZXh0U3R5bGU9ImJvbGQiDQogICAgICAgICAgICAgICAgdG9vbHM6dGV4dD0iMTQ6MDAiIC8+DQoNCiAgICAgICAgICAgIDxUZXh0Vmlldw0KICAgICAgICAgICAgICAgIGFuZHJvaWQ6aWQ9IkAraWQvdHZfY291cnNlX2VuZF90aW1lIg0KICAgICAgICAgICAgICAgIGFuZHJvaWQ6bGF5b3V0X3dpZHRoPSJ3cmFwX2NvbnRlbnQiDQogICAgICAgICAgICAgICAgYW5kcm9pZDpsYXlvdXRfaGVpZ2h0PSJ3cmFwX2NvbnRlbnQiDQogICAgICAgICAgICAgICAgYW5kcm9pZDpsYXlvdXRfbWFyZ2luVG9wPSIyZHAiDQogICAgICAgICAgICAgICAgYW5kcm9pZDppbmNsdWRlRm9udFBhZGRpbmc9ImZhbHNlIg0KICAgICAgICAgICAgICAgIGFuZHJvaWQ6dGV4dENvbG9yPSJAY29sb3Ivd2lkZ2V0X3RleHRfc2Vjb25kYXJ5Ig0KICAgICAgICAgICAgICAgIGFuZHJvaWQ6dGV4dFNpemU9IjEwLjVkcCINCiAgICAgICAgICAgICAgICBhbmRyb2lkOnRleHRTdHlsZT0iYm9sZCINCiAgICAgICAgICAgICAgICB0b29sczp0ZXh0PSIxNTozNSIgLz4NCiAgICAgICAgPC9MaW5lYXJMYXlvdXQ+DQoNCiAgICAgICAgPCEtLSDmlofmnKzkv6Hmga/ljLrln58gLS0+DQogICAgICAgIDxMaW5lYXJMYXlvdXQNCiAgICAgICAgICAgIGFuZHJvaWQ6bGF5b3V0X3dpZHRoPSJtYXRjaF9wYXJlbnQiDQogICAgICAgICAgICBhbmRyb2lkOmxheW91dF9oZWlnaHQ9IndyYXBfY29udGVudCINCiAgICAgICAgICAgIGFuZHJvaWQ6bGF5b3V0X21hcmdpblN0YXJ0PSI4ZHAiDQogICAgICAgICAgICBhbmRyb2lkOm9yaWVudGF0aW9uPSJ2ZXJ0aWNhbCI+DQoNCiAgICAgICAgICAgIDxUZXh0Vmlldw0KICAgICAgICAgICAgICAgIGFuZHJvaWQ6aWQ9IkAraWQvdHZfY291cnNlX25hbWUiDQogICAgICAgICAgICAgICAgYW5kcm9pZDpsYXlvdXRfd2lkdGg9Im1hdGNoX3BhcmVudCINCiAgICAgICAgICAgICAgICBhbmRyb2lkOmxheW91dF9oZWlnaHQ9IndyYXBfY29udGVudCINCiAgICAgICAgICAgICAgICBhbmRyb2lkOmVsbGlwc2l6ZT0iZW5kIg0KICAgICAgICAgICAgICAgIGFuZHJvaWQ6aW5jbHVkZUZvbnRQYWRkaW5nPSJmYWxzZSINCiAgICAgICAgICAgICAgICBhbmRyb2lkOm1heExpbmVzPSIxIg0KICAgICAgICAgICAgICAgIGFuZHJvaWQ6dGV4dENvbG9yPSJAY29sb3Ivd2lkZ2V0X3RleHRfcHJpbWFyeSINCiAgICAgICAgICAgICAgICBhbmRyb2lkOnRleHRTaXplPSIxM2RwIg0KICAgICAgICAgICAgICAgIGFuZHJvaWQ6dGV4dFN0eWxlPSJib2xkIg0KICAgICAgICAgICAgICAgIHRvb2xzOnRleHQ9IuiuvuiuoeaooeW8j+WOn+eQhiIgLz4NCg0KICAgICAgICAgICAgPFRleHRWaWV3DQogICAgICAgICAgICAgICAgYW5kcm9pZDppZD0iQCtpZC90dl9jb3Vyc2VfcG9zaXRpb24iDQogICAgICAgICAgICAgICAgYW5kcm9pZDpsYXlvdXRfd2lkdGg9IndyYXBfY29udGVudCINCiAgICAgICAgICAgICAgICBhbmRyb2lkOmxheW91dF9oZWlnaHQ9IndyYXBfY29udGVudCINCiAgICAgICAgICAgICAgICBhbmRyb2lkOmxheW91dF9tYXJnaW5Ub3A9IjJkcCINCiAgICAgICAgICAgICAgICBhbmRyb2lkOmVsbGlwc2l6ZT0iZW5kIg0KICAgICAgICAgICAgICAgIGFuZHJvaWQ6aW5jbHVkZUZvbnRQYWRkaW5nPSJmYWxzZSINCiAgICAgICAgICAgICAgICBhbmRyb2lkOm1heExpbmVzPSIxIg0KICAgICAgICAgICAgICAgIGFuZHJvaWQ6dGV4dENvbG9yPSJAY29sb3Ivd2lkZ2V0X3RleHRfc2Vjb25kYXJ5Ig0KICAgICAgICAgICAgICAgIGFuZHJvaWQ6dGV4dFNpemU9IjEwZHAiDQogICAgICAgICAgICAgICAgdG9vbHM6dGV4dD0i5a6e6aqM5qW8IEI0MDIiIC8+DQoNCiAgICAgICAgICAgIDxUZXh0Vmlldw0KICAgICAgICAgICAgICAgIGFuZHJvaWQ6aWQ9IkAraWQvdHZfY291cnNlX3RlYWNoZXIiDQogICAgICAgICAgICAgICAgYW5kcm9pZDpsYXlvdXRfd2lkdGg9IndyYXBfY29udGVudCINCiAgICAgICAgICAgICAgICBhbmRyb2lkOmxheW91dF9oZWlnaHQ9IndyYXBfY29udGVudCINCiAgICAgICAgICAgICAgICBhbmRyb2lkOmxheW91dF9tYXJnaW5Ub3A9IjFkcCINCiAgICAgICAgICAgICAgICBhbmRyb2lkOmVsbGlwc2l6ZT0iZW5kIg0KICAgICAgICAgICAgICAgIGFuZHJvaWQ6aW5jbHVkZUZvbnRQYWRkaW5nPSJmYWxzZSINCiAgICAgICAgICAgICAgICBhbmRyb2lkOm1heExpbmVzPSIxIg0KICAgICAgICAgICAgICAgIGFuZHJvaWQ6dGV4dENvbG9yPSJAY29sb3Ivd2lkZ2V0X3RleHRfaGludCINCiAgICAgICAgICAgICAgICBhbmRyb2lkOnRleHRTaXplPSI5ZHAiDQogICAgICAgICAgICAgICAgdG9vbHM6dGV4dD0i5byg5bu65Zu9IOaVmeaOiCIgLz4NCiAgICAgICAgPC9MaW5lYXJMYXlvdXQ+DQogICAgPC9MaW5lYXJMYXlvdXQ+DQo8L0xpbmVhckxheW91dD4=
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/item_root_course"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:minHeight="60dp"
+    android:orientation="vertical"
+    android:paddingHorizontal="4dp"
+    android:paddingVertical="8dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <ImageView
+            android:id="@+id/course_indicator"
+            android:layout_width="4dp"
+            android:layout_height="match_parent"
+            android:src="@drawable/widget_indicator_shape" />
+
+        <!-- 时间区域 -->
+        <LinearLayout
+            android:id="@+id/container_time_vertical"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="6dp"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tv_course_start_time"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:includeFontPadding="false"
+                android:textColor="@color/widget_text_primary"
+                android:textSize="10.5dp"
+                android:textStyle="bold"
+                tools:text="14:00" />
+
+            <TextView
+                android:id="@+id/tv_course_end_time"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:includeFontPadding="false"
+                android:textColor="@color/widget_text_secondary"
+                android:textSize="10.5dp"
+                android:textStyle="bold"
+                tools:text="15:35" />
+        </LinearLayout>
+
+        <!-- 文本信息区域 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tv_course_name"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:ellipsize="end"
+                android:includeFontPadding="false"
+                android:maxLines="1"
+                android:textColor="@color/widget_text_primary"
+                android:textSize="13dp"
+                android:textStyle="bold"
+                tools:text="设计模式原理" />
+
+            <TextView
+                android:id="@+id/tv_course_position"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:ellipsize="end"
+                android:includeFontPadding="false"
+                android:maxLines="1"
+                android:textColor="@color/widget_text_secondary"
+                android:textSize="10dp"
+                tools:text="实验楼 B402" />
+
+            <TextView
+                android:id="@+id/tv_course_teacher"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="1dp"
+                android:ellipsize="end"
+                android:includeFontPadding="false"
+                android:maxLines="1"
+                android:textColor="@color/widget_text_hint"
+                android:textSize="9dp"
+                tools:text="张建国 教授" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

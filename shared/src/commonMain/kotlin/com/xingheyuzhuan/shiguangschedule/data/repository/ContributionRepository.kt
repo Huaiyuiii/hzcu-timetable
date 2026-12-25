@@ -1,1 +1,35 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEucmVwb3NpdG9yeQ0KDQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS5kYXRhLm1vZGVsLkNvbnRyaWJ1dGlvbkxpc3QNCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuRGlzcGF0Y2hlcnMNCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuSU8NCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMud2l0aENvbnRleHQNCmltcG9ydCBrb3RsaW54LnNlcmlhbGl6YXRpb24uanNvbi5Kc29uDQppbXBvcnQgb3JnLmtvaW4uY29yZS5hbm5vdGF0aW9uLlNpbmdsZQ0KaW1wb3J0IHNoaWd1YW5nc2NoZWR1bGUuc2hhcmVkLmdlbmVyYXRlZC5yZXNvdXJjZXMuUmVzDQoNCg0KLyoqDQogKiDotKHnjK7ogIXmlbDmja7ku5PlupMNCiAqLw0KQFNpbmdsZQ0KY2xhc3MgQ29udHJpYnV0aW9uUmVwb3NpdG9yeSB7DQoNCiAgICBwcml2YXRlIHZhbCBqc29uID0gSnNvbiB7DQogICAgICAgIGlnbm9yZVVua25vd25LZXlzID0gdHJ1ZQ0KICAgIH0NCg0KICAgIC8qKg0KICAgICAqIOivu+WPlui0oeeMruiAhSBKU09OIOaVsOaNruW5tuWPjeW6j+WIl+WMluOAgg0KICAgICAqLw0KICAgIHN1c3BlbmQgZnVuIGdldENvbnRyaWJ1dGlvbnMoKTogQ29udHJpYnV0aW9uTGlzdCA9IHdpdGhDb250ZXh0KERpc3BhdGNoZXJzLklPKSB7DQogICAgICAgIHRyeSB7DQogICAgICAgICAgICAvLyDnm7TmjqXot6jlubPlj7Dor7vlj5bmiZPljIXov5vljrvnmoTpnZnmgIHotYTmupDmlofku7YNCiAgICAgICAgICAgIHZhbCBieXRlcyA9IFJlcy5yZWFkQnl0ZXMoImZpbGVzL2NvbnRyaWJ1dG9yc19kYXRhL2NvbnRyaWJ1dG9ycy5qc29uIikNCiAgICAgICAgICAgIHZhbCBqc29uU3RyaW5nID0gYnl0ZXMuZGVjb2RlVG9TdHJpbmcoKQ0KICAgICAgICAgICAgcmV0dXJuQHdpdGhDb250ZXh0IGpzb24uZGVjb2RlRnJvbVN0cmluZzxDb250cmlidXRpb25MaXN0Pihqc29uU3RyaW5nKQ0KICAgICAgICB9IGNhdGNoIChlOiBFeGNlcHRpb24pIHsNCiAgICAgICAgICAgIHRocm93IEV4Y2VwdGlvbigi5peg5rOV5Yqg6L295oiW6Kej5p6Q6LSh54yu6ICF5pWw5o2u5paH5Lu2IiwgZSkNCiAgICAgICAgfQ0KICAgIH0NCn0=
+package com.xingheyuzhuan.shiguangschedule.data.repository
+
+import com.xingheyuzhuan.shiguangschedule.data.model.ContributionList
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.IO
+import kotlinx.coroutines.withContext
+import kotlinx.serialization.json.Json
+import org.koin.core.annotation.Single
+import shiguangschedule.shared.generated.resources.Res
+
+
+/**
+ * 贡献者数据仓库
+ */
+@Single
+class ContributionRepository {
+
+    private val json = Json {
+        ignoreUnknownKeys = true
+    }
+
+    /**
+     * 读取贡献者 JSON 数据并反序列化。
+     */
+    suspend fun getContributions(): ContributionList = withContext(Dispatchers.IO) {
+        try {
+            // 直接跨平台读取打包进去的静态资源文件
+            val bytes = Res.readBytes("files/contributors_data/contributors.json")
+            val jsonString = bytes.decodeToString()
+            return@withContext json.decodeFromString<ContributionList>(jsonString)
+        } catch (e: Exception) {
+            throw Exception("无法加载或解析贡献者数据文件", e)
+        }
+    }
+}

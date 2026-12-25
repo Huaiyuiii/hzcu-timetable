@@ -1,1 +1,114 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLmNhbXB1cy5mcmVlcm9vbQ0KDQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS51aS5zY2hvb2xzZWxlY3Rpb24ubGlzdC5TY2hvb2xJbXBvcnRVcmwNCmltcG9ydCBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLnNjaG9vbHNlbGVjdGlvbi5saXN0LmZpbmRTY2hvb2xJbXBvcnRzDQppbXBvcnQgc2Nob29sX2luZGV4LkFkYXB0ZXINCmltcG9ydCBzY2hvb2xfaW5kZXguQWRhcHRlckNhdGVnb3J5DQppbXBvcnQgc2Nob29sX2luZGV4LlNjaG9vbA0KaW1wb3J0IGtvdGxpbi50ZXN0LlRlc3QNCmltcG9ydCBrb3RsaW4udGVzdC5hc3NlcnRFcXVhbHMNCmltcG9ydCBrb3RsaW4udGVzdC5hc3NlcnRGYWxzZQ0KaW1wb3J0IGtvdGxpbi50ZXN0LmFzc2VydE5vdE51bGwNCmltcG9ydCBrb3RsaW4udGVzdC5hc3NlcnRUcnVlDQoNCmNsYXNzIFVuaXZlcnNhbEZyZWVSb29tVGVzdCB7DQoNCiAgICBAVGVzdA0KICAgIGZ1biBkZXRlY3RBY2FkZW1pY0VuZ2luZV9yZWNvZ25pemVzTWFqb3JDaGluZXNlQWNhZGVtaWNTeXN0ZW1zKCkgew0KICAgICAgICBhc3NlcnRFcXVhbHMoDQogICAgICAgICAgICBBY2FkZW1pY0VuZ2luZS5aRlNPRlQsDQogICAgICAgICAgICBkZXRlY3RBY2FkZW1pY0VuZ2luZSgiaHR0cHM6Ly9qd3h0Lmp4dXRjbS5lZHUuY24vandnbHh0L3h0Z2wvaW5kZXhfaW5pdE1lbnUuaHRtbCIpDQogICAgICAgICkNCiAgICAgICAgYXNzZXJ0RXF1YWxzKA0KICAgICAgICAgICAgQWNhZGVtaWNFbmdpbmUuRUFNUywNCiAgICAgICAgICAgIGRldGVjdEFjYWRlbWljRW5naW5lKCJodHRwczovL2FjYWRlbWljLmV4YW1wbGUuZWR1L2VhbXMvaG9tZUV4dC5hY3Rpb24iKQ0KICAgICAgICApDQogICAgICAgIGFzc2VydEVxdWFscygNCiAgICAgICAgICAgIEFjYWRlbWljRW5naW5lLlFaLA0KICAgICAgICAgICAgZGV0ZWN0QWNhZGVtaWNFbmdpbmUoImh0dHBzOi8vancuZXhhbXBsZS5lZHUuY24vanN4c2QvZnJhbWV3b3JrL3hzTWFpbi5qc3AiKQ0KICAgICAgICApDQogICAgICAgIGFzc2VydEVxdWFscygNCiAgICAgICAgICAgIEFjYWRlbWljRW5naW5lLldFQl9PTkxZLA0KICAgICAgICAgICAgZGV0ZWN0QWNhZGVtaWNFbmdpbmUoImh0dHBzOi8vY3VzdG9tLnVuaXYuZWR1LmNuL3BvcnRhbCIpDQogICAgICAgICkNCiAgICB9DQoNCiAgICBAVGVzdA0KICAgIGZ1biBpc0FjYWRlbWljTG9naW5VcmxfZGlzdGluZ3Vpc2hlc0xvZ2luQW5kU2Vzc2lvblBhZ2VzKCkgew0KICAgICAgICBhc3NlcnRUcnVlKGlzQWNhZGVtaWNMb2dpblVybCgiaHR0cHM6Ly9qd3h0Lmp4dXRjbS5lZHUuY24vandnbHh0L3h0Z2wvbG9naW5fc2xvZ2luLmh0bWwiKSkNCiAgICAgICAgYXNzZXJ0VHJ1ZShpc0FjYWRlbWljTG9naW5VcmwoImh0dHBzOi8vYXV0aHNlcnZlci5leGFtcGxlLmVkdS5jbi9hdXRoc2VydmVyL2xvZ2luIikpDQogICAgICAgIGFzc2VydEZhbHNlKGlzQWNhZGVtaWNMb2dpblVybCgiaHR0cHM6Ly9qd3h0Lmp4dXRjbS5lZHUuY24vandnbHh0L3h0Z2wvaW5kZXhfaW5pdE1lbnUuaHRtbCIpKQ0KICAgICAgICBhc3NlcnRGYWxzZShpc0FjYWRlbWljTG9naW5VcmwoImh0dHBzOi8vand4dC5qeHV0Y20uZWR1LmNuL2p3Z2x4dC9jZGp5L2NkanlfY3hLeGNkbGIuaHRtbCIpKQ0KICAgIH0NCg0KICAgIEBUZXN0DQogICAgZnVuIHNlY3Rpb25QcmVzZXRCaXRtYXNrc19tYXRjaFpmc29mdFNwZWMoKSB7DQogICAgICAgIHZhbCBieUlkID0gVW5pdmVyc2FsRnJlZVJvb21BcGkuU0VDVElPTl9QUkVTRVRTLmFzc29jaWF0ZUJ5IHsgaXQuaWQgfQ0KICAgICAgICBhc3NlcnRFcXVhbHMoMywgYnlJZFsiMS0yIl0/LnpmQml0bWFzaykNCiAgICAgICAgYXNzZXJ0RXF1YWxzKDEyLCBieUlkWyIzLTQiXT8uemZCaXRtYXNrKQ0KICAgICAgICBhc3NlcnRFcXVhbHMoNDgsIGJ5SWRbIjUtNiJdPy56ZkJpdG1hc2spDQogICAgICAgIGFzc2VydEVxdWFscygxOTIsIGJ5SWRbIjctOCJdPy56ZkJpdG1hc2spDQogICAgICAgIGFzc2VydEVxdWFscyg3NjgsIGJ5SWRbIjktMTAiXT8uemZCaXRtYXNrKQ0KICAgICAgICBhc3NlcnRFcXVhbHMoMTAyMywgYnlJZFsiYWxsIl0/LnpmQml0bWFzaykNCiAgICB9DQoNCiAgICBAVGVzdA0KICAgIGZ1biBqeHV0Y21QcmVzZXRfYW5kVXJsRmFsbGJhY2tNYXRjaFVuaXZlcnNhbFpmQWRhcHRlcigpIHsNCiAgICAgICAgdmFsIGp4ID0gUHJlc2V0U2Nob29scy5KWFVUQ00NCiAgICAgICAgYXNzZXJ0RXF1YWxzKEFjYWRlbWljRW5naW5lLkFVVE8sIGp4LmVuZ2luZSkNCiAgICAgICAgYXNzZXJ0RXF1YWxzKA0KICAgICAgICAgICAgImh0dHBzOi8vamlhb3d1Lmp4dXRjbS5lZHUuY24vIiwNCiAgICAgICAgICAgIGp4LnJlc29sdmVkRnJlZVJvb21QYWdlVXJsKCkNCiAgICAgICAgKQ0KDQogICAgICAgIHZhbCB6ZkdlbmVyYWwgPSBTY2hvb2woDQogICAgICAgICAgICBpZCA9ICJ6Zl9nZW5lcmFsIiwNCiAgICAgICAgICAgIG5hbWUgPSAi5q2j5pa55pWZ5Yqh6YCa55SoIiwNCiAgICAgICAgICAgIGluaXRpYWwgPSAiWiIsDQogICAgICAgICAgICByZXNvdXJjZV9mb2xkZXIgPSAiemhlbmdmYW5nX2ppYW93dSIsDQogICAgICAgICAgICBhZGFwdGVycyA9IGxpc3RPZigNCiAgICAgICAgICAgICAgICBBZGFwdGVyKA0KICAgICAgICAgICAgICAgICAgICBhZGFwdGVyX2lkID0gInpoZW5nZmFuZ18wMSIsDQogICAgICAgICAgICAgICAgICAgIGFkYXB0ZXJfbmFtZSA9ICLmlrDmraPmlrnmlZnliqHpgJrnlKgiLA0KICAgICAgICAgICAgICAgICAgICBjYXRlZ29yeSA9IEFkYXB0ZXJDYXRlZ29yeS5HRU5FUkFMX1RPT0wsDQogICAgICAgICAgICAgICAgICAgIGFzc2V0X2pzX3BhdGggPSAiemhlbmdmYW5nXzAxLmpzIiwNCiAgICAgICAgICAgICAgICApDQogICAgICAgICAgICApDQogICAgICAgICkNCiAgICAgICAgdmFsIHBhcnNlZCA9IFNjaG9vbEltcG9ydFVybC5wYXJzZSgiaHR0cHM6Ly9qd3h0Lmp4dXRjbS5lZHUuY24vandnbHh0IikNCiAgICAgICAgYXNzZXJ0Tm90TnVsbChwYXJzZWQpDQogICAgICAgIHZhbCBtYXRjaGVzID0gZmluZFNjaG9vbEltcG9ydHMocGFyc2VkLCBsaXN0T2YoemZHZW5lcmFsKSkNCiAgICAgICAgYXNzZXJ0RXF1YWxzKDEsIG1hdGNoZXMuc2l6ZSkNCiAgICAgICAgYXNzZXJ0RXF1YWxzKCJ6aGVuZ2Zhbmdfamlhb3d1L3poZW5nZmFuZ18wMS5qcyIsIG1hdGNoZXMuZmlyc3QoKS5kZXN0aW5hdGlvbi5hc3NldEpzUGF0aCkNCiAgICAgICAgYXNzZXJ0RXF1YWxzKCJodHRwczovL2p3eHQuanh1dGNtLmVkdS5jbi9qd2dseHQiLCBtYXRjaGVzLmZpcnN0KCkuZGVzdGluYXRpb24uaW5pdGlhbFVybCkNCiAgICB9DQoNCiAgICBAVGVzdA0KICAgIGZ1biB6ZlF1ZXJ5U2NyaXB0X2VtYmVkc1dlZWtBbmRTZWN0aW9uQml0bWFza3MoKSB7DQogICAgICAgIHZhbCBzY3JpcHQgPSBVbml2ZXJzYWxGcmVlUm9vbUFwaS56ZlF1ZXJ5U2NyaXB0KA0KICAgICAgICAgICAgeG5tID0gIjIwMjYiLA0KICAgICAgICAgICAgeHFtID0gIjMiLA0KICAgICAgICAgICAgZ25ta2RtID0gIk4yMTU1IiwNCiAgICAgICAgICAgIHdlZWsgPSA1LA0KICAgICAgICAgICAgZGF5T2ZXZWVrID0gMiwNCiAgICAgICAgICAgIGpjZE1hc2sgPSAxMiwNCiAgICAgICAgICAgIGJ1aWxkaW5nSWQgPSAiMDEiLA0KICAgICAgICApDQogICAgICAgIGFzc2VydFRydWUoIid6Y2QnLCAnMTYnIiBpbiBzY3JpcHQpIC8vIDEgPDwgKDUgLSAxKSA9IDE2DQogICAgICAgIGFzc2VydFRydWUoIid4cWonLCAnMiciIGluIHNjcmlwdCkNCiAgICAgICAgYXNzZXJ0VHJ1ZSgiJ2pjZCcsICcxMiciIGluIHNjcmlwdCkNCiAgICAgICAgYXNzZXJ0VHJ1ZSgiJ2xoJywgJzAxJyIgaW4gc2NyaXB0KQ0KICAgICAgICBhc3NlcnRUcnVlKCJsb2NhdGlvbi5wYXRobmFtZS5tYXRjaCIgaW4gc2NyaXB0KQ0KICAgIH0NCg0KICAgIEBUZXN0DQogICAgZnVuIGZyZWVSb29tU2NyaXB0c1N1cHBvcnRXZWJWcG5Db250ZXh0UGF0aHNBbmRBcmlhVGFibGVzKCkgew0KICAgICAgICBhc3NlcnRUcnVlKCJsb2NhdGlvbi5wYXRobmFtZS5tYXRjaCIgaW4gVW5pdmVyc2FsRnJlZVJvb21BcGkuZWFtc0Rpc2NvdmVyU2NyaXB0KCkpDQogICAgICAgIGFzc2VydFRydWUoImxvY2F0aW9uLnBhdGhuYW1lLm1hdGNoIiBpbiBVbml2ZXJzYWxGcmVlUm9vbUFwaS5lYW1zUXVlcnlTY3JpcHQoIjIwMjYtMTItMDciKSkNCiAgICAgICAgYXNzZXJ0VHJ1ZSgibG9jYXRpb24ucGF0aG5hbWUubWF0Y2giIGluIFVuaXZlcnNhbEZyZWVSb29tQXBpLnF6RGlzY292ZXJTY3JpcHQoKSkNCiAgICAgICAgYXNzZXJ0VHJ1ZSgibG9jYXRpb24ucGF0aG5hbWUubWF0Y2giIGluIFVuaXZlcnNhbEZyZWVSb29tQXBpLnF6UXVlcnlTY3JpcHQoMSwgMSwgMSwgMikpDQogICAgICAgIHZhbCBleHRyYWN0ID0gVW5pdmVyc2FsRnJlZVJvb21BcGkud2ViRXh0cmFjdFRhYmxlU2NyaXB0KCkNCiAgICAgICAgYXNzZXJ0VHJ1ZSgiIiJbcm9sZT0idGFibGUiXSxbcm9sZT0iZ3JpZCJdIiIiIGluIGV4dHJhY3QpDQogICAgICAgIGFzc2VydFRydWUoImN1ci5jb25jYXQobmV4dCkiIGluIGV4dHJhY3QpDQogICAgfQ0KfQ0K
+package com.xingheyuzhuan.shiguangschedule.ui.campus.freeroom
+
+import com.xingheyuzhuan.shiguangschedule.ui.schoolselection.list.SchoolImportUrl
+import com.xingheyuzhuan.shiguangschedule.ui.schoolselection.list.findSchoolImports
+import school_index.Adapter
+import school_index.AdapterCategory
+import school_index.School
+import kotlin.test.Test
+import kotlin.test.assertEquals
+import kotlin.test.assertFalse
+import kotlin.test.assertNotNull
+import kotlin.test.assertTrue
+
+class UniversalFreeRoomTest {
+
+    @Test
+    fun detectAcademicEngine_recognizesMajorChineseAcademicSystems() {
+        assertEquals(
+            AcademicEngine.ZFSOFT,
+            detectAcademicEngine("https://jwxt.jxutcm.edu.cn/jwglxt/xtgl/index_initMenu.html")
+        )
+        assertEquals(
+            AcademicEngine.EAMS,
+            detectAcademicEngine("https://academic.example.edu/eams/homeExt.action")
+        )
+        assertEquals(
+            AcademicEngine.QZ,
+            detectAcademicEngine("https://jw.example.edu.cn/jsxsd/framework/xsMain.jsp")
+        )
+        assertEquals(
+            AcademicEngine.WEB_ONLY,
+            detectAcademicEngine("https://custom.univ.edu.cn/portal")
+        )
+    }
+
+    @Test
+    fun isAcademicLoginUrl_distinguishesLoginAndSessionPages() {
+        assertTrue(isAcademicLoginUrl("https://jwxt.jxutcm.edu.cn/jwglxt/xtgl/login_slogin.html"))
+        assertTrue(isAcademicLoginUrl("https://authserver.example.edu.cn/authserver/login"))
+        assertFalse(isAcademicLoginUrl("https://jwxt.jxutcm.edu.cn/jwglxt/xtgl/index_initMenu.html"))
+        assertFalse(isAcademicLoginUrl("https://jwxt.jxutcm.edu.cn/jwglxt/cdjy/cdjy_cxKxcdlb.html"))
+    }
+
+    @Test
+    fun sectionPresetBitmasks_matchZfsoftSpec() {
+        val byId = UniversalFreeRoomApi.SECTION_PRESETS.associateBy { it.id }
+        assertEquals(3, byId["1-2"]?.zfBitmask)
+        assertEquals(12, byId["3-4"]?.zfBitmask)
+        assertEquals(48, byId["5-6"]?.zfBitmask)
+        assertEquals(192, byId["7-8"]?.zfBitmask)
+        assertEquals(768, byId["9-10"]?.zfBitmask)
+        assertEquals(1023, byId["all"]?.zfBitmask)
+    }
+
+    @Test
+    fun jxutcmPreset_andUrlFallbackMatchUniversalZfAdapter() {
+        val jx = PresetSchools.JXUTCM
+        assertEquals(AcademicEngine.AUTO, jx.engine)
+        assertEquals(
+            "https://jiaowu.jxutcm.edu.cn/",
+            jx.resolvedFreeRoomPageUrl()
+        )
+
+        val zfGeneral = School(
+            id = "zf_general",
+            name = "正方教务通用",
+            initial = "Z",
+            resource_folder = "zhengfang_jiaowu",
+            adapters = listOf(
+                Adapter(
+                    adapter_id = "zhengfang_01",
+                    adapter_name = "新正方教务通用",
+                    category = AdapterCategory.GENERAL_TOOL,
+                    asset_js_path = "zhengfang_01.js",
+                )
+            )
+        )
+        val parsed = SchoolImportUrl.parse("https://jwxt.jxutcm.edu.cn/jwglxt")
+        assertNotNull(parsed)
+        val matches = findSchoolImports(parsed, listOf(zfGeneral))
+        assertEquals(1, matches.size)
+        assertEquals("zhengfang_jiaowu/zhengfang_01.js", matches.first().destination.assetJsPath)
+        assertEquals("https://jwxt.jxutcm.edu.cn/jwglxt", matches.first().destination.initialUrl)
+    }
+
+    @Test
+    fun zfQueryScript_embedsWeekAndSectionBitmasks() {
+        val script = UniversalFreeRoomApi.zfQueryScript(
+            xnm = "2026",
+            xqm = "3",
+            gnmkdm = "N2155",
+            week = 5,
+            dayOfWeek = 2,
+            jcdMask = 12,
+            buildingId = "01",
+        )
+        assertTrue("'zcd', '16'" in script) // 1 << (5 - 1) = 16
+        assertTrue("'xqj', '2'" in script)
+        assertTrue("'jcd', '12'" in script)
+        assertTrue("'lh', '01'" in script)
+        assertTrue("location.pathname.match" in script)
+    }
+
+    @Test
+    fun freeRoomScriptsSupportWebVpnContextPathsAndAriaTables() {
+        assertTrue("location.pathname.match" in UniversalFreeRoomApi.eamsDiscoverScript())
+        assertTrue("location.pathname.match" in UniversalFreeRoomApi.eamsQueryScript("2026-12-07"))
+        assertTrue("location.pathname.match" in UniversalFreeRoomApi.qzDiscoverScript())
+        assertTrue("location.pathname.match" in UniversalFreeRoomApi.qzQueryScript(1, 1, 1, 2))
+        val extract = UniversalFreeRoomApi.webExtractTableScript()
+        assertTrue("""[role="table"],[role="grid"]""" in extract)
+        assertTrue("cur.concat(next)" in extract)
+    }
+}

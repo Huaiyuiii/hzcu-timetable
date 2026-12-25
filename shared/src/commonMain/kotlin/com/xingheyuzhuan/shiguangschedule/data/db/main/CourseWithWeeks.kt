@@ -1,1 +1,20 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEuZGIubWFpbg0KDQppbXBvcnQgYW5kcm9pZHgucm9vbTMuRW1iZWRkZWQNCmltcG9ydCBhbmRyb2lkeC5yb29tMy5SZWxhdGlvbg0KDQovKioNCiAqIOS4gOS4queUqOS6juWFs+iBlOafpeivoueahOaVsOaNruexu+OAgg0KICog5a6D5bCG5LiA5LiqIENvdXJzZSDlrp7kvZPlkozkuIDkuKogQ291cnNlV2VlayDliJfooajnu4TlkIjlnKjkuIDotbfjgIINCiAqDQogKiDov5nop6PlhrPkuoYgUm9vbSDkuK3kuIDkuKror77nqIvlr7nlupTlpJrkuKrlkajmlbDnmoTlpI3mnYLmn6Xor6Lpl67popjjgIINCiAqLw0KZGF0YSBjbGFzcyBDb3Vyc2VXaXRoV2Vla3MoDQogICAgQEVtYmVkZGVkDQogICAgdmFsIGNvdXJzZTogQ291cnNlLA0KICAgIEBSZWxhdGlvbigNCiAgICAgICAgcGFyZW50Q29sdW1ucyA9IFsiaWQiXSwNCiAgICAgICAgZW50aXR5Q29sdW1ucyA9IFsiY291cnNlSWQiXQ0KICAgICkNCiAgICB2YWwgd2Vla3M6IExpc3Q8Q291cnNlV2Vlaz4NCik=
+package com.xingheyuzhuan.shiguangschedule.data.db.main
+
+import androidx.room3.Embedded
+import androidx.room3.Relation
+
+/**
+ * 一个用于关联查询的数据类。
+ * 它将一个 Course 实体和一个 CourseWeek 列表组合在一起。
+ *
+ * 这解决了 Room 中一个课程对应多个周数的复杂查询问题。
+ */
+data class CourseWithWeeks(
+    @Embedded
+    val course: Course,
+    @Relation(
+        parentColumns = ["id"],
+        entityColumns = ["courseId"]
+    )
+    val weeks: List<CourseWeek>
+)

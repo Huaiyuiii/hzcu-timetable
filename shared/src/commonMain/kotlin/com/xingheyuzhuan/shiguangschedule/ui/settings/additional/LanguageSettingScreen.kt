@@ -1,1 +1,125 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLnNldHRpbmdzLmFkZGl0aW9uYWwNCg0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5jbGlja2FibGUNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkNvbHVtbg0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuZmlsbE1heFNpemUNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LnBhZGRpbmcNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ucmVtZW1iZXJTY3JvbGxTdGF0ZQ0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi52ZXJ0aWNhbFNjcm9sbA0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLkljb24NCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5JY29uQnV0dG9uDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuTGlzdEl0ZW0NCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5MaXN0SXRlbURlZmF1bHRzDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuUmFkaW9CdXR0b24NCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5TY2FmZm9sZA0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlRleHQNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5Ub3BBcHBCYXINCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuQ29tcG9zYWJsZQ0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5nZXRWYWx1ZQ0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5tdXRhYmxlU3RhdGVPZg0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5yZW1lbWJlcg0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5zZXRWYWx1ZQ0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuTW9kaWZpZXINCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdyYXBoaWNzLkNvbG9yDQppbXBvcnQgb3JnLmpldGJyYWlucy5jb21wb3NlLnJlc291cmNlcy5zdHJpbmdBcnJheVJlc291cmNlDQppbXBvcnQgb3JnLmpldGJyYWlucy5jb21wb3NlLnJlc291cmNlcy5zdHJpbmdSZXNvdXJjZQ0KaW1wb3J0IG9yZy5qZXRicmFpbnMuY29tcG9zZS5yZXNvdXJjZXMudmVjdG9yUmVzb3VyY2UNCmltcG9ydCBzaGlndWFuZ3NjaGVkdWxlLnNoYXJlZC5nZW5lcmF0ZWQucmVzb3VyY2VzLlJlcw0KaW1wb3J0IHNoaWd1YW5nc2NoZWR1bGUuc2hhcmVkLmdlbmVyYXRlZC5yZXNvdXJjZXMuYTExeV9iYWNrDQppbXBvcnQgc2hpZ3VhbmdzY2hlZHVsZS5zaGFyZWQuZ2VuZXJhdGVkLnJlc291cmNlcy5hcnJvd19iYWNrXzI0cHgNCmltcG9ydCBzaGlndWFuZ3NjaGVkdWxlLnNoYXJlZC5nZW5lcmF0ZWQucmVzb3VyY2VzLml0ZW1fbGFuZ3VhZ2Vfc2V0dGluZ3MNCmltcG9ydCBzaGlndWFuZ3NjaGVkdWxlLnNoYXJlZC5nZW5lcmF0ZWQucmVzb3VyY2VzLmxhbmd1YWdlX2ZvbGxvd19zeXN0ZW0NCmltcG9ydCBzaGlndWFuZ3NjaGVkdWxlLnNoYXJlZC5nZW5lcmF0ZWQucmVzb3VyY2VzLmxhbmd1YWdlX25hbWVzDQppbXBvcnQgc2hpZ3VhbmdzY2hlZHVsZS5zaGFyZWQuZ2VuZXJhdGVkLnJlc291cmNlcy5sYW5ndWFnZV90YWdzDQoNCi8qKg0KICog6Leo5bmz5Y+w6K+t6KiA6K6+572u5aWR57qm5aOw5piODQogKi8NCmV4cGVjdCBvYmplY3QgUGxhdGZvcm1Mb2NhbGVNYW5hZ2VyIHsNCiAgICBmdW4gc2V0TGFuZ3VhZ2VUYWcodGFnOiBTdHJpbmcpDQogICAgZnVuIGdldEN1cnJlbnRMYW5ndWFnZVRhZygpOiBTdHJpbmcNCn0NCg0KLyoqDQogKiDor63oqIDmlbDmja7lrp7kvZPvvIjku4XpmZDmnKzmlofku7blhoXpg6jop6PmnpDkvb/nlKjvvIkNCiAqLw0KcHJpdmF0ZSBkYXRhIGNsYXNzIExhbmd1YWdlSXRlbSgNCiAgICB2YWwgbmFtZTogU3RyaW5nLA0KICAgIHZhbCB0YWc6IFN0cmluZw0KKQ0KDQovKioNCiAqIOeLrOeri+ivreiogOiuvue9rumhtemdoue7hOS7tg0KICovDQpAQ29tcG9zYWJsZQ0KZnVuIExhbmd1YWdlU2V0dGluZ1NjcmVlbigNCiAgICBvbkJhY2s6ICgpIC0+IFVuaXQNCikgew0KICAgIC8vIOiOt+WPluW6leWxguW5s+WPsOW9k+WJjeeUn+aViOeahOivreiogCBUYWcNCiAgICB2YXIgY3VycmVudFRhZyBieSByZW1lbWJlciB7DQogICAgICAgIG11dGFibGVTdGF0ZU9mKFBsYXRmb3JtTG9jYWxlTWFuYWdlci5nZXRDdXJyZW50TGFuZ3VhZ2VUYWcoKSkNCiAgICB9DQoNCiAgICAvLyDliqjmgIHor7vlj5YgbGFuZ3VhZ2VzLnhtbCDkuK3nmoTkuKTkuKogc3RyaW5nLWFycmF5IOi1hOa6kOW5tue7hOijhQ0KICAgIHZhbCB0YWdzID0gc3RyaW5nQXJyYXlSZXNvdXJjZShSZXMuYXJyYXkubGFuZ3VhZ2VfdGFncykNCiAgICB2YWwgbmFtZXMgPSBzdHJpbmdBcnJheVJlc291cmNlKFJlcy5hcnJheS5sYW5ndWFnZV9uYW1lcykNCiAgICB2YWwgZm9sbG93U3lzdGVtVGV4dCA9IHN0cmluZ1Jlc291cmNlKFJlcy5zdHJpbmcubGFuZ3VhZ2VfZm9sbG93X3N5c3RlbSkNCiAgICB2YWwgc2Nyb2xsU3RhdGUgPSByZW1lbWJlclNjcm9sbFN0YXRlKCkNCg0KICAgIHZhbCBsYW5ndWFnZUxpc3QgPSByZW1lbWJlcih0YWdzLCBuYW1lcywgZm9sbG93U3lzdGVtVGV4dCkgew0KICAgICAgICBidWlsZExpc3Qgew0KICAgICAgICAgICAgYWRkKExhbmd1YWdlSXRlbShmb2xsb3dTeXN0ZW1UZXh0LCAiIikpDQogICAgICAgICAgICBhZGRBbGwobmFtZXMuemlwKHRhZ3MpIHsgbmFtZSwgdGFnIC0+IExhbmd1YWdlSXRlbShuYW1lLCB0YWcpIH0pDQogICAgICAgIH0NCiAgICB9DQoNCiAgICBTY2FmZm9sZCgNCiAgICAgICAgdG9wQmFyID0gew0KICAgICAgICAgICAgVG9wQXBwQmFyKA0KICAgICAgICAgICAgICAgIHRpdGxlID0geyBUZXh0KHN0cmluZ1Jlc291cmNlKFJlcy5zdHJpbmcuaXRlbV9sYW5ndWFnZV9zZXR0aW5ncykpIH0sDQogICAgICAgICAgICAgICAgbmF2aWdhdGlvbkljb24gPSB7DQogICAgICAgICAgICAgICAgICAgIEljb25CdXR0b24ob25DbGljayA9IG9uQmFjaykgew0KICAgICAgICAgICAgICAgICAgICAgICAgSWNvbigNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBpbWFnZVZlY3RvciA9IHZlY3RvclJlc291cmNlKFJlcy5kcmF3YWJsZS5hcnJvd19iYWNrXzI0cHgpLA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNvbnRlbnREZXNjcmlwdGlvbiA9IHN0cmluZ1Jlc291cmNlKFJlcy5zdHJpbmcuYTExeV9iYWNrKQ0KICAgICAgICAgICAgICAgICAgICAgICAgKQ0KICAgICAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgKQ0KICAgICAgICB9DQogICAgKSB7IGlubmVyUGFkZGluZyAtPg0KICAgICAgICBDb2x1bW4oDQogICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyDQogICAgICAgICAgICAgICAgLmZpbGxNYXhTaXplKCkNCiAgICAgICAgICAgICAgICAucGFkZGluZyhpbm5lclBhZGRpbmcpDQogICAgICAgICAgICAgICAgLnZlcnRpY2FsU2Nyb2xsKHNjcm9sbFN0YXRlKQ0KICAgICAgICApIHsNCiAgICAgICAgICAgIGxhbmd1YWdlTGlzdC5mb3JFYWNoIHsgaXRlbSAtPg0KICAgICAgICAgICAgICAgIC8vIOWIpOaWreWNlemAiemAieS4reeKtuaAgQ0KICAgICAgICAgICAgICAgIHZhbCBpc1NlbGVjdGVkID0gaWYgKGl0ZW0udGFnLmlzRW1wdHkoKSkgew0KICAgICAgICAgICAgICAgICAgICBjdXJyZW50VGFnLmlzRW1wdHkoKQ0KICAgICAgICAgICAgICAgIH0gZWxzZSB7DQogICAgICAgICAgICAgICAgICAgIGN1cnJlbnRUYWcuc3RhcnRzV2l0aChpdGVtLnRhZykNCiAgICAgICAgICAgICAgICB9DQoNCiAgICAgICAgICAgICAgICBMaXN0SXRlbSgNCiAgICAgICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci5jbGlja2FibGUgew0KICAgICAgICAgICAgICAgICAgICAgICAgaWYgKCFpc1NlbGVjdGVkKSB7DQogICAgICAgICAgICAgICAgICAgICAgICAgICAgY3VycmVudFRhZyA9IGl0ZW0udGFnDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgLy8g5bmz5Y+w5pa55rOV5pu05paw57O757ufL+W5s+WPsOivreiogA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIFBsYXRmb3JtTG9jYWxlTWFuYWdlci5zZXRMYW5ndWFnZVRhZyhpdGVtLnRhZykNCiAgICAgICAgICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICAgICAgfSwNCiAgICAgICAgICAgICAgICAgICAgaGVhZGxpbmVDb250ZW50ID0geyBUZXh0KHRleHQgPSBpdGVtLm5hbWUpIH0sDQogICAgICAgICAgICAgICAgICAgIGNvbG9ycyA9IExpc3RJdGVtRGVmYXVsdHMuY29sb3JzKGNvbnRhaW5lckNvbG9yID0gQ29sb3IuVHJhbnNwYXJlbnQpLA0KICAgICAgICAgICAgICAgICAgICBsZWFkaW5nQ29udGVudCA9IHsNCiAgICAgICAgICAgICAgICAgICAgICAgIFJhZGlvQnV0dG9uKA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIHNlbGVjdGVkID0gaXNTZWxlY3RlZCwNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBvbkNsaWNrID0gbnVsbA0KICAgICAgICAgICAgICAgICAgICAgICAgKQ0KICAgICAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgKQ0KICAgICAgICAgICAgfQ0KICAgICAgICB9DQogICAgfQ0KfQ==
+package com.xingheyuzhuan.shiguangschedule.ui.settings.additional
+
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
+import androidx.compose.material3.ListItem
+import androidx.compose.material3.ListItemDefaults
+import androidx.compose.material3.RadioButton
+import androidx.compose.material3.Scaffold
+import androidx.compose.material3.Text
+import androidx.compose.material3.TopAppBar
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
+import org.jetbrains.compose.resources.stringArrayResource
+import org.jetbrains.compose.resources.stringResource
+import org.jetbrains.compose.resources.vectorResource
+import shiguangschedule.shared.generated.resources.Res
+import shiguangschedule.shared.generated.resources.a11y_back
+import shiguangschedule.shared.generated.resources.arrow_back_24px
+import shiguangschedule.shared.generated.resources.item_language_settings
+import shiguangschedule.shared.generated.resources.language_follow_system
+import shiguangschedule.shared.generated.resources.language_names
+import shiguangschedule.shared.generated.resources.language_tags
+
+/**
+ * 跨平台语言设置契约声明
+ */
+expect object PlatformLocaleManager {
+    fun setLanguageTag(tag: String)
+    fun getCurrentLanguageTag(): String
+}
+
+/**
+ * 语言数据实体（仅限本文件内部解析使用）
+ */
+private data class LanguageItem(
+    val name: String,
+    val tag: String
+)
+
+/**
+ * 独立语言设置页面组件
+ */
+@Composable
+fun LanguageSettingScreen(
+    onBack: () -> Unit
+) {
+    // 获取底层平台当前生效的语言 Tag
+    var currentTag by remember {
+        mutableStateOf(PlatformLocaleManager.getCurrentLanguageTag())
+    }
+
+    // 动态读取 languages.xml 中的两个 string-array 资源并组装
+    val tags = stringArrayResource(Res.array.language_tags)
+    val names = stringArrayResource(Res.array.language_names)
+    val followSystemText = stringResource(Res.string.language_follow_system)
+    val scrollState = rememberScrollState()
+
+    val languageList = remember(tags, names, followSystemText) {
+        buildList {
+            add(LanguageItem(followSystemText, ""))
+            addAll(names.zip(tags) { name, tag -> LanguageItem(name, tag) })
+        }
+    }
+
+    Scaffold(
+        topBar = {
+            TopAppBar(
+                title = { Text(stringResource(Res.string.item_language_settings)) },
+                navigationIcon = {
+                    IconButton(onClick = onBack) {
+                        Icon(
+                            imageVector = vectorResource(Res.drawable.arrow_back_24px),
+                            contentDescription = stringResource(Res.string.a11y_back)
+                        )
+                    }
+                }
+            )
+        }
+    ) { innerPadding ->
+        Column(
+            modifier = Modifier
+                .fillMaxSize()
+                .padding(innerPadding)
+                .verticalScroll(scrollState)
+        ) {
+            languageList.forEach { item ->
+                // 判断单选选中状态
+                val isSelected = if (item.tag.isEmpty()) {
+                    currentTag.isEmpty()
+                } else {
+                    currentTag.startsWith(item.tag)
+                }
+
+                ListItem(
+                    modifier = Modifier.clickable {
+                        if (!isSelected) {
+                            currentTag = item.tag
+                            // 平台方法更新系统/平台语言
+                            PlatformLocaleManager.setLanguageTag(item.tag)
+                        }
+                    },
+                    headlineContent = { Text(text = item.name) },
+                    colors = ListItemDefaults.colors(containerColor = Color.Transparent),
+                    leadingContent = {
+                        RadioButton(
+                            selected = isSelected,
+                            onClick = null
+                        )
+                    }
+                )
+            }
+        }
+    }
+}

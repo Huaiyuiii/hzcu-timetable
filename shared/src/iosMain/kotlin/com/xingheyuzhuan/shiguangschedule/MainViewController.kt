@@ -1,1 +1,5 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlDQoNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLndpbmRvdy5Db21wb3NlVUlWaWV3Q29udHJvbGxlcg0KDQpmdW4gTWFpblZpZXdDb250cm9sbGVyKCkgPSBDb21wb3NlVUlWaWV3Q29udHJvbGxlciB7IEFwcCgpIH0=
+package com.xingheyuzhuan.shiguangschedule
+
+import androidx.compose.ui.window.ComposeUIViewController
+
+fun MainViewController() = ComposeUIViewController { App() }

@@ -1,1 +1,7 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLmNhbXB1cy5kZXZpY2UNCg0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ3JhcGhpY3MuSW1hZ2VCaXRtYXANCg0KaW50ZXJuYWwgYWN0dWFsIGZ1biBsb2FkUGV0SW1hZ2UoKTogSW1hZ2VCaXRtYXA/ID0gbnVsbA0KDQppbnRlcm5hbCBhY3R1YWwgZnVuIHBldEltYWdlUGF0aCgpOiBTdHJpbmcgPSAiKOivpeW5s+WPsOS4jeaUr+aMgeiHquWumuS5ieWbvueJhyki
+package com.xingheyuzhuan.shiguangschedule.ui.campus.device
+
+import androidx.compose.ui.graphics.ImageBitmap
+
+internal actual fun loadPetImage(): ImageBitmap? = null
+
+internal actual fun petImagePath(): String = "(该平台不支持自定义图片)"

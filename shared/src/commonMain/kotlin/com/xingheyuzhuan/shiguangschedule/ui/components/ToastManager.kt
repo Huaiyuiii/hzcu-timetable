@@ -1,1 +1,14 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLmNvbXBvbmVudHMNCg0KZXhwZWN0IGZ1biBzaG93UGxhdGZvcm1Ub2FzdChtZXNzYWdlOiBTdHJpbmcpDQoNCi8qKg0KICog5YWo5bGAIFRvYXN0IOeuoeeQhuWZqA0KICovDQpvYmplY3QgVG9hc3RNYW5hZ2VyIHsNCiAgICBmdW4gc2hvdyhtZXNzYWdlOiBTdHJpbmcpIHsNCiAgICAgICAgaWYgKG1lc3NhZ2UuaXNOb3RCbGFuaygpKSB7DQogICAgICAgICAgICBzaG93UGxhdGZvcm1Ub2FzdChtZXNzYWdlKQ0KICAgICAgICB9DQogICAgfQ0KfQ==
+package com.xingheyuzhuan.shiguangschedule.ui.components
+
+expect fun showPlatformToast(message: String)
+
+/**
+ * 全局 Toast 管理器
+ */
+object ToastManager {
+    fun show(message: String) {
+        if (message.isNotBlank()) {
+            showPlatformToast(message)
+        }
+    }
+}

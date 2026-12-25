@@ -1,1 +1,91 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEuY2FtcHVzLndlYg0KDQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS5kYXRhLnJlcG9zaXRvcnkuQ291cnNlRGVhZGxpbmUNCmltcG9ydCBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEucmVwb3NpdG9yeS5EZWFkbGluZVBsYXRmb3JtDQppbXBvcnQga290bGlueC5kYXRldGltZS5Mb2NhbERhdGVUaW1lDQoNCi8qKg0KICog5LuO572R6aG157qv5paH5pys6YeM5oq95Y+W44CM6K++56iLICsg5oiq5q2i5pe26Ze044CN44CCDQogKg0KICog5a2m5Lmg6YCa44CB5pm65oWn5qCR55qE5b6F5Yqe6aG16Z2i57uT5p6E57uP5bi45Y+Y77yM5L2GKirmloflrZcqKuebuOWvueeos+Wumu+8mg0KICogICDjgIznpLrkvovor77nqIsg5L2c5LiaIOaIquatouaXtumXtO+8mjIwMjYtMTItMDggMjM6NTnjgI0NCiAqICAg44CM5aSn5a2m6Iux6K+tIOesrDPnq6DmtYvpqowgMTLmnIgxMOaXpSAxODowMCDmiKrmraLjgI0NCiAqIOaJgOS7pei/memHjOi1sOOAjOaWh+acrCArIOaXpeacn+ato+WImeOAjeeahOi3r+e6v++8jOS4jeS+nei1liBET00g6YCJ5oup5Zmo44CCDQogKi8NCmludGVybmFsIG9iamVjdCBEZWFkbGluZVRleHRQYXJzZXIgew0KDQogICAgLyoqIOaUr+aMgSAyMDI2LTEyLTA4IC8gMjAyNi8xMi84IC8gMjAyNuW5tDEy5pyIOOaXpSAvIDEy5pyIOOaXpSAqLw0KICAgIHByaXZhdGUgdmFsIEZVTExfREFURSA9IFJlZ2V4KCIiIigyMFxkezJ9KVxzKlstL+W5tC5dXHMqKFxkezEsMn0pXHMqWy0v5pyILl1ccyooXGR7MSwyfSlccyrml6U/IiIiKQ0KICAgIHByaXZhdGUgdmFsIFNIT1JUX0RBVEUgPSBSZWdleCgiIiIoXGR7MSwyfSlccyrmnIhccyooXGR7MSwyfSlccyrml6UiIiIpDQogICAgcHJpdmF0ZSB2YWwgVElNRSA9IFJlZ2V4KCIiIihcZHsxLDJ9KVxzKls677yaXVxzKihcZHsyfSkiIiIpDQoNCiAgICBwcml2YXRlIHZhbCBOT0lTRSA9IGxpc3RPZigi5oiq5q2iIiwgIuWJqeS9mSIsICLlpKkiLCAi5bey6L+H5pyfIiwgIuacquW8gOWniyIsICLov5vooYzkuK0iLCAi5o+Q5LqkIiwgIuafpeeciyIsICLmlLbotbciLCAi5bGV5byAIikNCg0KICAgIGZ1biBwYXJzZSh0ZXh0OiBTdHJpbmcsIHBsYXRmb3JtOiBEZWFkbGluZVBsYXRmb3JtLCB5ZWFyOiBJbnQpOiBMaXN0PENvdXJzZURlYWRsaW5lPiB7DQogICAgICAgIGlmICh0ZXh0LmlzQmxhbmsoKSkgcmV0dXJuIGVtcHR5TGlzdCgpDQoNCiAgICAgICAgdmFsIHJlc3VsdHMgPSBtdXRhYmxlTGlzdE9mPENvdXJzZURlYWRsaW5lPigpDQogICAgICAgIHZhbCBzZWVuID0gbXV0YWJsZVNldE9mPFN0cmluZz4oKQ0KDQogICAgICAgIC8vIOaMieihjOWIh++8jOmAkOihjOaJvuaXpeacn++8m+ivvueoi+WQjeWPluivpeihjOaXpeacn+S5i+WJjeeahOmDqOWIhg0KICAgICAgICB0ZXh0LnNwbGl0KCdcbicsICdccicsICfjgIAnKS5mb3JFYWNoIHsgcmF3TGluZSAtPg0KICAgICAgICAgICAgdmFsIGxpbmUgPSByYXdMaW5lLnRyaW0oKQ0KICAgICAgICAgICAgaWYgKGxpbmUubGVuZ3RoIDwgNikgcmV0dXJuQGZvckVhY2gNCg0KICAgICAgICAgICAgdmFsIGRhdGVNYXRjaCA9IEZVTExfREFURS5maW5kKGxpbmUpID86IFNIT1JUX0RBVEUuZmluZChsaW5lKSA/OiByZXR1cm5AZm9yRWFjaA0KICAgICAgICAgICAgdmFsIHllYXJWYWx1ZTogSW50DQogICAgICAgICAgICB2YWwgbW9udGg6IEludA0KICAgICAgICAgICAgdmFsIGRheTogSW50DQogICAgICAgICAgICBpZiAoZGF0ZU1hdGNoLmdyb3VwVmFsdWVzLnNpemUgPT0gNCkgew0KICAgICAgICAgICAgICAgIHllYXJWYWx1ZSA9IGRhdGVNYXRjaC5ncm91cFZhbHVlc1sxXS50b0ludCgpDQogICAgICAgICAgICAgICAgbW9udGggPSBkYXRlTWF0Y2guZ3JvdXBWYWx1ZXNbMl0udG9JbnQoKQ0KICAgICAgICAgICAgICAgIGRheSA9IGRhdGVNYXRjaC5ncm91cFZhbHVlc1szXS50b0ludCgpDQogICAgICAgICAgICB9IGVsc2Ugew0KICAgICAgICAgICAgICAgIHllYXJWYWx1ZSA9IHllYXINCiAgICAgICAgICAgICAgICBtb250aCA9IGRhdGVNYXRjaC5ncm91cFZhbHVlc1sxXS50b0ludCgpDQogICAgICAgICAgICAgICAgZGF5ID0gZGF0ZU1hdGNoLmdyb3VwVmFsdWVzWzJdLnRvSW50KCkNCiAgICAgICAgICAgIH0NCiAgICAgICAgICAgIGlmIChtb250aCAhaW4gMS4uMTIgfHwgZGF5ICFpbiAxLi4zMSkgcmV0dXJuQGZvckVhY2gNCg0KICAgICAgICAgICAgdmFsIHRpbWVNYXRjaCA9IFRJTUUuZmluZChsaW5lLnN1YnN0cmluZyhkYXRlTWF0Y2gucmFuZ2UubGFzdCArIDEpKQ0KICAgICAgICAgICAgdmFsIGhvdXIgPSB0aW1lTWF0Y2g/Lmdyb3VwVmFsdWVzPy5nZXQoMSk/LnRvSW50T3JOdWxsKCk/LnRha2VJZiB7IGl0IGluIDAuLjIzIH0gPzogMjMNCiAgICAgICAgICAgIHZhbCBtaW51dGUgPSB0aW1lTWF0Y2g/Lmdyb3VwVmFsdWVzPy5nZXQoMik/LnRvSW50T3JOdWxsKCk/LnRha2VJZiB7IGl0IGluIDAuLjU5IH0gPzogNTkNCg0KICAgICAgICAgICAgdmFsIGNvdXJzZVJhdyA9IGxpbmUuc3Vic3RyaW5nKDAsIGRhdGVNYXRjaC5yYW5nZS5maXJzdCkudHJpbSgpDQogICAgICAgICAgICB2YWwgY291cnNlID0gY291cnNlUmF3DQogICAgICAgICAgICAgICAgLnJlcGxhY2UoUmVnZXgoIiIiKOaIquatouaXtumXtHzmiKrmraLml6XmnJ985oiq5q2ifOS9nOS4mnzmtYvpqox86ICD6K+VfOS7u+WKoXznq6DoioJ86K6o6K66KVs677yaXT8iIiIpLCAiICIpDQogICAgICAgICAgICAgICAgLnJlcGxhY2UoUmVnZXgoIiIiXHMrIiIiKSwgIiAiKQ0KICAgICAgICAgICAgICAgIC50cmltKCkNCiAgICAgICAgICAgICAgICAudGFrZSgyNCkNCiAgICAgICAgICAgICAgICAuaWZCbGFuayB7ICLmnKrlkb3lkI3or77nqIsiIH0NCg0KICAgICAgICAgICAgaWYgKE5PSVNFLmFueSB7IGNvdXJzZS5zdGFydHNXaXRoKGl0KSB9KSByZXR1cm5AZm9yRWFjaA0KDQogICAgICAgICAgICB2YWwgZHVlID0gcnVuQ2F0Y2hpbmcgew0KICAgICAgICAgICAgICAgIExvY2FsRGF0ZVRpbWUoeWVhclZhbHVlLCBtb250aCwgZGF5LCBob3VyLCBtaW51dGUpDQogICAgICAgICAgICB9LmdldE9yTnVsbCgpID86IHJldHVybkBmb3JFYWNoDQoNCiAgICAgICAgICAgIHZhbCBrZXkgPSAiJGNvdXJzZUAkZHVlIg0KICAgICAgICAgICAgaWYgKCFzZWVuLmFkZChrZXkpKSByZXR1cm5AZm9yRWFjaA0KDQogICAgICAgICAgICByZXN1bHRzICs9IENvdXJzZURlYWRsaW5lKA0KICAgICAgICAgICAgICAgIC8vIOeUqOOAjOW5s+WPsCvor77nqIsr5oiq5q2i5pe26Ze044CN55Sf5oiQ56iz5a6aIElE77yM6YeN5aSN5ZCM5q2l5LiN5Lya5Lqn55Sf6YeN5aSN5p2h55uuDQogICAgICAgICAgICAgICAgaWQgPSAid2ViLSIgKyBwbGF0Zm9ybS5uYW1lICsgIi0iICsgKCIkY291cnNlQCRkdWUiKS5oYXNoQ29kZSgpLnRvVUludCgpLnRvU3RyaW5nKDE2KSwNCiAgICAgICAgICAgICAgICBwbGF0Zm9ybSA9IHBsYXRmb3JtLA0KICAgICAgICAgICAgICAgIGNvdXJzZSA9IGNvdXJzZSwNCiAgICAgICAgICAgICAgICBkdWUgPSBkdWUsDQogICAgICAgICAgICApDQogICAgICAgIH0NCg0KICAgICAgICByZXR1cm4gcmVzdWx0cy5zb3J0ZWRCeSB7IGl0LmR1ZSB9DQogICAgfQ0KDQogICAgLyoqIOWtpuS5oOmAmiAvIOaZuuaFp+agkSDnmoTjgIzlvoXlip7jgI3lhaXlj6PjgIIgKi8NCiAgICBmdW4gZW50cnlVcmwocGxhdGZvcm06IERlYWRsaW5lUGxhdGZvcm0pOiBTdHJpbmcgPSB3aGVuIChwbGF0Zm9ybSkgew0KICAgICAgICAvLyDlrabkuaDpgJrjgIzmiJHnmoTkvZzkuJrjgI3ogZrlkIjpobXvvIjnmbvlvZXlkI7nm7Tovr7vvIkNCiAgICAgICAgRGVhZGxpbmVQbGF0Zm9ybS5DaGFveGluZyAtPiAiaHR0cHM6Ly9tb29jMS1hcGkuY2hhb3hpbmcuY29tL21vb2MtYW5zL21vb2MyL3dvcmsvYWxsLXRhc2siDQogICAgICAgIC8vIOaZuuaFp+agkSAvIOefpeWIsOOAjOS9nOS4muiAg+ivleOAjeWIl+ihqA0KICAgICAgICBEZWFkbGluZVBsYXRmb3JtLlpoaWRhbyAtPiAiaHR0cHM6Ly9oaWV4YW0uemhpaHVpc2h1LmNvbS9hdEhvbWV3b3JrRXhhbSINCiAgICAgICAgRGVhZGxpbmVQbGF0Zm9ybS5PdGhlciAtPiAiaHR0cHM6Ly93d3cuYmFpZHUuY29tIg0KICAgIH0NCn0NCg==
+package com.xingheyuzhuan.shiguangschedule.data.campus.web
+
+import com.xingheyuzhuan.shiguangschedule.data.repository.CourseDeadline
+import com.xingheyuzhuan.shiguangschedule.data.repository.DeadlinePlatform
+import kotlinx.datetime.LocalDateTime
+
+/**
+ * 从网页纯文本里抽取「课程 + 截止时间」。
+ *
+ * 学习通、智慧树的待办页面结构经常变，但**文字**相对稳定：
+ *   「示例课程 作业 截止时间：2026-12-08 23:59」
+ *   「大学英语 第3章测验 12月10日 18:00 截止」
+ * 所以这里走「文本 + 日期正则」的路线，不依赖 DOM 选择器。
+ */
+internal object DeadlineTextParser {
+
+    /** 支持 2026-12-08 / 2026/12/8 / 2026年12月8日 / 12月8日 */
+    private val FULL_DATE = Regex("""(20\d{2})\s*[-/年.]\s*(\d{1,2})\s*[-/月.]\s*(\d{1,2})\s*日?""")
+    private val SHORT_DATE = Regex("""(\d{1,2})\s*月\s*(\d{1,2})\s*日""")
+    private val TIME = Regex("""(\d{1,2})\s*[:：]\s*(\d{2})""")
+
+    private val NOISE = listOf("截止", "剩余", "天", "已过期", "未开始", "进行中", "提交", "查看", "收起", "展开")
+
+    fun parse(text: String, platform: DeadlinePlatform, year: Int): List<CourseDeadline> {
+        if (text.isBlank()) return emptyList()
+
+        val results = mutableListOf<CourseDeadline>()
+        val seen = mutableSetOf<String>()
+
+        // 按行切，逐行找日期；课程名取该行日期之前的部分
+        text.split('\n', '\r', '　').forEach { rawLine ->
+            val line = rawLine.trim()
+            if (line.length < 6) return@forEach
+
+            val dateMatch = FULL_DATE.find(line) ?: SHORT_DATE.find(line) ?: return@forEach
+            val yearValue: Int
+            val month: Int
+            val day: Int
+            if (dateMatch.groupValues.size == 4) {
+                yearValue = dateMatch.groupValues[1].toInt()
+                month = dateMatch.groupValues[2].toInt()
+                day = dateMatch.groupValues[3].toInt()
+            } else {
+                yearValue = year
+                month = dateMatch.groupValues[1].toInt()
+                day = dateMatch.groupValues[2].toInt()
+            }
+            if (month !in 1..12 || day !in 1..31) return@forEach
+
+            val timeMatch = TIME.find(line.substring(dateMatch.range.last + 1))
+            val hour = timeMatch?.groupValues?.get(1)?.toIntOrNull()?.takeIf { it in 0..23 } ?: 23
+            val minute = timeMatch?.groupValues?.get(2)?.toIntOrNull()?.takeIf { it in 0..59 } ?: 59
+
+            val courseRaw = line.substring(0, dateMatch.range.first).trim()
+            val course = courseRaw
+                .replace(Regex("""(截止时间|截止日期|截止|作业|测验|考试|任务|章节|讨论)[:：]?"""), " ")
+                .replace(Regex("""\s+"""), " ")
+                .trim()
+                .take(24)
+                .ifBlank { "未命名课程" }
+
+            if (NOISE.any { course.startsWith(it) }) return@forEach
+
+            val due = runCatching {
+                LocalDateTime(yearValue, month, day, hour, minute)
+            }.getOrNull() ?: return@forEach
+
+            val key = "$course@$due"
+            if (!seen.add(key)) return@forEach
+
+            results += CourseDeadline(
+                // 用「平台+课程+截止时间」生成稳定 ID，重复同步不会产生重复条目
+                id = "web-" + platform.name + "-" + ("$course@$due").hashCode().toUInt().toString(16),
+                platform = platform,
+                course = course,
+                due = due,
+            )
+        }
+
+        return results.sortedBy { it.due }
+    }
+
+    /** 学习通 / 智慧树 的「待办」入口。 */
+    fun entryUrl(platform: DeadlinePlatform): String = when (platform) {
+        // 学习通「我的作业」聚合页（登录后直达）
+        DeadlinePlatform.Chaoxing -> "https://mooc1-api.chaoxing.com/mooc-ans/mooc2/work/all-task"
+        // 智慧树 / 知到「作业考试」列表
+        DeadlinePlatform.Zhidao -> "https://hiexam.zhihuishu.com/atHomeworkExam"
+        DeadlinePlatform.Other -> "https://www.baidu.com"
+    }
+}

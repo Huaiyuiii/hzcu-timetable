@@ -1,1 +1,52 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEuZGkNCg0KaW1wb3J0IG9raW8uUGF0aA0KDQovKioNCiAqIOebruagh+W5s+WPsOaemuS4vg0KICovDQplbnVtIGNsYXNzIFRhcmdldFBsYXRmb3JtIHsNCiAgICBBTkRST0lELA0KICAgIElPUywNCiAgICBNQUNPUywNCiAgICBXSU5ET1dTLA0KICAgIExJTlVYOw0KDQogICAgY29tcGFuaW9uIG9iamVjdCB7DQogICAgICAgIC8qKiDmoYzpnaLlubPlj7Dpm4blkIggKi8NCiAgICAgICAgdmFsIGRlc2t0b3A6IFNldDxUYXJnZXRQbGF0Zm9ybT4gPSBzZXRPZihNQUNPUywgV0lORE9XUywgTElOVVgpDQoNCiAgICAgICAgLyoqIOenu+WKqOW5s+WPsOmbhuWQiCAqLw0KICAgICAgICB2YWwgbW9iaWxlOiBTZXQ8VGFyZ2V0UGxhdGZvcm0+ID0gc2V0T2YoQU5EUk9JRCwgSU9TKQ0KICAgIH0NCn0NCg0KLyoqDQogKiDlubPlj7Dnjq/looPkv6Hmga/mir3osaENCiAqLw0KZXhwZWN0IG9iamVjdCBQbGF0Zm9ybUVudmlyb25tZW50IHsNCiAgICB2YWwgY3VycmVudFBsYXRmb3JtOiBUYXJnZXRQbGF0Zm9ybQ0KfQ0KDQovKioNCiAqIOWIpOaWreW9k+WJjei/kOihjOW5s+WPsOaYr+WQpuWcqOWFgeiuuOeahOW5s+WPsOaIlumbhuWQiOiMg+WbtOWGhQ0KICovDQpmdW4gaXNQbGF0Zm9ybVN1cHBvcnRlZCh2YXJhcmcgYWxsb3dlZFZhbHVlczogQW55KTogQm9vbGVhbiB7DQogICAgdmFsIGN1cnJlbnQgPSBQbGF0Zm9ybUVudmlyb25tZW50LmN1cnJlbnRQbGF0Zm9ybQ0KICAgIHJldHVybiBhbGxvd2VkVmFsdWVzLmFueSB7IHZhbHVlIC0+DQogICAgICAgIHdoZW4gKHZhbHVlKSB7DQogICAgICAgICAgICBpcyBUYXJnZXRQbGF0Zm9ybSAtPiBjdXJyZW50ID09IHZhbHVlDQogICAgICAgICAgICBpcyBTZXQ8Kj4gLT4gY3VycmVudCBpbiB2YWx1ZQ0KICAgICAgICAgICAgZWxzZSAtPiBmYWxzZQ0KICAgICAgICB9DQogICAgfQ0KfQ0KDQovKioNCiAqIOi3qOW5s+WPsOaWh+S7tuWtmOWCqOi3r+W+hOaKveixoQ0KICovDQppbnRlcmZhY2UgQXBwU3RvcmFnZSB7DQogICAgdmFsIGZpbGVzRGlyOiBQYXRoDQogICAgdmFsIGNhY2hlRGlyOiBQYXRoDQogICAgZnVuIGdldERhdGFiYXNlUGF0aChkYk5hbWU6IFN0cmluZyk6IFN0cmluZw0KfQ==
+package com.xingheyuzhuan.shiguangschedule.data.di
+
+import okio.Path
+
+/**
+ * 目标平台枚举
+ */
+enum class TargetPlatform {
+    ANDROID,
+    IOS,
+    MACOS,
+    WINDOWS,
+    LINUX;
+
+    companion object {
+        /** 桌面平台集合 */
+        val desktop: Set<TargetPlatform> = setOf(MACOS, WINDOWS, LINUX)
+
+        /** 移动平台集合 */
+        val mobile: Set<TargetPlatform> = setOf(ANDROID, IOS)
+    }
+}
+
+/**
+ * 平台环境信息抽象
+ */
+expect object PlatformEnvironment {
+    val currentPlatform: TargetPlatform
+}
+
+/**
+ * 判断当前运行平台是否在允许的平台或集合范围内
+ */
+fun isPlatformSupported(vararg allowedValues: Any): Boolean {
+    val current = PlatformEnvironment.currentPlatform
+    return allowedValues.any { value ->
+        when (value) {
+            is TargetPlatform -> current == value
+            is Set<*> -> current in value
+            else -> false
+        }
+    }
+}
+
+/**
+ * 跨平台文件存储路径抽象
+ */
+interface AppStorage {
+    val filesDir: Path
+    val cacheDir: Path
+    fun getDatabasePath(dbName: String): String
+}

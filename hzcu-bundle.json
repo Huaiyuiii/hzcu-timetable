@@ -1,1 +1,15 @@
-ewogICJmb3JtYXQiOiAiYnJhdmVfc2Nob29sX2J1bmRsZSIsCiAgInZlcnNpb24iOiAxLAogICJzY2hvb2xOYW1lIjogIua1meWkp+WfjuW4guWtpumZoiIsCiAgImp3eHRVcmwiOiAiaHR0cHM6Ly9pancuaHpjdS5lZHUuY24vIiwKICAicG9ydGFsVXJsIjogImh0dHA6Ly9teS5oemN1LmVkdS5jbi8iLAogICJsaWJyYXJ5VXJsIjogImh0dHBzOi8vbGliLmh6Y3UuZWR1LmNuLyIsCiAgImZyZWVSb29tVXJsIjogIiIsCiAgImVuZ2luZSI6ICJhdXRvIiwKICAic2VydmljZXMiOiBbCiAgICB7ICJ0aXRsZSI6ICLmlZnliqHns7vnu58iLCAiaWNvbiI6ICJqd3h0IiwgInVybCI6ICJodHRwczovL2lqdy5oemN1LmVkdS5jbi8iIH0sCiAgICB7ICJ0aXRsZSI6ICLkv6Hmga/pl6jmiLciLCAiaWNvbiI6ICJsaW5rIiwgInVybCI6ICJodHRwOi8vbXkuaHpjdS5lZHUuY24vIiB9LAogICAgeyAidGl0bGUiOiAi5Zu+5Lmm6aaGIiwgImljb24iOiAibGliIiwgInVybCI6ICJodHRwczovL2xpYi5oemN1LmVkdS5jbi8iIH0KICBdCn0K
+{
+  "format": "brave_school_bundle",
+  "version": 1,
+  "schoolName": "浙大城市学院",
+  "jwxtUrl": "https://ijw.hzcu.edu.cn/",
+  "portalUrl": "http://my.hzcu.edu.cn/",
+  "libraryUrl": "https://lib.hzcu.edu.cn/",
+  "freeRoomUrl": "",
+  "engine": "auto",
+  "services": [
+    { "title": "教务系统", "icon": "jwxt", "url": "https://ijw.hzcu.edu.cn/" },
+    { "title": "信息门户", "icon": "link", "url": "http://my.hzcu.edu.cn/" },
+    { "title": "图书馆", "icon": "lib", "url": "https://lib.hzcu.edu.cn/" }
+  ]
+}

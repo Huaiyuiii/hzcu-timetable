@@ -1,1 +1,201 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLmNvbXBvbmVudHMNCg0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5Cb3JkZXJTdHJva2UNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24uYmFja2dyb3VuZA0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5jbGlja2FibGUNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkFycmFuZ2VtZW50DQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Cb3gNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkNvbHVtbg0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuUm93DQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5maWxsTWF4V2lkdGgNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LmhlaWdodA0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQucGFkZGluZw0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuc2l6ZQ0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5zaGFwZS5DaXJjbGVTaGFwZQ0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5zaGFwZS5Sb3VuZGVkQ29ybmVyU2hhcGUNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24udGV4dC5LZXlib2FyZE9wdGlvbnMNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5BbGVydERpYWxvZw0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLkJ1dHRvbg0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLkV4cGVyaW1lbnRhbE1hdGVyaWFsM0FwaQ0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLk1hdGVyaWFsVGhlbWUNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5PdXRsaW5lZFRleHRGaWVsZA0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlNsaWRlcg0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlNsaWRlckRlZmF1bHRzDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuU3VyZmFjZQ0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlRleHQNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5UZXh0QnV0dG9uDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuZ2V0VmFsdWUNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUubXV0YWJsZVN0YXRlT2YNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUucmVtZW1iZXINCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuc2V0VmFsdWUNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLkFsaWdubWVudA0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuTW9kaWZpZXINCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmRyYXcuY2xpcA0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ3JhcGhpY3MuQ29sb3INCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnRleHQuZm9udC5Gb250V2VpZ2h0DQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS50ZXh0LmlucHV0LktleWJvYXJkVHlwZQ0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5kcA0KaW1wb3J0IG9yZy5qZXRicmFpbnMuY29tcG9zZS5yZXNvdXJjZXMuc3RyaW5nUmVzb3VyY2UNCmltcG9ydCBzaGlndWFuZ3NjaGVkdWxlLnNoYXJlZC5nZW5lcmF0ZWQucmVzb3VyY2VzLlJlcw0KaW1wb3J0IHNoaWd1YW5nc2NoZWR1bGUuc2hhcmVkLmdlbmVyYXRlZC5yZXNvdXJjZXMuYWN0aW9uX2NhbmNlbA0KaW1wb3J0IHNoaWd1YW5nc2NoZWR1bGUuc2hhcmVkLmdlbmVyYXRlZC5yZXNvdXJjZXMuYWN0aW9uX2NvbmZpcm0NCmltcG9ydCBzaGlndWFuZ3NjaGVkdWxlLnNoYXJlZC5nZW5lcmF0ZWQucmVzb3VyY2VzLmxhYmVsX3JhbmdlDQppbXBvcnQgc2hpZ3VhbmdzY2hlZHVsZS5zaGFyZWQuZ2VuZXJhdGVkLnJlc291cmNlcy5wbGFjZWhvbGRlcl9pbnB1dF92YWx1ZQ0KaW1wb3J0IGtvdGxpbi5tYXRoLnJvdW5kVG9JbnQNCg0KLyoqDQogKiDpgJrnlKjluKbmlbDlrZfmiYvliqjovpPlhaXlvLnnqpfnmoQgU2xpZGVyIOe7hOS7tg0KICoNCiAqIEBwYXJhbSBsYWJlbCDmoIfpopjmlofmnKwNCiAqIEBwYXJhbSB2YWx1ZSDlvZPliY3mta7ngrnmlbDlgLwNCiAqIEBwYXJhbSByYW5nZSDmlbDlgLzlj6/pgInojIPlm7QNCiAqIEBwYXJhbSBzdGVwVmFsdWUg5q2l6L+b57KS5bqm77yM5bCP5LqOIDFmIOaXtuaMieWwj+aVsOagvOW8j+WMlu+8jOWkp+S6juetieS6jiAxZiDml7bmjInmlbTmlbDlpITnkIYNCiAqIEBwYXJhbSBtb2RpZmllciDlpJbpg6jkv67ppbDnrKYNCiAqIEBwYXJhbSBvblZhbHVlQ2hhbmdlIOaVsOWAvOWPmOabtOWbnuiwgw0KICovDQpAT3B0SW4oRXhwZXJpbWVudGFsTWF0ZXJpYWwzQXBpOjpjbGFzcykNCkBDb21wb3NhYmxlDQpmdW4gU2xpZGVyV2l0aElucHV0RmllbGQoDQogICAgbGFiZWw6IFN0cmluZywNCiAgICB2YWx1ZTogRmxvYXQsDQogICAgcmFuZ2U6IENsb3NlZEZsb2F0aW5nUG9pbnRSYW5nZTxGbG9hdD4sDQogICAgc3RlcFZhbHVlOiBGbG9hdCA9IDFmLA0KICAgIG1vZGlmaWVyOiBNb2RpZmllciA9IE1vZGlmaWVyLA0KICAgIG9uVmFsdWVDaGFuZ2U6IChGbG9hdCkgLT4gVW5pdA0KKSB7DQogICAgdmFyIHNob3dEaWFsb2cgYnkgcmVtZW1iZXIgeyBtdXRhYmxlU3RhdGVPZihmYWxzZSkgfQ0KICAgIHZhbCBpc0ludGVnZXJTdGVwID0gc3RlcFZhbHVlID49IDFmDQoNCiAgICBmdW4gZm9ybWF0VmFsdWUodjogRmxvYXQpOiBTdHJpbmcgew0KICAgICAgICByZXR1cm4gaWYgKGlzSW50ZWdlclN0ZXApIHsNCiAgICAgICAgICAgICIke3YudG9JbnQoKX0iDQogICAgICAgIH0gZWxzZSB7DQogICAgICAgICAgICB2YWwgZmFjdG9yID0gKDFmIC8gc3RlcFZhbHVlKS5yb3VuZFRvSW50KCkuY29lcmNlQXRMZWFzdCgxMCkNCiAgICAgICAgICAgIHZhbCByb3VuZGVkID0gKHYgKiBmYWN0b3IpLnJvdW5kVG9JbnQoKSAvIGZhY3Rvci50b0RvdWJsZSgpDQogICAgICAgICAgICBpZiAocm91bmRlZCAlIDEuMCA9PSAwLjApICIke3JvdW5kZWQudG9JbnQoKX0uMCIgZWxzZSAiJHJvdW5kZWQiDQogICAgICAgIH0NCiAgICB9DQoNCiAgICB2YWwgc3RlcHMgPSByZW1lbWJlcihyYW5nZSwgc3RlcFZhbHVlKSB7DQogICAgICAgIGlmIChzdGVwVmFsdWUgPiAwZikgew0KICAgICAgICAgICAgKChyYW5nZS5lbmRJbmNsdXNpdmUgLSByYW5nZS5zdGFydCkgLyBzdGVwVmFsdWUpLnRvSW50KCkgLSAxDQogICAgICAgIH0gZWxzZSAwDQogICAgfQ0KDQogICAgaWYgKHNob3dEaWFsb2cpIHsNCiAgICAgICAgdmFyIHRleHRGaWVsZFZhbHVlIGJ5IHJlbWVtYmVyIHsgbXV0YWJsZVN0YXRlT2YoZm9ybWF0VmFsdWUodmFsdWUpKSB9DQoNCiAgICAgICAgQWxlcnREaWFsb2coDQogICAgICAgICAgICBvbkRpc21pc3NSZXF1ZXN0ID0geyBzaG93RGlhbG9nID0gZmFsc2UgfSwNCiAgICAgICAgICAgIHRpdGxlID0geyBUZXh0KGxhYmVsKSB9LA0KICAgICAgICAgICAgdGV4dCA9IHsNCiAgICAgICAgICAgICAgICBDb2x1bW4gew0KICAgICAgICAgICAgICAgICAgICBUZXh0KA0KICAgICAgICAgICAgICAgICAgICAgICAgdGV4dCA9ICIke3N0cmluZ1Jlc291cmNlKFJlcy5zdHJpbmcubGFiZWxfcmFuZ2UpfTogJHtmb3JtYXRWYWx1ZShyYW5nZS5zdGFydCl9IC0gJHtmb3JtYXRWYWx1ZShyYW5nZS5lbmRJbmNsdXNpdmUpfSIsDQogICAgICAgICAgICAgICAgICAgICAgICBzdHlsZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS5ib2R5U21hbGwsDQogICAgICAgICAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLnBhZGRpbmcoYm90dG9tID0gOC5kcCkNCiAgICAgICAgICAgICAgICAgICAgKQ0KICAgICAgICAgICAgICAgICAgICBPdXRsaW5lZFRleHRGaWVsZCgNCiAgICAgICAgICAgICAgICAgICAgICAgIHZhbHVlID0gdGV4dEZpZWxkVmFsdWUsDQogICAgICAgICAgICAgICAgICAgICAgICBvblZhbHVlQ2hhbmdlID0geyBpbnB1dCAtPg0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIGlmIChpc0ludGVnZXJTdGVwKSB7DQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGlmIChpbnB1dC5hbGwgeyBpdC5pc0RpZ2l0KCkgfSkgdGV4dEZpZWxkVmFsdWUgPSBpbnB1dA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0gZWxzZSB7DQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGlmIChpbnB1dC5hbGwgeyBpdC5pc0RpZ2l0KCkgfHwgaXQgPT0gJy4nIH0pIHRleHRGaWVsZFZhbHVlID0gaW5wdXQNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgICAgICAgICB9LA0KICAgICAgICAgICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci5maWxsTWF4V2lkdGgoKSwNCiAgICAgICAgICAgICAgICAgICAgICAgIHNpbmdsZUxpbmUgPSB0cnVlLA0KICAgICAgICAgICAgICAgICAgICAgICAga2V5Ym9hcmRPcHRpb25zID0gS2V5Ym9hcmRPcHRpb25zKA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIGtleWJvYXJkVHlwZSA9IGlmIChpc0ludGVnZXJTdGVwKSBLZXlib2FyZFR5cGUuTnVtYmVyIGVsc2UgS2V5Ym9hcmRUeXBlLkRlY2ltYWwNCiAgICAgICAgICAgICAgICAgICAgICAgICksDQogICAgICAgICAgICAgICAgICAgICAgICBwbGFjZWhvbGRlciA9IHsgVGV4dChzdHJpbmdSZXNvdXJjZShSZXMuc3RyaW5nLnBsYWNlaG9sZGVyX2lucHV0X3ZhbHVlKSkgfQ0KICAgICAgICAgICAgICAgICAgICApDQogICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgfSwNCiAgICAgICAgICAgIGNvbmZpcm1CdXR0b24gPSB7DQogICAgICAgICAgICAgICAgQnV0dG9uKG9uQ2xpY2sgPSB7DQogICAgICAgICAgICAgICAgICAgIHZhbCBuZXdWYWx1ZSA9IHRleHRGaWVsZFZhbHVlLnRvRmxvYXRPck51bGwoKQ0KICAgICAgICAgICAgICAgICAgICBpZiAobmV3VmFsdWUgIT0gbnVsbCkgew0KICAgICAgICAgICAgICAgICAgICAgICAgdmFsIGNsYW1wZWRWYWx1ZSA9IG5ld1ZhbHVlLmNvZXJjZUluKHJhbmdlLnN0YXJ0LCByYW5nZS5lbmRJbmNsdXNpdmUpDQogICAgICAgICAgICAgICAgICAgICAgICB2YWwgc3RlcHBlZFZhbHVlID0gaWYgKHN0ZXBWYWx1ZSA+IDBmKSB7DQogICAgICAgICAgICAgICAgICAgICAgICAgICAgdmFsIGNvdW50ID0gKChjbGFtcGVkVmFsdWUgLSByYW5nZS5zdGFydCkgLyBzdGVwVmFsdWUpLnJvdW5kVG9JbnQoKQ0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIHJhbmdlLnN0YXJ0ICsgY291bnQgKiBzdGVwVmFsdWUNCiAgICAgICAgICAgICAgICAgICAgICAgIH0gZWxzZSBjbGFtcGVkVmFsdWUNCg0KICAgICAgICAgICAgICAgICAgICAgICAgb25WYWx1ZUNoYW5nZShzdGVwcGVkVmFsdWUuY29lcmNlSW4ocmFuZ2Uuc3RhcnQsIHJhbmdlLmVuZEluY2x1c2l2ZSkpDQogICAgICAgICAgICAgICAgICAgICAgICBzaG93RGlhbG9nID0gZmFsc2UNCiAgICAgICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgICAgIH0pIHsNCiAgICAgICAgICAgICAgICAgICAgVGV4dChzdHJpbmdSZXNvdXJjZShSZXMuc3RyaW5nLmFjdGlvbl9jb25maXJtKSkNCiAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICB9LA0KICAgICAgICAgICAgZGlzbWlzc0J1dHRvbiA9IHsNCiAgICAgICAgICAgICAgICBUZXh0QnV0dG9uKG9uQ2xpY2sgPSB7IHNob3dEaWFsb2cgPSBmYWxzZSB9KSB7DQogICAgICAgICAgICAgICAgICAgIFRleHQoc3RyaW5nUmVzb3VyY2UoUmVzLnN0cmluZy5hY3Rpb25fY2FuY2VsKSkNCiAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICB9DQogICAgICAgICkNCiAgICB9DQoNCiAgICBDb2x1bW4obW9kaWZpZXIgPSBtb2RpZmllcikgew0KICAgICAgICBSb3coDQogICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpLA0KICAgICAgICAgICAgaG9yaXpvbnRhbEFycmFuZ2VtZW50ID0gQXJyYW5nZW1lbnQuU3BhY2VCZXR3ZWVuLA0KICAgICAgICAgICAgdmVydGljYWxBbGlnbm1lbnQgPSBBbGlnbm1lbnQuQ2VudGVyVmVydGljYWxseQ0KICAgICAgICApIHsNCiAgICAgICAgICAgIFRleHQobGFiZWwsIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LmJvZHlNZWRpdW0pDQogICAgICAgICAgICBCb3goDQogICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllcg0KICAgICAgICAgICAgICAgICAgICAuY2xpcChSb3VuZGVkQ29ybmVyU2hhcGUoNC5kcCkpDQogICAgICAgICAgICAgICAgICAgIC5jbGlja2FibGUgeyBzaG93RGlhbG9nID0gdHJ1ZSB9DQogICAgICAgICAgICAgICAgICAgIC5wYWRkaW5nKGhvcml6b250YWwgPSA0LmRwLCB2ZXJ0aWNhbCA9IDIuZHApDQogICAgICAgICAgICApIHsNCiAgICAgICAgICAgICAgICBUZXh0KA0KICAgICAgICAgICAgICAgICAgICB0ZXh0ID0gZm9ybWF0VmFsdWUodmFsdWUpLA0KICAgICAgICAgICAgICAgICAgICBzdHlsZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS5sYWJlbExhcmdlLA0KICAgICAgICAgICAgICAgICAgICBjb2xvciA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUucHJpbWFyeSwNCiAgICAgICAgICAgICAgICAgICAgZm9udFdlaWdodCA9IEZvbnRXZWlnaHQuQm9sZA0KICAgICAgICAgICAgICAgICkNCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KICAgICAgICBTbGlkZXIoDQogICAgICAgICAgICB2YWx1ZSA9IHZhbHVlLA0KICAgICAgICAgICAgb25WYWx1ZUNoYW5nZSA9IG9uVmFsdWVDaGFuZ2UsDQogICAgICAgICAgICB2YWx1ZVJhbmdlID0gcmFuZ2UsDQogICAgICAgICAgICBzdGVwcyA9IGlmIChzdGVwcyA+IDApIHN0ZXBzIGVsc2UgMCwNCiAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIuaGVpZ2h0KDMyLmRwKSwNCiAgICAgICAgICAgIHRodW1iID0gew0KICAgICAgICAgICAgICAgIFN1cmZhY2UoDQogICAgICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIuc2l6ZSgxNi5kcCksDQogICAgICAgICAgICAgICAgICAgIHNoYXBlID0gQ2lyY2xlU2hhcGUsDQogICAgICAgICAgICAgICAgICAgIGNvbG9yID0gQ29sb3IuV2hpdGUsDQogICAgICAgICAgICAgICAgICAgIHNoYWRvd0VsZXZhdGlvbiA9IDEuZHAsDQogICAgICAgICAgICAgICAgICAgIGJvcmRlciA9IEJvcmRlclN0cm9rZSgwLjUuZHAsIENvbG9yLkxpZ2h0R3JheS5jb3B5KGFscGhhID0gMC41ZikpDQogICAgICAgICAgICAgICAgKSB7fQ0KICAgICAgICAgICAgfSwNCiAgICAgICAgICAgIHRyYWNrID0geyBzbGlkZXJTdGF0ZSAtPg0KICAgICAgICAgICAgICAgIEJveCgNCiAgICAgICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllcg0KICAgICAgICAgICAgICAgICAgICAgICAgLmZpbGxNYXhXaWR0aCgpDQogICAgICAgICAgICAgICAgICAgICAgICAuaGVpZ2h0KDIyLmRwKQ0KICAgICAgICAgICAgICAgICAgICAgICAgLmNsaXAoQ2lyY2xlU2hhcGUpDQogICAgICAgICAgICAgICAgICAgICAgICAuYmFja2dyb3VuZChNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLnByaW1hcnkuY29weShhbHBoYSA9IDAuMTVmKSksDQogICAgICAgICAgICAgICAgICAgIGNvbnRlbnRBbGlnbm1lbnQgPSBBbGlnbm1lbnQuQ2VudGVyU3RhcnQNCiAgICAgICAgICAgICAgICApIHsNCiAgICAgICAgICAgICAgICAgICAgU2xpZGVyRGVmYXVsdHMuVHJhY2soDQogICAgICAgICAgICAgICAgICAgICAgICBzbGlkZXJTdGF0ZSA9IHNsaWRlclN0YXRlLA0KICAgICAgICAgICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci5maWxsTWF4V2lkdGgoKS5oZWlnaHQoMjIuZHApLA0KICAgICAgICAgICAgICAgICAgICAgICAgY29sb3JzID0gU2xpZGVyRGVmYXVsdHMuY29sb3JzKA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIGFjdGl2ZVRyYWNrQ29sb3IgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLnByaW1hcnkuY29weShhbHBoYSA9IDAuNWYpLA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIGluYWN0aXZlVHJhY2tDb2xvciA9IENvbG9yLlRyYW5zcGFyZW50DQogICAgICAgICAgICAgICAgICAgICAgICApLA0KICAgICAgICAgICAgICAgICAgICAgICAgdGh1bWJUcmFja0dhcFNpemUgPSAwLmRwLA0KICAgICAgICAgICAgICAgICAgICAgICAgdHJhY2tJbnNpZGVDb3JuZXJTaXplID0gMC5kcA0KICAgICAgICAgICAgICAgICAgICApDQogICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgfQ0KICAgICAgICApDQogICAgfQ0KfQ==
+package com.xingheyuzhuan.shiguangschedule.ui.components
+
+import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.text.KeyboardOptions
+import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.Button
+import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.Slider
+import androidx.compose.material3.SliderDefaults
+import androidx.compose.material3.Surface
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.input.KeyboardType
+import androidx.compose.ui.unit.dp
+import org.jetbrains.compose.resources.stringResource
+import shiguangschedule.shared.generated.resources.Res
+import shiguangschedule.shared.generated.resources.action_cancel
+import shiguangschedule.shared.generated.resources.action_confirm
+import shiguangschedule.shared.generated.resources.label_range
+import shiguangschedule.shared.generated.resources.placeholder_input_value
+import kotlin.math.roundToInt
+
+/**
+ * 通用带数字手动输入弹窗的 Slider 组件
+ *
+ * @param label 标题文本
+ * @param value 当前浮点数值
+ * @param range 数值可选范围
+ * @param stepValue 步进粒度，小于 1f 时按小数格式化，大于等于 1f 时按整数处理
+ * @param modifier 外部修饰符
+ * @param onValueChange 数值变更回调
+ */
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+fun SliderWithInputField(
+    label: String,
+    value: Float,
+    range: ClosedFloatingPointRange<Float>,
+    stepValue: Float = 1f,
+    modifier: Modifier = Modifier,
+    onValueChange: (Float) -> Unit
+) {
+    var showDialog by remember { mutableStateOf(false) }
+    val isIntegerStep = stepValue >= 1f
+
+    fun formatValue(v: Float): String {
+        return if (isIntegerStep) {
+            "${v.toInt()}"
+        } else {
+            val factor = (1f / stepValue).roundToInt().coerceAtLeast(10)
+            val rounded = (v * factor).roundToInt() / factor.toDouble()
+            if (rounded % 1.0 == 0.0) "${rounded.toInt()}.0" else "$rounded"
+        }
+    }
+
+    val steps = remember(range, stepValue) {
+        if (stepValue > 0f) {
+            ((range.endInclusive - range.start) / stepValue).toInt() - 1
+        } else 0
+    }
+
+    if (showDialog) {
+        var textFieldValue by remember { mutableStateOf(formatValue(value)) }
+
+        AlertDialog(
+            onDismissRequest = { showDialog = false },
+            title = { Text(label) },
+            text = {
+                Column {
+                    Text(
+                        text = "${stringResource(Res.string.label_range)}: ${formatValue(range.start)} - ${formatValue(range.endInclusive)}",
+                        style = MaterialTheme.typography.bodySmall,
+                        modifier = Modifier.padding(bottom = 8.dp)
+                    )
+                    OutlinedTextField(
+                        value = textFieldValue,
+                        onValueChange = { input ->
+                            if (isIntegerStep) {
+                                if (input.all { it.isDigit() }) textFieldValue = input
+                            } else {
+                                if (input.all { it.isDigit() || it == '.' }) textFieldValue = input
+                            }
+                        },
+                        modifier = Modifier.fillMaxWidth(),
+                        singleLine = true,
+                        keyboardOptions = KeyboardOptions(
+                            keyboardType = if (isIntegerStep) KeyboardType.Number else KeyboardType.Decimal
+                        ),
+                        placeholder = { Text(stringResource(Res.string.placeholder_input_value)) }
+                    )
+                }
+            },
+            confirmButton = {
+                Button(onClick = {
+                    val newValue = textFieldValue.toFloatOrNull()
+                    if (newValue != null) {
+                        val clampedValue = newValue.coerceIn(range.start, range.endInclusive)
+                        val steppedValue = if (stepValue > 0f) {
+                            val count = ((clampedValue - range.start) / stepValue).roundToInt()
+                            range.start + count * stepValue
+                        } else clampedValue
+
+                        onValueChange(steppedValue.coerceIn(range.start, range.endInclusive))
+                        showDialog = false
+                    }
+                }) {
+                    Text(stringResource(Res.string.action_confirm))
+                }
+            },
+            dismissButton = {
+                TextButton(onClick = { showDialog = false }) {
+                    Text(stringResource(Res.string.action_cancel))
+                }
+            }
+        )
+    }
+
+    Column(modifier = modifier) {
+        Row(
+            modifier = Modifier.fillMaxWidth(),
+            horizontalArrangement = Arrangement.SpaceBetween,
+            verticalAlignment = Alignment.CenterVertically
+        ) {
+            Text(label, style = MaterialTheme.typography.bodyMedium)
+            Box(
+                modifier = Modifier
+                    .clip(RoundedCornerShape(4.dp))
+                    .clickable { showDialog = true }
+                    .padding(horizontal = 4.dp, vertical = 2.dp)
+            ) {
+                Text(
+                    text = formatValue(value),
+                    style = MaterialTheme.typography.labelLarge,
+                    color = MaterialTheme.colorScheme.primary,
+                    fontWeight = FontWeight.Bold
+                )
+            }
+        }
+        Slider(
+            value = value,
+            onValueChange = onValueChange,
+            valueRange = range,
+            steps = if (steps > 0) steps else 0,
+            modifier = Modifier.height(32.dp),
+            thumb = {
+                Surface(
+                    modifier = Modifier.size(16.dp),
+                    shape = CircleShape,
+                    color = Color.White,
+                    shadowElevation = 1.dp,
+                    border = BorderStroke(0.5.dp, Color.LightGray.copy(alpha = 0.5f))
+                ) {}
+            },
+            track = { sliderState ->
+                Box(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .height(22.dp)
+                        .clip(CircleShape)
+                        .background(MaterialTheme.colorScheme.primary.copy(alpha = 0.15f)),
+                    contentAlignment = Alignment.CenterStart
+                ) {
+                    SliderDefaults.Track(
+                        sliderState = sliderState,
+                        modifier = Modifier.fillMaxWidth().height(22.dp),
+                        colors = SliderDefaults.colors(
+                            activeTrackColor = MaterialTheme.colorScheme.primary.copy(alpha = 0.5f),
+                            inactiveTrackColor = Color.Transparent
+                        ),
+                        thumbTrackGapSize = 0.dp,
+                        trackInsideCornerSize = 0.dp
+                    )
+                }
+            }
+        )
+    }
+}

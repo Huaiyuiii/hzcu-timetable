@@ -1,1 +1,14 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnRvb2wNCg0KLyoqDQogKiDot6jlubPlj7AgWmlwIOWOi+e8qeW3peWFt+exuw0KICovDQpleHBlY3Qgb2JqZWN0IFppcFV0aWxzIHsNCiAgICAvKioNCiAgICAgKiDlsIbmlofku7bmmKDlsITmiZPljIXkuLogWklQIOagvOW8j+Wtl+iKguaVsOe7hA0KICAgICAqDQogICAgICogQHBhcmFtIGVudHJpZXMg5paH5Lu26Lev5b6EL+WQjeensCAtPiDlr7nlupTnmoTmlofku7blrZfoioLmlbDnu4TvvIjkvos6ICJtZXRhLmpzb24iIHRvIGJ5dGVz77yJDQogICAgICogQHJldHVybiDlr7zlh7rnmoQgWklQIOWOi+e8qeWMheS6jOi/m+WItuaVsOaNrg0KICAgICAqLw0KICAgIGZ1biBjcmVhdGVaaXAoZW50cmllczogTWFwPFN0cmluZywgQnl0ZUFycmF5Pik6IEJ5dGVBcnJheQ0KfQ==
+package com.xingheyuzhuan.shiguangschedule.tool
+
+/**
+ * 跨平台 Zip 压缩工具类
+ */
+expect object ZipUtils {
+    /**
+     * 将文件映射打包为 ZIP 格式字节数组
+     *
+     * @param entries 文件路径/名称 -> 对应的文件字节数组（例: "meta.json" to bytes）
+     * @return 导出的 ZIP 压缩包二进制数据
+     */
+    fun createZip(entries: Map<String, ByteArray>): ByteArray
+}

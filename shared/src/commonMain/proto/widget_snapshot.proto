@@ -1,1 +1,31 @@
-c3ludGF4ID0gInByb3RvMyI7DQoNCnBhY2thZ2UgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS53aWRnZXQ7DQoNCi8vIDEuIOehruS/neWvvOWFpei3r+W+hOato+ehru+8iOWmguaenOS4pOS4quaWh+S7tuWcqOWQjOS4gOebruW9leS4i++8jOebtOaOpeWGmeaWh+S7tuWQje+8iQ0KaW1wb3J0ICJzY2hlZHVsZV9zdHlsZS5wcm90byI7DQoNCm9wdGlvbiBqYXZhX3BhY2thZ2UgPSAiY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS53aWRnZXQiOw0Kb3B0aW9uIGphdmFfbXVsdGlwbGVfZmlsZXMgPSB0cnVlOw0KDQptZXNzYWdlIFdpZGdldENvdXJzZVByb3RvIHsNCiAgc3RyaW5nIGlkID0gMTsNCiAgc3RyaW5nIG5hbWUgPSAyOw0KICBzdHJpbmcgcG9zaXRpb24gPSAzOw0KICBzdHJpbmcgc3RhcnRfdGltZSA9IDQ7DQogIHN0cmluZyBlbmRfdGltZSA9IDU7DQogIGludDMyIGNvbG9yX2ludCA9IDY7DQogIGJvb2wgaXNfc2tpcHBlZCA9IDc7DQogIHN0cmluZyB0ZWFjaGVyID0gODsNCiAgc3RyaW5nIGRhdGUgPSA5Ow0KfQ0KDQptZXNzYWdlIFdpZGdldFNuYXBzaG90IHsNCiAgcmVwZWF0ZWQgV2lkZ2V0Q291cnNlUHJvdG8gY291cnNlcyA9IDE7DQogIGludDMyIGN1cnJlbnRfd2VlayA9IDI7DQoNCiAgLmNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUuZGF0YS5tb2RlbC5TY2hlZHVsZUdyaWRTdHlsZVByb3RvIHN0eWxlID0gMzsNCg0KICBpbnQzMiBkYXlzX3VudGlsX3Rlcm1fc3RhcnQgPSA0Ow0KICBpbnQzMiBmaXJzdF9kYXlfb2Zfd2VlayA9IDU7DQp9
+syntax = "proto3";
+
+package com.xingheyuzhuan.shiguangschedule.widget;
+
+// 1. 确保导入路径正确（如果两个文件在同一目录下，直接写文件名）
+import "schedule_style.proto";
+
+option java_package = "com.xingheyuzhuan.shiguangschedule.widget";
+option java_multiple_files = true;
+
+message WidgetCourseProto {
+  string id = 1;
+  string name = 2;
+  string position = 3;
+  string start_time = 4;
+  string end_time = 5;
+  int32 color_int = 6;
+  bool is_skipped = 7;
+  string teacher = 8;
+  string date = 9;
+}
+
+message WidgetSnapshot {
+  repeated WidgetCourseProto courses = 1;
+  int32 current_week = 2;
+
+  .com.xingheyuzhuan.shiguangschedule.data.model.ScheduleGridStyleProto style = 3;
+
+  int32 days_until_term_start = 4;
+  int32 first_day_of_week = 5;
+}

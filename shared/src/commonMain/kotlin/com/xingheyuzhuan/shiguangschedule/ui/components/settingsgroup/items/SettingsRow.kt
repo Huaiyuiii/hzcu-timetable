@@ -1,1 +1,109 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLmNvbXBvbmVudHMuc2V0dGluZ3Nncm91cC5pdGVtcw0KDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmNsaWNrYWJsZQ0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuQ29sdW1uDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Sb3cNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LlNwYWNlcg0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuZmlsbE1heFdpZHRoDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5oZWlnaHRJbg0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQucGFkZGluZw0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuc2l6ZQ0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQud2lkdGgNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24uc2hhcGUuUm91bmRlZENvcm5lclNoYXBlDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuRWxldmF0ZWRDYXJkDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuSWNvbg0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLk1hdGVyaWFsVGhlbWUNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5UZXh0DQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLkFsaWdubWVudA0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuTW9kaWZpZXINCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdyYXBoaWNzLnZlY3Rvci5JbWFnZVZlY3Rvcg0KaW1wb3J0IGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUudWkuY29tcG9uZW50cy5zZXR0aW5nc2dyb3VwLkxvY2FsQ2FyZFNoYXBlDQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS51aS5jb21wb25lbnRzLnNldHRpbmdzZ3JvdXAuU2V0dGluZ3NEZWZhdWx0cw0KDQovKioNCiAqIOagh+WHhuiuvue9ruihjOWNoeeJh+OAgg0KICoNCiAqIEBwYXJhbSBzaGFwZSDpu5jorqTkvJjlhYjor7vlj5bkuIrkuIvmlocgW0xvY2FsQ2FyZFNoYXBlXe+8jOS5n+aUr+aMgeWklumDqOaYvuW8j+S8oOWFpe+8iOWmguWcqCBMYXp5Q29sdW1uIOS4re+8iQ0KICovDQpAQ29tcG9zYWJsZQ0KZnVuIFNldHRpbmdzUm93KA0KICAgIG1vZGlmaWVyOiBNb2RpZmllciA9IE1vZGlmaWVyLA0KICAgIHRpdGxlOiBTdHJpbmcsDQogICAgc3VidGl0bGU6IFN0cmluZz8gPSBudWxsLA0KICAgIGxlYWRpbmc6IChAQ29tcG9zYWJsZSAoKSAtPiBVbml0KT8gPSBudWxsLA0KICAgIHRyYWlsaW5nOiAoQENvbXBvc2FibGUgKCkgLT4gVW5pdCk/ID0gbnVsbCwNCiAgICBvbkNsaWNrOiAoKCkgLT4gVW5pdCk/ID0gbnVsbCwNCiAgICBlbmFibGVkOiBCb29sZWFuID0gdHJ1ZSwNCiAgICBzaGFwZTogUm91bmRlZENvcm5lclNoYXBlID0gTG9jYWxDYXJkU2hhcGUuY3VycmVudCwNCikgew0KICAgIEVsZXZhdGVkQ2FyZCgNCiAgICAgICAgbW9kaWZpZXIgPSBtb2RpZmllci5maWxsTWF4V2lkdGgoKSwNCiAgICAgICAgc2hhcGUgPSBzaGFwZQ0KICAgICkgew0KICAgICAgICBSb3coDQogICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyDQogICAgICAgICAgICAgICAgLmZpbGxNYXhXaWR0aCgpDQogICAgICAgICAgICAgICAgLmhlaWdodEluKG1pbiA9IFNldHRpbmdzRGVmYXVsdHMuSXRlbU1pbkhlaWdodCkNCiAgICAgICAgICAgICAgICAudGhlbigNCiAgICAgICAgICAgICAgICAgICAgaWYgKG9uQ2xpY2sgIT0gbnVsbCkgew0KICAgICAgICAgICAgICAgICAgICAgICAgTW9kaWZpZXIuY2xpY2thYmxlKGVuYWJsZWQgPSBlbmFibGVkLCBvbkNsaWNrID0gb25DbGljaykNCiAgICAgICAgICAgICAgICAgICAgfSBlbHNlIHsNCiAgICAgICAgICAgICAgICAgICAgICAgIE1vZGlmaWVyDQogICAgICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICApDQogICAgICAgICAgICAgICAgLnBhZGRpbmcoDQogICAgICAgICAgICAgICAgICAgIGhvcml6b250YWwgPSBTZXR0aW5nc0RlZmF1bHRzLkl0ZW1Ib3Jpem9udGFsUGFkZGluZywNCiAgICAgICAgICAgICAgICAgICAgdmVydGljYWwgPSBTZXR0aW5nc0RlZmF1bHRzLkl0ZW1WZXJ0aWNhbFBhZGRpbmcNCiAgICAgICAgICAgICAgICApLA0KICAgICAgICAgICAgdmVydGljYWxBbGlnbm1lbnQgPSBBbGlnbm1lbnQuQ2VudGVyVmVydGljYWxseQ0KICAgICAgICApIHsNCiAgICAgICAgICAgIGlmIChsZWFkaW5nICE9IG51bGwpIHsNCiAgICAgICAgICAgICAgICBsZWFkaW5nKCkNCiAgICAgICAgICAgICAgICBTcGFjZXIoTW9kaWZpZXIud2lkdGgoU2V0dGluZ3NEZWZhdWx0cy5TbG90U3BhY2luZykpDQogICAgICAgICAgICB9DQogICAgICAgICAgICBDb2x1bW4obW9kaWZpZXIgPSBNb2RpZmllci53ZWlnaHQoMWYpKSB7DQogICAgICAgICAgICAgICAgVGV4dCgNCiAgICAgICAgICAgICAgICAgICAgdGV4dCA9IHRpdGxlLA0KICAgICAgICAgICAgICAgICAgICBzdHlsZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS5ib2R5TGFyZ2UsDQogICAgICAgICAgICAgICAgICAgIGNvbG9yID0gaWYgKGVuYWJsZWQpIHsNCiAgICAgICAgICAgICAgICAgICAgICAgIE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUub25TdXJmYWNlDQogICAgICAgICAgICAgICAgICAgIH0gZWxzZSB7DQogICAgICAgICAgICAgICAgICAgICAgICBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLm9uU3VyZmFjZS5jb3B5KGFscGhhID0gMC4zOGYpDQogICAgICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICApDQogICAgICAgICAgICAgICAgaWYgKHN1YnRpdGxlICE9IG51bGwpIHsNCiAgICAgICAgICAgICAgICAgICAgVGV4dCgNCiAgICAgICAgICAgICAgICAgICAgICAgIHRleHQgPSBzdWJ0aXRsZSwNCiAgICAgICAgICAgICAgICAgICAgICAgIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LmJvZHlNZWRpdW0sDQogICAgICAgICAgICAgICAgICAgICAgICBjb2xvciA9IGlmIChlbmFibGVkKSB7DQogICAgICAgICAgICAgICAgICAgICAgICAgICAgTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5vblN1cmZhY2VWYXJpYW50DQogICAgICAgICAgICAgICAgICAgICAgICB9IGVsc2Ugew0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUub25TdXJmYWNlVmFyaWFudC5jb3B5KGFscGhhID0gMC4zOGYpDQogICAgICAgICAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgICAgICkNCiAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICB9DQogICAgICAgICAgICBpZiAodHJhaWxpbmcgIT0gbnVsbCkgew0KICAgICAgICAgICAgICAgIFNwYWNlcihNb2RpZmllci53aWR0aChTZXR0aW5nc0RlZmF1bHRzLlNsb3RTcGFjaW5nKSkNCiAgICAgICAgICAgICAgICB0cmFpbGluZygpDQogICAgICAgICAgICB9DQogICAgICAgIH0NCiAgICB9DQp9DQoNCi8qKg0KICog6K6+572u6KGM5LiT55So55qE5qCH5YeG5Zu+5qCH57uE5Lu277yIMjRkcO+8ieOAgg0KICovDQpAQ29tcG9zYWJsZQ0KZnVuIFNldHRpbmdzSWNvbigNCiAgICBtb2RpZmllcjogTW9kaWZpZXIgPSBNb2RpZmllciwNCiAgICBpbWFnZVZlY3RvcjogSW1hZ2VWZWN0b3IsDQopIHsNCiAgICBJY29uKA0KICAgICAgICBpbWFnZVZlY3RvciA9IGltYWdlVmVjdG9yLA0KICAgICAgICBjb250ZW50RGVzY3JpcHRpb24gPSBudWxsLA0KICAgICAgICBtb2RpZmllciA9IG1vZGlmaWVyLnNpemUoU2V0dGluZ3NEZWZhdWx0cy5JY29uU2l6ZSksDQogICAgICAgIHRpbnQgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLm9uU3VyZmFjZVZhcmlhbnQNCiAgICApDQp9
+package com.xingheyuzhuan.shiguangschedule.ui.components.settingsgroup.items
+
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.ElevatedCard
+import androidx.compose.material3.Icon
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.vector.ImageVector
+import com.xingheyuzhuan.shiguangschedule.ui.components.settingsgroup.LocalCardShape
+import com.xingheyuzhuan.shiguangschedule.ui.components.settingsgroup.SettingsDefaults
+
+/**
+ * 标准设置行卡片。
+ *
+ * @param shape 默认优先读取上下文 [LocalCardShape]，也支持外部显式传入（如在 LazyColumn 中）
+ */
+@Composable
+fun SettingsRow(
+    modifier: Modifier = Modifier,
+    title: String,
+    subtitle: String? = null,
+    leading: (@Composable () -> Unit)? = null,
+    trailing: (@Composable () -> Unit)? = null,
+    onClick: (() -> Unit)? = null,
+    enabled: Boolean = true,
+    shape: RoundedCornerShape = LocalCardShape.current,
+) {
+    ElevatedCard(
+        modifier = modifier.fillMaxWidth(),
+        shape = shape
+    ) {
+        Row(
+            modifier = Modifier
+                .fillMaxWidth()
+                .heightIn(min = SettingsDefaults.ItemMinHeight)
+                .then(
+                    if (onClick != null) {
+                        Modifier.clickable(enabled = enabled, onClick = onClick)
+                    } else {
+                        Modifier
+                    }
+                )
+                .padding(
+                    horizontal = SettingsDefaults.ItemHorizontalPadding,
+                    vertical = SettingsDefaults.ItemVerticalPadding
+                ),
+            verticalAlignment = Alignment.CenterVertically
+        ) {
+            if (leading != null) {
+                leading()
+                Spacer(Modifier.width(SettingsDefaults.SlotSpacing))
+            }
+            Column(modifier = Modifier.weight(1f)) {
+                Text(
+                    text = title,
+                    style = MaterialTheme.typography.bodyLarge,
+                    color = if (enabled) {
+                        MaterialTheme.colorScheme.onSurface
+                    } else {
+                        MaterialTheme.colorScheme.onSurface.copy(alpha = 0.38f)
+                    }
+                )
+                if (subtitle != null) {
+                    Text(
+                        text = subtitle,
+                        style = MaterialTheme.typography.bodyMedium,
+                        color = if (enabled) {
+                            MaterialTheme.colorScheme.onSurfaceVariant
+                        } else {
+                            MaterialTheme.colorScheme.onSurfaceVariant.copy(alpha = 0.38f)
+                        }
+                    )
+                }
+            }
+            if (trailing != null) {
+                Spacer(Modifier.width(SettingsDefaults.SlotSpacing))
+                trailing()
+            }
+        }
+    }
+}
+
+/**
+ * 设置行专用的标准图标组件（24dp）。
+ */
+@Composable
+fun SettingsIcon(
+    modifier: Modifier = Modifier,
+    imageVector: ImageVector,
+) {
+    Icon(
+        imageVector = imageVector,
+        contentDescription = null,
+        modifier = modifier.size(SettingsDefaults.IconSize),
+        tint = MaterialTheme.colorScheme.onSurfaceVariant
+    )
+}

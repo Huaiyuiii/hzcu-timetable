@@ -1,1 +1,116 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEucmVwb3NpdG9yeQ0KDQppbXBvcnQgYW5kcm9pZHguZGF0YXN0b3JlLmNvcmUuRGF0YVN0b3JlDQppbXBvcnQgYW5kcm9pZHguZGF0YXN0b3JlLnByZWZlcmVuY2VzLmNvcmUuUHJlZmVyZW5jZXMNCmltcG9ydCBhbmRyb2lkeC5kYXRhc3RvcmUucHJlZmVyZW5jZXMuY29yZS5lZGl0DQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS5kYXRhLm1vZGVsLkFuZHJvaWRBcHBTZXR0aW5nc01vZGVsDQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS5kYXRhLm1vZGVsLkFwcFNldHRpbmdzTW9kZWwNCmltcG9ydCBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEubW9kZWwuQXV0b0NvbnRyb2xNb2RlDQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuRmxvdw0KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LmVtaXRBbGwNCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5maXJzdA0KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LmZsb3cNCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5tYXANCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuc3luYy5NdXRleA0KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5zeW5jLndpdGhMb2NrDQppbXBvcnQgb3JnLmtvaW4uY29yZS5hbm5vdGF0aW9uLk5hbWVkDQppbXBvcnQgb3JnLmtvaW4uY29yZS5hbm5vdGF0aW9uLlNpbmdsZQ0KDQovKioNCiAqIEFuZHJvaWQg5bmz5Y+w5LiT5bGe6YWN572u6aKG5Z+f5LuT5bqTDQogKi8NCkBTaW5nbGUNCmNsYXNzIEFuZHJvaWRBcHBTZXR0aW5nc1JlcG9zaXRvcnkoDQogICAgQE5hbWVkKCJBbmRyb2lkQXBwU2V0dGluZ3MiKSBwcml2YXRlIHZhbCBkYXRhU3RvcmU6IERhdGFTdG9yZTxQcmVmZXJlbmNlcz4sDQogICAgQE5hbWVkKCJBcHBTZXR0aW5ncyIpIHByaXZhdGUgdmFsIGxlZ2FjeURhdGFTdG9yZTogRGF0YVN0b3JlPFByZWZlcmVuY2VzPg0KKSB7DQogICAgcHJpdmF0ZSB2YWwgbWlncmF0aW9uTXV0ZXggPSBNdXRleCgpDQoNCiAgICBAVm9sYXRpbGUNCiAgICBwcml2YXRlIHZhciBtaWdyYXRlZCA9IGZhbHNlDQoNCiAgICBwcml2YXRlIHN1c3BlbmQgZnVuIGVuc3VyZU1pZ3JhdGVkKCkgew0KICAgICAgICBpZiAobWlncmF0ZWQpIHJldHVybg0KICAgICAgICBtaWdyYXRpb25NdXRleC53aXRoTG9jayB7DQogICAgICAgICAgICBpZiAobWlncmF0ZWQpIHJldHVybg0KICAgICAgICAgICAgbWlncmF0ZUZyb21MZWdhY3koKQ0KICAgICAgICAgICAgbWlncmF0ZWQgPSB0cnVlDQogICAgICAgIH0NCiAgICB9DQoNCiAgICAvKioNCiAgICAgKiDku47ml6fniYjlhazlhbEgQXBwU2V0dGluZ3Mg6L+B56e7IEFuZHJvaWQg5LiT5bGe6YWN572u44CCDQogICAgICog5ZCI5bm26KeE5YiZ77yaDQogICAgICogLSDml6cgZW5hYmxlZD1mYWxzZSAgICAgICAgICDihpIgT0ZGDQogICAgICogLSDml6cgZW5hYmxlZD10cnVlICAgICAgICAgICDihpIg5Y6f5qih5byP77yb57y65aSxL+mdnuazlSDihpIgRE5EDQogICAgICogLSDml6flj6rmnInmqKHlvI/jgIHml6AgZW5hYmxlZCAgICAg4oaSIOS/neeVmeivpeaooeW8jw0KICAgICAqLw0KICAgIHByaXZhdGUgc3VzcGVuZCBmdW4gbWlncmF0ZUZyb21MZWdhY3koKSB7DQogICAgICAgIHZhbCBvbGRQcmVmcyA9IHJ1bkNhdGNoaW5nIHsgbGVnYWN5RGF0YVN0b3JlLmRhdGEuZmlyc3QoKSB9LmdldE9yTnVsbCgpID86IHJldHVybg0KICAgICAgICB2YWwgbmV3UHJlZnMgPSBkYXRhU3RvcmUuZGF0YS5maXJzdCgpDQoNCiAgICAgICAgdmFsIG9sZEVuYWJsZWRLZXkgPSBBcHBTZXR0aW5nc01vZGVsLktFWV9BVVRPX01PREVfRU5BQkxFRA0KICAgICAgICB2YWwgb2xkTW9kZUtleSA9IEFwcFNldHRpbmdzTW9kZWwuS0VZX0FVVE9fQ09OVFJPTF9NT0RFDQogICAgICAgIHZhbCBvbGRDb21wYXRLZXkgPSBBcHBTZXR0aW5nc01vZGVsLktFWV9DT01QQVRfV0VBUkFCTEVfU1lOQw0KICAgICAgICB2YWwgbmV3TW9kZUtleSA9IEFuZHJvaWRBcHBTZXR0aW5nc01vZGVsLktFWV9BVVRPX0NPTlRST0xfTU9ERQ0KICAgICAgICB2YWwgbmV3Q29tcGF0S2V5ID0gQW5kcm9pZEFwcFNldHRpbmdzTW9kZWwuS0VZX0NPTVBBVF9XRUFSQUJMRV9TWU5DDQoNCiAgICAgICAgdmFsIG9sZEhhc0VuYWJsZWQgPSBvbGRQcmVmcy5jb250YWlucyhvbGRFbmFibGVkS2V5KQ0KICAgICAgICB2YWwgb2xkSGFzTW9kZSA9IG9sZFByZWZzLmNvbnRhaW5zKG9sZE1vZGVLZXkpDQogICAgICAgIHZhbCBvbGRIYXNDb21wYXQgPSBvbGRQcmVmcy5jb250YWlucyhvbGRDb21wYXRLZXkpDQoNCiAgICAgICAgdmFsIG5lZWRNZXJnZU1vZGUgPSAhbmV3UHJlZnMuY29udGFpbnMobmV3TW9kZUtleSkgJiYgKG9sZEhhc0VuYWJsZWQgfHwgb2xkSGFzTW9kZSkNCiAgICAgICAgdmFsIG5lZWRNaWdyYXRlQ29tcGF0ID0gIW5ld1ByZWZzLmNvbnRhaW5zKG5ld0NvbXBhdEtleSkgJiYgb2xkSGFzQ29tcGF0DQogICAgICAgIGlmICghbmVlZE1lcmdlTW9kZSAmJiAhbmVlZE1pZ3JhdGVDb21wYXQpIHJldHVybg0KDQogICAgICAgIGRhdGFTdG9yZS5lZGl0IHsgcHJlZnMgLT4NCiAgICAgICAgICAgIGlmIChuZWVkTWVyZ2VNb2RlKSB7DQogICAgICAgICAgICAgICAgdmFsIGVuYWJsZWQgPSBpZiAob2xkSGFzRW5hYmxlZCkgb2xkUHJlZnNbb2xkRW5hYmxlZEtleV0gZWxzZSBudWxsDQogICAgICAgICAgICAgICAgdmFsIHJhd01vZGUgPSBpZiAob2xkSGFzTW9kZSkgb2xkUHJlZnNbb2xkTW9kZUtleV0gZWxzZSBudWxsDQogICAgICAgICAgICAgICAgcHJlZnNbbmV3TW9kZUtleV0gPSBtZXJnZU1vZGUoZW5hYmxlZCwgcmF3TW9kZSkudmFsdWUNCiAgICAgICAgICAgIH0NCiAgICAgICAgICAgIGlmIChuZWVkTWlncmF0ZUNvbXBhdCkgew0KICAgICAgICAgICAgICAgIHByZWZzW25ld0NvbXBhdEtleV0gPSBvbGRQcmVmc1tvbGRDb21wYXRLZXldISENCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KDQogICAgICAgIGxlZ2FjeURhdGFTdG9yZS5lZGl0IHsgcHJlZnMgLT4NCiAgICAgICAgICAgIGlmIChuZWVkTWVyZ2VNb2RlKSB7DQogICAgICAgICAgICAgICAgcHJlZnMucmVtb3ZlKG9sZEVuYWJsZWRLZXkpDQogICAgICAgICAgICAgICAgcHJlZnMucmVtb3ZlKG9sZE1vZGVLZXkpDQogICAgICAgICAgICB9DQogICAgICAgICAgICBpZiAobmVlZE1pZ3JhdGVDb21wYXQpIHByZWZzLnJlbW92ZShvbGRDb21wYXRLZXkpDQogICAgICAgIH0NCiAgICB9DQoNCiAgICBwcml2YXRlIGZ1biBtZXJnZU1vZGUoZW5hYmxlZDogQm9vbGVhbj8sIHJhd01vZGU6IFN0cmluZz8pOiBBdXRvQ29udHJvbE1vZGUgew0KICAgICAgICBpZiAoZW5hYmxlZCA9PSBmYWxzZSkgcmV0dXJuIEF1dG9Db250cm9sTW9kZS5PRkYNCiAgICAgICAgdmFsIHBhcnNlZCA9IEF1dG9Db250cm9sTW9kZS5mcm9tU3RyaW5nKHJhd01vZGUpDQogICAgICAgIHJldHVybiBpZiAocGFyc2VkID09IEF1dG9Db250cm9sTW9kZS5PRkYpIEF1dG9Db250cm9sTW9kZS5ETkQgZWxzZSBwYXJzZWQNCiAgICB9DQoNCiAgICBmdW4gZ2V0U2V0dGluZ3MoKTogRmxvdzxBbmRyb2lkQXBwU2V0dGluZ3NNb2RlbD4gPSBmbG93IHsNCiAgICAgICAgZW5zdXJlTWlncmF0ZWQoKQ0KICAgICAgICBlbWl0QWxsKGRhdGFTdG9yZS5kYXRhLm1hcCB7IHByZWZzIC0+DQogICAgICAgICAgICBBbmRyb2lkQXBwU2V0dGluZ3NNb2RlbC5mcm9tUHJlZmVyZW5jZXMocHJlZnMpDQogICAgICAgIH0pDQogICAgfQ0KDQogICAgc3VzcGVuZCBmdW4gdXBkYXRlU2V0dGluZ3ModHJhbnNmb3JtOiAoQW5kcm9pZEFwcFNldHRpbmdzTW9kZWwpIC0+IEFuZHJvaWRBcHBTZXR0aW5nc01vZGVsKSB7DQogICAgICAgIGVuc3VyZU1pZ3JhdGVkKCkNCiAgICAgICAgZGF0YVN0b3JlLmVkaXQgeyBwcmVmcyAtPg0KICAgICAgICAgICAgdmFsIGN1cnJlbnQgPSBBbmRyb2lkQXBwU2V0dGluZ3NNb2RlbC5mcm9tUHJlZmVyZW5jZXMocHJlZnMpDQogICAgICAgICAgICB2YWwgdXBkYXRlZCA9IHRyYW5zZm9ybShjdXJyZW50KQ0KDQogICAgICAgICAgICBwcmVmc1tBbmRyb2lkQXBwU2V0dGluZ3NNb2RlbC5LRVlfQVVUT19DT05UUk9MX01PREVdID0gdXBkYXRlZC5hdXRvQ29udHJvbE1vZGUudmFsdWUNCiAgICAgICAgICAgIHByZWZzW0FuZHJvaWRBcHBTZXR0aW5nc01vZGVsLktFWV9DT01QQVRfV0VBUkFCTEVfU1lOQ10gPSB1cGRhdGVkLmNvbXBhdFdlYXJhYmxlU3luYw0KICAgICAgICAgICAgdmFsIGNvdXJzZU5hbWVzS2V5ID0gQW5kcm9pZEFwcFNldHRpbmdzTW9kZWwuS0VZX1JFTUlOREVSX0NPVVJTRV9OQU1FUw0KICAgICAgICAgICAgdmFsIGNvdXJzZU5hbWVzID0gdXBkYXRlZC5yZW1pbmRlckNvdXJzZU5hbWVzDQogICAgICAgICAgICBpZiAoY291cnNlTmFtZXMgPT0gbnVsbCkgew0KICAgICAgICAgICAgICAgIHByZWZzLnJlbW92ZShjb3Vyc2VOYW1lc0tleSkNCiAgICAgICAgICAgIH0gZWxzZSB7DQogICAgICAgICAgICAgICAgcHJlZnNbY291cnNlTmFtZXNLZXldID0gY291cnNlTmFtZXMNCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KICAgIH0NCn0NCg==
+package com.xingheyuzhuan.shiguangschedule.data.repository
+
+import androidx.datastore.core.DataStore
+import androidx.datastore.preferences.core.Preferences
+import androidx.datastore.preferences.core.edit
+import com.xingheyuzhuan.shiguangschedule.data.model.AndroidAppSettingsModel
+import com.xingheyuzhuan.shiguangschedule.data.model.AppSettingsModel
+import com.xingheyuzhuan.shiguangschedule.data.model.AutoControlMode
+import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.emitAll
+import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.flow.flow
+import kotlinx.coroutines.flow.map
+import kotlinx.coroutines.sync.Mutex
+import kotlinx.coroutines.sync.withLock
+import org.koin.core.annotation.Named
+import org.koin.core.annotation.Single
+
+/**
+ * Android 平台专属配置领域仓库
+ */
+@Single
+class AndroidAppSettingsRepository(
+    @Named("AndroidAppSettings") private val dataStore: DataStore<Preferences>,
+    @Named("AppSettings") private val legacyDataStore: DataStore<Preferences>
+) {
+    private val migrationMutex = Mutex()
+
+    @Volatile
+    private var migrated = false
+
+    private suspend fun ensureMigrated() {
+        if (migrated) return
+        migrationMutex.withLock {
+            if (migrated) return
+            migrateFromLegacy()
+            migrated = true
+        }
+    }
+
+    /**
+     * 从旧版公共 AppSettings 迁移 Android 专属配置。
+     * 合并规则：
+     * - 旧 enabled=false          → OFF
+     * - 旧 enabled=true           → 原模式；缺失/非法 → DND
+     * - 旧只有模式、无 enabled     → 保留该模式
+     */
+    private suspend fun migrateFromLegacy() {
+        val oldPrefs = runCatching { legacyDataStore.data.first() }.getOrNull() ?: return
+        val newPrefs = dataStore.data.first()
+
+        val oldEnabledKey = AppSettingsModel.KEY_AUTO_MODE_ENABLED
+        val oldModeKey = AppSettingsModel.KEY_AUTO_CONTROL_MODE
+        val oldCompatKey = AppSettingsModel.KEY_COMPAT_WEARABLE_SYNC
+        val newModeKey = AndroidAppSettingsModel.KEY_AUTO_CONTROL_MODE
+        val newCompatKey = AndroidAppSettingsModel.KEY_COMPAT_WEARABLE_SYNC
+
+        val oldHasEnabled = oldPrefs.contains(oldEnabledKey)
+        val oldHasMode = oldPrefs.contains(oldModeKey)
+        val oldHasCompat = oldPrefs.contains(oldCompatKey)
+
+        val needMergeMode = !newPrefs.contains(newModeKey) && (oldHasEnabled || oldHasMode)
+        val needMigrateCompat = !newPrefs.contains(newCompatKey) && oldHasCompat
+        if (!needMergeMode && !needMigrateCompat) return
+
+        dataStore.edit { prefs ->
+            if (needMergeMode) {
+                val enabled = if (oldHasEnabled) oldPrefs[oldEnabledKey] else null
+                val rawMode = if (oldHasMode) oldPrefs[oldModeKey] else null
+                prefs[newModeKey] = mergeMode(enabled, rawMode).value
+            }
+            if (needMigrateCompat) {
+                prefs[newCompatKey] = oldPrefs[oldCompatKey]!!
+            }
+        }
+
+        legacyDataStore.edit { prefs ->
+            if (needMergeMode) {
+                prefs.remove(oldEnabledKey)
+                prefs.remove(oldModeKey)
+            }
+            if (needMigrateCompat) prefs.remove(oldCompatKey)
+        }
+    }
+
+    private fun mergeMode(enabled: Boolean?, rawMode: String?): AutoControlMode {
+        if (enabled == false) return AutoControlMode.OFF
+        val parsed = AutoControlMode.fromString(rawMode)
+        return if (parsed == AutoControlMode.OFF) AutoControlMode.DND else parsed
+    }
+
+    fun getSettings(): Flow<AndroidAppSettingsModel> = flow {
+        ensureMigrated()
+        emitAll(dataStore.data.map { prefs ->
+            AndroidAppSettingsModel.fromPreferences(prefs)
+        })
+    }
+
+    suspend fun updateSettings(transform: (AndroidAppSettingsModel) -> AndroidAppSettingsModel) {
+        ensureMigrated()
+        dataStore.edit { prefs ->
+            val current = AndroidAppSettingsModel.fromPreferences(prefs)
+            val updated = transform(current)
+
+            prefs[AndroidAppSettingsModel.KEY_AUTO_CONTROL_MODE] = updated.autoControlMode.value
+            prefs[AndroidAppSettingsModel.KEY_COMPAT_WEARABLE_SYNC] = updated.compatWearableSync
+            val courseNamesKey = AndroidAppSettingsModel.KEY_REMINDER_COURSE_NAMES
+            val courseNames = updated.reminderCourseNames
+            if (courseNames == null) {
+                prefs.remove(courseNamesKey)
+            } else {
+                prefs[courseNamesKey] = courseNames
+            }
+        }
+    }
+}

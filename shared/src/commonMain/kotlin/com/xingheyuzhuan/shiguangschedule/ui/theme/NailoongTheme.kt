@@ -1,1 +1,39 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLnRoZW1lDQoNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5Db2xvclNjaGVtZQ0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ3JhcGhpY3MuQ29sb3INCg0KaW50ZXJuYWwgZnVuIENvbG9yU2NoZW1lLm5haWxvb25nU3VyZmFjZXMoZGFyazogQm9vbGVhbik6IENvbG9yU2NoZW1lID0gaWYgKGRhcmspIHsNCiAgICBjb3B5KA0KICAgICAgICBiYWNrZ3JvdW5kID0gQ29sb3IoMHhGRjFFMTcwRiksDQogICAgICAgIHN1cmZhY2UgPSBDb2xvcigweEZGMjQxQjExKSwNCiAgICAgICAgc3VyZmFjZUNvbnRhaW5lckxvd2VzdCA9IENvbG9yKDB4RkYxQTE0MEQpLA0KICAgICAgICBzdXJmYWNlQ29udGFpbmVyTG93ID0gQ29sb3IoMHhGRjJDMjExNSksDQogICAgICAgIHN1cmZhY2VDb250YWluZXIgPSBDb2xvcigweEZGMzQyNjE5KSwNCiAgICAgICAgc3VyZmFjZUNvbnRhaW5lckhpZ2ggPSBDb2xvcigweEZGM0QyRDFDKSwNCiAgICAgICAgc3VyZmFjZUNvbnRhaW5lckhpZ2hlc3QgPSBDb2xvcigweEZGNEIzODIzKSwNCiAgICAgICAgb25TdXJmYWNlID0gQ29sb3IoMHhGRkZGRUZENSksDQogICAgICAgIG9uU3VyZmFjZVZhcmlhbnQgPSBDb2xvcigweEZGRDlDMkExKSwNCiAgICAgICAgb3V0bGluZVZhcmlhbnQgPSBDb2xvcigweEZGNUQ0ODMwKSwNCiAgICAgICAgcHJpbWFyeUNvbnRhaW5lciA9IENvbG9yKDB4RkY2NTQ3MDYpLA0KICAgICAgICBvblByaW1hcnlDb250YWluZXIgPSBDb2xvcigweEZGRkZFM0EwKQ0KICAgICkNCn0gZWxzZSB7DQogICAgY29weSgNCiAgICAgICAgYmFja2dyb3VuZCA9IENvbG9yKDB4RkZGRkY4RUEpLA0KICAgICAgICBzdXJmYWNlID0gQ29sb3IoMHhGRkZGRkNGNCksDQogICAgICAgIHN1cmZhY2VDb250YWluZXJMb3dlc3QgPSBDb2xvcigweEZGRkZGREY4KSwNCiAgICAgICAgc3VyZmFjZUNvbnRhaW5lckxvdyA9IENvbG9yKDB4RkZGRkY1REYpLA0KICAgICAgICBzdXJmYWNlQ29udGFpbmVyID0gQ29sb3IoMHhGRkZGRUZEMCksDQogICAgICAgIHN1cmZhY2VDb250YWluZXJIaWdoID0gQ29sb3IoMHhGRkZGRTlDMCksDQogICAgICAgIHN1cmZhY2VDb250YWluZXJIaWdoZXN0ID0gQ29sb3IoMHhGRkY4RTFCNCksDQogICAgICAgIG9uU3VyZmFjZSA9IENvbG9yKDB4RkY0MDI3MTMpLA0KICAgICAgICBvblN1cmZhY2VWYXJpYW50ID0gQ29sb3IoMHhGRjZDNTQzQiksDQogICAgICAgIG91dGxpbmVWYXJpYW50ID0gQ29sb3IoMHhGRkU4RDVBRSksDQogICAgICAgIHByaW1hcnkgPSBDb2xvcigweEZGNzk1MjAwKSwNCiAgICAgICAgcHJpbWFyeUNvbnRhaW5lciA9IENvbG9yKDB4RkZGRkUzOTgpLA0KICAgICAgICBvblByaW1hcnlDb250YWluZXIgPSBDb2xvcigweEZGNDgyRDAwKSwNCiAgICAgICAgc2Vjb25kYXJ5Q29udGFpbmVyID0gQ29sb3IoMHhGRkZGRTZBNyksDQogICAgICAgIG9uU2Vjb25kYXJ5Q29udGFpbmVyID0gQ29sb3IoMHhGRjQ4MkQwMCkNCiAgICApDQp9DQo=
+package com.xingheyuzhuan.shiguangschedule.ui.theme
+
+import androidx.compose.material3.ColorScheme
+import androidx.compose.ui.graphics.Color
+
+internal fun ColorScheme.nailoongSurfaces(dark: Boolean): ColorScheme = if (dark) {
+    copy(
+        background = Color(0xFF1E170F),
+        surface = Color(0xFF241B11),
+        surfaceContainerLowest = Color(0xFF1A140D),
+        surfaceContainerLow = Color(0xFF2C2115),
+        surfaceContainer = Color(0xFF342619),
+        surfaceContainerHigh = Color(0xFF3D2D1C),
+        surfaceContainerHighest = Color(0xFF4B3823),
+        onSurface = Color(0xFFFFEFD5),
+        onSurfaceVariant = Color(0xFFD9C2A1),
+        outlineVariant = Color(0xFF5D4830),
+        primaryContainer = Color(0xFF654706),
+        onPrimaryContainer = Color(0xFFFFE3A0)
+    )
+} else {
+    copy(
+        background = Color(0xFFFFF8EA),
+        surface = Color(0xFFFFFCF4),
+        surfaceContainerLowest = Color(0xFFFFFDF8),
+        surfaceContainerLow = Color(0xFFFFF5DF),
+        surfaceContainer = Color(0xFFFFEFD0),
+        surfaceContainerHigh = Color(0xFFFFE9C0),
+        surfaceContainerHighest = Color(0xFFF8E1B4),
+        onSurface = Color(0xFF402713),
+        onSurfaceVariant = Color(0xFF6C543B),
+        outlineVariant = Color(0xFFE8D5AE),
+        primary = Color(0xFF795200),
+        primaryContainer = Color(0xFFFFE398),
+        onPrimaryContainer = Color(0xFF482D00),
+        secondaryContainer = Color(0xFFFFE6A7),
+        onSecondaryContainer = Color(0xFF482D00)
+    )
+}

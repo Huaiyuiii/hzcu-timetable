@@ -1,1 +1,28 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLnNjaG9vbHNlbGVjdGlvbi53ZWINCg0KaW1wb3J0IGFuZHJvaWR4LmxpZmVjeWNsZS5WaWV3TW9kZWwNCmltcG9ydCBhbmRyb2lkeC5saWZlY3ljbGUudmlld01vZGVsU2NvcGUNCmltcG9ydCBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEucmVwb3NpdG9yeS5BcHBTZXR0aW5nc1JlcG9zaXRvcnkNCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5TaGFyaW5nU3RhcnRlZA0KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LlN0YXRlRmxvdw0KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93Lm1hcA0KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LnN0YXRlSW4NCmltcG9ydCBva2lvLkZpbGVTeXN0ZW0NCmltcG9ydCBva2lvLlBhdGgNCmltcG9ydCBvcmcua29pbi5jb3JlLmFubm90YXRpb24uS29pblZpZXdNb2RlbA0KaW1wb3J0IG9yZy5rb2luLmNvcmUuYW5ub3RhdGlvbi5OYW1lZA0KDQpAS29pblZpZXdNb2RlbA0KY2xhc3MgV2ViVmlld01vZGVsKA0KICAgIHByaXZhdGUgdmFsIGFwcFNldHRpbmdzUmVwb3NpdG9yeTogQXBwU2V0dGluZ3NSZXBvc2l0b3J5LA0KICAgIEBOYW1lZCgiRmlsZXNEaXIiKSB2YWwgZmlsZXNEaXI6IFBhdGgsDQogICAgdmFsIGZpbGVTeXN0ZW06IEZpbGVTeXN0ZW0NCikgOiBWaWV3TW9kZWwoKSB7DQogICAgdmFsIGlzRGV2ZWxvcGVyTW9kZUVuYWJsZWQ6IFN0YXRlRmxvdzxCb29sZWFuPiA9IGFwcFNldHRpbmdzUmVwb3NpdG9yeS5nZXRBcHBTZXR0aW5ncygpDQogICAgICAgIC5tYXAgeyBpdC5kZXZlbG9wZXJNb2RlRW5hYmxlZCB9DQogICAgICAgIC5zdGF0ZUluKA0KICAgICAgICAgICAgc2NvcGUgPSB2aWV3TW9kZWxTY29wZSwNCiAgICAgICAgICAgIHN0YXJ0ZWQgPSBTaGFyaW5nU3RhcnRlZC5XaGlsZVN1YnNjcmliZWQoNTAwMCksDQogICAgICAgICAgICBpbml0aWFsVmFsdWUgPSBmYWxzZQ0KICAgICAgICApDQp9
+package com.xingheyuzhuan.shiguangschedule.ui.schoolselection.web
+
+import androidx.lifecycle.ViewModel
+import androidx.lifecycle.viewModelScope
+import com.xingheyuzhuan.shiguangschedule.data.repository.AppSettingsRepository
+import kotlinx.coroutines.flow.SharingStarted
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.map
+import kotlinx.coroutines.flow.stateIn
+import okio.FileSystem
+import okio.Path
+import org.koin.core.annotation.KoinViewModel
+import org.koin.core.annotation.Named
+
+@KoinViewModel
+class WebViewModel(
+    private val appSettingsRepository: AppSettingsRepository,
+    @Named("FilesDir") val filesDir: Path,
+    val fileSystem: FileSystem
+) : ViewModel() {
+    val isDeveloperModeEnabled: StateFlow<Boolean> = appSettingsRepository.getAppSettings()
+        .map { it.developerModeEnabled }
+        .stateIn(
+            scope = viewModelScope,
+            started = SharingStarted.WhileSubscribed(5000),
+            initialValue = false
+        )
+}

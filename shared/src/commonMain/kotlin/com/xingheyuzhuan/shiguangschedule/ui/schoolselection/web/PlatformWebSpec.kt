@@ -1,1 +1,56 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLnNjaG9vbHNlbGVjdGlvbi53ZWINCg0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5Db21wb3NhYmxlDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5Nb2RpZmllcg0KDQovKioNCiAqIOi3qOW5s+WPsOezu+e7n+i/lOWbnumUruWTjeW6lCAoQW5kcm9pZCDnq6/nu5HlrpogQmFja0hhbmRsZXLvvIxpT1MvRGVza3RvcCDnq6/kuLrnqbrlrp7njrApDQogKi8NCkBDb21wb3NhYmxlDQpleHBlY3QgZnVuIFBsYXRmb3JtQmFja0hhbmRsZXIoZW5hYmxlZDogQm9vbGVhbiwgb25CYWNrOiAoKSAtPiBVbml0KQ0KDQovKioNCiAqIOi3qOW5s+WPsCBXZWIg5o6n5Yi25Zmo5o6l5Y+j77yM5LuF5pq06Zyy57qv57K555qEIFVJIOWPiuiEmuacrOaJp+ihjOiDveWKmw0KICovDQppbnRlcmZhY2UgV2ViVmlld0NvbnRyb2xsZXIgew0KICAgIHZhbCBjdXJyZW50VXJsOiBTdHJpbmcNCiAgICBmdW4gcmVsb2FkKCkNCiAgICBmdW4gZ29CYWNrKCk6IEJvb2xlYW4NCiAgICBmdW4gY2FuR29CYWNrKCk6IEJvb2xlYW4NCiAgICBmdW4gc2V0RGV2VG9vbHNFbmFibGVkKGVuYWJsZWQ6IEJvb2xlYW4pDQoNCiAgICAvKioNCiAgICAgKiDmma7pgJrljZXlkJHmiafooYzohJrmnKwNCiAgICAgKi8NCiAgICBmdW4gZXhlY3V0ZVNjcmlwdChqc0NvZGU6IFN0cmluZykNCg0KICAgIC8qKg0KICAgICAqIOivhOS8sCBKUyDohJrmnKzlubbmlK/mjIHlvILmraXojrflj5bov5Tlm57lgLwNCiAgICAgKiBAcGFyYW0gc2NyaXB0IOW+heivhOS8sOeahCBKUyDku6PnoIENCiAgICAgKiBAcGFyYW0gY2FsbGJhY2sg5omn6KGM57uT5p6c5Zue6LCDDQogICAgICovDQogICAgZnVuIGV2YWx1YXRlSmF2YXNjcmlwdChzY3JpcHQ6IFN0cmluZywgY2FsbGJhY2s6ICgoU3RyaW5nPykgLT4gVW5pdCk/ID0gbnVsbCkNCn0NCg0KLyoqDQogKiDorrDkvY/lubbov5Tlm57ot6jlubPlj7AgV2ViVmlld0NvbnRyb2xsZXIg5a6e5L6LDQogKi8NCkBDb21wb3NhYmxlDQpleHBlY3QgZnVuIHJlbWVtYmVyV2ViVmlld0NvbnRyb2xsZXIoKTogV2ViVmlld0NvbnRyb2xsZXINCg0KLyoqDQogKiDot6jlubPlj7AgTmF0aXZlIFdlYlZpZXcg5riy5p+T57uE5Lu2DQogKi8NCkBDb21wb3NhYmxlDQpleHBlY3QgZnVuIFBsYXRmb3JtV2ViVmlldygNCiAgICBtb2RpZmllcjogTW9kaWZpZXIgPSBNb2RpZmllciwNCiAgICB1cmw6IFN0cmluZywNCiAgICBpc0Rlc2t0b3BNb2RlOiBCb29sZWFuLA0KICAgIGlzRGV2VG9vbHNFbmFibGVkOiBCb29sZWFuLA0KICAgIGNvbnRyb2xsZXI6IFdlYlZpZXdDb250cm9sbGVyLA0KICAgIGJyaWRnZUhhbmRsZXI6IFdlYkJyaWRnZUhhbmRsZXIsDQogICAgb25Qcm9ncmVzc0NoYW5nZTogKEZsb2F0KSAtPiBVbml0LA0KICAgIG9uVGl0bGVDaGFuZ2U6IChTdHJpbmcpIC0+IFVuaXQsDQogICAgb25OYXZpZ2F0ZVRvU2NoZWR1bGU6ICgpIC0+IFVuaXQsDQogICAgb25Tc2xFcnJvcjogKGhvc3Q6IFN0cmluZykgLT4gVW5pdCA9IHt9DQopDQo=
+package com.xingheyuzhuan.shiguangschedule.ui.schoolselection.web
+
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Modifier
+
+/**
+ * 跨平台系统返回键响应 (Android 端绑定 BackHandler，iOS/Desktop 端为空实现)
+ */
+@Composable
+expect fun PlatformBackHandler(enabled: Boolean, onBack: () -> Unit)
+
+/**
+ * 跨平台 Web 控制器接口，仅暴露纯粹的 UI 及脚本执行能力
+ */
+interface WebViewController {
+    val currentUrl: String
+    fun reload()
+    fun goBack(): Boolean
+    fun canGoBack(): Boolean
+    fun setDevToolsEnabled(enabled: Boolean)
+
+    /**
+     * 普通单向执行脚本
+     */
+    fun executeScript(jsCode: String)
+
+    /**
+     * 评估 JS 脚本并支持异步获取返回值
+     * @param script 待评估的 JS 代码
+     * @param callback 执行结果回调
+     */
+    fun evaluateJavascript(script: String, callback: ((String?) -> Unit)? = null)
+}
+
+/**
+ * 记住并返回跨平台 WebViewController 实例
+ */
+@Composable
+expect fun rememberWebViewController(): WebViewController
+
+/**
+ * 跨平台 Native WebView 渲染组件
+ */
+@Composable
+expect fun PlatformWebView(
+    modifier: Modifier = Modifier,
+    url: String,
+    isDesktopMode: Boolean,
+    isDevToolsEnabled: Boolean,
+    controller: WebViewController,
+    bridgeHandler: WebBridgeHandler,
+    onProgressChange: (Float) -> Unit,
+    onTitleChange: (String) -> Unit,
+    onNavigateToSchedule: () -> Unit,
+    onSslError: (host: String) -> Unit = {}
+)

@@ -1,1 +1,123 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnRvb2wNCg0KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5Db3JvdXRpbmVTY29wZQ0KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5EaXNwYXRjaGVycw0KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5JTw0KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5sYXVuY2gNCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMud2l0aENvbnRleHQNCmltcG9ydCBva2lvLkZpbGVTeXN0ZW0NCmltcG9ydCBva2lvLlBhdGgNCmltcG9ydCBva2lvLlBhdGguQ29tcGFuaW9uLnRvUGF0aA0KaW1wb3J0IG9raW8uYnVmZmVyDQppbXBvcnQgb2tpby5vcGVuWmlwDQppbXBvcnQgb2tpby51c2UNCmltcG9ydCBvcmcuamV0YnJhaW5zLmNvbXBvc2UucmVzb3VyY2VzLkV4cGVyaW1lbnRhbFJlc291cmNlQXBpDQppbXBvcnQgb3JnLmtvaW4uY29yZS5hbm5vdGF0aW9uLk5hbWVkDQppbXBvcnQgb3JnLmtvaW4uY29yZS5hbm5vdGF0aW9uLlNpbmdsZQ0KaW1wb3J0IHNoaWd1YW5nc2NoZWR1bGUuc2hhcmVkLmdlbmVyYXRlZC5yZXNvdXJjZXMuUmVzDQoNCi8qKg0KICog6LWE5rqQ5LiO57yT5a2Y5Yid5aeL5YyW566h55CG5Zmo44CCDQogKg0KICog6LSf6LSj5bqU55So5ZCv5Yqo5pe255qE6Z2Z5oCB56a757q/6LWE5rqQ6Kej5Y6L5qCh6aqM77yM5Lul5Y+K6L+H5pyf55qE5YiG5Lqr5LiO5LiL6L295Li05pe257yT5a2Y5riF55CG44CCDQogKi8NCkBTdXBwcmVzcygidW51c2VkIikNCkBTaW5nbGUoY3JlYXRlZEF0U3RhcnQgPSB0cnVlKQ0KY2xhc3MgUmVzb3VyY2VJbml0aWFsaXplck1hbmFnZXIoDQogICAgcHJpdmF0ZSB2YWwgZmlsZVN5c3RlbTogRmlsZVN5c3RlbSwNCiAgICBATmFtZWQoIkZpbGVzRGlyIikgcHJpdmF0ZSB2YWwgZmlsZXNEaXI6IFBhdGgsDQogICAgQE5hbWVkKCJDYWNoZURpciIpIHByaXZhdGUgdmFsIGNhY2hlRGlyOiBQYXRoDQopIHsNCiAgICBwcml2YXRlIHZhbCB0YXJnZXRSZXBvRGlyOiBQYXRoID0gZmlsZXNEaXIgLyAicmVwbyINCiAgICBwcml2YXRlIHZhbCBzaGFyZVRlbXBEaXI6IFBhdGggPSBjYWNoZURpciAvICJzaGFyZV90ZW1wIg0KDQogICAgaW5pdCB7DQogICAgICAgIENvcm91dGluZVNjb3BlKERpc3BhdGNoZXJzLklPKS5sYXVuY2ggew0KICAgICAgICAgICAgaW5pdGlhbGl6ZU9mZmxpbmVSZXBvKCkNCiAgICAgICAgICAgIGNsZWFyVGVtcENhY2hlcygpDQogICAgICAgIH0NCiAgICB9DQoNCiAgICAvKioNCiAgICAgKiDmoKHpqozlubbop6PljovlhoXnva7nprvnur/pgILphY3ku5PlupPjgIINCiAgICAgKg0KICAgICAqIEBwYXJhbSBmb3JjZU92ZXJ3cml0ZSDmmK/lkKblvLrliLbmuIXpmaTlubbph43mlrDop6Pljovopobnm5bnjrDmnInmnKzlnLDku5PlupMNCiAgICAgKi8NCiAgICBAT3B0SW4oRXhwZXJpbWVudGFsUmVzb3VyY2VBcGk6OmNsYXNzKQ0KICAgIHN1c3BlbmQgZnVuIGluaXRpYWxpemVPZmZsaW5lUmVwbyhmb3JjZU92ZXJ3cml0ZTogQm9vbGVhbiA9IGZhbHNlKTogUmVzdWx0PFVuaXQ+ID0gd2l0aENvbnRleHQoRGlzcGF0Y2hlcnMuSU8pIHsNCiAgICAgICAgcnVuQ2F0Y2hpbmcgew0KICAgICAgICAgICAgaWYgKCFmb3JjZU92ZXJ3cml0ZSAmJiBmaWxlU3lzdGVtLmV4aXN0cyh0YXJnZXRSZXBvRGlyIC8gImluZGV4IikpIHsNCiAgICAgICAgICAgICAgICByZXR1cm5AcnVuQ2F0Y2hpbmcNCiAgICAgICAgICAgIH0NCg0KICAgICAgICAgICAgdmFsIHppcEJ5dGVzID0gUmVzLnJlYWRCeXRlcygiZmlsZXMvb2ZmbGluZV9zY2hvb2xzLnppcCIpDQogICAgICAgICAgICB2YWwgdGVtcFppcEZpbGUgPSBmaWxlc0RpciAvICJ0ZW1wX29mZmxpbmVfc2Nob29scy56aXAiDQoNCiAgICAgICAgICAgIGZpbGVTeXN0ZW0ud3JpdGUodGVtcFppcEZpbGUpIHsNCiAgICAgICAgICAgICAgICB3cml0ZSh6aXBCeXRlcykNCiAgICAgICAgICAgIH0NCg0KICAgICAgICAgICAgdHJ5IHsNCiAgICAgICAgICAgICAgICB2YWwgemlwRmlsZVN5c3RlbSA9IGZpbGVTeXN0ZW0ub3BlblppcCh0ZW1wWmlwRmlsZSkNCg0KICAgICAgICAgICAgICAgIGlmIChmaWxlU3lzdGVtLmV4aXN0cyh0YXJnZXRSZXBvRGlyKSkgew0KICAgICAgICAgICAgICAgICAgICBmaWxlU3lzdGVtLmRlbGV0ZVJlY3Vyc2l2ZWx5KHRhcmdldFJlcG9EaXIpDQogICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgICAgIGZpbGVTeXN0ZW0uY3JlYXRlRGlyZWN0b3JpZXModGFyZ2V0UmVwb0RpcikNCg0KICAgICAgICAgICAgICAgIHVuemlwRGlyZWN0b3J5KHppcEZpbGVTeXN0ZW0sICIvIi50b1BhdGgoKSwgdGFyZ2V0UmVwb0RpcikNCiAgICAgICAgICAgIH0gZmluYWxseSB7DQogICAgICAgICAgICAgICAgZmlsZVN5c3RlbS5kZWxldGUodGVtcFppcEZpbGUpDQogICAgICAgICAgICB9DQogICAgICAgIH0NCiAgICB9DQoNCiAgICAvKioNCiAgICAgKiDmuIXnkIblupTnlKjnlJ/miJDnmoTkuLTml7bmlofku7bkuI7ov4fmnJ/nvJPlrZjnm67lvZXjgIINCiAgICAgKi8NCiAgICBzdXNwZW5kIGZ1biBjbGVhclRlbXBDYWNoZXMoKTogUmVzdWx0PFVuaXQ+ID0gd2l0aENvbnRleHQoRGlzcGF0Y2hlcnMuSU8pIHsNCiAgICAgICAgcnVuQ2F0Y2hpbmcgew0KICAgICAgICAgICAgaWYgKGZpbGVTeXN0ZW0uZXhpc3RzKHNoYXJlVGVtcERpcikpIHsNCiAgICAgICAgICAgICAgICBmaWxlU3lzdGVtLmRlbGV0ZVJlY3Vyc2l2ZWx5KHNoYXJlVGVtcERpcikNCiAgICAgICAgICAgIH0NCg0KICAgICAgICAgICAgdmFsIHRlbXBTY2hvb2xzUmVwbyA9IGNhY2hlRGlyIC8gInRlbXBfc2Nob29sc19yZXBvIg0KICAgICAgICAgICAgdmFsIHRlbXBJbmRleFJlcG8gPSBjYWNoZURpciAvICJ0ZW1wX2luZGV4X3JlcG8iDQogICAgICAgICAgICBpZiAoZmlsZVN5c3RlbS5leGlzdHModGVtcFNjaG9vbHNSZXBvKSkgZmlsZVN5c3RlbS5kZWxldGVSZWN1cnNpdmVseSh0ZW1wU2Nob29sc1JlcG8pDQogICAgICAgICAgICBpZiAoZmlsZVN5c3RlbS5leGlzdHModGVtcEluZGV4UmVwbykpIGZpbGVTeXN0ZW0uZGVsZXRlUmVjdXJzaXZlbHkodGVtcEluZGV4UmVwbykNCiAgICAgICAgfQ0KICAgIH0NCg0KICAgIC8qKg0KICAgICAqIOmAkuW9kuino+WOiyBaaXAg6Jma5ouf5paH5Lu257O757uf5Lit55qE55uu5b2V5LiO5paH5Lu244CCDQogICAgICovDQogICAgcHJpdmF0ZSBmdW4gdW56aXBEaXJlY3RvcnkoDQogICAgICAgIHppcEZpbGVTeXN0ZW06IEZpbGVTeXN0ZW0sDQogICAgICAgIGN1cnJlbnRaaXBQYXRoOiBQYXRoLA0KICAgICAgICB0YXJnZXREaXI6IFBhdGgNCiAgICApIHsNCiAgICAgICAgdmFsIGVudHJpZXMgPSB6aXBGaWxlU3lzdGVtLmxpc3QoY3VycmVudFppcFBhdGgpDQogICAgICAgIGZvciAoZW50cnkgaW4gZW50cmllcykgew0KICAgICAgICAgICAgdmFsIGRlc3RpbmF0aW9uUGF0aCA9IHRhcmdldERpciAvIGVudHJ5Lm5hbWUNCg0KICAgICAgICAgICAgaWYgKCFkZXN0aW5hdGlvblBhdGgudG9TdHJpbmcoKS5zdGFydHNXaXRoKHRhcmdldERpci50b1N0cmluZygpKSkgew0KICAgICAgICAgICAgICAgIHRocm93IElsbGVnYWxBcmd1bWVudEV4Y2VwdGlvbigiSWxsZWdhbCB6aXAgcGF0aDogJHtlbnRyeS5uYW1lfSIpDQogICAgICAgICAgICB9DQoNCiAgICAgICAgICAgIHZhbCBtZXRhZGF0YSA9IHppcEZpbGVTeXN0ZW0ubWV0YWRhdGEoZW50cnkpDQoNCiAgICAgICAgICAgIGlmIChtZXRhZGF0YS5pc0RpcmVjdG9yeSkgew0KICAgICAgICAgICAgICAgIGZpbGVTeXN0ZW0uY3JlYXRlRGlyZWN0b3JpZXMoZGVzdGluYXRpb25QYXRoKQ0KICAgICAgICAgICAgICAgIHVuemlwRGlyZWN0b3J5KHppcEZpbGVTeXN0ZW0sIGVudHJ5LCBkZXN0aW5hdGlvblBhdGgpDQogICAgICAgICAgICB9IGVsc2Ugew0KICAgICAgICAgICAgICAgIGRlc3RpbmF0aW9uUGF0aC5wYXJlbnQ/LmxldCB7IGZpbGVTeXN0ZW0uY3JlYXRlRGlyZWN0b3JpZXMoaXQpIH0NCg0KICAgICAgICAgICAgICAgIHppcEZpbGVTeXN0ZW0uc291cmNlKGVudHJ5KS51c2UgeyBzb3VyY2UgLT4NCiAgICAgICAgICAgICAgICAgICAgZmlsZVN5c3RlbS5zaW5rKGRlc3RpbmF0aW9uUGF0aCkuYnVmZmVyKCkudXNlIHsgc2luayAtPg0KICAgICAgICAgICAgICAgICAgICAgICAgc2luay53cml0ZUFsbChzb3VyY2UpDQogICAgICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICB9DQogICAgICAgIH0NCiAgICB9DQp9
+package com.xingheyuzhuan.shiguangschedule.tool
+
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.IO
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
+import okio.FileSystem
+import okio.Path
+import okio.Path.Companion.toPath
+import okio.buffer
+import okio.openZip
+import okio.use
+import org.jetbrains.compose.resources.ExperimentalResourceApi
+import org.koin.core.annotation.Named
+import org.koin.core.annotation.Single
+import shiguangschedule.shared.generated.resources.Res
+
+/**
+ * 资源与缓存初始化管理器。
+ *
+ * 负责应用启动时的静态离线资源解压校验，以及过期的分享与下载临时缓存清理。
+ */
+@Suppress("unused")
+@Single(createdAtStart = true)
+class ResourceInitializerManager(
+    private val fileSystem: FileSystem,
+    @Named("FilesDir") private val filesDir: Path,
+    @Named("CacheDir") private val cacheDir: Path
+) {
+    private val targetRepoDir: Path = filesDir / "repo"
+    private val shareTempDir: Path = cacheDir / "share_temp"
+
+    init {
+        CoroutineScope(Dispatchers.IO).launch {
+            initializeOfflineRepo()
+            clearTempCaches()
+        }
+    }
+
+    /**
+     * 校验并解压内置离线适配仓库。
+     *
+     * @param forceOverwrite 是否强制清除并重新解压覆盖现有本地仓库
+     */
+    @OptIn(ExperimentalResourceApi::class)
+    suspend fun initializeOfflineRepo(forceOverwrite: Boolean = false): Result<Unit> = withContext(Dispatchers.IO) {
+        runCatching {
+            if (!forceOverwrite && fileSystem.exists(targetRepoDir / "index")) {
+                return@runCatching
+            }
+
+            val zipBytes = Res.readBytes("files/offline_schools.zip")
+            val tempZipFile = filesDir / "temp_offline_schools.zip"
+
+            fileSystem.write(tempZipFile) {
+                write(zipBytes)
+            }
+
+            try {
+                val zipFileSystem = fileSystem.openZip(tempZipFile)
+
+                if (fileSystem.exists(targetRepoDir)) {
+                    fileSystem.deleteRecursively(targetRepoDir)
+                }
+                fileSystem.createDirectories(targetRepoDir)
+
+                unzipDirectory(zipFileSystem, "/".toPath(), targetRepoDir)
+            } finally {
+                fileSystem.delete(tempZipFile)
+            }
+        }
+    }
+
+    /**
+     * 清理应用生成的临时文件与过期缓存目录。
+     */
+    suspend fun clearTempCaches(): Result<Unit> = withContext(Dispatchers.IO) {
+        runCatching {
+            if (fileSystem.exists(shareTempDir)) {
+                fileSystem.deleteRecursively(shareTempDir)
+            }
+
+            val tempSchoolsRepo = cacheDir / "temp_schools_repo"
+            val tempIndexRepo = cacheDir / "temp_index_repo"
+            if (fileSystem.exists(tempSchoolsRepo)) fileSystem.deleteRecursively(tempSchoolsRepo)
+            if (fileSystem.exists(tempIndexRepo)) fileSystem.deleteRecursively(tempIndexRepo)
+        }
+    }
+
+    /**
+     * 递归解压 Zip 虚拟文件系统中的目录与文件。
+     */
+    private fun unzipDirectory(
+        zipFileSystem: FileSystem,
+        currentZipPath: Path,
+        targetDir: Path
+    ) {
+        val entries = zipFileSystem.list(currentZipPath)
+        for (entry in entries) {
+            val destinationPath = targetDir / entry.name
+
+            if (!destinationPath.toString().startsWith(targetDir.toString())) {
+                throw IllegalArgumentException("Illegal zip path: ${entry.name}")
+            }
+
+            val metadata = zipFileSystem.metadata(entry)
+
+            if (metadata.isDirectory) {
+                fileSystem.createDirectories(destinationPath)
+                unzipDirectory(zipFileSystem, entry, destinationPath)
+            } else {
+                destinationPath.parent?.let { fileSystem.createDirectories(it) }
+
+                zipFileSystem.source(entry).use { source ->
+                    fileSystem.sink(destinationPath).buffer().use { sink ->
+                        sink.writeAll(source)
+                    }
+                }
+            }
+        }
+    }
+}

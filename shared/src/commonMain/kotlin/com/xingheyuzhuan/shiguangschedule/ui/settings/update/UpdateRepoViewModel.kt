@@ -1,1 +1,192 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLnNldHRpbmdzLnVwZGF0ZQ0KDQppbXBvcnQgYW5kcm9pZHgubGlmZWN5Y2xlLlZpZXdNb2RlbA0KaW1wb3J0IGFuZHJvaWR4LmxpZmVjeWNsZS52aWV3TW9kZWxTY29wZQ0KaW1wb3J0IGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUuZGF0YS5tb2RlbC5SZXBvVHlwZQ0KaW1wb3J0IGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUuZGF0YS5tb2RlbC5SZXBvc2l0b3J5SW5mbw0KaW1wb3J0IGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUuZGF0YS5yZXBvc2l0b3J5LkFwcFNldHRpbmdzUmVwb3NpdG9yeQ0KaW1wb3J0IGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUuZGF0YS5yZXBvc2l0b3J5LkdpdFJlcG9zaXRvcnlJbXBsDQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS5kYXRhLnJlcG9zaXRvcnkuU2Nob29sUmVwb3NpdG9yeQ0KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5EaXNwYXRjaGVycw0KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93Lk11dGFibGVTdGF0ZUZsb3cNCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5TdGF0ZUZsb3cNCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5hc1N0YXRlRmxvdw0KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LnVwZGF0ZQ0KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5sYXVuY2gNCmltcG9ydCBrb3RsaW54LnNlcmlhbGl6YXRpb24uanNvbi5Kc29uDQppbXBvcnQgb3JnLmtvaW4uY29yZS5hbm5vdGF0aW9uLktvaW5WaWV3TW9kZWwNCmltcG9ydCBzaGlndWFuZ3NjaGVkdWxlLnNoYXJlZC5nZW5lcmF0ZWQucmVzb3VyY2VzLlJlcw0KDQpAS29pblZpZXdNb2RlbA0Kb3BlbiBjbGFzcyBVcGRhdGVSZXBvVmlld01vZGVsKA0KICAgIHByaXZhdGUgdmFsIGdpdFJlcG9zaXRvcnk6IEdpdFJlcG9zaXRvcnlJbXBsLA0KICAgIHByaXZhdGUgdmFsIGFwcFNldHRpbmdzUmVwb3NpdG9yeTogQXBwU2V0dGluZ3NSZXBvc2l0b3J5LA0KICAgIHByaXZhdGUgdmFsIHNjaG9vbFJlcG9zaXRvcnk6IFNjaG9vbFJlcG9zaXRvcnkNCikgOiBWaWV3TW9kZWwoKSB7DQoNCiAgICAvLyBVSeeKtuaAge+8jOWMheWQq+WPr+S+m+mAieaLqeeahOS7k+W6k+WIl+ihqOOAgeW9k+WJjemAieaLqeeahOS7k+W6k+WSjOaXpeW/lw0KICAgIGRhdGEgY2xhc3MgVXBkYXRlUmVwb1N0YXRlKA0KICAgICAgICB2YWwgcmVwb0xpc3Q6IExpc3Q8UmVwb3NpdG9yeUluZm8+ID0gZW1wdHlMaXN0KCksDQogICAgICAgIHZhbCBzZWxlY3RlZFJlcG86IFJlcG9zaXRvcnlJbmZvPyA9IG51bGwsDQogICAgICAgIHZhbCBsb2dzOiBTdHJpbmcgPSAiIiwNCiAgICAgICAgdmFsIGlzVXBkYXRpbmc6IEJvb2xlYW4gPSBmYWxzZSwNCg0KICAgICAgICAvLyBVUkwg5ZKMIEJyYW5jaCDnmoTnvJbovpHnirbmgIENCiAgICAgICAgdmFsIGN1cnJlbnRFZGl0YWJsZVVybDogU3RyaW5nID0gIiIsDQogICAgICAgIHZhbCBjdXJyZW50RWRpdGFibGVCcmFuY2g6IFN0cmluZyA9ICIiLA0KDQogICAgICAgIC8vIOWHreivgeeahOe8lui+keeKtuaAgQ0KICAgICAgICB2YWwgY3VycmVudEVkaXRhYmxlVXNlcm5hbWU6IFN0cmluZyA9ICIiLA0KICAgICAgICB2YWwgY3VycmVudEVkaXRhYmxlUGFzc3dvcmQ6IFN0cmluZyA9ICIiLCAvLyDlr4bnoIHmiJYgVG9rZW4gVmFsdWUNCg0KICAgICAgICB2YWwgaXNEZXZlbG9wZXJNb2RlRW5hYmxlZDogQm9vbGVhbiA9IGZhbHNlDQogICAgKQ0KDQogICAgcHJpdmF0ZSB2YWwgX3VpU3RhdGUgPSBNdXRhYmxlU3RhdGVGbG93KFVwZGF0ZVJlcG9TdGF0ZSgpKQ0KICAgIHZhbCB1aVN0YXRlOiBTdGF0ZUZsb3c8VXBkYXRlUmVwb1N0YXRlPiA9IF91aVN0YXRlLmFzU3RhdGVGbG93KCkNCg0KICAgIGluaXQgew0KICAgICAgICBvYnNlcnZlRGV2ZWxvcGVyTW9kZSgpDQogICAgICAgIGxvYWRSZXBvc2l0b3JpZXMoKQ0KICAgIH0NCg0KICAgIHByaXZhdGUgZnVuIG9ic2VydmVEZXZlbG9wZXJNb2RlKCkgew0KICAgICAgICB2aWV3TW9kZWxTY29wZS5sYXVuY2ggew0KICAgICAgICAgICAgYXBwU2V0dGluZ3NSZXBvc2l0b3J5LmdldEFwcFNldHRpbmdzKCkuY29sbGVjdCB7IHNldHRpbmdzIC0+DQogICAgICAgICAgICAgICAgX3VpU3RhdGUudXBkYXRlIHsNCiAgICAgICAgICAgICAgICAgICAgaXQuY29weShpc0RldmVsb3Blck1vZGVFbmFibGVkID0gc2V0dGluZ3MuZGV2ZWxvcGVyTW9kZUVuYWJsZWQpDQogICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgfQ0KICAgICAgICB9DQogICAgfQ0KDQogICAgLy8g5LuOSlNPTuaWh+S7tuWKoOi9veS7k+W6k+WIl+ihqA0KICAgIHByaXZhdGUgZnVuIGxvYWRSZXBvc2l0b3JpZXMoKSB7DQogICAgICAgIHZpZXdNb2RlbFNjb3BlLmxhdW5jaChEaXNwYXRjaGVycy5EZWZhdWx0KSB7DQogICAgICAgICAgICB0cnkgew0KICAgICAgICAgICAgICAgIHZhbCBqc29uQnl0ZXMgPSBSZXMucmVhZEJ5dGVzKCJmaWxlcy9naXRfcmVwb3MuanNvbiIpDQogICAgICAgICAgICAgICAgdmFsIGpzb25TdHJpbmcgPSBqc29uQnl0ZXMuZGVjb2RlVG9TdHJpbmcoKQ0KICAgICAgICAgICAgICAgIHZhbCByZXBvcyA9IEpzb24uZGVjb2RlRnJvbVN0cmluZzxMaXN0PFJlcG9zaXRvcnlJbmZvPj4oanNvblN0cmluZykNCiAgICAgICAgICAgICAgICB2YWwgZGVmYXVsdFJlcG8gPSByZXBvcy5maXJzdE9yTnVsbCgpIC8vIOm7mOiupOmAieS4reeahOS7k+W6kw0KDQogICAgICAgICAgICAgICAgLy8g6L6F5Yqp5Ye95pWw77yM5a6J5YWo5Zyw5LuOIGNyZWRlbnRpYWxzIG1hcCDkuK3mj5Dlj5blgLwNCiAgICAgICAgICAgICAgICBmdW4gZ2V0Q3JlZGVudGlhbFZhbHVlKGtleTogU3RyaW5nKTogU3RyaW5nID0gZGVmYXVsdFJlcG8/LmNyZWRlbnRpYWxzPy5nZXQoa2V5KSA/OiAiIg0KDQogICAgICAgICAgICAgICAgX3VpU3RhdGUudXBkYXRlIHsgY3VycmVudFN0YXRlIC0+DQogICAgICAgICAgICAgICAgICAgIGN1cnJlbnRTdGF0ZS5jb3B5KA0KICAgICAgICAgICAgICAgICAgICAgICAgcmVwb0xpc3QgPSByZXBvcywNCiAgICAgICAgICAgICAgICAgICAgICAgIHNlbGVjdGVkUmVwbyA9IGRlZmF1bHRSZXBvLA0KICAgICAgICAgICAgICAgICAgICAgICAgY3VycmVudEVkaXRhYmxlVXJsID0gZGVmYXVsdFJlcG8/LnVybCA/OiAiIiwNCiAgICAgICAgICAgICAgICAgICAgICAgIGN1cnJlbnRFZGl0YWJsZUJyYW5jaCA9IGRlZmF1bHRSZXBvPy5icmFuY2ggPzogIiIsDQogICAgICAgICAgICAgICAgICAgICAgICBjdXJyZW50RWRpdGFibGVVc2VybmFtZSA9IGdldENyZWRlbnRpYWxWYWx1ZSgidXNlcm5hbWUiKSwNCiAgICAgICAgICAgICAgICAgICAgICAgIGN1cnJlbnRFZGl0YWJsZVBhc3N3b3JkID0gZ2V0Q3JlZGVudGlhbFZhbHVlKCJwYXNzd29yZCIpDQogICAgICAgICAgICAgICAgICAgICkNCiAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICB9IGNhdGNoIChlOiBFeGNlcHRpb24pIHsNCiAgICAgICAgICAgICAgICBfdWlTdGF0ZS51cGRhdGUgeyBjdXJyZW50U3RhdGUgLT4NCiAgICAgICAgICAgICAgICAgICAgY3VycmVudFN0YXRlLmNvcHkobG9ncyA9ICLplJnor6/vvJrliqDovb3ku5PlupPliJfooajlpLHotKXjgIJcbiR7ZS5tZXNzYWdlfSIpDQogICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgfQ0KICAgICAgICB9DQogICAgfQ0KDQogICAgLy8g5pu05paw5b2T5YmN6YCJ5oup55qE5LuT5bqTDQogICAgZnVuIHNlbGVjdFJlcG9zaXRvcnkocmVwbzogUmVwb3NpdG9yeUluZm8pIHsNCiAgICAgICAgZnVuIGdldENyZWRlbnRpYWxWYWx1ZShrZXk6IFN0cmluZyk6IFN0cmluZyA9IHJlcG8uY3JlZGVudGlhbHM/LmdldChrZXkpID86ICIiDQoNCiAgICAgICAgX3VpU3RhdGUudXBkYXRlIHsgY3VycmVudFN0YXRlIC0+DQogICAgICAgICAgICBjdXJyZW50U3RhdGUuY29weSgNCiAgICAgICAgICAgICAgICBzZWxlY3RlZFJlcG8gPSByZXBvLA0KICAgICAgICAgICAgICAgIGN1cnJlbnRFZGl0YWJsZVVybCA9IHJlcG8udXJsLA0KICAgICAgICAgICAgICAgIGN1cnJlbnRFZGl0YWJsZUJyYW5jaCA9IHJlcG8uYnJhbmNoLA0KICAgICAgICAgICAgICAgIGN1cnJlbnRFZGl0YWJsZVVzZXJuYW1lID0gZ2V0Q3JlZGVudGlhbFZhbHVlKCJ1c2VybmFtZSIpLA0KICAgICAgICAgICAgICAgIGN1cnJlbnRFZGl0YWJsZVBhc3N3b3JkID0gZ2V0Q3JlZGVudGlhbFZhbHVlKCJwYXNzd29yZCIpDQogICAgICAgICAgICApDQogICAgICAgIH0NCiAgICB9DQoNCiAgICAvLyDmm7TmlrDlvZPliY3nvJbovpHnmoQgVVJMDQogICAgZnVuIHVwZGF0ZUN1cnJlbnRVcmwodXJsOiBTdHJpbmcpIHsNCiAgICAgICAgX3VpU3RhdGUudXBkYXRlIHsgaXQuY29weShjdXJyZW50RWRpdGFibGVVcmwgPSB1cmwpIH0NCiAgICB9DQoNCiAgICAvLyDmm7TmlrDlvZPliY3nvJbovpHnmoQgQnJhbmNoDQogICAgZnVuIHVwZGF0ZUN1cnJlbnRCcmFuY2goYnJhbmNoOiBTdHJpbmcpIHsNCiAgICAgICAgX3VpU3RhdGUudXBkYXRlIHsgaXQuY29weShjdXJyZW50RWRpdGFibGVCcmFuY2ggPSBicmFuY2gpIH0NCiAgICB9DQoNCiAgICAvLyDmm7TmlrDlvZPliY3nvJbovpHnmoQgVXNlcm5hbWUvVG9rZW4gS2V5DQogICAgZnVuIHVwZGF0ZUN1cnJlbnRVc2VybmFtZSh1c2VybmFtZTogU3RyaW5nKSB7DQogICAgICAgIF91aVN0YXRlLnVwZGF0ZSB7IGl0LmNvcHkoY3VycmVudEVkaXRhYmxlVXNlcm5hbWUgPSB1c2VybmFtZSkgfQ0KICAgIH0NCg0KICAgIC8vIOabtOaWsOW9k+WJjee8lui+keeahCBQYXNzd29yZC9Ub2tlbiBWYWx1ZQ0KICAgIGZ1biB1cGRhdGVDdXJyZW50UGFzc3dvcmQocGFzc3dvcmQ6IFN0cmluZykgew0KICAgICAgICBfdWlTdGF0ZS51cGRhdGUgeyBpdC5jb3B5KGN1cnJlbnRFZGl0YWJsZVBhc3N3b3JkID0gcGFzc3dvcmQpIH0NCiAgICB9DQoNCiAgICAvLyDlvIDlp4vmm7TmlrDku5PlupMNCiAgICBmdW4gc3RhcnRVcGRhdGUoKSB7DQogICAgICAgIHZhbCBjdXJyZW50U3RhdGUgPSBfdWlTdGF0ZS52YWx1ZQ0KICAgICAgICB2YWwgb3JpZ2luYWxSZXBvID0gY3VycmVudFN0YXRlLnNlbGVjdGVkUmVwbyA/OiByZXR1cm4NCiAgICAgICAgaWYgKGN1cnJlbnRTdGF0ZS5pc1VwZGF0aW5nKSByZXR1cm4NCg0KICAgICAgICB2YWwgcmVwb1RvVXBkYXRlID0gaWYgKG9yaWdpbmFsUmVwby5lZGl0YWJsZSkgew0KICAgICAgICAgICAgdmFsIG5ld0NyZWRlbnRpYWxzID0gaWYgKG9yaWdpbmFsUmVwby5yZXBvVHlwZSA9PSBSZXBvVHlwZS5QUklWQVRFX1JFUE8pIHsNCiAgICAgICAgICAgICAgICBtYXBPZigNCiAgICAgICAgICAgICAgICAgICAgInVzZXJuYW1lIiB0byBjdXJyZW50U3RhdGUuY3VycmVudEVkaXRhYmxlVXNlcm5hbWUsDQogICAgICAgICAgICAgICAgICAgICJwYXNzd29yZCIgdG8gY3VycmVudFN0YXRlLmN1cnJlbnRFZGl0YWJsZVBhc3N3b3JkDQogICAgICAgICAgICAgICAgKQ0KICAgICAgICAgICAgfSBlbHNlIHsNCiAgICAgICAgICAgICAgICBudWxsDQogICAgICAgICAgICB9DQoNCiAgICAgICAgICAgIG9yaWdpbmFsUmVwby5jb3B5KA0KICAgICAgICAgICAgICAgIHVybCA9IGN1cnJlbnRTdGF0ZS5jdXJyZW50RWRpdGFibGVVcmwsDQogICAgICAgICAgICAgICAgYnJhbmNoID0gY3VycmVudFN0YXRlLmN1cnJlbnRFZGl0YWJsZUJyYW5jaCwNCiAgICAgICAgICAgICAgICBjcmVkZW50aWFscyA9IG5ld0NyZWRlbnRpYWxzDQogICAgICAgICAgICApDQogICAgICAgIH0gZWxzZSB7DQogICAgICAgICAgICBvcmlnaW5hbFJlcG8NCiAgICAgICAgfQ0KDQogICAgICAgIHZpZXdNb2RlbFNjb3BlLmxhdW5jaCB7DQogICAgICAgICAgICBfdWlTdGF0ZS51cGRhdGUgew0KICAgICAgICAgICAgICAgIGl0LmNvcHkoDQogICAgICAgICAgICAgICAgICAgIGlzVXBkYXRpbmcgPSB0cnVlLA0KICAgICAgICAgICAgICAgICAgICBsb2dzID0gIiINCiAgICAgICAgICAgICAgICApDQogICAgICAgICAgICB9DQoNCiAgICAgICAgICAgIGdpdFJlcG9zaXRvcnkudXBkYXRlUmVwb3NpdG9yeShyZXBvVG9VcGRhdGUpIHsgbG9nIC0+DQogICAgICAgICAgICAgICAgX3VpU3RhdGUudXBkYXRlIHsgc3RhdGUgLT4NCiAgICAgICAgICAgICAgICAgICAgdmFsIGN1cnJlbnRMb2dzID0gc3RhdGUubG9ncw0KDQogICAgICAgICAgICAgICAgICAgIHZhbCBuZXdMb2dzID0gaWYgKGxvZy5zdGFydHNXaXRoKCJcciIpKSB7DQogICAgICAgICAgICAgICAgICAgICAgICB2YWwgY2xlYW5Mb2cgPSBsb2cucmVtb3ZlUHJlZml4KCJcciIpDQogICAgICAgICAgICAgICAgICAgICAgICB2YWwgbGFzdE5ld2xpbmVJbmRleCA9IGN1cnJlbnRMb2dzLmxhc3RJbmRleE9mKCdcbicpDQogICAgICAgICAgICAgICAgICAgICAgICBpZiAobGFzdE5ld2xpbmVJbmRleCAhPSAtMSkgew0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIGN1cnJlbnRMb2dzLnN1YnN0cmluZygwLCBsYXN0TmV3bGluZUluZGV4ICsgMSkgKyBjbGVhbkxvZw0KICAgICAgICAgICAgICAgICAgICAgICAgfSBlbHNlIHsNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBjbGVhbkxvZw0KICAgICAgICAgICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgICAgICAgICB9IGVsc2Ugew0KICAgICAgICAgICAgICAgICAgICAgICAgaWYgKGN1cnJlbnRMb2dzLmlzRW1wdHkoKSkgew0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIGxvZw0KICAgICAgICAgICAgICAgICAgICAgICAgfSBlbHNlIGlmIChjdXJyZW50TG9ncy5lbmRzV2l0aCgiXG4iKSkgew0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIGN1cnJlbnRMb2dzICsgbG9nDQogICAgICAgICAgICAgICAgICAgICAgICB9IGVsc2Ugew0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICIkY3VycmVudExvZ3NcbiRsb2ciDQogICAgICAgICAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgICAgIH0NCg0KICAgICAgICAgICAgICAgICAgICBzdGF0ZS5jb3B5KGxvZ3MgPSBuZXdMb2dzKQ0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgIH0NCg0KICAgICAgICAgICAgc2Nob29sUmVwb3NpdG9yeS5yZWZyZXNoKCkNCg0KICAgICAgICAgICAgX3VpU3RhdGUudXBkYXRlIHsgaXQuY29weShpc1VwZGF0aW5nID0gZmFsc2UpIH0NCiAgICAgICAgfQ0KICAgIH0NCn0=
+package com.xingheyuzhuan.shiguangschedule.ui.settings.update
+
+import androidx.lifecycle.ViewModel
+import androidx.lifecycle.viewModelScope
+import com.xingheyuzhuan.shiguangschedule.data.model.RepoType
+import com.xingheyuzhuan.shiguangschedule.data.model.RepositoryInfo
+import com.xingheyuzhuan.shiguangschedule.data.repository.AppSettingsRepository
+import com.xingheyuzhuan.shiguangschedule.data.repository.GitRepositoryImpl
+import com.xingheyuzhuan.shiguangschedule.data.repository.SchoolRepository
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.flow.update
+import kotlinx.coroutines.launch
+import kotlinx.serialization.json.Json
+import org.koin.core.annotation.KoinViewModel
+import shiguangschedule.shared.generated.resources.Res
+
+@KoinViewModel
+open class UpdateRepoViewModel(
+    private val gitRepository: GitRepositoryImpl,
+    private val appSettingsRepository: AppSettingsRepository,
+    private val schoolRepository: SchoolRepository
+) : ViewModel() {
+
+    // UI状态，包含可供选择的仓库列表、当前选择的仓库和日志
+    data class UpdateRepoState(
+        val repoList: List<RepositoryInfo> = emptyList(),
+        val selectedRepo: RepositoryInfo? = null,
+        val logs: String = "",
+        val isUpdating: Boolean = false,
+
+        // URL 和 Branch 的编辑状态
+        val currentEditableUrl: String = "",
+        val currentEditableBranch: String = "",
+
+        // 凭证的编辑状态
+        val currentEditableUsername: String = "",
+        val currentEditablePassword: String = "", // 密码或 Token Value
+
+        val isDeveloperModeEnabled: Boolean = false
+    )
+
+    private val _uiState = MutableStateFlow(UpdateRepoState())
+    val uiState: StateFlow<UpdateRepoState> = _uiState.asStateFlow()
+
+    init {
+        observeDeveloperMode()
+        loadRepositories()
+    }
+
+    private fun observeDeveloperMode() {
+        viewModelScope.launch {
+            appSettingsRepository.getAppSettings().collect { settings ->
+                _uiState.update {
+                    it.copy(isDeveloperModeEnabled = settings.developerModeEnabled)
+                }
+            }
+        }
+    }
+
+    // 从JSON文件加载仓库列表
+    private fun loadRepositories() {
+        viewModelScope.launch(Dispatchers.Default) {
+            try {
+                val jsonBytes = Res.readBytes("files/git_repos.json")
+                val jsonString = jsonBytes.decodeToString()
+                val repos = Json.decodeFromString<List<RepositoryInfo>>(jsonString)
+                val defaultRepo = repos.firstOrNull() // 默认选中的仓库
+
+                // 辅助函数，安全地从 credentials map 中提取值
+                fun getCredentialValue(key: String): String = defaultRepo?.credentials?.get(key) ?: ""
+
+                _uiState.update { currentState ->
+                    currentState.copy(
+                        repoList = repos,
+                        selectedRepo = defaultRepo,
+                        currentEditableUrl = defaultRepo?.url ?: "",
+                        currentEditableBranch = defaultRepo?.branch ?: "",
+                        currentEditableUsername = getCredentialValue("username"),
+                        currentEditablePassword = getCredentialValue("password")
+                    )
+                }
+            } catch (e: Exception) {
+                _uiState.update { currentState ->
+                    currentState.copy(logs = "错误：加载仓库列表失败。\n${e.message}")
+                }
+            }
+        }
+    }
+
+    // 更新当前选择的仓库
+    fun selectRepository(repo: RepositoryInfo) {
+        fun getCredentialValue(key: String): String = repo.credentials?.get(key) ?: ""
+
+        _uiState.update { currentState ->
+            currentState.copy(
+                selectedRepo = repo,
+                currentEditableUrl = repo.url,
+                currentEditableBranch = repo.branch,
+                currentEditableUsername = getCredentialValue("username"),
+                currentEditablePassword = getCredentialValue("password")
+            )
+        }
+    }
+
+    // 更新当前编辑的 URL
+    fun updateCurrentUrl(url: String) {
+        _uiState.update { it.copy(currentEditableUrl = url) }
+    }
+
+    // 更新当前编辑的 Branch
+    fun updateCurrentBranch(branch: String) {
+        _uiState.update { it.copy(currentEditableBranch = branch) }
+    }
+
+    // 更新当前编辑的 Username/Token Key
+    fun updateCurrentUsername(username: String) {
+        _uiState.update { it.copy(currentEditableUsername = username) }
+    }
+
+    // 更新当前编辑的 Password/Token Value
+    fun updateCurrentPassword(password: String) {
+        _uiState.update { it.copy(currentEditablePassword = password) }
+    }
+
+    // 开始更新仓库
+    fun startUpdate() {
+        val currentState = _uiState.value
+        val originalRepo = currentState.selectedRepo ?: return
+        if (currentState.isUpdating) return
+
+        val repoToUpdate = if (originalRepo.editable) {
+            val newCredentials = if (originalRepo.repoType == RepoType.PRIVATE_REPO) {
+                mapOf(
+                    "username" to currentState.currentEditableUsername,
+                    "password" to currentState.currentEditablePassword
+                )
+            } else {
+                null
+            }
+
+            originalRepo.copy(
+                url = currentState.currentEditableUrl,
+                branch = currentState.currentEditableBranch,
+                credentials = newCredentials
+            )
+        } else {
+            originalRepo
+        }
+
+        viewModelScope.launch {
+            _uiState.update {
+                it.copy(
+                    isUpdating = true,
+                    logs = ""
+                )
+            }
+
+            gitRepository.updateRepository(repoToUpdate) { log ->
+                _uiState.update { state ->
+                    val currentLogs = state.logs
+
+                    val newLogs = if (log.startsWith("\r")) {
+                        val cleanLog = log.removePrefix("\r")
+                        val lastNewlineIndex = currentLogs.lastIndexOf('\n')
+                        if (lastNewlineIndex != -1) {
+                            currentLogs.substring(0, lastNewlineIndex + 1) + cleanLog
+                        } else {
+                            cleanLog
+                        }
+                    } else {
+                        if (currentLogs.isEmpty()) {
+                            log
+                        } else if (currentLogs.endsWith("\n")) {
+                            currentLogs + log
+                        } else {
+                            "$currentLogs\n$log"
+                        }
+                    }
+
+                    state.copy(logs = newLogs)
+                }
+            }
+
+            schoolRepository.refresh()
+
+            _uiState.update { it.copy(isUpdating = false) }
+        }
+    }
+}

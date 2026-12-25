@@ -1,1 +1,11 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEudXBkYXRlDQoNCi8qKg0KICog5bqU55So5YaF5pu05paw77ya5LiL6L29IEFQSyDlubbmi4notbfns7vnu5/lronoo4XlmajjgIINCiAqDQogKiDlronljZPnq6/nnJ/mraPlrp7njrDvvIzmoYzpnaIvaU9TIOi/lOWbniBmYWxzZe+8iOmCo+S4pOerr+acrOadpeS5n+S4jemcgOimge+8ieOAgg0KICovDQppbnRlcm5hbCBleHBlY3Qgc3VzcGVuZCBmdW4gZG93bmxvYWRBbmRJbnN0YWxsVXBkYXRlKA0KICAgIHVybDogU3RyaW5nLA0KICAgIG9uUHJvZ3Jlc3M6IChGbG9hdCkgLT4gVW5pdCA9IHt9LA0KKTogQm9vbGVhbg0K
+package com.xingheyuzhuan.shiguangschedule.data.update
+
+/**
+ * 应用内更新：下载 APK 并拉起系统安装器。
+ *
+ * 安卓端真正实现，桌面/iOS 返回 false（那两端本来也不需要）。
+ */
+internal expect suspend fun downloadAndInstallUpdate(
+    url: String,
+    onProgress: (Float) -> Unit = {},
+): Boolean

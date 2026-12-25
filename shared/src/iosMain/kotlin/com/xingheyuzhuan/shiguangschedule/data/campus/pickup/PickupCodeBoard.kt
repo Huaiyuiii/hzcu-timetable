@@ -1,1 +1,21 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEuY2FtcHVzLnBpY2t1cA0KDQovKiog5qGM6Z2iL+mdnuWuieWNk+W5s+WPsOWPquWcqOWGheWtmOmHjOS/neeVme+8jOmHjeWQr+WNs+a4heepuuOAgiAqLw0KaW50ZXJuYWwgYWN0dWFsIG9iamVjdCBQaWNrdXBDb2RlQm9hcmQgew0KDQogICAgcHJpdmF0ZSB2YWwgZW50cmllcyA9IG11dGFibGVMaXN0T2Y8UGlja3VwQ29kZT4oKQ0KDQogICAgYWN0dWFsIGZ1biByZWNlbnQobGltaXQ6IEludCk6IExpc3Q8UGlja3VwQ29kZT4gPQ0KICAgICAgICBlbnRyaWVzLnNvcnRlZEJ5RGVzY2VuZGluZyB7IGl0LmF0IH0udGFrZShsaW1pdC5jb2VyY2VBdExlYXN0KDEpKQ0KDQogICAgYWN0dWFsIGZ1biBwdXNoKGVudHJ5OiBQaWNrdXBDb2RlKSB7DQogICAgICAgIGlmIChlbnRyeS5jb2RlLmlzQmxhbmsoKSkgcmV0dXJuDQogICAgICAgIGVudHJpZXMucmVtb3ZlQWxsIHsgaXQuY29kZSA9PSBlbnRyeS5jb2RlIH0NCiAgICAgICAgZW50cmllcy5hZGQoMCwgZW50cnkpDQogICAgICAgIHdoaWxlIChlbnRyaWVzLnNpemUgPiAxMCkgZW50cmllcy5yZW1vdmVBdChlbnRyaWVzLmxhc3RJbmRleCkNCiAgICB9DQoNCiAgICBhY3R1YWwgZnVuIHJlbW92ZShjb2RlOiBTdHJpbmcpIHsgZW50cmllcy5yZW1vdmVBbGwgeyBpdC5jb2RlID09IGNvZGUudHJpbSgpIH0gfQ0KDQogICAgYWN0dWFsIGZ1biBjbGVhcigpID0gZW50cmllcy5jbGVhcigpDQp9DQo=
+package com.xingheyuzhuan.shiguangschedule.data.campus.pickup
+
+/** 桌面/非安卓平台只在内存里保留，重启即清空。 */
+internal actual object PickupCodeBoard {
+
+    private val entries = mutableListOf<PickupCode>()
+
+    actual fun recent(limit: Int): List<PickupCode> =
+        entries.sortedByDescending { it.at }.take(limit.coerceAtLeast(1))
+
+    actual fun push(entry: PickupCode) {
+        if (entry.code.isBlank()) return
+        entries.removeAll { it.code == entry.code }
+        entries.add(0, entry)
+        while (entries.size > 10) entries.removeAt(entries.lastIndex)
+    }
+
+    actual fun remove(code: String) { entries.removeAll { it.code == code.trim() } }
+
+    actual fun clear() = entries.clear()
+}

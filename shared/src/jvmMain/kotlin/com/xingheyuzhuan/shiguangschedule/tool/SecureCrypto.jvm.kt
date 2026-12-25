@@ -1,1 +1,107 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnRvb2wNCg0KaW1wb3J0IGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUuZGF0YS5kaS5BcHBTdG9yYWdlDQppbXBvcnQgb3JnLmtvaW4uY29yZS5hbm5vdGF0aW9uLlNpbmdsZQ0KaW1wb3J0IG9yZy5rb2luLmNvcmUuY29tcG9uZW50LktvaW5Db21wb25lbnQNCmltcG9ydCBvcmcua29pbi5jb3JlLmNvbXBvbmVudC5pbmplY3QNCmltcG9ydCBqYXZhLmlvLkZpbGUNCmltcG9ydCBqYXZhLnNlY3VyaXR5LktleVN0b3JlDQppbXBvcnQgamF2YS51dGlsLkJhc2U2NA0KaW1wb3J0IGphdmF4LmNyeXB0by5DaXBoZXINCmltcG9ydCBqYXZheC5jcnlwdG8uS2V5R2VuZXJhdG9yDQppbXBvcnQgamF2YXguY3J5cHRvLlNlY3JldEtleQ0KaW1wb3J0IGphdmF4LmNyeXB0by5zcGVjLkdDTVBhcmFtZXRlclNwZWMNCg0KQFNpbmdsZQ0KYWN0dWFsIGNsYXNzIFNlY3VyZUNyeXB0byA6IEtvaW5Db21wb25lbnQgew0KDQogICAgcHJpdmF0ZSB2YWwgdHJhbnNmb3JtYXRpb24gPSAiQUVTL0dDTS9Ob1BhZGRpbmciDQogICAgcHJpdmF0ZSB2YWwga2V5U3RvcmVUeXBlID0gIlBLQ1MxMiINCiAgICBwcml2YXRlIHZhbCBhbGlhcyA9ICJTaGlndWFuZ0FwaUNyeXB0b0tleUFsaWFzIg0KICAgIHByaXZhdGUgdmFsIGtleVN0b3JlUGFzc3dvcmQgPSAiU2hpZ3VhbmdTY2hlZHVsZVN0b3JlUGFzc3dvcmQiLnRvQ2hhckFycmF5KCkNCg0KICAgIHByaXZhdGUgdmFsIGFwcFN0b3JhZ2U6IEFwcFN0b3JhZ2UgYnkgaW5qZWN0KCkNCg0KICAgIHByaXZhdGUgdmFsIGtleVN0b3JlRmlsZTogRmlsZSBieSBsYXp5IHsNCiAgICAgICAgRmlsZShhcHBTdG9yYWdlLmZpbGVzRGlyLnRvRmlsZSgpLCAia2V5c3RvcmUucDEyIikuYWxzbyB7IGZpbGUgLT4NCiAgICAgICAgICAgIGZpbGUucGFyZW50RmlsZT8ubGV0IHsgcGFyZW50IC0+DQogICAgICAgICAgICAgICAgaWYgKCFwYXJlbnQuZXhpc3RzKCkgJiYgIXBhcmVudC5ta2RpcnMoKSkgew0KICAgICAgICAgICAgICAgICAgICBlcnJvcigi5peg5rOV5Yib5bu6IGtleXN0b3JlIOebruW9lTogJHtwYXJlbnQuYWJzb2x1dGVQYXRofSIpDQogICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgfQ0KICAgICAgICB9DQogICAgfQ0KDQogICAgQFZvbGF0aWxlDQogICAgcHJpdmF0ZSB2YXIgY2FjaGVkS2V5OiBTZWNyZXRLZXk/ID0gbnVsbA0KDQogICAgQFN5bmNocm9uaXplZA0KICAgIHByaXZhdGUgZnVuIGdldFNlY3JldEtleSgpOiBTZWNyZXRLZXkgew0KICAgICAgICBjYWNoZWRLZXk/LmxldCB7IHJldHVybiBpdCB9DQoNCiAgICAgICAgdmFsIGtleVN0b3JlID0gS2V5U3RvcmUuZ2V0SW5zdGFuY2Uoa2V5U3RvcmVUeXBlKQ0KICAgICAgICBpZiAoa2V5U3RvcmVGaWxlLmV4aXN0cygpKSB7DQogICAgICAgICAgICBrZXlTdG9yZUZpbGUuaW5wdXRTdHJlYW0oKS51c2UgeyBrZXlTdG9yZS5sb2FkKGl0LCBrZXlTdG9yZVBhc3N3b3JkKSB9DQogICAgICAgIH0gZWxzZSB7DQogICAgICAgICAgICBrZXlTdG9yZS5sb2FkKG51bGwsIGtleVN0b3JlUGFzc3dvcmQpDQogICAgICAgIH0NCg0KICAgICAgICB2YWwgZXhpc3RpbmcgPSAoa2V5U3RvcmUuZ2V0RW50cnkoYWxpYXMsIEtleVN0b3JlLlBhc3N3b3JkUHJvdGVjdGlvbihrZXlTdG9yZVBhc3N3b3JkKSkNCiAgICAgICAgICAgICAgICBhcz8gS2V5U3RvcmUuU2VjcmV0S2V5RW50cnkpPy5zZWNyZXRLZXkNCiAgICAgICAgdmFsIGtleSA9IGV4aXN0aW5nID86IHJ1biB7DQogICAgICAgICAgICB2YWwgbmV3S2V5ID0gS2V5R2VuZXJhdG9yLmdldEluc3RhbmNlKCJBRVMiKS5hcHBseSB7IGluaXQoMjU2KSB9LmdlbmVyYXRlS2V5KCkNCiAgICAgICAgICAgIGtleVN0b3JlLnNldEVudHJ5KA0KICAgICAgICAgICAgICAgIGFsaWFzLA0KICAgICAgICAgICAgICAgIEtleVN0b3JlLlNlY3JldEtleUVudHJ5KG5ld0tleSksDQogICAgICAgICAgICAgICAgS2V5U3RvcmUuUGFzc3dvcmRQcm90ZWN0aW9uKGtleVN0b3JlUGFzc3dvcmQpDQogICAgICAgICAgICApDQogICAgICAgICAgICBzYXZlS2V5U3RvcmUoa2V5U3RvcmUpDQogICAgICAgICAgICBuZXdLZXkNCiAgICAgICAgfQ0KICAgICAgICBjYWNoZWRLZXkgPSBrZXkNCiAgICAgICAgcmV0dXJuIGtleQ0KICAgIH0NCg0KICAgIHByaXZhdGUgZnVuIHNhdmVLZXlTdG9yZShrZXlTdG9yZTogS2V5U3RvcmUpIHsNCiAgICAgICAgdmFsIHRtcCA9IEZpbGUoa2V5U3RvcmVGaWxlLnBhcmVudEZpbGUsICIke2tleVN0b3JlRmlsZS5uYW1lfS50bXAiKQ0KICAgICAgICB0bXAub3V0cHV0U3RyZWFtKCkudXNlIHsga2V5U3RvcmUuc3RvcmUoaXQsIGtleVN0b3JlUGFzc3dvcmQpIH0NCiAgICAgICAgaWYgKCF0bXAucmVuYW1lVG8oa2V5U3RvcmVGaWxlKSkgew0KICAgICAgICAgICAgdG1wLmNvcHlUbyhrZXlTdG9yZUZpbGUsIG92ZXJ3cml0ZSA9IHRydWUpDQogICAgICAgICAgICB0bXAuZGVsZXRlKCkNCiAgICAgICAgfQ0KICAgIH0NCg0KICAgIGFjdHVhbCBmdW4gZW5jcnlwdChkYXRhOiBTdHJpbmcpOiBDcnlwdG9SZXN1bHQ/IHsNCiAgICAgICAgaWYgKGRhdGEuaXNFbXB0eSgpKSByZXR1cm4gbnVsbA0KICAgICAgICByZXR1cm4gdHJ5IHsNCiAgICAgICAgICAgIHZhbCBjaXBoZXIgPSBDaXBoZXIuZ2V0SW5zdGFuY2UodHJhbnNmb3JtYXRpb24pDQogICAgICAgICAgICBjaXBoZXIuaW5pdChDaXBoZXIuRU5DUllQVF9NT0RFLCBnZXRTZWNyZXRLZXkoKSkNCiAgICAgICAgICAgIHZhbCBlbmNyeXB0ZWRCeXRlcyA9IGNpcGhlci5kb0ZpbmFsKGRhdGEudG9CeXRlQXJyYXkoQ2hhcnNldHMuVVRGXzgpKQ0KDQogICAgICAgICAgICBDcnlwdG9SZXN1bHQoDQogICAgICAgICAgICAgICAgZW5jcnlwdGVkRGF0YSA9IEJhc2U2NC5nZXRFbmNvZGVyKCkuZW5jb2RlVG9TdHJpbmcoZW5jcnlwdGVkQnl0ZXMpLA0KICAgICAgICAgICAgICAgIGl2ID0gQmFzZTY0LmdldEVuY29kZXIoKS5lbmNvZGVUb1N0cmluZyhjaXBoZXIuaXYpDQogICAgICAgICAgICApDQogICAgICAgIH0gY2F0Y2ggKGU6IEV4Y2VwdGlvbikgew0KICAgICAgICAgICAgZS5wcmludFN0YWNrVHJhY2UoKQ0KICAgICAgICAgICAgbnVsbA0KICAgICAgICB9DQogICAgfQ0KDQogICAgYWN0dWFsIGZ1biBkZWNyeXB0KGVuY3J5cHRlZERhdGE6IFN0cmluZywgaXZTdHJpbmc6IFN0cmluZyk6IFN0cmluZz8gew0KICAgICAgICBpZiAoZW5jcnlwdGVkRGF0YS5pc0VtcHR5KCkgfHwgaXZTdHJpbmcuaXNFbXB0eSgpKSByZXR1cm4gbnVsbA0KICAgICAgICByZXR1cm4gdHJ5IHsNCiAgICAgICAgICAgIHZhbCBjaXBoZXIgPSBDaXBoZXIuZ2V0SW5zdGFuY2UodHJhbnNmb3JtYXRpb24pDQogICAgICAgICAgICB2YWwgaXZCeXRlcyA9IEJhc2U2NC5nZXREZWNvZGVyKCkuZGVjb2RlKGl2U3RyaW5nKQ0KICAgICAgICAgICAgdmFsIGdjbVNwZWMgPSBHQ01QYXJhbWV0ZXJTcGVjKDEyOCwgaXZCeXRlcykNCg0KICAgICAgICAgICAgY2lwaGVyLmluaXQoQ2lwaGVyLkRFQ1JZUFRfTU9ERSwgZ2V0U2VjcmV0S2V5KCksIGdjbVNwZWMpDQogICAgICAgICAgICB2YWwgZGVjcnlwdGVkQnl0ZXMgPSBjaXBoZXIuZG9GaW5hbChCYXNlNjQuZ2V0RGVjb2RlcigpLmRlY29kZShlbmNyeXB0ZWREYXRhKSkNCiAgICAgICAgICAgIFN0cmluZyhkZWNyeXB0ZWRCeXRlcywgQ2hhcnNldHMuVVRGXzgpDQogICAgICAgICAgICAgICAgLnJlcGxhY2UoIlx1MDAwMCIsICIiKQ0KICAgICAgICB9IGNhdGNoIChlOiBFeGNlcHRpb24pIHsNCiAgICAgICAgICAgIGUucHJpbnRTdGFja1RyYWNlKCkNCiAgICAgICAgICAgIG51bGwNCiAgICAgICAgfQ0KICAgIH0NCn0=
+package com.xingheyuzhuan.shiguangschedule.tool
+
+import com.xingheyuzhuan.shiguangschedule.data.di.AppStorage
+import org.koin.core.annotation.Single
+import org.koin.core.component.KoinComponent
+import org.koin.core.component.inject
+import java.io.File
+import java.security.KeyStore
+import java.util.Base64
+import javax.crypto.Cipher
+import javax.crypto.KeyGenerator
+import javax.crypto.SecretKey
+import javax.crypto.spec.GCMParameterSpec
+
+@Single
+actual class SecureCrypto : KoinComponent {
+
+    private val transformation = "AES/GCM/NoPadding"
+    private val keyStoreType = "PKCS12"
+    private val alias = "ShiguangApiCryptoKeyAlias"
+    private val keyStorePassword = "ShiguangScheduleStorePassword".toCharArray()
+
+    private val appStorage: AppStorage by inject()
+
+    private val keyStoreFile: File by lazy {
+        File(appStorage.filesDir.toFile(), "keystore.p12").also { file ->
+            file.parentFile?.let { parent ->
+                if (!parent.exists() && !parent.mkdirs()) {
+                    error("无法创建 keystore 目录: ${parent.absolutePath}")
+                }
+            }
+        }
+    }
+
+    @Volatile
+    private var cachedKey: SecretKey? = null
+
+    @Synchronized
+    private fun getSecretKey(): SecretKey {
+        cachedKey?.let { return it }
+
+        val keyStore = KeyStore.getInstance(keyStoreType)
+        if (keyStoreFile.exists()) {
+            keyStoreFile.inputStream().use { keyStore.load(it, keyStorePassword) }
+        } else {
+            keyStore.load(null, keyStorePassword)
+        }
+
+        val existing = (keyStore.getEntry(alias, KeyStore.PasswordProtection(keyStorePassword))
+                as? KeyStore.SecretKeyEntry)?.secretKey
+        val key = existing ?: run {
+            val newKey = KeyGenerator.getInstance("AES").apply { init(256) }.generateKey()
+            keyStore.setEntry(
+                alias,
+                KeyStore.SecretKeyEntry(newKey),
+                KeyStore.PasswordProtection(keyStorePassword)
+            )
+            saveKeyStore(keyStore)
+            newKey
+        }
+        cachedKey = key
+        return key
+    }
+
+    private fun saveKeyStore(keyStore: KeyStore) {
+        val tmp = File(keyStoreFile.parentFile, "${keyStoreFile.name}.tmp")
+        tmp.outputStream().use { keyStore.store(it, keyStorePassword) }
+        if (!tmp.renameTo(keyStoreFile)) {
+            tmp.copyTo(keyStoreFile, overwrite = true)
+            tmp.delete()
+        }
+    }
+
+    actual fun encrypt(data: String): CryptoResult? {
+        if (data.isEmpty()) return null
+        return try {
+            val cipher = Cipher.getInstance(transformation)
+            cipher.init(Cipher.ENCRYPT_MODE, getSecretKey())
+            val encryptedBytes = cipher.doFinal(data.toByteArray(Charsets.UTF_8))
+
+            CryptoResult(
+                encryptedData = Base64.getEncoder().encodeToString(encryptedBytes),
+                iv = Base64.getEncoder().encodeToString(cipher.iv)
+            )
+        } catch (e: Exception) {
+            e.printStackTrace()
+            null
+        }
+    }
+
+    actual fun decrypt(encryptedData: String, ivString: String): String? {
+        if (encryptedData.isEmpty() || ivString.isEmpty()) return null
+        return try {
+            val cipher = Cipher.getInstance(transformation)
+            val ivBytes = Base64.getDecoder().decode(ivString)
+            val gcmSpec = GCMParameterSpec(128, ivBytes)
+
+            cipher.init(Cipher.DECRYPT_MODE, getSecretKey(), gcmSpec)
+            val decryptedBytes = cipher.doFinal(Base64.getDecoder().decode(encryptedData))
+            String(decryptedBytes, Charsets.UTF_8)
+                .replace("\u0000", "")
+        } catch (e: Exception) {
+            e.printStackTrace()
+            null
+        }
+    }
+}

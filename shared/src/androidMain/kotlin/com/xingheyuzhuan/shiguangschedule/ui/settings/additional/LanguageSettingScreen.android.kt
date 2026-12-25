@@ -1,1 +1,20 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLnNldHRpbmdzLmFkZGl0aW9uYWwNCg0KaW1wb3J0IGFuZHJvaWR4LmFwcGNvbXBhdC5hcHAuQXBwQ29tcGF0RGVsZWdhdGUNCmltcG9ydCBhbmRyb2lkeC5jb3JlLm9zLkxvY2FsZUxpc3RDb21wYXQNCg0KYWN0dWFsIG9iamVjdCBQbGF0Zm9ybUxvY2FsZU1hbmFnZXIgew0KDQogICAgYWN0dWFsIGZ1biBzZXRMYW5ndWFnZVRhZyh0YWc6IFN0cmluZykgew0KICAgICAgICB2YWwgbG9jYWxlcyA9IGlmICh0YWcuaXNFbXB0eSgpKSB7DQogICAgICAgICAgICBMb2NhbGVMaXN0Q29tcGF0LmdldEVtcHR5TG9jYWxlTGlzdCgpDQogICAgICAgIH0gZWxzZSB7DQogICAgICAgICAgICBMb2NhbGVMaXN0Q29tcGF0LmZvckxhbmd1YWdlVGFncyh0YWcpDQogICAgICAgIH0NCiAgICAgICAgQXBwQ29tcGF0RGVsZWdhdGUuc2V0QXBwbGljYXRpb25Mb2NhbGVzKGxvY2FsZXMpDQogICAgfQ0KDQogICAgYWN0dWFsIGZ1biBnZXRDdXJyZW50TGFuZ3VhZ2VUYWcoKTogU3RyaW5nIHsNCiAgICAgICAgcmV0dXJuIEFwcENvbXBhdERlbGVnYXRlLmdldEFwcGxpY2F0aW9uTG9jYWxlcygpLnRvTGFuZ3VhZ2VUYWdzKCkNCiAgICB9DQp9
+package com.xingheyuzhuan.shiguangschedule.ui.settings.additional
+
+import androidx.appcompat.app.AppCompatDelegate
+import androidx.core.os.LocaleListCompat
+
+actual object PlatformLocaleManager {
+
+    actual fun setLanguageTag(tag: String) {
+        val locales = if (tag.isEmpty()) {
+            LocaleListCompat.getEmptyLocaleList()
+        } else {
+            LocaleListCompat.forLanguageTags(tag)
+        }
+        AppCompatDelegate.setApplicationLocales(locales)
+    }
+
+    actual fun getCurrentLanguageTag(): String {
+        return AppCompatDelegate.getApplicationLocales().toLanguageTags()
+    }
+}

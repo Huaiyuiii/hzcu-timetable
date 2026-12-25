@@ -1,1 +1,52 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLnNldHRpbmdzLmNvbnRyaWJ1dGlvbg0KDQppbXBvcnQgYW5kcm9pZHgubGlmZWN5Y2xlLlZpZXdNb2RlbA0KaW1wb3J0IGFuZHJvaWR4LmxpZmVjeWNsZS52aWV3TW9kZWxTY29wZQ0KaW1wb3J0IGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUuZGF0YS5tb2RlbC5Db250cmlidXRpb25MaXN0DQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS5kYXRhLnJlcG9zaXRvcnkuQ29udHJpYnV0aW9uUmVwb3NpdG9yeQ0KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93Lk11dGFibGVTdGF0ZUZsb3cNCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5TdGF0ZUZsb3cNCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5hc1N0YXRlRmxvdw0KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5sYXVuY2gNCmltcG9ydCBvcmcua29pbi5jb3JlLmFubm90YXRpb24uS29pblZpZXdNb2RlbA0KDQovKioNCiAqIFVJIOeKtuaAgeeahOWvhuWwgeexuw0KICovDQpzZWFsZWQgaW50ZXJmYWNlIENvbnRyaWJ1dGlvblVpU3RhdGUgew0KICAgIGRhdGEgb2JqZWN0IExvYWRpbmcgOiBDb250cmlidXRpb25VaVN0YXRlDQogICAgZGF0YSBjbGFzcyBTdWNjZXNzKHZhbCBkYXRhOiBDb250cmlidXRpb25MaXN0KSA6IENvbnRyaWJ1dGlvblVpU3RhdGUNCiAgICBkYXRhIGNsYXNzIEVycm9yKHZhbCBtZXNzYWdlOiBTdHJpbmcpIDogQ29udHJpYnV0aW9uVWlTdGF0ZQ0KfQ0KDQpAS29pblZpZXdNb2RlbA0KY2xhc3MgQ29udHJpYnV0aW9uVmlld01vZGVsKA0KICAgIHByaXZhdGUgdmFsIGNvbnRyaWJ1dGlvblJlcG9zaXRvcnk6IENvbnRyaWJ1dGlvblJlcG9zaXRvcnkNCikgOiBWaWV3TW9kZWwoKSB7DQoNCiAgICBwcml2YXRlIHZhbCBfdWlTdGF0ZSA9IE11dGFibGVTdGF0ZUZsb3c8Q29udHJpYnV0aW9uVWlTdGF0ZT4oQ29udHJpYnV0aW9uVWlTdGF0ZS5Mb2FkaW5nKQ0KICAgIHZhbCB1aVN0YXRlOiBTdGF0ZUZsb3c8Q29udHJpYnV0aW9uVWlTdGF0ZT4gPSBfdWlTdGF0ZS5hc1N0YXRlRmxvdygpDQoNCiAgICBwcml2YXRlIHZhbCBfc2VsZWN0ZWRUYWJJbmRleCA9IE11dGFibGVTdGF0ZUZsb3coMCkNCiAgICB2YWwgc2VsZWN0ZWRUYWJJbmRleCA9IF9zZWxlY3RlZFRhYkluZGV4LmFzU3RhdGVGbG93KCkNCg0KICAgIGluaXQgew0KICAgICAgICBsb2FkQ29udHJpYnV0aW9ucygpDQogICAgfQ0KDQogICAgZnVuIGxvYWRDb250cmlidXRpb25zKCkgew0KICAgICAgICB2aWV3TW9kZWxTY29wZS5sYXVuY2ggew0KICAgICAgICAgICAgX3VpU3RhdGUudmFsdWUgPSBDb250cmlidXRpb25VaVN0YXRlLkxvYWRpbmcNCiAgICAgICAgICAgIHRyeSB7DQogICAgICAgICAgICAgICAgdmFsIGRhdGEgPSBjb250cmlidXRpb25SZXBvc2l0b3J5LmdldENvbnRyaWJ1dGlvbnMoKQ0KICAgICAgICAgICAgICAgIF91aVN0YXRlLnZhbHVlID0gQ29udHJpYnV0aW9uVWlTdGF0ZS5TdWNjZXNzKGRhdGEpDQogICAgICAgICAgICB9IGNhdGNoIChlOiBFeGNlcHRpb24pIHsNCiAgICAgICAgICAgICAgICBfdWlTdGF0ZS52YWx1ZSA9IENvbnRyaWJ1dGlvblVpU3RhdGUuRXJyb3IoZS5tZXNzYWdlID86ICLmnKrnn6XplJnor68iKQ0KICAgICAgICAgICAgfQ0KICAgICAgICB9DQogICAgfQ0KDQogICAgZnVuIHNlbGVjdFRhYihpbmRleDogSW50KSB7DQogICAgICAgIF9zZWxlY3RlZFRhYkluZGV4LnZhbHVlID0gaW5kZXgNCiAgICB9DQp9
+package com.xingheyuzhuan.shiguangschedule.ui.settings.contribution
+
+import androidx.lifecycle.ViewModel
+import androidx.lifecycle.viewModelScope
+import com.xingheyuzhuan.shiguangschedule.data.model.ContributionList
+import com.xingheyuzhuan.shiguangschedule.data.repository.ContributionRepository
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.launch
+import org.koin.core.annotation.KoinViewModel
+
+/**
+ * UI 状态的密封类
+ */
+sealed interface ContributionUiState {
+    data object Loading : ContributionUiState
+    data class Success(val data: ContributionList) : ContributionUiState
+    data class Error(val message: String) : ContributionUiState
+}
+
+@KoinViewModel
+class ContributionViewModel(
+    private val contributionRepository: ContributionRepository
+) : ViewModel() {
+
+    private val _uiState = MutableStateFlow<ContributionUiState>(ContributionUiState.Loading)
+    val uiState: StateFlow<ContributionUiState> = _uiState.asStateFlow()
+
+    private val _selectedTabIndex = MutableStateFlow(0)
+    val selectedTabIndex = _selectedTabIndex.asStateFlow()
+
+    init {
+        loadContributions()
+    }
+
+    fun loadContributions() {
+        viewModelScope.launch {
+            _uiState.value = ContributionUiState.Loading
+            try {
+                val data = contributionRepository.getContributions()
+                _uiState.value = ContributionUiState.Success(data)
+            } catch (e: Exception) {
+                _uiState.value = ContributionUiState.Error(e.message ?: "未知错误")
+            }
+        }
+    }
+
+    fun selectTab(index: Int) {
+        _selectedTabIndex.value = index
+    }
+}

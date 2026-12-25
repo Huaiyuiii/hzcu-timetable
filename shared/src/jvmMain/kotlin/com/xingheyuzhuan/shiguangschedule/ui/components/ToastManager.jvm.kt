@@ -1,1 +1,18 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLmNvbXBvbmVudHMNCg0KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5jaGFubmVscy5DaGFubmVsDQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuRmxvdw0KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LnJlY2VpdmVBc0Zsb3cNCg0Kb2JqZWN0IEdsb2JhbFRvYXN0U3RhdGUgew0KICAgIHByaXZhdGUgdmFsIF9tZXNzYWdlcyA9IENoYW5uZWw8U3RyaW5nPihDaGFubmVsLkJVRkZFUkVEKQ0KICAgIHZhbCBtZXNzYWdlczogRmxvdzxTdHJpbmc+ID0gX21lc3NhZ2VzLnJlY2VpdmVBc0Zsb3coKQ0KDQogICAgZnVuIGVtaXQobWVzc2FnZTogU3RyaW5nKSB7DQogICAgICAgIF9tZXNzYWdlcy50cnlTZW5kKG1lc3NhZ2UpDQogICAgfQ0KfQ0KDQphY3R1YWwgZnVuIHNob3dQbGF0Zm9ybVRvYXN0KG1lc3NhZ2U6IFN0cmluZykgew0KICAgIEdsb2JhbFRvYXN0U3RhdGUuZW1pdChtZXNzYWdlKQ0KfQ==
+package com.xingheyuzhuan.shiguangschedule.ui.components
+
+import kotlinx.coroutines.channels.Channel
+import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.receiveAsFlow
+
+object GlobalToastState {
+    private val _messages = Channel<String>(Channel.BUFFERED)
+    val messages: Flow<String> = _messages.receiveAsFlow()
+
+    fun emit(message: String) {
+        _messages.trySend(message)
+    }
+}
+
+actual fun showPlatformToast(message: String) {
+    GlobalToastState.emit(message)
+}

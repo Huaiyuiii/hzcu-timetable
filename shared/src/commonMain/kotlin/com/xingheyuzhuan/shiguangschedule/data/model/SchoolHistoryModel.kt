@@ -1,1 +1,103 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEubW9kZWwNCg0KaW1wb3J0IGFuZHJvaWR4LmRhdGFzdG9yZS5wcmVmZXJlbmNlcy5jb3JlLlByZWZlcmVuY2VzDQppbXBvcnQgYW5kcm9pZHguZGF0YXN0b3JlLnByZWZlcmVuY2VzLmNvcmUuc3RyaW5nUHJlZmVyZW5jZXNLZXkNCmltcG9ydCBzY2hvb2xfaW5kZXguQWRhcHRlckNhdGVnb3J5DQppbXBvcnQgc2Nob29sX2luZGV4LlNjaG9vbA0KDQovKioNCiAqIOWNleS4quWtpuagoeeahOmAieaLqeiusOW9leS4muWKoeaooeWeiw0KICog5YyF5ZCr6Lez6L2s5Yiw6YCC6YWN5Zmo6YCJ5oup6aG16Z2i5omA6ZyA55qE5qC45b+D5a2X5q6144CCDQogKi8NCmRhdGEgY2xhc3MgQ2F0ZWdvcnlMYXN0U2Nob29sKA0KICAgIHZhbCBpZDogU3RyaW5nID0gIiIsDQogICAgdmFsIG5hbWU6IFN0cmluZyA9ICIiLA0KICAgIHZhbCByZXNvdXJjZUZvbGRlcjogU3RyaW5nID0gIiINCikgew0KICAgIC8qKiAqIOWIpOaWreivpeiusOW9leaYr+WQpuS4uuepuu+8iOWNs+ivpeWIhuexu+S4i+S7juacqumAieaLqei/h+Wtpuagoe+8iQ0KICAgICAqLw0KICAgIHZhbCBpc0VtcHR5OiBCb29sZWFuIGdldCgpID0gaWQuaXNCbGFuaygpDQoNCiAgICAvKioNCiAgICAgKiDlsIbkuJrliqHmqKHlnovovazmjaLlm54gV2lyZSDnlJ/miJDnmoQgU2Nob29sIOWvueixoQ0KICAgICAqLw0KICAgIGZ1biB0b1NjaG9vbCgpOiBTY2hvb2wgew0KICAgICAgICByZXR1cm4gU2Nob29sKA0KICAgICAgICAgICAgaWQgPSBpZCwNCiAgICAgICAgICAgIG5hbWUgPSBuYW1lLA0KICAgICAgICAgICAgcmVzb3VyY2VfZm9sZGVyID0gcmVzb3VyY2VGb2xkZXINCiAgICAgICAgKQ0KICAgIH0NCn0NCg0KLyoqDQogKiDlrabmoKHpgInmi6norrDlvZXmqKHlnosgKFNjaG9vbEhpc3RvcnlNb2RlbCkNCiAqIOWIhuexu+WtmOWCqOKAnOacrOenkS/kuJPnp5HigJ3jgIHigJznoJTnqbbnlJ/igJ3lkozigJzpgJrnlKjlt6XlhbfigJ3kuInkuKrmoIfnrb7pobXlr7nlupTnmoTkuIrmrKHmiZPlvIDlrabmoKHjgIINCiAqLw0KZGF0YSBjbGFzcyBTY2hvb2xIaXN0b3J5TW9kZWwoDQogICAgdmFsIGJhY2hlbG9yOiBDYXRlZ29yeUxhc3RTY2hvb2wgPSBDYXRlZ29yeUxhc3RTY2hvb2woKSwNCiAgICB2YWwgcG9zdGdyYWR1YXRlOiBDYXRlZ29yeUxhc3RTY2hvb2wgPSBDYXRlZ29yeUxhc3RTY2hvb2woKSwNCiAgICB2YWwgZ2VuZXJhbDogQ2F0ZWdvcnlMYXN0U2Nob29sID0gQ2F0ZWdvcnlMYXN0U2Nob29sKCkNCikgew0KICAgIGNvbXBhbmlvbiBvYmplY3Qgew0KICAgICAgICAvLyAtLS0gUHJlZmVyZW5jZXMgRGF0YVN0b3JlIOWtmOWCqOmUruWumuS5iSAtLS0NCg0KICAgICAgICAvLyDmnKznp5Ev5LiT56eR5YiG57G7DQogICAgICAgIHByaXZhdGUgdmFsIEtFWV9CQUNIRUxPUl9JRCA9IHN0cmluZ1ByZWZlcmVuY2VzS2V5KCJsYXN0X3NjaG9vbF9iYWNoZWxvcl9pZCIpDQogICAgICAgIHByaXZhdGUgdmFsIEtFWV9CQUNIRUxPUl9OQU1FID0gc3RyaW5nUHJlZmVyZW5jZXNLZXkoImxhc3Rfc2Nob29sX2JhY2hlbG9yX25hbWUiKQ0KICAgICAgICBwcml2YXRlIHZhbCBLRVlfQkFDSEVMT1JfRk9MREVSID0gc3RyaW5nUHJlZmVyZW5jZXNLZXkoImxhc3Rfc2Nob29sX2JhY2hlbG9yX2ZvbGRlciIpDQoNCiAgICAgICAgLy8g56CU56m255Sf5YiG57G7DQogICAgICAgIHByaXZhdGUgdmFsIEtFWV9QT1NUR1JBRF9JRCA9IHN0cmluZ1ByZWZlcmVuY2VzS2V5KCJsYXN0X3NjaG9vbF9wb3N0Z3JhZF9pZCIpDQogICAgICAgIHByaXZhdGUgdmFsIEtFWV9QT1NUR1JBRF9OQU1FID0gc3RyaW5nUHJlZmVyZW5jZXNLZXkoImxhc3Rfc2Nob29sX3Bvc3RncmFkX25hbWUiKQ0KICAgICAgICBwcml2YXRlIHZhbCBLRVlfUE9TVEdSQURfRk9MREVSID0gc3RyaW5nUHJlZmVyZW5jZXNLZXkoImxhc3Rfc2Nob29sX3Bvc3RncmFkX2ZvbGRlciIpDQoNCiAgICAgICAgLy8g6YCa55So5bel5YW35YiG57G7DQogICAgICAgIHByaXZhdGUgdmFsIEtFWV9HRU5FUkFMX0lEID0gc3RyaW5nUHJlZmVyZW5jZXNLZXkoImxhc3Rfc2Nob29sX2dlbmVyYWxfaWQiKQ0KICAgICAgICBwcml2YXRlIHZhbCBLRVlfR0VORVJBTF9OQU1FID0gc3RyaW5nUHJlZmVyZW5jZXNLZXkoImxhc3Rfc2Nob29sX2dlbmVyYWxfbmFtZSIpDQogICAgICAgIHByaXZhdGUgdmFsIEtFWV9HRU5FUkFMX0ZPTERFUiA9IHN0cmluZ1ByZWZlcmVuY2VzS2V5KCJsYXN0X3NjaG9vbF9nZW5lcmFsX2ZvbGRlciIpDQoNCiAgICAgICAgLyoqDQogICAgICAgICAqIOS7jiBEYXRhU3RvcmUg55qEIFByZWZlcmVuY2VzIOWvueixoeS4reino+aekOWHuuWujOaVtOeahOS4muWKoeaooeWeiw0KICAgICAgICAgKi8NCiAgICAgICAgZnVuIGZyb21QcmVmZXJlbmNlcyhwcmVmczogUHJlZmVyZW5jZXMpOiBTY2hvb2xIaXN0b3J5TW9kZWwgew0KICAgICAgICAgICAgcmV0dXJuIFNjaG9vbEhpc3RvcnlNb2RlbCgNCiAgICAgICAgICAgICAgICBiYWNoZWxvciA9IENhdGVnb3J5TGFzdFNjaG9vbCgNCiAgICAgICAgICAgICAgICAgICAgaWQgPSBwcmVmc1tLRVlfQkFDSEVMT1JfSURdID86ICIiLA0KICAgICAgICAgICAgICAgICAgICBuYW1lID0gcHJlZnNbS0VZX0JBQ0hFTE9SX05BTUVdID86ICIiLA0KICAgICAgICAgICAgICAgICAgICByZXNvdXJjZUZvbGRlciA9IHByZWZzW0tFWV9CQUNIRUxPUl9GT0xERVJdID86ICIiDQogICAgICAgICAgICAgICAgKSwNCiAgICAgICAgICAgICAgICBwb3N0Z3JhZHVhdGUgPSBDYXRlZ29yeUxhc3RTY2hvb2woDQogICAgICAgICAgICAgICAgICAgIGlkID0gcHJlZnNbS0VZX1BPU1RHUkFEX0lEXSA/OiAiIiwNCiAgICAgICAgICAgICAgICAgICAgbmFtZSA9IHByZWZzW0tFWV9QT1NUR1JBRF9OQU1FXSA/OiAiIiwNCiAgICAgICAgICAgICAgICAgICAgcmVzb3VyY2VGb2xkZXIgPSBwcmVmc1tLRVlfUE9TVEdSQURfRk9MREVSXSA/OiAiIg0KICAgICAgICAgICAgICAgICksDQogICAgICAgICAgICAgICAgZ2VuZXJhbCA9IENhdGVnb3J5TGFzdFNjaG9vbCgNCiAgICAgICAgICAgICAgICAgICAgaWQgPSBwcmVmc1tLRVlfR0VORVJBTF9JRF0gPzogIiIsDQogICAgICAgICAgICAgICAgICAgIG5hbWUgPSBwcmVmc1tLRVlfR0VORVJBTF9OQU1FXSA/OiAiIiwNCiAgICAgICAgICAgICAgICAgICAgcmVzb3VyY2VGb2xkZXIgPSBwcmVmc1tLRVlfR0VORVJBTF9GT0xERVJdID86ICIiDQogICAgICAgICAgICAgICAgKQ0KICAgICAgICAgICAgKQ0KICAgICAgICB9DQoNCiAgICAgICAgLyoqDQogICAgICAgICAqIOi+heWKqeaWueazle+8muagueaNruexu+WIq+i/lOWbnuWvueW6lOeahOS4gOe7hCBEYXRhU3RvcmUgS2V5cw0KICAgICAgICAgKiDnlLHkuo7lvIDlkK/kuoYgZW51bU1vZGUgPSAiZW51bV9jbGFzcyLvvIzlj6/ku6Xnm7TmjqXov5vooYznsbvlnovlronlhajnmoTljLnphY0NCiAgICAgICAgICovDQogICAgICAgIGZ1biBnZXRLZXlzRm9yQ2F0ZWdvcnkoY2F0ZWdvcnk6IEFkYXB0ZXJDYXRlZ29yeSk6IFRyaXBsZTxQcmVmZXJlbmNlcy5LZXk8U3RyaW5nPiwgUHJlZmVyZW5jZXMuS2V5PFN0cmluZz4sIFByZWZlcmVuY2VzLktleTxTdHJpbmc+PiB7DQogICAgICAgICAgICByZXR1cm4gd2hlbiAoY2F0ZWdvcnkpIHsNCiAgICAgICAgICAgICAgICBBZGFwdGVyQ2F0ZWdvcnkuQkFDSEVMT1JfQU5EX0FTU09DSUFURSAtPg0KICAgICAgICAgICAgICAgICAgICBUcmlwbGUoS0VZX0JBQ0hFTE9SX0lELCBLRVlfQkFDSEVMT1JfTkFNRSwgS0VZX0JBQ0hFTE9SX0ZPTERFUikNCg0KICAgICAgICAgICAgICAgIEFkYXB0ZXJDYXRlZ29yeS5QT1NUR1JBRFVBVEUgLT4NCiAgICAgICAgICAgICAgICAgICAgVHJpcGxlKEtFWV9QT1NUR1JBRF9JRCwgS0VZX1BPU1RHUkFEX05BTUUsIEtFWV9QT1NUR1JBRF9GT0xERVIpDQoNCiAgICAgICAgICAgICAgICBBZGFwdGVyQ2F0ZWdvcnkuR0VORVJBTF9UT09MIC0+DQogICAgICAgICAgICAgICAgICAgIFRyaXBsZShLRVlfR0VORVJBTF9JRCwgS0VZX0dFTkVSQUxfTkFNRSwgS0VZX0dFTkVSQUxfRk9MREVSKQ0KDQogICAgICAgICAgICAgICAgLy8g5aSE55CG5pyq5a6a5LmJ5oiW5pyq55+l5oOF5Ya1DQogICAgICAgICAgICAgICAgZWxzZSAtPiBUcmlwbGUoS0VZX0JBQ0hFTE9SX0lELCBLRVlfQkFDSEVMT1JfTkFNRSwgS0VZX0JBQ0hFTE9SX0ZPTERFUikNCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KICAgIH0NCn0=
+package com.xingheyuzhuan.shiguangschedule.data.model
+
+import androidx.datastore.preferences.core.Preferences
+import androidx.datastore.preferences.core.stringPreferencesKey
+import school_index.AdapterCategory
+import school_index.School
+
+/**
+ * 单个学校的选择记录业务模型
+ * 包含跳转到适配器选择页面所需的核心字段。
+ */
+data class CategoryLastSchool(
+    val id: String = "",
+    val name: String = "",
+    val resourceFolder: String = ""
+) {
+    /** * 判断该记录是否为空（即该分类下从未选择过学校）
+     */
+    val isEmpty: Boolean get() = id.isBlank()
+
+    /**
+     * 将业务模型转换回 Wire 生成的 School 对象
+     */
+    fun toSchool(): School {
+        return School(
+            id = id,
+            name = name,
+            resource_folder = resourceFolder
+        )
+    }
+}
+
+/**
+ * 学校选择记录模型 (SchoolHistoryModel)
+ * 分类存储“本科/专科”、“研究生”和“通用工具”三个标签页对应的上次打开学校。
+ */
+data class SchoolHistoryModel(
+    val bachelor: CategoryLastSchool = CategoryLastSchool(),
+    val postgraduate: CategoryLastSchool = CategoryLastSchool(),
+    val general: CategoryLastSchool = CategoryLastSchool()
+) {
+    companion object {
+        // --- Preferences DataStore 存储键定义 ---
+
+        // 本科/专科分类
+        private val KEY_BACHELOR_ID = stringPreferencesKey("last_school_bachelor_id")
+        private val KEY_BACHELOR_NAME = stringPreferencesKey("last_school_bachelor_name")
+        private val KEY_BACHELOR_FOLDER = stringPreferencesKey("last_school_bachelor_folder")
+
+        // 研究生分类
+        private val KEY_POSTGRAD_ID = stringPreferencesKey("last_school_postgrad_id")
+        private val KEY_POSTGRAD_NAME = stringPreferencesKey("last_school_postgrad_name")
+        private val KEY_POSTGRAD_FOLDER = stringPreferencesKey("last_school_postgrad_folder")
+
+        // 通用工具分类
+        private val KEY_GENERAL_ID = stringPreferencesKey("last_school_general_id")
+        private val KEY_GENERAL_NAME = stringPreferencesKey("last_school_general_name")
+        private val KEY_GENERAL_FOLDER = stringPreferencesKey("last_school_general_folder")
+
+        /**
+         * 从 DataStore 的 Preferences 对象中解析出完整的业务模型
+         */
+        fun fromPreferences(prefs: Preferences): SchoolHistoryModel {
+            return SchoolHistoryModel(
+                bachelor = CategoryLastSchool(
+                    id = prefs[KEY_BACHELOR_ID] ?: "",
+                    name = prefs[KEY_BACHELOR_NAME] ?: "",
+                    resourceFolder = prefs[KEY_BACHELOR_FOLDER] ?: ""
+                ),
+                postgraduate = CategoryLastSchool(
+                    id = prefs[KEY_POSTGRAD_ID] ?: "",
+                    name = prefs[KEY_POSTGRAD_NAME] ?: "",
+                    resourceFolder = prefs[KEY_POSTGRAD_FOLDER] ?: ""
+                ),
+                general = CategoryLastSchool(
+                    id = prefs[KEY_GENERAL_ID] ?: "",
+                    name = prefs[KEY_GENERAL_NAME] ?: "",
+                    resourceFolder = prefs[KEY_GENERAL_FOLDER] ?: ""
+                )
+            )
+        }
+
+        /**
+         * 辅助方法：根据类别返回对应的一组 DataStore Keys
+         * 由于开启了 enumMode = "enum_class"，可以直接进行类型安全的匹配
+         */
+        fun getKeysForCategory(category: AdapterCategory): Triple<Preferences.Key<String>, Preferences.Key<String>, Preferences.Key<String>> {
+            return when (category) {
+                AdapterCategory.BACHELOR_AND_ASSOCIATE ->
+                    Triple(KEY_BACHELOR_ID, KEY_BACHELOR_NAME, KEY_BACHELOR_FOLDER)
+
+                AdapterCategory.POSTGRADUATE ->
+                    Triple(KEY_POSTGRAD_ID, KEY_POSTGRAD_NAME, KEY_POSTGRAD_FOLDER)
+
+                AdapterCategory.GENERAL_TOOL ->
+                    Triple(KEY_GENERAL_ID, KEY_GENERAL_NAME, KEY_GENERAL_FOLDER)
+
+                // 处理未定义或未知情况
+                else -> Triple(KEY_BACHELOR_ID, KEY_BACHELOR_NAME, KEY_BACHELOR_FOLDER)
+            }
+        }
+    }
+}

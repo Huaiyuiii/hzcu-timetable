@@ -1,1 +1,5 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4NCjxyZXNvdXJjZXM+DQogICAgPGNvbG9yIG5hbWU9ImljX2xhdW5jaGVyX2JhY2tncm91bmQiPiM3M0NBRjg8L2NvbG9yPg0KICAgIDxjb2xvciBuYW1lPSJpY194YXR1X2JhY2tncm91bmQiPiNGRkZGRkY8L2NvbG9yPg0KPC9yZXNvdXJjZXM+DQo=
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_background">#73CAF8</color>
+    <color name="ic_xatu_background">#FFFFFF</color>
+</resources>

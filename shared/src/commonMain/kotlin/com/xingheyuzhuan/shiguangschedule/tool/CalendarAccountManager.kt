@@ -1,1 +1,20 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnRvb2wNCg0KaW1wb3J0IGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUuZGF0YS5kYi5tYWluLkNvdXJzZVdpdGhXZWVrcw0KaW1wb3J0IGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUuZGF0YS5kYi5tYWluLlRpbWVTbG90DQppbXBvcnQga290bGlueC5kYXRldGltZS5Mb2NhbERhdGUNCg0KZXhwZWN0IG9iamVjdCBDYWxlbmRhckFjY291bnRNYW5hZ2VyIHsNCiAgICAvKioNCiAgICAgKiDlsIblvZPliY3or77ooajlkIzmraXliLDns7vnu5/ml6XljoYNCiAgICAgKi8NCiAgICBzdXNwZW5kIGZ1biBzeW5jQ3VycmVudFRhYmxlVG9TeXN0ZW1DYWxlbmRhcigNCiAgICAgICAgY291cnNlczogTGlzdDxDb3Vyc2VXaXRoV2Vla3M+LA0KICAgICAgICBnZXRUaW1lU2xvdHNGb3JEYXRlOiBzdXNwZW5kIChMb2NhbERhdGUpIC0+IExpc3Q8VGltZVNsb3Q+LA0KICAgICAgICBzZW1lc3RlclN0YXJ0RGF0ZTogTG9jYWxEYXRlLA0KICAgICAgICBzZW1lc3RlclRvdGFsV2Vla3M6IEludCwNCiAgICAgICAgZmlyc3REYXlPZldlZWtJbnQ6IEludCwNCiAgICAgICAgYWxhcm1NaW51dGVzOiBJbnQ/LA0KICAgICAgICBpc0hvbGlkYXlEYXRlOiBzdXNwZW5kIChMb2NhbERhdGUpIC0+IEJvb2xlYW4gPSB7IGZhbHNlIH0NCiAgICApOiBCb29sZWFuDQp9
+package com.xingheyuzhuan.shiguangschedule.tool
+
+import com.xingheyuzhuan.shiguangschedule.data.db.main.CourseWithWeeks
+import com.xingheyuzhuan.shiguangschedule.data.db.main.TimeSlot
+import kotlinx.datetime.LocalDate
+
+expect object CalendarAccountManager {
+    /**
+     * 将当前课表同步到系统日历
+     */
+    suspend fun syncCurrentTableToSystemCalendar(
+        courses: List<CourseWithWeeks>,
+        getTimeSlotsForDate: suspend (LocalDate) -> List<TimeSlot>,
+        semesterStartDate: LocalDate,
+        semesterTotalWeeks: Int,
+        firstDayOfWeekInt: Int,
+        alarmMinutes: Int?,
+        isHolidayDate: suspend (LocalDate) -> Boolean = { false }
+    ): Boolean
+}

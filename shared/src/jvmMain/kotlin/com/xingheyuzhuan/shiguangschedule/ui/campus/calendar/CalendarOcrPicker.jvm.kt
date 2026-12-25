@@ -1,1 +1,6 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLmNhbXB1cy5jYWxlbmRhcg0KDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUNCg0KQENvbXBvc2FibGUNCmludGVybmFsIGFjdHVhbCBmdW4gcmVtZW1iZXJDYWxlbmRhck9jclBpY2tlcihvblRleHQ6IChTdHJpbmc/KSAtPiBVbml0KTogKCgpIC0+IFVuaXQpPyA9IG51bGw=
+package com.xingheyuzhuan.shiguangschedule.ui.campus.calendar
+
+import androidx.compose.runtime.Composable
+
+@Composable
+internal actual fun rememberCalendarOcrPicker(onText: (String?) -> Unit): (() -> Unit)? = null

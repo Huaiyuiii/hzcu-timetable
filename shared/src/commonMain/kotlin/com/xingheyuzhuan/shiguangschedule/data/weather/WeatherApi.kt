@@ -1,1 +1,147 @@
-Ly8g5LqM5qyh5byA5Y+R5L+u5pS577ya5rWZ5aSn5Z+O5biC5a2m6Zmi44CM5Z+O6Zmi6K++6KGo44CN5a6a5Yi277yM6K+m6KeB6aG555uu5qC555uu5b2VIE5PVElDRS5tZOOAgg0KLy8g5Z+65LqOIGNyaDIwMDc1MzAvYnJhdmUtdGltZXRhYmxlLXVuaXZlcnNhbO+8iEFwYWNoZS0yLjDvvIxDb3B5cmlnaHQgMjAyNSBYaW5nSGVZdVpodWFu77yJ44CCDQpwYWNrYWdlIGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUuZGF0YS53ZWF0aGVyDQoNCmltcG9ydCBpby5rdG9yLmNsaWVudC5IdHRwQ2xpZW50DQppbXBvcnQgaW8ua3Rvci5jbGllbnQucmVxdWVzdC5nZXQNCmltcG9ydCBpby5rdG9yLmNsaWVudC5zdGF0ZW1lbnQuYm9keUFzVGV4dA0KaW1wb3J0IGtvdGxpbnguZGF0ZXRpbWUuVGltZVpvbmUNCmltcG9ydCBrb3RsaW54LmRhdGV0aW1lLnRvTG9jYWxEYXRlVGltZQ0KaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5qc29uLkpzb24NCmltcG9ydCBrb3RsaW54LnNlcmlhbGl6YXRpb24uanNvbi5Kc29uQXJyYXkNCmltcG9ydCBrb3RsaW54LnNlcmlhbGl6YXRpb24uanNvbi5Kc29uT2JqZWN0DQppbXBvcnQga290bGlueC5zZXJpYWxpemF0aW9uLmpzb24uanNvbkFycmF5DQppbXBvcnQga290bGlueC5zZXJpYWxpemF0aW9uLmpzb24uanNvbk9iamVjdA0KaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5qc29uLmpzb25QcmltaXRpdmUNCg0KLyoqIOS4gOWkqeeahOmihOaKpeOAgiAqLw0KaW50ZXJuYWwgZGF0YSBjbGFzcyBEYXlGb3JlY2FzdCgNCiAgICB2YWwgZGF0ZTogU3RyaW5nLA0KICAgIHZhbCBtYXg6IEludCwNCiAgICB2YWwgbWluOiBJbnQsDQogICAgdmFsIHJhaW5DaGFuY2U6IEludCwNCiAgICB2YWwgY29kZTogSW50LA0KKSB7DQogICAgdmFsIHRleHQ6IFN0cmluZyBnZXQoKSA9IHdlYXRoZXJUZXh0KGNvZGUpDQogICAgdmFsIGxhYmVsOiBTdHJpbmcgZ2V0KCkgPSB3aGVuIChkYXRlLnRha2VMYXN0KDUpKSB7DQogICAgICAgIGVsc2UgLT4gZGF0ZS5zdWJzdHJpbmcoNSkucmVwbGFjZSgiLSIsICIvIikNCiAgICB9DQp9DQoNCi8qKiDmnKrmnaUgMTIg5bCP5pe255qE6ZmN5rC05qaC546H44CCICovDQppbnRlcm5hbCBkYXRhIGNsYXNzIEhvdXJQb2ludCh2YWwgaG91cjogU3RyaW5nLCB2YWwgcmFpbkNoYW5jZTogSW50KQ0KDQppbnRlcm5hbCBkYXRhIGNsYXNzIFdlYXRoZXIoDQogICAgdmFsIHRlbXA6IEludCwNCiAgICB2YWwgY29kZTogSW50LA0KICAgIHZhbCB0b2RheU1heDogSW50LA0KICAgIHZhbCB0b2RheU1pbjogSW50LA0KICAgIHZhbCByYWluQ2hhbmNlOiBJbnQsDQogICAgdmFsIGhvdXJseTogTGlzdDxIb3VyUG9pbnQ+LA0KICAgIHZhbCBkYXlzOiBMaXN0PERheUZvcmVjYXN0PiwNCikgew0KICAgIHZhbCB0ZXh0OiBTdHJpbmcgZ2V0KCkgPSB3ZWF0aGVyVGV4dChjb2RlKQ0KICAgIHZhbCBpc1JhaW5pbmc6IEJvb2xlYW4gZ2V0KCkgPSBjb2RlIGluIDUxLi42NyB8fCBjb2RlIGluIDgwLi44MiB8fCBjb2RlIGluIDk1Li45OQ0KICAgIHZhbCBpc1Nub3dpbmc6IEJvb2xlYW4gZ2V0KCkgPSBjb2RlIGluIDcxLi43NyB8fCBjb2RlIGluIDg1Li44Ng0KDQogICAgdmFsIG91dGZpdDogU3RyaW5nDQogICAgICAgIGdldCgpID0gYnVpbGRTdHJpbmcgew0KICAgICAgICAgICAgd2hlbiB7DQogICAgICAgICAgICAgICAgdGVtcCA+PSAzMCAtPiBhcHBlbmQoIuefreiiluefreijpO+8jOmYsuaZku+8jOWIq+WcqOato+WNiOaZkiIpDQogICAgICAgICAgICAgICAgdGVtcCA+PSAyNSAtPiBhcHBlbmQoIuefreiilu+8jOaVmeWupOepuuiwg+WPr+iDveWGt++8jOW4puS7tuiWhOWkluWllyIpDQogICAgICAgICAgICAgICAgdGVtcCA+PSAxOCAtPiBhcHBlbmQoIumVv+iiluaIluiWhOWNq+iho++8jOaXqeaZmuWHiSIpDQogICAgICAgICAgICAgICAgdGVtcCA+PSAxMCAtPiBhcHBlbmQoIuWNq+iho+WKoOWkluWll++8jOmjjuWkp+eahOivneWGjeWKoOS4gOWxgiIpDQogICAgICAgICAgICAgICAgdGVtcCA+PSAzIC0+IGFwcGVuZCgi5Y6a5aSW5aWX5oiW576957uS77yM6YeM6Z2i56m/5q+b6KGjIikNCiAgICAgICAgICAgICAgICBlbHNlIC0+IGFwcGVuZCgi576957uS5pyN5Yqg5Zu05be+5omL5aWX77yM5Ye66Zeo5rOo5oSP5L+d5pqWIikNCiAgICAgICAgICAgIH0NCiAgICAgICAgICAgIGlmIChyYWluQ2hhbmNlID49IDUwIHx8IGlzUmFpbmluZykgYXBwZW5kKCLvvJvorrDlvpfluKbkvJ4iKQ0KICAgICAgICAgICAgaWYgKHRvZGF5TWF4IC0gdG9kYXlNaW4gPj0gMTApIGFwcGVuZCgi77yb5pep5pma5rip5beu5aSn77yM56m/6ISx5pa55L6/54K5IikNCiAgICAgICAgfQ0KfQ0KDQppbnRlcm5hbCBmdW4gd2VhdGhlclRleHQoY29kZTogSW50KTogU3RyaW5nID0gd2hlbiAoY29kZSkgew0KICAgIDAgLT4gIuaZtCINCiAgICAxLCAyIC0+ICLlpJrkupEiDQogICAgMyAtPiAi6Zi0Ig0KICAgIDQ1LCA0OCAtPiAi6Zu+Ig0KICAgIGluIDUxLi41NyAtPiAi5q+b5q+b6ZuoIg0KICAgIGluIDYxLi42NyAtPiAi5LiL6ZuoIg0KICAgIGluIDcxLi43NyAtPiAi5LiL6ZuqIg0KICAgIGluIDgwLi44MiAtPiAi6Zi16ZuoIg0KICAgIDk1IC0+ICLpm7fpmLXpm6giDQogICAgaW4gOTYuLjk5IC0+ICLpm7fpm6jlhrDpm7kiDQogICAgZWxzZSAtPiAi6Zi0Ig0KfQ0KDQppbnRlcm5hbCBvYmplY3QgV2VhdGhlckFwaSB7DQoNCiAgICAvKiog5pys5qCh5omA5Zyo5Zyw77ya5p2t5bee5biC5oux5aKF5Yy677yI5rWZ5aSn5Z+O5biC5a2m6Zmi77yJICovDQogICAgY29uc3QgdmFsIENJVFlfTEFCRUwgPSAi5p2t5bee5biC5oux5aKF5Yy6Ig0KDQogICAgcHJpdmF0ZSB2YWwganNvbiA9IEpzb24geyBpZ25vcmVVbmtub3duS2V5cyA9IHRydWU7IGlzTGVuaWVudCA9IHRydWUgfQ0KDQogICAgaW50ZXJuYWwgZnVuIHVybChkYXlzOiBJbnQpID0NCiAgICAgICAgImh0dHBzOi8vYXBpLm9wZW4tbWV0ZW8uY29tL3YxL2ZvcmVjYXN0IiArDQogICAgICAgICAgICAiP2xhdGl0dWRlPTMwLjMxOTUmbG9uZ2l0dWRlPTEyMC4xNDI1IiArDQogICAgICAgICAgICAiJmN1cnJlbnQ9dGVtcGVyYXR1cmVfMm0sd2VhdGhlcl9jb2RlIiArDQogICAgICAgICAgICAiJmRhaWx5PXRlbXBlcmF0dXJlXzJtX21heCx0ZW1wZXJhdHVyZV8ybV9taW4scHJlY2lwaXRhdGlvbl9wcm9iYWJpbGl0eV9tYXgsd2VhdGhlcl9jb2RlIiArDQogICAgICAgICAgICAiJmhvdXJseT1wcmVjaXBpdGF0aW9uX3Byb2JhYmlsaXR5IiArDQogICAgICAgICAgICAiJnRpbWV6b25lPUFzaWElMkZTaGFuZ2hhaSZmb3JlY2FzdF9kYXlzPSRkYXlzIg0KDQogICAgc3VzcGVuZCBmdW4gZmV0Y2goY2xpZW50OiBIdHRwQ2xpZW50LCBkYXlzOiBJbnQgPSA3KTogV2VhdGhlcj8gew0KICAgICAgICB2YWwgdGV4dCA9IHJ1bkNhdGNoaW5nIHsgY2xpZW50LmdldCh1cmwoZGF5cykpIHsgfS5ib2R5QXNUZXh0KCkgfS5nZXRPck51bGwoKSA/OiByZXR1cm4gbnVsbA0KICAgICAgICByZXR1cm4gcGFyc2UodGV4dCkNCiAgICB9DQoNCiAgICBmdW4gcGFyc2UodGV4dDogU3RyaW5nKTogV2VhdGhlcj8gPSBydW5DYXRjaGluZyB7DQogICAgICAgIHZhbCByb290ID0ganNvbi5wYXJzZVRvSnNvbkVsZW1lbnQodGV4dCkuanNvbk9iamVjdA0KICAgICAgICB2YWwgY3VycmVudCA9IHJvb3RbImN1cnJlbnQiXSEhLmpzb25PYmplY3QNCiAgICAgICAgdmFsIGRhaWx5ID0gcm9vdFsiZGFpbHkiXSEhLmpzb25PYmplY3QNCiAgICAgICAgdmFsIGhvdXJseSA9IHJvb3RbImhvdXJseSJdPy5qc29uT2JqZWN0DQoNCiAgICAgICAgdmFsIG1heExpc3QgPSBkYWlseVsidGVtcGVyYXR1cmVfMm1fbWF4Il0hIS5qc29uQXJyYXkNCiAgICAgICAgdmFsIG1pbkxpc3QgPSBkYWlseVsidGVtcGVyYXR1cmVfMm1fbWluIl0hIS5qc29uQXJyYXkNCiAgICAgICAgdmFsIHJhaW5MaXN0ID0gZGFpbHlbInByZWNpcGl0YXRpb25fcHJvYmFiaWxpdHlfbWF4Il0hIS5qc29uQXJyYXkNCiAgICAgICAgdmFsIGNvZGVMaXN0ID0gZGFpbHlbIndlYXRoZXJfY29kZSJdPy5qc29uQXJyYXkNCiAgICAgICAgdmFsIGRhdGVMaXN0ID0gZGFpbHlbInRpbWUiXT8uanNvbkFycmF5DQoNCiAgICAgICAgdmFsIGRheXMgPSBtYXhMaXN0LmluZGljZXMubWFwIHsgaSAtPg0KICAgICAgICAgICAgRGF5Rm9yZWNhc3QoDQogICAgICAgICAgICAgICAgZGF0ZSA9IGRhdGVMaXN0Py5nZXRPck51bGwoaSk/Lmpzb25QcmltaXRpdmU/LmNvbnRlbnQgPzogIiIsDQogICAgICAgICAgICAgICAgbWF4ID0gbWF4TGlzdFtpXS5qc29uUHJpbWl0aXZlLmNvbnRlbnQudG9Eb3VibGUoKS50b0ludCgpLA0KICAgICAgICAgICAgICAgIG1pbiA9IG1pbkxpc3RbaV0uanNvblByaW1pdGl2ZS5jb250ZW50LnRvRG91YmxlKCkudG9JbnQoKSwNCiAgICAgICAgICAgICAgICByYWluQ2hhbmNlID0gcmFpbkxpc3QuZ2V0T3JOdWxsKGkpPy5qc29uUHJpbWl0aXZlPy5jb250ZW50DQogICAgICAgICAgICAgICAgICAgID8udG9Eb3VibGVPck51bGwoKT8udG9JbnQoKSA/OiAwLA0KICAgICAgICAgICAgICAgIGNvZGUgPSBjb2RlTGlzdD8uZ2V0T3JOdWxsKGkpPy5qc29uUHJpbWl0aXZlPy5jb250ZW50DQogICAgICAgICAgICAgICAgICAgID8udG9Eb3VibGVPck51bGwoKT8udG9JbnQoKSA/OiAzLA0KICAgICAgICAgICAgKQ0KICAgICAgICB9DQoNCiAgICAgICAgdmFsIGhvdXJseVBvaW50cyA9IHJ1bkNhdGNoaW5nIHsNCiAgICAgICAgICAgIHZhbCB0aW1lcyA9IGhvdXJseSEhWyJ0aW1lIl0hIS5qc29uQXJyYXkNCiAgICAgICAgICAgIHZhbCByYWlucyA9IGhvdXJseVsicHJlY2lwaXRhdGlvbl9wcm9iYWJpbGl0eSJdISEuanNvbkFycmF5DQogICAgICAgICAgICB2YWwgbm93SG91ciA9IGtvdGxpbi50aW1lLkNsb2NrLlN5c3RlbS5ub3coKQ0KICAgICAgICAgICAgICAgIC50b0xvY2FsRGF0ZVRpbWUoa290bGlueC5kYXRldGltZS5UaW1lWm9uZS5jdXJyZW50U3lzdGVtRGVmYXVsdCgpKS5ob3VyDQogICAgICAgICAgICB0aW1lcy5pbmRpY2VzDQogICAgICAgICAgICAgICAgLmZpbHRlciB7IHRpbWVzW2l0XS5qc29uUHJpbWl0aXZlLmNvbnRlbnQuc3Vic3RyaW5nQWZ0ZXIoJ1QnKS50YWtlKDIpLnRvSW50T3JOdWxsKCk/LmxldCB7IGggLT4gaCA+PSBub3dIb3VyIH0gPT0gdHJ1ZSB9DQogICAgICAgICAgICAgICAgLnRha2UoMTIpDQogICAgICAgICAgICAgICAgLm1hcCB7IGkgLT4NCiAgICAgICAgICAgICAgICAgICAgSG91clBvaW50KA0KICAgICAgICAgICAgICAgICAgICAgICAgaG91ciA9IHRpbWVzW2ldLmpzb25QcmltaXRpdmUuY29udGVudC5zdWJzdHJpbmdBZnRlcignVCcpLnRha2UoNSksDQogICAgICAgICAgICAgICAgICAgICAgICByYWluQ2hhbmNlID0gcmFpbnMuZ2V0T3JOdWxsKGkpPy5qc29uUHJpbWl0aXZlPy5jb250ZW50DQogICAgICAgICAgICAgICAgICAgICAgICAgICAgPy50b0RvdWJsZU9yTnVsbCgpPy50b0ludCgpID86IDAsDQogICAgICAgICAgICAgICAgICAgICkNCiAgICAgICAgICAgICAgICB9DQogICAgICAgIH0uZ2V0T3JEZWZhdWx0KGVtcHR5TGlzdCgpKQ0KDQogICAgICAgIFdlYXRoZXIoDQogICAgICAgICAgICB0ZW1wID0gY3VycmVudFsidGVtcGVyYXR1cmVfMm0iXSEhLmpzb25QcmltaXRpdmUuY29udGVudC50b0RvdWJsZSgpLnRvSW50KCksDQogICAgICAgICAgICBjb2RlID0gY3VycmVudFsid2VhdGhlcl9jb2RlIl0hIS5qc29uUHJpbWl0aXZlLmNvbnRlbnQudG9Eb3VibGUoKS50b0ludCgpLA0KICAgICAgICAgICAgdG9kYXlNYXggPSBkYXlzLmZpcnN0T3JOdWxsKCk/Lm1heCA/OiAwLA0KICAgICAgICAgICAgdG9kYXlNaW4gPSBkYXlzLmZpcnN0T3JOdWxsKCk/Lm1pbiA/OiAwLA0KICAgICAgICAgICAgcmFpbkNoYW5jZSA9IGRheXMuZmlyc3RPck51bGwoKT8ucmFpbkNoYW5jZSA/OiAwLA0KICAgICAgICAgICAgaG91cmx5ID0gaG91cmx5UG9pbnRzLA0KICAgICAgICAgICAgZGF5cyA9IGRheXMsDQogICAgICAgICkNCiAgICB9LmdldE9yTnVsbCgpDQp9DQo=
+// 二次开发修改：浙大城市学院「城院课表」定制，详见项目根目录 NOTICE.md。
+// 基于 crh2007530/brave-timetable-universal（Apache-2.0，Copyright 2025 XingHeYuZhuan）。
+package com.xingheyuzhuan.shiguangschedule.data.weather
+
+import io.ktor.client.HttpClient
+import io.ktor.client.request.get
+import io.ktor.client.statement.bodyAsText
+import kotlinx.datetime.TimeZone
+import kotlinx.datetime.toLocalDateTime
+import kotlinx.serialization.json.Json
+import kotlinx.serialization.json.JsonArray
+import kotlinx.serialization.json.JsonObject
+import kotlinx.serialization.json.jsonArray
+import kotlinx.serialization.json.jsonObject
+import kotlinx.serialization.json.jsonPrimitive
+
+/** 一天的预报。 */
+internal data class DayForecast(
+    val date: String,
+    val max: Int,
+    val min: Int,
+    val rainChance: Int,
+    val code: Int,
+) {
+    val text: String get() = weatherText(code)
+    val label: String get() = when (date.takeLast(5)) {
+        else -> date.substring(5).replace("-", "/")
+    }
+}
+
+/** 未来 12 小时的降水概率。 */
+internal data class HourPoint(val hour: String, val rainChance: Int)
+
+internal data class Weather(
+    val temp: Int,
+    val code: Int,
+    val todayMax: Int,
+    val todayMin: Int,
+    val rainChance: Int,
+    val hourly: List<HourPoint>,
+    val days: List<DayForecast>,
+) {
+    val text: String get() = weatherText(code)
+    val isRaining: Boolean get() = code in 51..67 || code in 80..82 || code in 95..99
+    val isSnowing: Boolean get() = code in 71..77 || code in 85..86
+
+    val outfit: String
+        get() = buildString {
+            when {
+                temp >= 30 -> append("短袖短裤，防晒，别在正午晒")
+                temp >= 25 -> append("短袖，教室空调可能冷，带件薄外套")
+                temp >= 18 -> append("长袖或薄卫衣，早晚凉")
+                temp >= 10 -> append("卫衣加外套，风大的话再加一层")
+                temp >= 3 -> append("厚外套或羽绒，里面穿毛衣")
+                else -> append("羽绒服加围巾手套，出门注意保暖")
+            }
+            if (rainChance >= 50 || isRaining) append("；记得带伞")
+            if (todayMax - todayMin >= 10) append("；早晚温差大，穿脱方便点")
+        }
+}
+
+internal fun weatherText(code: Int): String = when (code) {
+    0 -> "晴"
+    1, 2 -> "多云"
+    3 -> "阴"
+    45, 48 -> "雾"
+    in 51..57 -> "毛毛雨"
+    in 61..67 -> "下雨"
+    in 71..77 -> "下雪"
+    in 80..82 -> "阵雨"
+    95 -> "雷阵雨"
+    in 96..99 -> "雷雨冰雹"
+    else -> "阴"
+}
+
+internal object WeatherApi {
+
+    /** 本校所在地：杭州市拱墅区（浙大城市学院） */
+    const val CITY_LABEL = "杭州市拱墅区"
+
+    private val json = Json { ignoreUnknownKeys = true; isLenient = true }
+
+    internal fun url(days: Int) =
+        "https://api.open-meteo.com/v1/forecast" +
+            "?latitude=30.3195&longitude=120.1425" +
+            "&current=temperature_2m,weather_code" +
+            "&daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max,weather_code" +
+            "&hourly=precipitation_probability" +
+            "&timezone=Asia%2FShanghai&forecast_days=$days"
+
+    suspend fun fetch(client: HttpClient, days: Int = 7): Weather? {
+        val text = runCatching { client.get(url(days)) { }.bodyAsText() }.getOrNull() ?: return null
+        return parse(text)
+    }
+
+    fun parse(text: String): Weather? = runCatching {
+        val root = json.parseToJsonElement(text).jsonObject
+        val current = root["current"]!!.jsonObject
+        val daily = root["daily"]!!.jsonObject
+        val hourly = root["hourly"]?.jsonObject
+
+        val maxList = daily["temperature_2m_max"]!!.jsonArray
+        val minList = daily["temperature_2m_min"]!!.jsonArray
+        val rainList = daily["precipitation_probability_max"]!!.jsonArray
+        val codeList = daily["weather_code"]?.jsonArray
+        val dateList = daily["time"]?.jsonArray
+
+        val days = maxList.indices.map { i ->
+            DayForecast(
+                date = dateList?.getOrNull(i)?.jsonPrimitive?.content ?: "",
+                max = maxList[i].jsonPrimitive.content.toDouble().toInt(),
+                min = minList[i].jsonPrimitive.content.toDouble().toInt(),
+                rainChance = rainList.getOrNull(i)?.jsonPrimitive?.content
+                    ?.toDoubleOrNull()?.toInt() ?: 0,
+                code = codeList?.getOrNull(i)?.jsonPrimitive?.content
+                    ?.toDoubleOrNull()?.toInt() ?: 3,
+            )
+        }
+
+        val hourlyPoints = runCatching {
+            val times = hourly!!["time"]!!.jsonArray
+            val rains = hourly["precipitation_probability"]!!.jsonArray
+            val nowHour = kotlin.time.Clock.System.now()
+                .toLocalDateTime(kotlinx.datetime.TimeZone.currentSystemDefault()).hour
+            times.indices
+                .filter { times[it].jsonPrimitive.content.substringAfter('T').take(2).toIntOrNull()?.let { h -> h >= nowHour } == true }
+                .take(12)
+                .map { i ->
+                    HourPoint(
+                        hour = times[i].jsonPrimitive.content.substringAfter('T').take(5),
+                        rainChance = rains.getOrNull(i)?.jsonPrimitive?.content
+                            ?.toDoubleOrNull()?.toInt() ?: 0,
+                    )
+                }
+        }.getOrDefault(emptyList())
+
+        Weather(
+            temp = current["temperature_2m"]!!.jsonPrimitive.content.toDouble().toInt(),
+            code = current["weather_code"]!!.jsonPrimitive.content.toDouble().toInt(),
+            todayMax = days.firstOrNull()?.max ?: 0,
+            todayMin = days.firstOrNull()?.min ?: 0,
+            rainChance = days.firstOrNull()?.rainChance ?: 0,
+            hourly = hourlyPoints,
+            days = days,
+        )
+    }.getOrNull()
+}

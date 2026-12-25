@@ -1,1 +1,194 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLmNhbXB1cy5zZXJ2aWNlcw0KDQppbXBvcnQgYW5kcm9pZC5hbm5vdGF0aW9uLlN1cHByZXNzTGludA0KaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuQml0bWFwDQppbXBvcnQgYW5kcm9pZC5uZXQuaHR0cC5Tc2xFcnJvcg0KaW1wb3J0IGFuZHJvaWQud2Via2l0LkNvb2tpZU1hbmFnZXINCmltcG9ydCBhbmRyb2lkLndlYmtpdC5Tc2xFcnJvckhhbmRsZXINCmltcG9ydCBhbmRyb2lkLndlYmtpdC5XZWJSZXNvdXJjZVJlcXVlc3QNCmltcG9ydCBhbmRyb2lkLndlYmtpdC5XZWJTZXR0aW5ncw0KaW1wb3J0IGFuZHJvaWQud2Via2l0LldlYlZpZXcNCmltcG9ydCBhbmRyb2lkLndlYmtpdC5XZWJWaWV3Q2xpZW50DQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmJhY2tncm91bmQNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkFycmFuZ2VtZW50DQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Cb3gNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkNvbHVtbg0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuUm93DQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5maWxsTWF4U2l6ZQ0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuZmlsbE1heFdpZHRoDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5oZWlnaHQNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LnBhZGRpbmcNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24udGV4dC5LZXlib2FyZEFjdGlvbnMNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24udGV4dC5LZXlib2FyZE9wdGlvbnMNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5NYXRlcmlhbFRoZW1lDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuT3V0bGluZWRUZXh0RmllbGQNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5UZXh0DQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuVGV4dEJ1dHRvbg0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5Db21wb3NhYmxlDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLmdldFZhbHVlDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLm11dGFibGVTdGF0ZU9mDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnJlbWVtYmVyDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnNldFZhbHVlDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5BbGlnbm1lbnQNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLk1vZGlmaWVyDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5ncmFwaGljcy5Db2xvcg0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudGV4dC5pbnB1dC5JbWVBY3Rpb24NCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnVuaXQuZHANCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnVuaXQuc3ANCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnZpZXdpbnRlcm9wLkFuZHJvaWRWaWV3DQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS53aW5kb3cuRGlhbG9nDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS53aW5kb3cuRGlhbG9nUHJvcGVydGllcw0KaW1wb3J0IGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUudWkuY2FtcHVzLmF0dGFjaFVuaXZlcnNhbFBvcHVwQ2hyb21lQ2xpZW50DQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS51aS5jYW1wdXMuY2VydGlmaWNhdGVFcnJvckhvc3QNCmltcG9ydCBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLnNjaG9vbHNlbGVjdGlvbi53ZWIuV2ViQ2VydGlmaWNhdGVFcnJvckRpYWxvZw0KaW1wb3J0IGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUudWkuc2Nob29sc2VsZWN0aW9uLmxpc3QuU2Nob29sSW1wb3J0VXJsDQppbXBvcnQgamF2YS5uZXQuVVJMRW5jb2Rlcg0KDQpwcml2YXRlIGNvbnN0IHZhbCBTRVJWSUNFX0RFU0tUT1BfVUEgPQ0KICAgICJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgIiArDQogICAgICAgICIoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xMzEuMC4wLjAgU2FmYXJpLzUzNy4zNiINCg0KcHJpdmF0ZSBmdW4gcmVzb2x2ZVNlcnZpY2VBZGRyZXNzKHJhdzogU3RyaW5nKTogU3RyaW5nIHsNCiAgICB2YWwgdHJpbW1lZCA9IHJhdy50cmltKCkNCiAgICBpZiAodHJpbW1lZC5pc0VtcHR5KCkpIHJldHVybiAiaHR0cHM6Ly93d3cuYmFpZHUuY29tIg0KICAgIFNjaG9vbEltcG9ydFVybC5wYXJzZSh0cmltbWVkKT8ubGV0IHsgcmV0dXJuIGl0LmZ1bGxVcmwgfQ0KICAgIHJldHVybiAiaHR0cHM6Ly93d3cuYmFpZHUuY29tL3M/d2Q9JHtVUkxFbmNvZGVyLmVuY29kZSh0cmltbWVkLCAiVVRGLTgiKX0iDQp9DQoNCkBTdXBwcmVzc0xpbnQoIlNldEphdmFTY3JpcHRFbmFibGVkIikNCkBDb21wb3NhYmxlDQppbnRlcm5hbCBhY3R1YWwgZnVuIFNlcnZpY2VXZWJWaWV3RGlhbG9nKA0KICAgIHRpdGxlOiBTdHJpbmcsDQogICAgdXJsOiBTdHJpbmcsDQogICAgb25EaXNtaXNzOiAoKSAtPiBVbml0LA0KKSB7DQogICAgdmFsIGluaXRpYWxVcmwgPSB1cmwuaWZCbGFuayB7ICJodHRwczovL3d3dy5iYWlkdS5jb20iIH0NCiAgICB2YXIgd2ViVmlldyBieSByZW1lbWJlciB7IG11dGFibGVTdGF0ZU9mPFdlYlZpZXc/PihudWxsKSB9DQogICAgdmFyIGFkZHJlc3NUZXh0IGJ5IHJlbWVtYmVyIHsgbXV0YWJsZVN0YXRlT2YoaW5pdGlhbFVybCkgfQ0KICAgIHZhciBkZXNrdG9wTW9kZSBieSByZW1lbWJlciB7IG11dGFibGVTdGF0ZU9mKGZhbHNlKSB9DQogICAgdmFyIG1vYmlsZVVhIGJ5IHJlbWVtYmVyIHsgbXV0YWJsZVN0YXRlT2YoIiIpIH0NCiAgICB2YXIgY2FuR29CYWNrIGJ5IHJlbWVtYmVyIHsgbXV0YWJsZVN0YXRlT2YoZmFsc2UpIH0NCiAgICB2YXIgY2VydGlmaWNhdGVFcnJvciBieSByZW1lbWJlciB7IG11dGFibGVTdGF0ZU9mPFN0cmluZz8+KG51bGwpIH0NCg0KICAgIGZ1biBuYXZpZ2F0ZVRvSW5wdXQoKSB7DQogICAgICAgIHZhbCB0YXJnZXQgPSByZXNvbHZlU2VydmljZUFkZHJlc3MoYWRkcmVzc1RleHQpDQogICAgICAgIGFkZHJlc3NUZXh0ID0gdGFyZ2V0DQogICAgICAgIHdlYlZpZXc/LmxvYWRVcmwodGFyZ2V0KQ0KICAgIH0NCg0KICAgIERpYWxvZygNCiAgICAgICAgb25EaXNtaXNzUmVxdWVzdCA9IG9uRGlzbWlzcywNCiAgICAgICAgcHJvcGVydGllcyA9IERpYWxvZ1Byb3BlcnRpZXModXNlUGxhdGZvcm1EZWZhdWx0V2lkdGggPSBmYWxzZSkNCiAgICApIHsNCiAgICAgICAgQ29sdW1uKA0KICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllcg0KICAgICAgICAgICAgICAgIC5maWxsTWF4U2l6ZSgpDQogICAgICAgICAgICAgICAgLmJhY2tncm91bmQoTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5zdXJmYWNlKQ0KICAgICAgICAgICAgICAgIC5wYWRkaW5nKHRvcCA9IDI4LmRwKQ0KICAgICAgICApIHsNCiAgICAgICAgICAgIFJvdygNCiAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpLnBhZGRpbmcoaG9yaXpvbnRhbCA9IDEwLmRwKSwNCiAgICAgICAgICAgICAgICB2ZXJ0aWNhbEFsaWdubWVudCA9IEFsaWdubWVudC5DZW50ZXJWZXJ0aWNhbGx5LA0KICAgICAgICAgICAgICAgIGhvcml6b250YWxBcnJhbmdlbWVudCA9IEFycmFuZ2VtZW50LnNwYWNlZEJ5KDQuZHApDQogICAgICAgICAgICApIHsNCiAgICAgICAgICAgICAgICBUZXh0KHRpdGxlLCBzdHlsZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS50aXRsZVNtYWxsLCBtb2RpZmllciA9IE1vZGlmaWVyLndlaWdodCgxZikpDQogICAgICAgICAgICAgICAgaWYgKGNhbkdvQmFjaykgew0KICAgICAgICAgICAgICAgICAgICBUZXh0QnV0dG9uKG9uQ2xpY2sgPSB7IHdlYlZpZXc/LmdvQmFjaygpIH0pIHsgVGV4dCgi6L+U5ZueIiwgZm9udFNpemUgPSAxMy5zcCkgfQ0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICBUZXh0QnV0dG9uKG9uQ2xpY2sgPSB7DQogICAgICAgICAgICAgICAgICAgIGRlc2t0b3BNb2RlID0gIWRlc2t0b3BNb2RlDQogICAgICAgICAgICAgICAgICAgIHdlYlZpZXc/LmxldCB7IHd2IC0+DQogICAgICAgICAgICAgICAgICAgICAgICB3di5zZXR0aW5ncy51c2VyQWdlbnRTdHJpbmcgPSBpZiAoZGVza3RvcE1vZGUpIFNFUlZJQ0VfREVTS1RPUF9VQSBlbHNlIG1vYmlsZVVhDQogICAgICAgICAgICAgICAgICAgICAgICB3di5yZWxvYWQoKQ0KICAgICAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgfSkgeyBUZXh0KGlmIChkZXNrdG9wTW9kZSkgIuaJi+acuueJiCIgZWxzZSAi55S16ISR54mIIiwgZm9udFNpemUgPSAxMy5zcCkgfQ0KICAgICAgICAgICAgICAgIFRleHRCdXR0b24ob25DbGljayA9IHsgd2ViVmlldz8ucmVsb2FkKCkgfSkgeyBUZXh0KCLliLfmlrAiLCBmb250U2l6ZSA9IDEzLnNwKSB9DQogICAgICAgICAgICAgICAgVGV4dEJ1dHRvbihvbkNsaWNrID0gb25EaXNtaXNzKSB7IFRleHQoIuWFs+mXrSIsIGZvbnRTaXplID0gMTMuc3ApIH0NCiAgICAgICAgICAgIH0NCg0KICAgICAgICAgICAgUm93KA0KICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXINCiAgICAgICAgICAgICAgICAgICAgLmZpbGxNYXhXaWR0aCgpDQogICAgICAgICAgICAgICAgICAgIC5wYWRkaW5nKGhvcml6b250YWwgPSAxMC5kcCwgdmVydGljYWwgPSA0LmRwKSwNCiAgICAgICAgICAgICAgICB2ZXJ0aWNhbEFsaWdubWVudCA9IEFsaWdubWVudC5DZW50ZXJWZXJ0aWNhbGx5LA0KICAgICAgICAgICAgICAgIGhvcml6b250YWxBcnJhbmdlbWVudCA9IEFycmFuZ2VtZW50LnNwYWNlZEJ5KDYuZHApDQogICAgICAgICAgICApIHsNCiAgICAgICAgICAgICAgICBPdXRsaW5lZFRleHRGaWVsZCgNCiAgICAgICAgICAgICAgICAgICAgdmFsdWUgPSBhZGRyZXNzVGV4dCwNCiAgICAgICAgICAgICAgICAgICAgb25WYWx1ZUNoYW5nZSA9IHsgYWRkcmVzc1RleHQgPSBpdCB9LA0KICAgICAgICAgICAgICAgICAgICBwbGFjZWhvbGRlciA9IHsgVGV4dCgi6L6T5YWl572R5Z2A5oiW5a2m5qCh5ZCN5pCc57Si4oCmIiwgZm9udFNpemUgPSAxMy5zcCkgfSwNCiAgICAgICAgICAgICAgICAgICAgc2luZ2xlTGluZSA9IHRydWUsDQogICAgICAgICAgICAgICAgICAgIGtleWJvYXJkT3B0aW9ucyA9IEtleWJvYXJkT3B0aW9ucyhpbWVBY3Rpb24gPSBJbWVBY3Rpb24uR28pLA0KICAgICAgICAgICAgICAgICAgICBrZXlib2FyZEFjdGlvbnMgPSBLZXlib2FyZEFjdGlvbnMob25HbyA9IHsgbmF2aWdhdGVUb0lucHV0KCkgfSksDQogICAgICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIud2VpZ2h0KDFmKQ0KICAgICAgICAgICAgICAgICkNCiAgICAgICAgICAgICAgICBUZXh0QnV0dG9uKG9uQ2xpY2sgPSB7IG5hdmlnYXRlVG9JbnB1dCgpIH0pIHsgVGV4dCgi5YmN5b6AIikgfQ0KICAgICAgICAgICAgfQ0KDQogICAgICAgICAgICBCb3goTW9kaWZpZXIuZmlsbE1heFdpZHRoKCkuaGVpZ2h0KDEuZHApLmJhY2tncm91bmQoQ29sb3IoMHgyMjg4ODg4OCkpKQ0KDQogICAgICAgICAgICBBbmRyb2lkVmlldygNCiAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLmZpbGxNYXhTaXplKCksDQogICAgICAgICAgICAgICAgZmFjdG9yeSA9IHsgY29udGV4dCAtPg0KICAgICAgICAgICAgICAgICAgICBXZWJWaWV3KGNvbnRleHQpLmFwcGx5IHsNCiAgICAgICAgICAgICAgICAgICAgICAgIGNsZWFyU3NsUHJlZmVyZW5jZXMoKQ0KICAgICAgICAgICAgICAgICAgICAgICAgc2V0dGluZ3MuamF2YVNjcmlwdEVuYWJsZWQgPSB0cnVlDQogICAgICAgICAgICAgICAgICAgICAgICBzZXR0aW5ncy5hbGxvd0ZpbGVBY2Nlc3MgPSBmYWxzZQ0KICAgICAgICAgICAgICAgICAgICAgICAgc2V0dGluZ3MuYWxsb3dDb250ZW50QWNjZXNzID0gZmFsc2UNCiAgICAgICAgICAgICAgICAgICAgICAgIHNldHRpbmdzLmRvbVN0b3JhZ2VFbmFibGVkID0gdHJ1ZQ0KICAgICAgICAgICAgICAgICAgICAgICAgc2V0dGluZ3MuZGF0YWJhc2VFbmFibGVkID0gdHJ1ZQ0KICAgICAgICAgICAgICAgICAgICAgICAgc2V0dGluZ3MudXNlV2lkZVZpZXdQb3J0ID0gdHJ1ZQ0KICAgICAgICAgICAgICAgICAgICAgICAgc2V0dGluZ3MubG9hZFdpdGhPdmVydmlld01vZGUgPSB0cnVlDQogICAgICAgICAgICAgICAgICAgICAgICBzZXR0aW5ncy5idWlsdEluWm9vbUNvbnRyb2xzID0gdHJ1ZQ0KICAgICAgICAgICAgICAgICAgICAgICAgc2V0dGluZ3MuZGlzcGxheVpvb21Db250cm9scyA9IGZhbHNlDQogICAgICAgICAgICAgICAgICAgICAgICBzZXR0aW5ncy5taXhlZENvbnRlbnRNb2RlID0gV2ViU2V0dGluZ3MuTUlYRURfQ09OVEVOVF9ORVZFUl9BTExPVw0KICAgICAgICAgICAgICAgICAgICAgICAgdmFsIGNsZWFuZWRVYSA9IHNldHRpbmdzLnVzZXJBZ2VudFN0cmluZy5yZXBsYWNlKCI7IHd2IiwgIiIpDQogICAgICAgICAgICAgICAgICAgICAgICBtb2JpbGVVYSA9IGNsZWFuZWRVYQ0KICAgICAgICAgICAgICAgICAgICAgICAgc2V0dGluZ3MudXNlckFnZW50U3RyaW5nID0gY2xlYW5lZFVhDQogICAgICAgICAgICAgICAgICAgICAgICBDb29raWVNYW5hZ2VyLmdldEluc3RhbmNlKCkuc2V0QWNjZXB0Q29va2llKHRydWUpDQogICAgICAgICAgICAgICAgICAgICAgICBDb29raWVNYW5hZ2VyLmdldEluc3RhbmNlKCkuc2V0QWNjZXB0VGhpcmRQYXJ0eUNvb2tpZXModGhpcywgdHJ1ZSkNCiAgICAgICAgICAgICAgICAgICAgICAgIGF0dGFjaFVuaXZlcnNhbFBvcHVwQ2hyb21lQ2xpZW50KCkNCiAgICAgICAgICAgICAgICAgICAgICAgIHdlYlZpZXdDbGllbnQgPSBvYmplY3QgOiBXZWJWaWV3Q2xpZW50KCkgew0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIG92ZXJyaWRlIGZ1biBzaG91bGRPdmVycmlkZVVybExvYWRpbmcoDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZpZXc6IFdlYlZpZXc/LA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICByZXF1ZXN0OiBXZWJSZXNvdXJjZVJlcXVlc3Q/LA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICk6IEJvb2xlYW4gew0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB2YWwgc2NoZW1lID0gcmVxdWVzdD8udXJsPy5zY2hlbWU/Lmxvd2VyY2FzZSgpDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHJldHVybiBzY2hlbWUgIT0gImh0dHAiICYmIHNjaGVtZSAhPSAiaHR0cHMiDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgfQ0KDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgb3ZlcnJpZGUgZnVuIG9uUGFnZVN0YXJ0ZWQodmlldzogV2ViVmlldywgdXJsOiBTdHJpbmcsIGZhdmljb246IEJpdG1hcD8pIHsNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgYWRkcmVzc1RleHQgPSB1cmwNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgY2FuR29CYWNrID0gdmlldy5jYW5Hb0JhY2soKQ0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0NCg0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIG92ZXJyaWRlIGZ1biBvblBhZ2VGaW5pc2hlZCh2aWV3OiBXZWJWaWV3LCB1cmw6IFN0cmluZykgew0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBhZGRyZXNzVGV4dCA9IHVybA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBjYW5Hb0JhY2sgPSB2aWV3LmNhbkdvQmFjaygpDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgfQ0KDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgb3ZlcnJpZGUgZnVuIG9uUmVjZWl2ZWRTc2xFcnJvcigNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdmlldzogV2ViVmlldz8sDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGhhbmRsZXI6IFNzbEVycm9ySGFuZGxlcj8sDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGVycm9yOiBTc2xFcnJvcj8sDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgKSB7DQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGhhbmRsZXI/LmNhbmNlbCgpDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNlcnRpZmljYXRlRXJyb3IgPSBjZXJ0aWZpY2F0ZUVycm9ySG9zdCh2aWV3LCBlcnJvcj8udXJsKQ0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICAgICAgICAgIGxvYWRVcmwoaW5pdGlhbFVybCkNCiAgICAgICAgICAgICAgICAgICAgICAgIHdlYlZpZXcgPSB0aGlzDQogICAgICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICB9LA0KICAgICAgICAgICAgICAgIG9uUmVzZXQgPSBudWxsLA0KICAgICAgICAgICAgICAgIG9uUmVsZWFzZSA9IHsgdmlldyAtPg0KICAgICAgICAgICAgICAgICAgICBpZiAod2ViVmlldyA9PT0gdmlldykgd2ViVmlldyA9IG51bGwNCiAgICAgICAgICAgICAgICAgICAgdmlldy5zdG9wTG9hZGluZygpDQogICAgICAgICAgICAgICAgICAgIHZpZXcuZGVzdHJveSgpDQogICAgICAgICAgICAgICAgfSwNCiAgICAgICAgICAgICkNCiAgICAgICAgfQ0KICAgIH0NCg0KICAgIFdlYkNlcnRpZmljYXRlRXJyb3JEaWFsb2coY2VydGlmaWNhdGVFcnJvcikgeyBjZXJ0aWZpY2F0ZUVycm9yID0gbnVsbCB9DQp9DQo=
+package com.xingheyuzhuan.shiguangschedule.ui.campus.services
+
+import android.annotation.SuppressLint
+import android.graphics.Bitmap
+import android.net.http.SslError
+import android.webkit.CookieManager
+import android.webkit.SslErrorHandler
+import android.webkit.WebResourceRequest
+import android.webkit.WebSettings
+import android.webkit.WebView
+import android.webkit.WebViewClient
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.text.KeyboardActions
+import androidx.compose.foundation.text.KeyboardOptions
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.text.input.ImeAction
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import androidx.compose.ui.viewinterop.AndroidView
+import androidx.compose.ui.window.Dialog
+import androidx.compose.ui.window.DialogProperties
+import com.xingheyuzhuan.shiguangschedule.ui.campus.attachUniversalPopupChromeClient
+import com.xingheyuzhuan.shiguangschedule.ui.campus.certificateErrorHost
+import com.xingheyuzhuan.shiguangschedule.ui.schoolselection.web.WebCertificateErrorDialog
+import com.xingheyuzhuan.shiguangschedule.ui.schoolselection.list.SchoolImportUrl
+import java.net.URLEncoder
+
+private const val SERVICE_DESKTOP_UA =
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 " +
+        "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+
+private fun resolveServiceAddress(raw: String): String {
+    val trimmed = raw.trim()
+    if (trimmed.isEmpty()) return "https://www.baidu.com"
+    SchoolImportUrl.parse(trimmed)?.let { return it.fullUrl }
+    return "https://www.baidu.com/s?wd=${URLEncoder.encode(trimmed, "UTF-8")}"
+}
+
+@SuppressLint("SetJavaScriptEnabled")
+@Composable
+internal actual fun ServiceWebViewDialog(
+    title: String,
+    url: String,
+    onDismiss: () -> Unit,
+) {
+    val initialUrl = url.ifBlank { "https://www.baidu.com" }
+    var webView by remember { mutableStateOf<WebView?>(null) }
+    var addressText by remember { mutableStateOf(initialUrl) }
+    var desktopMode by remember { mutableStateOf(false) }
+    var mobileUa by remember { mutableStateOf("") }
+    var canGoBack by remember { mutableStateOf(false) }
+    var certificateError by remember { mutableStateOf<String?>(null) }
+
+    fun navigateToInput() {
+        val target = resolveServiceAddress(addressText)
+        addressText = target
+        webView?.loadUrl(target)
+    }
+
+    Dialog(
+        onDismissRequest = onDismiss,
+        properties = DialogProperties(usePlatformDefaultWidth = false)
+    ) {
+        Column(
+            modifier = Modifier
+                .fillMaxSize()
+                .background(MaterialTheme.colorScheme.surface)
+                .padding(top = 28.dp)
+        ) {
+            Row(
+                modifier = Modifier.fillMaxWidth().padding(horizontal = 10.dp),
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.spacedBy(4.dp)
+            ) {
+                Text(title, style = MaterialTheme.typography.titleSmall, modifier = Modifier.weight(1f))
+                if (canGoBack) {
+                    TextButton(onClick = { webView?.goBack() }) { Text("返回", fontSize = 13.sp) }
+                }
+                TextButton(onClick = {
+                    desktopMode = !desktopMode
+                    webView?.let { wv ->
+                        wv.settings.userAgentString = if (desktopMode) SERVICE_DESKTOP_UA else mobileUa
+                        wv.reload()
+                    }
+                }) { Text(if (desktopMode) "手机版" else "电脑版", fontSize = 13.sp) }
+                TextButton(onClick = { webView?.reload() }) { Text("刷新", fontSize = 13.sp) }
+                TextButton(onClick = onDismiss) { Text("关闭", fontSize = 13.sp) }
+            }
+
+            Row(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .padding(horizontal = 10.dp, vertical = 4.dp),
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.spacedBy(6.dp)
+            ) {
+                OutlinedTextField(
+                    value = addressText,
+                    onValueChange = { addressText = it },
+                    placeholder = { Text("输入网址或学校名搜索…", fontSize = 13.sp) },
+                    singleLine = true,
+                    keyboardOptions = KeyboardOptions(imeAction = ImeAction.Go),
+                    keyboardActions = KeyboardActions(onGo = { navigateToInput() }),
+                    modifier = Modifier.weight(1f)
+                )
+                TextButton(onClick = { navigateToInput() }) { Text("前往") }
+            }
+
+            Box(Modifier.fillMaxWidth().height(1.dp).background(Color(0x22888888)))
+
+            AndroidView(
+                modifier = Modifier.fillMaxSize(),
+                factory = { context ->
+                    WebView(context).apply {
+                        clearSslPreferences()
+                        settings.javaScriptEnabled = true
+                        settings.allowFileAccess = false
+                        settings.allowContentAccess = false
+                        settings.domStorageEnabled = true
+                        settings.databaseEnabled = true
+                        settings.useWideViewPort = true
+                        settings.loadWithOverviewMode = true
+                        settings.builtInZoomControls = true
+                        settings.displayZoomControls = false
+                        settings.mixedContentMode = WebSettings.MIXED_CONTENT_NEVER_ALLOW
+                        val cleanedUa = settings.userAgentString.replace("; wv", "")
+                        mobileUa = cleanedUa
+                        settings.userAgentString = cleanedUa
+                        CookieManager.getInstance().setAcceptCookie(true)
+                        CookieManager.getInstance().setAcceptThirdPartyCookies(this, true)
+                        attachUniversalPopupChromeClient()
+                        webViewClient = object : WebViewClient() {
+                            override fun shouldOverrideUrlLoading(
+                                view: WebView?,
+                                request: WebResourceRequest?,
+                            ): Boolean {
+                                val scheme = request?.url?.scheme?.lowercase()
+                                return scheme != "http" && scheme != "https"
+                            }
+
+                            override fun onPageStarted(view: WebView, url: String, favicon: Bitmap?) {
+                                addressText = url
+                                canGoBack = view.canGoBack()
+                            }
+
+                            override fun onPageFinished(view: WebView, url: String) {
+                                addressText = url
+                                canGoBack = view.canGoBack()
+                            }
+
+                            override fun onReceivedSslError(
+                                view: WebView?,
+                                handler: SslErrorHandler?,
+                                error: SslError?,
+                            ) {
+                                handler?.cancel()
+                                certificateError = certificateErrorHost(view, error?.url)
+                            }
+                        }
+                        loadUrl(initialUrl)
+                        webView = this
+                    }
+                },
+                onReset = null,
+                onRelease = { view ->
+                    if (webView === view) webView = null
+                    view.stopLoading()
+                    view.destroy()
+                },
+            )
+        }
+    }
+
+    WebCertificateErrorDialog(certificateError) { certificateError = null }
+}

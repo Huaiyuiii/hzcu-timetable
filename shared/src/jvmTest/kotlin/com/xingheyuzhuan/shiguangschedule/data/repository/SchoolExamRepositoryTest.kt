@@ -1,1 +1,38 @@
-Ly8g5LqM5qyh5byA5Y+R5paw5aKe77ya5rWZ5aSn5Z+O5biC5a2m6Zmi44CM5Z+O6Zmi6K++6KGo44CN5a6a5Yi277yM6K+m6KeB6aG555uu5qC555uu5b2VIE5PVElDRS5tZOOAgg0KLy8g5Z+65LqOIGNyaDIwMDc1MzAvYnJhdmUtdGltZXRhYmxlLXVuaXZlcnNhbO+8iEFwYWNoZS0yLjDvvIxDb3B5cmlnaHQgMjAyNSBYaW5nSGVZdVpodWFu77yJ44CCDQpwYWNrYWdlIGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUuZGF0YS5yZXBvc2l0b3J5DQoNCmltcG9ydCBrb3RsaW4udGVzdC5UZXN0DQppbXBvcnQga290bGluLnRlc3QuYXNzZXJ0RXF1YWxzDQoNCmNsYXNzIFNjaG9vbEV4YW1SZXBvc2l0b3J5VGVzdCB7DQogICAgQFRlc3QNCiAgICBmdW4gZGVjb2Rlc1pmU29mdEV4YW1XaXRoRGF0ZUFuZFRpbWVJbk9uZUNlbGwoKSB7DQogICAgICAgIHZhbCBqc29uID0gIiIiW3siY291cnNlIjoi5b6u56ev5YiG4oWgIiwiZGF0ZSI6IjIwMjctMDEtMTIo5pif5pyf5LqMKSAwOTowMC0xMTowMCIsInRpbWUiOiIiLCJyb29tIjoi5rWZ5aSn5Z+O5biC5a2m6Zmi5pWZ5LqUMzA1Iiwic2VhdCI6IjEyIiwiZGV0YWlscyI6W119XSIiIg0KICAgICAgICB2YWwgZXhhbXMgPSBkZWNvZGVTY2hvb2xFeGFtcyhqc29uKSEhDQogICAgICAgIHZhbCBleGFtID0gZXhhbXMuc2luZ2xlKCkNCiAgICAgICAgYXNzZXJ0RXF1YWxzKCLlvq7np6/liIbihaAiLCBleGFtLmNvdXJzZSkNCiAgICAgICAgYXNzZXJ0RXF1YWxzKCIyMDI3LTAxLTEyIiwgZXhhbS5kYXRlKQ0KICAgICAgICBhc3NlcnRFcXVhbHMoIjA5OjAwLTExOjAwIiwgZXhhbS50aW1lKQ0KICAgICAgICBhc3NlcnRFcXVhbHMoIua1meWkp+WfjuW4guWtpumZouaVmeS6lDMwNSIsIGV4YW0ucm9vbSkNCiAgICAgICAgYXNzZXJ0RXF1YWxzKCIxMiIsIGV4YW0uc2VhdCkNCiAgICB9DQoNCiAgICBAVGVzdA0KICAgIGZ1biBkZWNvZGVzRXhhbURldGFpbHNGb3JTZWNvbmRhcnlJbmZvKCkgew0KICAgICAgICB2YWwganNvbiA9ICIiIlt7ImNvdXJzZSI6Iue6v+aAp+S7o+aVsCIsImRhdGUiOiIyMDI3LTAxLTEyIiwidGltZSI6IjE0OjAwLTE2OjAwIiwicm9vbSI6IuaVmeS6lDMwNSIsInNlYXQiOiIzNSIsImRldGFpbHMiOlt7ImxhYmVsIjoi5a2m5bm0IiwidmFsdWUiOiIyMDI2LTIwMjcifSx7ImxhYmVsIjoi6ICD6K+V5pa55byPIiwidmFsdWUiOiLpl63ljbcifSx7ImxhYmVsIjoi5Zy65Zyw566A56ewIiwidmFsdWUiOiLml6DnroDnp7AifV19XSIiIg0KICAgICAgICB2YWwgZXhhbSA9IGRlY29kZVNjaG9vbEV4YW1zKGpzb24pISEuc2luZ2xlKCkNCiAgICAgICAgYXNzZXJ0RXF1YWxzKDMsIGV4YW0uZGV0YWlscy5zaXplKQ0KICAgICAgICBhc3NlcnRFcXVhbHMoIuiAg+ivleaWueW8jyIsIGV4YW0uZGV0YWlsc1sxXS5sYWJlbCkNCiAgICAgICAgYXNzZXJ0RXF1YWxzKCLpl63ljbciLCBleGFtLmRldGFpbHNbMV0udmFsdWUpDQogICAgfQ0KDQogICAgQFRlc3QNCiAgICBmdW4gc2NyaXB0Q292ZXJzSGlkZGVuVGFibGVzQW5kTWVyZ2VkQ2VsbHMoKSB7DQogICAgICAgIHZhbCBzY3JpcHQgPSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLmV4YW1zLkVYQU1fUEFHRV9TQ1JJUFQNCiAgICAgICAgLy8g566A5YyW5pat6KiA77ya6ISa5pys5b+F6aG75ZCrIGV4cGFuZFRhYmxlIC8gc2NhbkNhcmRzIC8gaWZyYW1lIOmAkuW9kg0KICAgICAgICBrb3RsaW4udGVzdC5hc3NlcnRUcnVlKCJleHBhbmRUYWJsZSIgaW4gc2NyaXB0KQ0KICAgICAgICBrb3RsaW4udGVzdC5hc3NlcnRUcnVlKCJzY2FuQ2FyZHMiIGluIHNjcmlwdCkNCiAgICAgICAga290bGluLnRlc3QuYXNzZXJ0VHJ1ZSgiaWZyYW1lLGZyYW1lIiBpbiBzY3JpcHQpDQogICAgfQ0KfQ0K
+// 二次开发新增：浙大城市学院「城院课表」定制，详见项目根目录 NOTICE.md。
+// 基于 crh2007530/brave-timetable-universal（Apache-2.0，Copyright 2025 XingHeYuZhuan）。
+package com.xingheyuzhuan.shiguangschedule.data.repository
+
+import kotlin.test.Test
+import kotlin.test.assertEquals
+
+class SchoolExamRepositoryTest {
+    @Test
+    fun decodesZfSoftExamWithDateAndTimeInOneCell() {
+        val json = """[{"course":"微积分Ⅰ","date":"2027-01-12(星期二) 09:00-11:00","time":"","room":"浙大城市学院教五305","seat":"12","details":[]}]"""
+        val exams = decodeSchoolExams(json)!!
+        val exam = exams.single()
+        assertEquals("微积分Ⅰ", exam.course)
+        assertEquals("2027-01-12", exam.date)
+        assertEquals("09:00-11:00", exam.time)
+        assertEquals("浙大城市学院教五305", exam.room)
+        assertEquals("12", exam.seat)
+    }
+
+    @Test
+    fun decodesExamDetailsForSecondaryInfo() {
+        val json = """[{"course":"线性代数","date":"2027-01-12","time":"14:00-16:00","room":"教五305","seat":"35","details":[{"label":"学年","value":"2026-2027"},{"label":"考试方式","value":"闭卷"},{"label":"场地简称","value":"无简称"}]}]"""
+        val exam = decodeSchoolExams(json)!!.single()
+        assertEquals(3, exam.details.size)
+        assertEquals("考试方式", exam.details[1].label)
+        assertEquals("闭卷", exam.details[1].value)
+    }
+
+    @Test
+    fun scriptCoversHiddenTablesAndMergedCells() {
+        val script = com.xingheyuzhuan.shiguangschedule.ui.exams.EXAM_PAGE_SCRIPT
+        // 简化断言：脚本必须含 expandTable / scanCards / iframe 递归
+        kotlin.test.assertTrue("expandTable" in script)
+        kotlin.test.assertTrue("scanCards" in script)
+        kotlin.test.assertTrue("iframe,frame" in script)
+    }
+}

@@ -1,1 +1,98 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLnNldHRpbmdzLmNvdXJzZXRhYmxlcw0KDQppbXBvcnQgYW5kcm9pZHgubGlmZWN5Y2xlLlZpZXdNb2RlbA0KaW1wb3J0IGFuZHJvaWR4LmxpZmVjeWNsZS52aWV3TW9kZWxTY29wZQ0KaW1wb3J0IGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUuZGF0YS5kYi5tYWluLkNvdXJzZVRhYmxlDQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS5kYXRhLnJlcG9zaXRvcnkuQXBwU2V0dGluZ3NSZXBvc2l0b3J5DQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS5kYXRhLnJlcG9zaXRvcnkuQ291cnNlVGFibGVSZXBvc2l0b3J5DQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuU2hhcmluZ1N0YXJ0ZWQNCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5TdGF0ZUZsb3cNCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5jb21iaW5lDQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuZmlyc3QNCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5zdGF0ZUluDQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmxhdW5jaA0KaW1wb3J0IG9yZy5rb2luLmNvcmUuYW5ub3RhdGlvbi5Lb2luVmlld01vZGVsDQoNCi8qKg0KICog6LSf6LSj566h55CG6K++6KGo566h55CG55WM6Z2i55qE5omA5pyJ54q25oCB5ZKM5Lia5Yqh6YC76L6R44CCDQogKi8NCkBLb2luVmlld01vZGVsDQpjbGFzcyBNYW5hZ2VDb3Vyc2VUYWJsZXNWaWV3TW9kZWwoDQogICAgcHJpdmF0ZSB2YWwgYXBwU2V0dGluZ3NSZXBvc2l0b3J5OiBBcHBTZXR0aW5nc1JlcG9zaXRvcnksDQogICAgcHJpdmF0ZSB2YWwgY291cnNlVGFibGVSZXBvc2l0b3J5OiBDb3Vyc2VUYWJsZVJlcG9zaXRvcnkNCikgOiBWaWV3TW9kZWwoKSB7DQoNCiAgICAvLyDnu4TlkIjkuKTkuKrmlbDmja7mtYHvvIzmj5DkvpvkuIDkuKrljIXlkKvor77ooajliJfooajlkozlvZPliY3pgInkuK1JROeahOWNleS4gFVJ54q25oCBDQogICAgdmFsIHVpU3RhdGU6IFN0YXRlRmxvdzxNYW5hZ2VDb3Vyc2VUYWJsZXNVaVN0YXRlPiA9IGNvbWJpbmUoDQogICAgICAgIGNvdXJzZVRhYmxlUmVwb3NpdG9yeS5nZXRBbGxDb3Vyc2VUYWJsZXMoKSwNCiAgICAgICAgYXBwU2V0dGluZ3NSZXBvc2l0b3J5LmdldEFwcFNldHRpbmdzKCkNCiAgICApIHsgY291cnNlVGFibGVzLCBhcHBTZXR0aW5ncyAtPg0KICAgICAgICBNYW5hZ2VDb3Vyc2VUYWJsZXNVaVN0YXRlKA0KICAgICAgICAgICAgY291cnNlVGFibGVzID0gY291cnNlVGFibGVzLA0KICAgICAgICAgICAgY3VycmVudEFjdGl2ZVRhYmxlSWQgPSBhcHBTZXR0aW5ncy5jdXJyZW50Q291cnNlVGFibGVJZA0KICAgICAgICApDQogICAgfS5zdGF0ZUluKA0KICAgICAgICBzY29wZSA9IHZpZXdNb2RlbFNjb3BlLA0KICAgICAgICBzdGFydGVkID0gU2hhcmluZ1N0YXJ0ZWQuV2hpbGVTdWJzY3JpYmVkKDUwMDApLA0KICAgICAgICBpbml0aWFsVmFsdWUgPSBNYW5hZ2VDb3Vyc2VUYWJsZXNVaVN0YXRlKCkNCiAgICApDQoNCiAgICAvKioNCiAgICAgKiDliJvlu7rkuIDkuKrmlrDnmoTor77ooajjgIINCiAgICAgKiBAcGFyYW0gbmV3VGFibGVOYW1lIOaWsOivvuihqOeahOWQjeensOOAgg0KICAgICAqLw0KICAgIGZ1biBjcmVhdGVOZXdDb3Vyc2VUYWJsZShuZXdUYWJsZU5hbWU6IFN0cmluZykgew0KICAgICAgICB2aWV3TW9kZWxTY29wZS5sYXVuY2ggew0KICAgICAgICAgICAgY291cnNlVGFibGVSZXBvc2l0b3J5LmNyZWF0ZU5ld0NvdXJzZVRhYmxlKG5ld1RhYmxlTmFtZSkNCiAgICAgICAgfQ0KICAgIH0NCg0KICAgIC8qKg0KICAgICAqIOabtOaWsOS4gOS4quivvuihqOOAgg0KICAgICAqIEBwYXJhbSB1cGRhdGVkQ291cnNlVGFibGUg5YyF5ZCr5paw5L+h5oGv55qE6K++6KGo5a+56LGh44CCDQogICAgICovDQogICAgZnVuIHVwZGF0ZUNvdXJzZVRhYmxlKHVwZGF0ZWRDb3Vyc2VUYWJsZTogQ291cnNlVGFibGUpIHsNCiAgICAgICAgdmlld01vZGVsU2NvcGUubGF1bmNoIHsNCiAgICAgICAgICAgIGNvdXJzZVRhYmxlUmVwb3NpdG9yeS51cGRhdGVDb3Vyc2VUYWJsZSh1cGRhdGVkQ291cnNlVGFibGUpDQogICAgICAgIH0NCiAgICB9DQoNCiAgICAvKioNCiAgICAgKiDliIfmjaLlvZPliY3mv4DmtLvnmoTor77ooajjgIINCiAgICAgKiBAcGFyYW0gdGFibGVJZCDopoHliIfmjaLliLDnmoTor77ooahJROOAgg0KICAgICAqLw0KICAgIGZ1biBzd2l0Y2hDb3Vyc2VUYWJsZSh0YWJsZUlkOiBTdHJpbmcpIHsNCiAgICAgICAgdmlld01vZGVsU2NvcGUubGF1bmNoIHsNCiAgICAgICAgICAgIHZhbCBjdXJyZW50U2V0dGluZ3MgPSBhcHBTZXR0aW5nc1JlcG9zaXRvcnkuZ2V0QXBwU2V0dGluZ3MoKS5maXJzdCgpDQogICAgICAgICAgICB2YWwgbmV3U2V0dGluZ3MgPSBjdXJyZW50U2V0dGluZ3MuY29weShjdXJyZW50Q291cnNlVGFibGVJZCA9IHRhYmxlSWQpDQogICAgICAgICAgICBhcHBTZXR0aW5nc1JlcG9zaXRvcnkuaW5zZXJ0T3JVcGRhdGVBcHBTZXR0aW5ncyhuZXdTZXR0aW5ncykNCiAgICAgICAgfQ0KICAgIH0NCg0KICAgIC8qKg0KICAgICAqIOWIoOmZpOS4gOS4quivvuihqOOAgg0KICAgICAqIEBwYXJhbSBjb3Vyc2VUYWJsZSDopoHliKDpmaTnmoTor77ooajlr7nosaHjgIINCiAgICAgKi8NCiAgICBmdW4gZGVsZXRlQ291cnNlVGFibGUoY291cnNlVGFibGU6IENvdXJzZVRhYmxlKSB7DQogICAgICAgIHZpZXdNb2RlbFNjb3BlLmxhdW5jaCB7DQogICAgICAgICAgICB2YWwgc3VjY2VzcyA9IGNvdXJzZVRhYmxlUmVwb3NpdG9yeS5kZWxldGVDb3Vyc2VUYWJsZShjb3Vyc2VUYWJsZSkNCiAgICAgICAgICAgIGlmIChzdWNjZXNzKSB7DQogICAgICAgICAgICAgICAgLy8g5aaC5p6c5Yig6Zmk55qE5piv5b2T5YmN5r+A5rS755qE6K++6KGo77yM6Ieq5Yqo5YiH5o2i5Yiw5YiX6KGo5Lit55qE56ys5LiA5Liq6K++6KGoDQogICAgICAgICAgICAgICAgaWYgKGNvdXJzZVRhYmxlLmlkID09IHVpU3RhdGUudmFsdWUuY3VycmVudEFjdGl2ZVRhYmxlSWQpIHsNCiAgICAgICAgICAgICAgICAgICAgdmFsIHJlbWFpbmluZ1RhYmxlcyA9IGNvdXJzZVRhYmxlUmVwb3NpdG9yeS5nZXRBbGxDb3Vyc2VUYWJsZXMoKS5maXJzdCgpDQogICAgICAgICAgICAgICAgICAgIGlmIChyZW1haW5pbmdUYWJsZXMuaXNOb3RFbXB0eSgpKSB7DQogICAgICAgICAgICAgICAgICAgICAgICBzd2l0Y2hDb3Vyc2VUYWJsZShyZW1haW5pbmdUYWJsZXMuZmlyc3QoKS5pZCkNCiAgICAgICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KICAgIH0NCn0NCg0KLyoqDQogKiDlsIHoo4UgVUkg54q25oCB55qE5pWw5o2u57G777yM5YeP5bCRIFVJIOWxgueahOWkjeadguaAp+OAgg0KICovDQpkYXRhIGNsYXNzIE1hbmFnZUNvdXJzZVRhYmxlc1VpU3RhdGUoDQogICAgdmFsIGNvdXJzZVRhYmxlczogTGlzdDxDb3Vyc2VUYWJsZT4gPSBlbXB0eUxpc3QoKSwNCiAgICB2YWwgY3VycmVudEFjdGl2ZVRhYmxlSWQ6IFN0cmluZz8gPSBudWxsDQop
+package com.xingheyuzhuan.shiguangschedule.ui.settings.coursetables
+
+import androidx.lifecycle.ViewModel
+import androidx.lifecycle.viewModelScope
+import com.xingheyuzhuan.shiguangschedule.data.db.main.CourseTable
+import com.xingheyuzhuan.shiguangschedule.data.repository.AppSettingsRepository
+import com.xingheyuzhuan.shiguangschedule.data.repository.CourseTableRepository
+import kotlinx.coroutines.flow.SharingStarted
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.combine
+import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.flow.stateIn
+import kotlinx.coroutines.launch
+import org.koin.core.annotation.KoinViewModel
+
+/**
+ * 负责管理课表管理界面的所有状态和业务逻辑。
+ */
+@KoinViewModel
+class ManageCourseTablesViewModel(
+    private val appSettingsRepository: AppSettingsRepository,
+    private val courseTableRepository: CourseTableRepository
+) : ViewModel() {
+
+    // 组合两个数据流，提供一个包含课表列表和当前选中ID的单一UI状态
+    val uiState: StateFlow<ManageCourseTablesUiState> = combine(
+        courseTableRepository.getAllCourseTables(),
+        appSettingsRepository.getAppSettings()
+    ) { courseTables, appSettings ->
+        ManageCourseTablesUiState(
+            courseTables = courseTables,
+            currentActiveTableId = appSettings.currentCourseTableId
+        )
+    }.stateIn(
+        scope = viewModelScope,
+        started = SharingStarted.WhileSubscribed(5000),
+        initialValue = ManageCourseTablesUiState()
+    )
+
+    /**
+     * 创建一个新的课表。
+     * @param newTableName 新课表的名称。
+     */
+    fun createNewCourseTable(newTableName: String) {
+        viewModelScope.launch {
+            courseTableRepository.createNewCourseTable(newTableName)
+        }
+    }
+
+    /**
+     * 更新一个课表。
+     * @param updatedCourseTable 包含新信息的课表对象。
+     */
+    fun updateCourseTable(updatedCourseTable: CourseTable) {
+        viewModelScope.launch {
+            courseTableRepository.updateCourseTable(updatedCourseTable)
+        }
+    }
+
+    /**
+     * 切换当前激活的课表。
+     * @param tableId 要切换到的课表ID。
+     */
+    fun switchCourseTable(tableId: String) {
+        viewModelScope.launch {
+            val currentSettings = appSettingsRepository.getAppSettings().first()
+            val newSettings = currentSettings.copy(currentCourseTableId = tableId)
+            appSettingsRepository.insertOrUpdateAppSettings(newSettings)
+        }
+    }
+
+    /**
+     * 删除一个课表。
+     * @param courseTable 要删除的课表对象。
+     */
+    fun deleteCourseTable(courseTable: CourseTable) {
+        viewModelScope.launch {
+            val success = courseTableRepository.deleteCourseTable(courseTable)
+            if (success) {
+                // 如果删除的是当前激活的课表，自动切换到列表中的第一个课表
+                if (courseTable.id == uiState.value.currentActiveTableId) {
+                    val remainingTables = courseTableRepository.getAllCourseTables().first()
+                    if (remainingTables.isNotEmpty()) {
+                        switchCourseTable(remainingTables.first().id)
+                    }
+                }
+            }
+        }
+    }
+}
+
+/**
+ * 封装 UI 状态的数据类，减少 UI 层的复杂性。
+ */
+data class ManageCourseTablesUiState(
+    val courseTables: List<CourseTable> = emptyList(),
+    val currentActiveTableId: String? = null
+)

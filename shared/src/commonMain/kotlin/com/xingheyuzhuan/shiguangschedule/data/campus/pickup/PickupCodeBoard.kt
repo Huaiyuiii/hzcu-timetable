@@ -1,1 +1,36 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEuY2FtcHVzLnBpY2t1cA0KDQovKioNCiAqIOS4gOadoeWPluS7tuS/oeaBr+OAgg0KICoNCiAqIEBwYXJhbSBjb2RlIOWPluS7tueggeaIlui6q+S7veeggemHjOeahOaVsOWtl+S4sg0KICogQHBhcmFtIHBsYXRmb3JtIOadpea6kOW5s+WPsO+8iOiPnOm4nyAvIOaLvOWkmuWkmiAvIOa3mOWunSAvIOaKlumfsyAvIOS6rOS4nO+8iQ0KICogQHBhcmFtIHN0YXRpb24g6am/56uZ5oiW5p+c5py677yM5oqT5LiN5Yiw5pe25Li656m6DQogKiBAcGFyYW0gYXQg6K6w5b2V5pe26Ze077yI5q+r56eS77yJDQogKi8NCmludGVybmFsIGRhdGEgY2xhc3MgUGlja3VwQ29kZSgNCiAgICB2YWwgY29kZTogU3RyaW5nLA0KICAgIHZhbCBwbGF0Zm9ybTogU3RyaW5nLA0KICAgIHZhbCBzdGF0aW9uOiBTdHJpbmcgPSAiIiwNCiAgICB2YWwgYXQ6IExvbmcgPSAwTCwNCikNCg0KLyoqDQogKiDlj5bku7bnoIHnnIvmnb/vvJrmiorku47pgJrnn6XmoI8gLyDliarotLTmnb/mi7/liLDnmoTlj5bku7bnoIHmmoLlrZjlnKjmnKzlnLDvvIwNCiAqIOS+m+agoeWbremhteebtOaOpeaYvuekuu+8jOS4jemcgOimgeavj+asoei3s+WOu+WvueaWuSBBcHDjgIINCiAqDQogKiDlj6rkv53lrZjnoIHmnKzouqvvvIzkuI3kuIrkvKDjgIHkuI3ogZTnvZHjgIINCiAqLw0KaW50ZXJuYWwgZXhwZWN0IG9iamVjdCBQaWNrdXBDb2RlQm9hcmQgew0KDQogICAgLyoqIOacgOi/keeahOWHoOadoe+8jOaMieaXtumXtOWAkuW6j+OAgiAqLw0KICAgIGZ1biByZWNlbnQobGltaXQ6IEludCA9IDMpOiBMaXN0PFBpY2t1cENvZGU+DQoNCiAgICAvKiog6K6w5b2V5LiA5p2h77yM5ZCM56CB6KaG55uW44CCICovDQogICAgZnVuIHB1c2goZW50cnk6IFBpY2t1cENvZGUpDQoNCiAgICAvKiog5Y+W5Lu25a6M5oiQ5oiW5omL5Yqo5riF5o6J5p+Q5p2h44CCICovDQogICAgZnVuIHJlbW92ZShjb2RlOiBTdHJpbmcpDQoNCiAgICBmdW4gY2xlYXIoKQ0KfQ0K
+package com.xingheyuzhuan.shiguangschedule.data.campus.pickup
+
+/**
+ * 一条取件信息。
+ *
+ * @param code 取件码或身份码里的数字串
+ * @param platform 来源平台（菜鸟 / 拼多多 / 淘宝 / 抖音 / 京东）
+ * @param station 驿站或柜机，抓不到时为空
+ * @param at 记录时间（毫秒）
+ */
+internal data class PickupCode(
+    val code: String,
+    val platform: String,
+    val station: String = "",
+    val at: Long = 0L,
+)
+
+/**
+ * 取件码看板：把从通知栏 / 剪贴板拿到的取件码暂存在本地，
+ * 供校园页直接显示，不需要每次跳去对方 App。
+ *
+ * 只保存码本身，不上传、不联网。
+ */
+internal expect object PickupCodeBoard {
+
+    /** 最近的几条，按时间倒序。 */
+    fun recent(limit: Int = 3): List<PickupCode>
+
+    /** 记录一条，同码覆盖。 */
+    fun push(entry: PickupCode)
+
+    /** 取件完成或手动清掉某条。 */
+    fun remove(code: String)
+
+    fun clear()
+}

@@ -1,1 +1,456 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLnNjaGVkdWxlDQoNCmltcG9ydCBhbmRyb2lkeC5saWZlY3ljbGUuVmlld01vZGVsDQppbXBvcnQgYW5kcm9pZHgubGlmZWN5Y2xlLnZpZXdNb2RlbFNjb3BlDQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS5kYXRhLmRiLm1haW4uQ291cnNlV2l0aFdlZWtzDQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS5kYXRhLm1vZGVsLlNjaGVkdWxlR3JpZFN0eWxlDQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS5kYXRhLm1vZGVsLnNjaGVkdWxlX3N0eWxlLlNjaGVkdWxlTW9kZVByb3RvDQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS5kYXRhLnJlcG9zaXRvcnkuQXBwU2V0dGluZ3NSZXBvc2l0b3J5DQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS5kYXRhLnJlcG9zaXRvcnkuQ291cnNlVGFibGVSZXBvc2l0b3J5DQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS5kYXRhLnJlcG9zaXRvcnkuU3R5bGVTZXR0aW5nc1JlcG9zaXRvcnkNCmltcG9ydCBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEucmVwb3NpdG9yeS5UaW1lU2NoZWR1bGVSZXBvc2l0b3J5DQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS51aS5zY2hlZHVsZS5jb21wb25lbnRzLlNjaGVkdWxlR3JpZFN0eWxlQ29tcG9zZWQuQ29tcGFuaW9uLnRvQ29tcG9zZWRTdHlsZQ0KaW1wb3J0IGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUudWkuc2NoZWR1bGUubW9kZWwuU2NoZWR1bGVDb25maWdQYWNrYWdlDQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS51aS5zY2hlZHVsZS5tb2RlbC5XZWVrbHlTY2hlZHVsZVVpU3RhdGUNCmltcG9ydCBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLnNjaGVkdWxlLnV0aWwuQ291cnNlTWVyZ2VVdGlscy5ncmlkU2NhbGVUb1RpbWUNCmltcG9ydCBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLnNjaGVkdWxlLnV0aWwuQ291cnNlTWVyZ2VVdGlscy5tZXJnZUNvdXJzZXMNCmltcG9ydCBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLnNjaGVkdWxlLnV0aWwuY2FsY3VsYXRlQ3VycmVudFNlY3Rpb25JbmRleA0KaW1wb3J0IGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUudWkuc2NoZWR1bGUudXRpbC5mb3JtYXRUb0hIbW0NCmltcG9ydCBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLnNjaGVkdWxlLnV0aWwuZ2V0VG9kYXlMb2NhbERhdGUNCmltcG9ydCBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLnNjaGVkdWxlLnV0aWwuc3RhcnRPZldlZWsNCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuRXhwZXJpbWVudGFsQ29yb3V0aW5lc0FwaQ0KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93Lk11dGFibGVTdGF0ZUZsb3cNCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5TdGF0ZUZsb3cNCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5hc1N0YXRlRmxvdw0KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LmNvbWJpbmUNCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5maXJzdE9yTnVsbA0KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LmZsYXRNYXBMYXRlc3QNCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5mbG93T2YNCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5tYXANCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy51cGRhdGUNCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMubGF1bmNoDQppbXBvcnQga290bGlueC5kYXRldGltZS5EYXRlVGltZVVuaXQNCmltcG9ydCBrb3RsaW54LmRhdGV0aW1lLkRheU9mV2Vlaw0KaW1wb3J0IGtvdGxpbnguZGF0ZXRpbWUuTG9jYWxEYXRlDQppbXBvcnQga290bGlueC5kYXRldGltZS5Mb2NhbFRpbWUNCmltcG9ydCBrb3RsaW54LmRhdGV0aW1lLmRheXNVbnRpbA0KaW1wb3J0IGtvdGxpbnguZGF0ZXRpbWUuaXNvRGF5TnVtYmVyDQppbXBvcnQga290bGlueC5kYXRldGltZS5taW51cw0KaW1wb3J0IGtvdGxpbnguZGF0ZXRpbWUucGx1cw0KaW1wb3J0IG9yZy5rb2luLmNvcmUuYW5ub3RhdGlvbi5Lb2luVmlld01vZGVsDQppbXBvcnQga290bGluLnV1aWQuRXhwZXJpbWVudGFsVXVpZEFwaQ0KaW1wb3J0IGtvdGxpbi51dWlkLlV1aWQNCg0KQE9wdEluKEV4cGVyaW1lbnRhbFV1aWRBcGk6OmNsYXNzLCBFeHBlcmltZW50YWxDb3JvdXRpbmVzQXBpOjpjbGFzcykNCkBLb2luVmlld01vZGVsDQpjbGFzcyBXZWVrbHlTY2hlZHVsZVZpZXdNb2RlbCgNCiAgICBwcml2YXRlIHZhbCBhcHBTZXR0aW5nc1JlcG9zaXRvcnk6IEFwcFNldHRpbmdzUmVwb3NpdG9yeSwNCiAgICBwcml2YXRlIHZhbCBjb3Vyc2VUYWJsZVJlcG9zaXRvcnk6IENvdXJzZVRhYmxlUmVwb3NpdG9yeSwNCiAgICBwcml2YXRlIHZhbCB0aW1lU2NoZWR1bGVSZXBvc2l0b3J5OiBUaW1lU2NoZWR1bGVSZXBvc2l0b3J5LA0KICAgIHByaXZhdGUgdmFsIHN0eWxlU2V0dGluZ3NSZXBvc2l0b3J5OiBTdHlsZVNldHRpbmdzUmVwb3NpdG9yeQ0KKSA6IFZpZXdNb2RlbCgpIHsNCg0KICAgIHByaXZhdGUgdmFsIF91aVN0YXRlID0gTXV0YWJsZVN0YXRlRmxvdyhXZWVrbHlTY2hlZHVsZVVpU3RhdGUoKSkNCiAgICB2YWwgdWlTdGF0ZTogU3RhdGVGbG93PFdlZWtseVNjaGVkdWxlVWlTdGF0ZT4gPSBfdWlTdGF0ZS5hc1N0YXRlRmxvdygpDQoNCiAgICBwcml2YXRlIHZhbCBfcGFnZXJNb25kYXlEYXRlID0gTXV0YWJsZVN0YXRlRmxvdygNCiAgICAgICAgZ2V0VG9kYXlMb2NhbERhdGUoKS5zdGFydE9mV2VlayhEYXlPZldlZWsuTU9OREFZKQ0KICAgICkNCg0KICAgIHByaXZhdGUgdmFsIF9pc0RhcmtUaGVtZSA9IE11dGFibGVTdGF0ZUZsb3coZmFsc2UpDQoNCiAgICBmdW4gdXBkYXRlRGFya1RoZW1lKGlzRGFyazogQm9vbGVhbikgew0KICAgICAgICBfaXNEYXJrVGhlbWUudmFsdWUgPSBpc0RhcmsNCiAgICB9DQoNCiAgICBwcml2YXRlIHZhbCBhcHBTZXR0aW5nc0Zsb3cgPSBhcHBTZXR0aW5nc1JlcG9zaXRvcnkuZ2V0QXBwU2V0dGluZ3MoKQ0KICAgIHByaXZhdGUgdmFsIHN0eWxlRmxvdyA9IHN0eWxlU2V0dGluZ3NSZXBvc2l0b3J5LnN0eWxlRmxvdw0KDQogICAgcHJpdmF0ZSB2YWwgY291cnNlVGFibGVDb25maWdGbG93ID0gYXBwU2V0dGluZ3NGbG93LmZsYXRNYXBMYXRlc3QgeyBzZXR0aW5ncyAtPg0KICAgICAgICB2YWwgdGFibGVJZCA9IHNldHRpbmdzLmN1cnJlbnRDb3Vyc2VUYWJsZUlkDQogICAgICAgIGlmICh0YWJsZUlkLmlzTm90RW1wdHkoKSkgew0KICAgICAgICAgICAgYXBwU2V0dGluZ3NSZXBvc2l0b3J5LmdldENvdXJzZVRhYmxlQ29uZmlnRmxvdyh0YWJsZUlkKQ0KICAgICAgICB9IGVsc2Ugew0KICAgICAgICAgICAgZmxvd09mKG51bGwpDQogICAgICAgIH0NCiAgICB9DQoNCiAgICAvLyDkvqfovrnmoI/ml7bpl7Qv6IqC5qyh5rWBDQogICAgcHJpdmF0ZSB2YWwgdGltZVNsb3RzRmxvdyA9IGNvbWJpbmUoDQogICAgICAgIGFwcFNldHRpbmdzRmxvdywNCiAgICAgICAgX3BhZ2VyTW9uZGF5RGF0ZSwNCiAgICAgICAgY291cnNlVGFibGVDb25maWdGbG93DQogICAgKSB7IHNldHRpbmdzLCBwYWdlckRhdGUsIGNvbmZpZyAtPg0KICAgICAgICB2YWwgdGFibGVJZCA9IHNldHRpbmdzLmN1cnJlbnRDb3Vyc2VUYWJsZUlkDQogICAgICAgIHZhbCB0b2RheSA9IGdldFRvZGF5TG9jYWxEYXRlKCkNCg0KICAgICAgICB2YWwgZmlyc3REYXlPZldlZWtJbnQgPSBjb25maWc/LmZpcnN0RGF5T2ZXZWVrID86IERheU9mV2Vlay5NT05EQVkuaXNvRGF5TnVtYmVyDQogICAgICAgIHZhbCBmaXJzdERheU9mV2VlayA9IERheU9mV2VlayhmaXJzdERheU9mV2Vla0ludCkNCg0KICAgICAgICB2YWwgY3VycmVudFdlZWtTdGFydCA9IHRvZGF5LnN0YXJ0T2ZXZWVrKGZpcnN0RGF5T2ZXZWVrKQ0KDQogICAgICAgIHZhbCBpc0N1cnJlbnRXZWVrID0gcGFnZXJEYXRlID09IGN1cnJlbnRXZWVrU3RhcnQNCg0KICAgICAgICAvLyDmnKzlkajkvb/nlKjnnJ/lrp7nmoTku4rlpKnml6XmnJ8gdG9kYXnvvIjku6XmmL7npLrku4rlpKnlr7nlupTnmoTnibnmroov6L2u55Wq5L2c5oGv77yJ77yM6Z2e5pys5ZGo5L2/55So6K+l5ZGo6LW35aeL5pelIHBhZ2VyRGF0ZQ0KICAgICAgICB2YWwgdGFyZ2V0RGF0ZUZvclNpZGViYXIgPSBpZiAoaXNDdXJyZW50V2VlaykgdG9kYXkgZWxzZSBwYWdlckRhdGUNCiAgICAgICAgdGFibGVJZCB0byB0YXJnZXREYXRlRm9yU2lkZWJhcg0KICAgIH0uZmxhdE1hcExhdGVzdCB7ICh0YWJsZUlkLCB0YXJnZXREYXRlKSAtPg0KICAgICAgICBpZiAodGFibGVJZC5pc05vdEVtcHR5KCkpIHsNCiAgICAgICAgICAgIHRpbWVTY2hlZHVsZVJlcG9zaXRvcnkub2JzZXJ2ZUVmZmVjdGl2ZVRpbWVTbG90cyh0YWJsZUlkLCB0YXJnZXREYXRlKQ0KICAgICAgICB9IGVsc2Ugew0KICAgICAgICAgICAgZmxvd09mKGVtcHR5TGlzdCgpKQ0KICAgICAgICB9DQogICAgfQ0KDQogICAgcHJpdmF0ZSB2YWwgY3VycmVudENvdXJzZXNGbG93ID0gY29tYmluZSgNCiAgICAgICAgX3BhZ2VyTW9uZGF5RGF0ZSwNCiAgICAgICAgYXBwU2V0dGluZ3NGbG93LA0KICAgICAgICBjb3Vyc2VUYWJsZUNvbmZpZ0Zsb3csDQogICAgICAgIHN0eWxlRmxvdw0KICAgICkgeyBkYXRlLCBzZXR0aW5ncywgY29uZmlnLCBzdHlsZSAtPg0KICAgICAgICB2YWwgdGFibGVJZCA9IHNldHRpbmdzLmN1cnJlbnRDb3Vyc2VUYWJsZUlkDQogICAgICAgIHZhbCBtb2RlID0gc3R5bGUudG9Db21wb3NlZFN0eWxlKCkuc2NoZWR1bGVNb2RlDQoNCiAgICAgICAgaWYgKGNvbmZpZyAhPSBudWxsICYmIHRhYmxlSWQuaXNOb3RFbXB0eSgpKSB7DQogICAgICAgICAgICB2YWwgd2luZG93ID0gbGlzdE9mKA0KICAgICAgICAgICAgICAgIGRhdGUubWludXMoMSwgRGF0ZVRpbWVVbml0LldFRUspLA0KICAgICAgICAgICAgICAgIGRhdGUsDQogICAgICAgICAgICAgICAgZGF0ZS5wbHVzKDEsIERhdGVUaW1lVW5pdC5XRUVLKQ0KICAgICAgICAgICAgKQ0KDQogICAgICAgICAgICBjb21iaW5lKHdpbmRvdy5tYXAgeyBkYXkgLT4NCiAgICAgICAgICAgICAgICB2YWwgcGFnZVdlZWtOdW0gPSBhcHBTZXR0aW5nc1JlcG9zaXRvcnkuZ2V0V2Vla0luZGV4QXREYXRlKA0KICAgICAgICAgICAgICAgICAgICB0YXJnZXREYXRlID0gZGF5LA0KICAgICAgICAgICAgICAgICAgICBzdGFydERhdGVTdHIgPSBjb25maWcuc2VtZXN0ZXJTdGFydERhdGUsDQogICAgICAgICAgICAgICAgICAgIGZpcnN0RGF5T2ZXZWVrSW50ID0gY29uZmlnLmZpcnN0RGF5T2ZXZWVrDQogICAgICAgICAgICAgICAgKQ0KDQogICAgICAgICAgICAgICAgdmFsIGlzV2l0aGluU2VtZXN0ZXIgPSBwYWdlV2Vla051bSAhPSBudWxsICYmIHBhZ2VXZWVrTnVtIGluIDEuLmNvbmZpZy5zZW1lc3RlclRvdGFsV2Vla3MNCg0KICAgICAgICAgICAgICAgIHZhbCBjb3Vyc2VzRmxvdyA9IGlmIChzZXR0aW5ncy5zaG93Tm9uQ3VycmVudFdlZWtDb3Vyc2VzICYmIGlzV2l0aGluU2VtZXN0ZXIpIHsNCiAgICAgICAgICAgICAgICAgICAgY291cnNlVGFibGVSZXBvc2l0b3J5LmdldENvdXJzZXNXaXRoV2Vla3NCeVRhYmxlSWQodGFibGVJZCkubWFwIHsgYWxsQ291cnNlcyAtPg0KICAgICAgICAgICAgICAgICAgICAgICAgYWxsQ291cnNlcy5maWx0ZXIgeyBjdyAtPg0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIC8vIOWPquS/neeVmeOAjOi/meS4gOWRqOecn+eahOS4iuOAjeeahOivvg0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIGN3LndlZWtzLmFueSB7IGl0LndlZWtOdW1iZXIgPT0gcGFnZVdlZWtOdW0gfQ0KICAgICAgICAgICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgfSBlbHNlIHsNCiAgICAgICAgICAgICAgICAgICAgY291cnNlVGFibGVSZXBvc2l0b3J5LmdldENvdXJzZXNXaXRoV2Vla3NCeURhdGUodGFibGVJZCwgZGF5LCBjb25maWcpDQogICAgICAgICAgICAgICAgfQ0KDQogICAgICAgICAgICAgICAgdmFsIGRheVNsb3RzRmxvdyA9IHRpbWVTY2hlZHVsZVJlcG9zaXRvcnkub2JzZXJ2ZUVmZmVjdGl2ZVRpbWVTbG90cyh0YWJsZUlkLCBkYXkpDQoNCiAgICAgICAgICAgICAgICBjb21iaW5lKGNvdXJzZXNGbG93LCBkYXlTbG90c0Zsb3cpIHsgY291cnNlcywgZGF5U2xvdHMgLT4NCiAgICAgICAgICAgICAgICAgICAgZGF5LnRvU3RyaW5nKCkgdG8gbWVyZ2VDb3Vyc2VzKGNvdXJzZXMsIGRheVNsb3RzLCBwYWdlV2Vla051bSA/OiAtMSwgbW9kZSkNCiAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICB9KSB7IHJlc3VsdHMgLT4gcmVzdWx0cy50b01hcCgpIH0NCiAgICAgICAgfSBlbHNlIHsNCiAgICAgICAgICAgIGZsb3dPZihlbXB0eU1hcCgpKQ0KICAgICAgICB9DQogICAgfS5mbGF0TWFwTGF0ZXN0IHsgaXQgfQ0KDQogICAgaW5pdCB7DQogICAgICAgIHZpZXdNb2RlbFNjb3BlLmxhdW5jaCB7DQogICAgICAgICAgICB2YWwgY29uZmlnQW5kVGltZUZsb3cgPSBjb21iaW5lKA0KICAgICAgICAgICAgICAgIGFwcFNldHRpbmdzRmxvdywNCiAgICAgICAgICAgICAgICBjb3Vyc2VUYWJsZUNvbmZpZ0Zsb3csDQogICAgICAgICAgICAgICAgc3R5bGVGbG93LA0KICAgICAgICAgICAgICAgIF9wYWdlck1vbmRheURhdGUNCiAgICAgICAgICAgICkgeyBzZXR0aW5ncywgY29uZmlnLCBzdHlsZSwgbW9uZGF5RGF0ZSAtPg0KICAgICAgICAgICAgICAgIFNjaGVkdWxlQ29uZmlnUGFja2FnZShzZXR0aW5ncywgY29uZmlnLCBzdHlsZSwgbW9uZGF5RGF0ZSkNCiAgICAgICAgICAgIH0NCg0KICAgICAgICAgICAgY29tYmluZShjb25maWdBbmRUaW1lRmxvdywgY3VycmVudENvdXJzZXNGbG93LCB0aW1lU2xvdHNGbG93LCBfaXNEYXJrVGhlbWUpIHsgY29uZmlnUGtnLCBjYWNoZSwgdGltZVNsb3RzLCBpc0RhcmsgLT4NCiAgICAgICAgICAgICAgICB2YWwgY29uZmlnID0gY29uZmlnUGtnLmNvbmZpZw0KICAgICAgICAgICAgICAgIHZhbCBzdGFydERhdGUgPSBjb25maWc/LnNlbWVzdGVyU3RhcnREYXRlPy5sZXQgeyBMb2NhbERhdGUucGFyc2UoaXQpIH0NCiAgICAgICAgICAgICAgICB2YWwgZmlyc3REYXlPZldlZWtJbnQgPSBjb25maWc/LmZpcnN0RGF5T2ZXZWVrID86IERheU9mV2Vlay5NT05EQVkuaXNvRGF5TnVtYmVyDQogICAgICAgICAgICAgICAgdmFsIHRvdGFsV2Vla3MgPSBjb25maWc/LnNlbWVzdGVyVG90YWxXZWVrcyA/OiAyMA0KICAgICAgICAgICAgICAgIHZhbCB0b2RheSA9IGdldFRvZGF5TG9jYWxEYXRlKCkNCg0KICAgICAgICAgICAgICAgIHZhbCBjdXJyZW50V2Vla051bSA9IGFwcFNldHRpbmdzUmVwb3NpdG9yeS5nZXRXZWVrSW5kZXhBdERhdGUoDQogICAgICAgICAgICAgICAgICAgIHRhcmdldERhdGUgPSB0b2RheSwNCiAgICAgICAgICAgICAgICAgICAgc3RhcnREYXRlU3RyID0gY29uZmlnPy5zZW1lc3RlclN0YXJ0RGF0ZSwNCiAgICAgICAgICAgICAgICAgICAgZmlyc3REYXlPZldlZWtJbnQgPSBmaXJzdERheU9mV2Vla0ludA0KICAgICAgICAgICAgICAgICkNCg0KICAgICAgICAgICAgICAgIHZhbCB3ZWVrSW5kZXggPSBhcHBTZXR0aW5nc1JlcG9zaXRvcnkuZ2V0V2Vla0luZGV4QXREYXRlKA0KICAgICAgICAgICAgICAgICAgICB0YXJnZXREYXRlID0gY29uZmlnUGtnLm1vbmRheURhdGUsDQogICAgICAgICAgICAgICAgICAgIHN0YXJ0RGF0ZVN0ciA9IGNvbmZpZz8uc2VtZXN0ZXJTdGFydERhdGUsDQogICAgICAgICAgICAgICAgICAgIGZpcnN0RGF5T2ZXZWVrSW50ID0gZmlyc3REYXlPZldlZWtJbnQNCiAgICAgICAgICAgICAgICApDQoNCiAgICAgICAgICAgICAgICB2YWwgY3VycmVudFNlY3Rpb25JbmRleCA9IGNhbGN1bGF0ZUN1cnJlbnRTZWN0aW9uSW5kZXgodGltZVNsb3RzKQ0KDQogICAgICAgICAgICAgICAgdmFsIGRheXNVbnRpbCA9IGlmIChzdGFydERhdGUgIT0gbnVsbCAmJiB0b2RheSA8IHN0YXJ0RGF0ZSkgew0KICAgICAgICAgICAgICAgICAgICB0b2RheS5kYXlzVW50aWwoc3RhcnREYXRlKS50b0xvbmcoKQ0KICAgICAgICAgICAgICAgIH0gZWxzZSAwTA0KDQogICAgICAgICAgICAgICAgdmFsIGN1cnJlbnRXZWVrQ291cnNlcyA9IGNhY2hlW2NvbmZpZ1BrZy5tb25kYXlEYXRlLnRvU3RyaW5nKCldID86IGVtcHR5TGlzdCgpDQogICAgICAgICAgICAgICAgZml4SW52YWxpZENvdXJzZUNvbG9ycyhjdXJyZW50V2Vla0NvdXJzZXMuZmxhdE1hcCB7IGl0LmNvdXJzZXMgfSwgY29uZmlnUGtnLnN0eWxlKQ0KDQogICAgICAgICAgICAgICAgdmFsIHdhbGxwYXBlclBhdGggPSBhcHBTZXR0aW5nc1JlcG9zaXRvcnkuZ2V0QWN0aXZlV2FsbHBhcGVyUGF0aChpc0RhcmspDQoNCiAgICAgICAgICAgICAgICB2YWwgcHJldmlvdXNTdGF0ZSA9IF91aVN0YXRlLnZhbHVlDQoNCiAgICAgICAgICAgICAgICBXZWVrbHlTY2hlZHVsZVVpU3RhdGUoDQogICAgICAgICAgICAgICAgICAgIHN0eWxlID0gY29uZmlnUGtnLnN0eWxlLA0KICAgICAgICAgICAgICAgICAgICBzaG93V2Vla2VuZHMgPSBjb25maWc/LnNob3dXZWVrZW5kcyA/OiBmYWxzZSwNCiAgICAgICAgICAgICAgICAgICAgdG90YWxXZWVrcyA9IHRvdGFsV2Vla3MsDQogICAgICAgICAgICAgICAgICAgIGNvdXJzZUNhY2hlID0gY2FjaGUsDQogICAgICAgICAgICAgICAgICAgIGN1cnJlbnRNZXJnZWRDb3Vyc2VzID0gY2FjaGVbY29uZmlnUGtnLm1vbmRheURhdGUudG9TdHJpbmcoKV0gPzogZW1wdHlMaXN0KCksDQogICAgICAgICAgICAgICAgICAgIHRpbWVTbG90cyA9IHRpbWVTbG90cywNCiAgICAgICAgICAgICAgICAgICAgaXNTZW1lc3RlclNldCA9IHN0YXJ0RGF0ZSAhPSBudWxsLA0KICAgICAgICAgICAgICAgICAgICBzZW1lc3RlclN0YXJ0RGF0ZSA9IHN0YXJ0RGF0ZSwNCiAgICAgICAgICAgICAgICAgICAgZmlyc3REYXlPZldlZWsgPSBmaXJzdERheU9mV2Vla0ludCwNCiAgICAgICAgICAgICAgICAgICAgd2Vla0luZGV4SW5QYWdlciA9IHdlZWtJbmRleCwNCiAgICAgICAgICAgICAgICAgICAgY3VycmVudFdlZWtOdW1iZXIgPSBjdXJyZW50V2Vla051bSwNCiAgICAgICAgICAgICAgICAgICAgcGFnZXJNb25kYXlEYXRlID0gY29uZmlnUGtnLm1vbmRheURhdGUsDQogICAgICAgICAgICAgICAgICAgIGN1cnJlbnRTZWN0aW9uSW5kZXggPSBjdXJyZW50U2VjdGlvbkluZGV4LA0KICAgICAgICAgICAgICAgICAgICBkYXlzVW50aWxTdGFydCA9IGRheXNVbnRpbCwNCiAgICAgICAgICAgICAgICAgICAgZmxvYXRpbmdDb3Vyc2UgPSBwcmV2aW91c1N0YXRlLmZsb2F0aW5nQ291cnNlLA0KICAgICAgICAgICAgICAgICAgICBmbG9hdGluZ1NvdXJjZVdlZWsgPSBwcmV2aW91c1N0YXRlLmZsb2F0aW5nU291cmNlV2VlaywNCiAgICAgICAgICAgICAgICAgICAgd2FsbHBhcGVyUGF0aCA9IHdhbGxwYXBlclBhdGgNCiAgICAgICAgICAgICAgICApDQogICAgICAgICAgICB9LmNvbGxlY3QgeyBfdWlTdGF0ZS52YWx1ZSA9IGl0IH0NCiAgICAgICAgfQ0KICAgIH0NCg0KICAgIGZ1biB1cGRhdGVQYWdlckRhdGUobmV3RGF0ZTogTG9jYWxEYXRlKSA9IF9wYWdlck1vbmRheURhdGUudXBkYXRlIHsgbmV3RGF0ZSB9DQoNCiAgICBmdW4gc3dpdGNoQ291cnNlVGFibGUodGFibGVJZDogU3RyaW5nKSB7DQogICAgICAgIHZpZXdNb2RlbFNjb3BlLmxhdW5jaCB7DQogICAgICAgICAgICB2YWwgY3VycmVudFNldHRpbmdzID0gYXBwU2V0dGluZ3NSZXBvc2l0b3J5LmdldEFwcFNldHRpbmdzT25jZSgpDQogICAgICAgICAgICB2YWwgbmV3U2V0dGluZ3MgPSBjdXJyZW50U2V0dGluZ3MuY29weShjdXJyZW50Q291cnNlVGFibGVJZCA9IHRhYmxlSWQpDQogICAgICAgICAgICBhcHBTZXR0aW5nc1JlcG9zaXRvcnkuaW5zZXJ0T3JVcGRhdGVBcHBTZXR0aW5ncyhuZXdTZXR0aW5ncykNCiAgICAgICAgfQ0KICAgIH0NCg0KICAgIHByaXZhdGUgZnVuIGZpeEludmFsaWRDb3Vyc2VDb2xvcnMoY291cnNlczogTGlzdDxDb3Vyc2VXaXRoV2Vla3M+LCBzdHlsZTogU2NoZWR1bGVHcmlkU3R5bGUpIHsNCiAgICAgICAgdmlld01vZGVsU2NvcGUubGF1bmNoIHsNCiAgICAgICAgICAgIHZhbCB2YWxpZFJhbmdlID0gc3R5bGUuY291cnNlQ29sb3JNYXBzLmluZGljZXMNCiAgICAgICAgICAgIGNvdXJzZXMuZm9yRWFjaCB7IGN3IC0+DQogICAgICAgICAgICAgICAgaWYgKGN3LmNvdXJzZS5jb2xvckludCAhaW4gdmFsaWRSYW5nZSkgew0KICAgICAgICAgICAgICAgICAgICBjb3Vyc2VUYWJsZVJlcG9zaXRvcnkudXBkYXRlQ291cnNlQ29sb3IoY3cuY291cnNlLmlkLCBzdHlsZS5nZW5lcmF0ZVJhbmRvbUNvbG9ySW5kZXgoKSkNCiAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICB9DQogICAgICAgIH0NCiAgICB9DQoNCiAgICAvKioNCiAgICAgKiDov5vlhaXot6jlkajnp7vliqjmmoLlrZjnirbmgIENCiAgICAgKi8NCiAgICBmdW4gZW50ZXJGbG9hdGluZ01vZGUoY291cnNlOiBDb3Vyc2VXaXRoV2Vla3MsIHNvdXJjZVdlZWs6IEludCkgew0KICAgICAgICBfdWlTdGF0ZS51cGRhdGUgew0KICAgICAgICAgICAgaXQuY29weSgNCiAgICAgICAgICAgICAgICBmbG9hdGluZ0NvdXJzZSA9IGNvdXJzZSwNCiAgICAgICAgICAgICAgICBmbG9hdGluZ1NvdXJjZVdlZWsgPSBzb3VyY2VXZWVrDQogICAgICAgICAgICApDQogICAgICAgIH0NCiAgICB9DQoNCiAgICAvKioNCiAgICAgKiDlhajmuIXnqbrmiJblj5bmtojmjILotbfpmJ/liJcNCiAgICAgKi8NCiAgICBmdW4gZXhpdEZsb2F0aW5nTW9kZSgpIHsNCiAgICAgICAgX3VpU3RhdGUudXBkYXRlIHsNCiAgICAgICAgICAgIGl0LmNvcHkoDQogICAgICAgICAgICAgICAgZmxvYXRpbmdDb3Vyc2UgPSBudWxsLA0KICAgICAgICAgICAgICAgIGZsb2F0aW5nU291cmNlV2VlayA9IG51bGwNCiAgICAgICAgICAgICkNCiAgICAgICAgfQ0KICAgIH0NCg0KICAgIC8qKg0KICAgICAqIOmFjeWQiOi3qOWRqOe7k+eul+eahOacgOe7iOaMgeS5heWMluiQveWcsOabtOaWsA0KICAgICAqLw0KICAgIGZ1biB1cGRhdGVDb3Vyc2VUaW1lQnlGbG9hdGluZ0dlc3R1cmUoDQogICAgICAgIHRhcmdldFdlZWs6IEludCwNCiAgICAgICAgdGFyZ2V0RGF5OiBJbnQsDQogICAgICAgIHN0YXJ0U2VjdGlvbjogRmxvYXQsDQogICAgICAgIGVuZFNlY3Rpb246IEZsb2F0LA0KICAgICAgICBvbkNvbXBsZXRlOiAoKSAtPiBVbml0ID0ge30NCiAgICApIHsNCiAgICAgICAgdmlld01vZGVsU2NvcGUubGF1bmNoIHsNCiAgICAgICAgICAgIHRyeSB7DQogICAgICAgICAgICAgICAgdmFsIHN0YXRlID0gX3VpU3RhdGUudmFsdWUNCiAgICAgICAgICAgICAgICB2YWwgY291cnNlV3JhcHBlciA9IHN0YXRlLmZsb2F0aW5nQ291cnNlID86IHJldHVybkBsYXVuY2gNCiAgICAgICAgICAgICAgICB2YWwgc291cmNlV2VlayA9IHN0YXRlLmZsb2F0aW5nU291cmNlV2VlayA/OiByZXR1cm5AbGF1bmNoDQogICAgICAgICAgICAgICAgdmFsIG1vZGUgPSBzdGF0ZS5zdHlsZS50b0NvbXBvc2VkU3R5bGUoKS5zY2hlZHVsZU1vZGUNCiAgICAgICAgICAgICAgICB2YWwgc2xvdHMgPSBzdGF0ZS50aW1lU2xvdHMNCg0KICAgICAgICAgICAgICAgIHZhbCBjdXJyZW50U2V0dGluZ3MgPSBhcHBTZXR0aW5nc1JlcG9zaXRvcnkuZ2V0QXBwU2V0dGluZ3NPbmNlKCkNCiAgICAgICAgICAgICAgICB2YWwgdGFibGVJZCA9IGN1cnJlbnRTZXR0aW5ncy5jdXJyZW50Q291cnNlVGFibGVJZA0KICAgICAgICAgICAgICAgIGlmICh0YWJsZUlkLmlzQmxhbmsoKSkgcmV0dXJuQGxhdW5jaA0KDQogICAgICAgICAgICAgICAgdmFsIG9yaWdpbmFsQ291cnNlID0gY291cnNlV3JhcHBlci5jb3Vyc2UNCg0KICAgICAgICAgICAgICAgIHZhbCB1cGRhdGVkQ291cnNlRm9yVGltZSA9IGlmIChtb2RlID09IFNjaGVkdWxlTW9kZVByb3RvLlRJTUVfMjRIX01PREUpIHsNCiAgICAgICAgICAgICAgICAgICAgdmFsIGJhc2VTdGFydFRpbWUgPSBncmlkU2NhbGVUb1RpbWUoc3RhcnRTZWN0aW9uLCBzbG90cywgbW9kZSkNCiAgICAgICAgICAgICAgICAgICAgdmFsIG9yaWdTdGFydCA9IExvY2FsVGltZS5wYXJzZShvcmlnaW5hbENvdXJzZS5jdXN0b21TdGFydFRpbWUgPzogIjA4OjAwIikNCiAgICAgICAgICAgICAgICAgICAgdmFsIG9yaWdFbmQgPSBMb2NhbFRpbWUucGFyc2Uob3JpZ2luYWxDb3Vyc2UuY3VzdG9tRW5kVGltZSA/OiAiMDk6MDAiKQ0KICAgICAgICAgICAgICAgICAgICB2YWwgb3JpZ2luYWxEdXJhdGlvbk1pbnV0ZXMgPSAoKG9yaWdFbmQudG9TZWNvbmRPZkRheSgpIC0gb3JpZ1N0YXJ0LnRvU2Vjb25kT2ZEYXkoKSkgLyA2MCkuY29lcmNlQXRMZWFzdCgxKQ0KICAgICAgICAgICAgICAgICAgICB2YWwgbmV3U3RhcnRUaW1lID0gYmFzZVN0YXJ0VGltZQ0KICAgICAgICAgICAgICAgICAgICB2YWwgc3RhcnRNaW51dGVzRnJvbU1pZG5pZ2h0ID0gbmV3U3RhcnRUaW1lLmhvdXIgKiA2MCArIG5ld1N0YXJ0VGltZS5taW51dGUNCiAgICAgICAgICAgICAgICAgICAgdmFsIHJhd0VuZE1pbnV0ZXMgPSBzdGFydE1pbnV0ZXNGcm9tTWlkbmlnaHQgKyBvcmlnaW5hbER1cmF0aW9uTWludXRlcw0KDQogICAgICAgICAgICAgICAgICAgIHZhbCAoZmluYWxFbmRUaW1lLCBpc1RydW5jYXRlZFRvTWlkbmlnaHQpID0gaWYgKHJhd0VuZE1pbnV0ZXMgPj0gMTQ0MCkgew0KICAgICAgICAgICAgICAgICAgICAgICAgTG9jYWxUaW1lKDIzLCA1OSkgdG8gdHJ1ZQ0KICAgICAgICAgICAgICAgICAgICB9IGVsc2Ugew0KICAgICAgICAgICAgICAgICAgICAgICAgdmFsIGVuZFNlYyA9IChuZXdTdGFydFRpbWUudG9TZWNvbmRPZkRheSgpICsgb3JpZ2luYWxEdXJhdGlvbk1pbnV0ZXMgKiA2MCkgJSAoMjQgKiAzNjAwKQ0KICAgICAgICAgICAgICAgICAgICAgICAgTG9jYWxUaW1lKGVuZFNlYyAvIDM2MDAsIChlbmRTZWMgJSAzNjAwKSAvIDYwKSB0byBmYWxzZQ0KICAgICAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgICAgIHZhbCBjYWxjU3RhcnRTZWN0aW9uID0gbmV3U3RhcnRUaW1lLmhvdXIgKyAxDQoNCiAgICAgICAgICAgICAgICAgICAgdmFsIGZpbmFsRW5kU2VjdGlvbiA9IGlmIChpc1RydW5jYXRlZFRvTWlkbmlnaHQpIHsNCiAgICAgICAgICAgICAgICAgICAgICAgIDI0DQogICAgICAgICAgICAgICAgICAgIH0gZWxzZSB7DQogICAgICAgICAgICAgICAgICAgICAgICB2YWwgY2FsY0VuZFNlY3Rpb24gPSBpZiAoZmluYWxFbmRUaW1lLm1pbnV0ZSA+IDApIGZpbmFsRW5kVGltZS5ob3VyICsgMSBlbHNlIGZpbmFsRW5kVGltZS5ob3VyDQogICAgICAgICAgICAgICAgICAgICAgICBpZiAoY2FsY0VuZFNlY3Rpb24gPT0gMCkgMjQgZWxzZSBjYWxjRW5kU2VjdGlvbg0KICAgICAgICAgICAgICAgICAgICB9DQoNCiAgICAgICAgICAgICAgICAgICAgb3JpZ2luYWxDb3Vyc2UuY29weSgNCiAgICAgICAgICAgICAgICAgICAgICAgIGRheSA9IHRhcmdldERheSwNCiAgICAgICAgICAgICAgICAgICAgICAgIGlzQ3VzdG9tVGltZSA9IHRydWUsDQogICAgICAgICAgICAgICAgICAgICAgICBjdXN0b21TdGFydFRpbWUgPSBuZXdTdGFydFRpbWUuZm9ybWF0VG9ISG1tKCksDQogICAgICAgICAgICAgICAgICAgICAgICBjdXN0b21FbmRUaW1lID0gZmluYWxFbmRUaW1lLmZvcm1hdFRvSEhtbSgpLA0KICAgICAgICAgICAgICAgICAgICAgICAgc3RhcnRTZWN0aW9uID0gY2FsY1N0YXJ0U2VjdGlvbi5jb2VyY2VJbigxLCAyNCksDQogICAgICAgICAgICAgICAgICAgICAgICBlbmRTZWN0aW9uID0gZmluYWxFbmRTZWN0aW9uLmNvZXJjZUluKDEsIDI0KQ0KICAgICAgICAgICAgICAgICAgICApDQogICAgICAgICAgICAgICAgfSBlbHNlIHsNCiAgICAgICAgICAgICAgICAgICAgdmFsIG5ld1N0YXJ0U2VjdGlvbiA9IHN0YXJ0U2VjdGlvbi50b0ludCgpLmNvZXJjZUluKDEsIHNsb3RzLnNpemUpDQogICAgICAgICAgICAgICAgICAgIHZhbCBuZXdFbmRTZWN0aW9uID0gZW5kU2VjdGlvbi50b0ludCgpLmNvZXJjZUluKDEsIHNsb3RzLnNpemUpDQogICAgICAgICAgICAgICAgICAgIGlmIChuZXdTdGFydFNlY3Rpb24gPiBuZXdFbmRTZWN0aW9uKSByZXR1cm5AbGF1bmNoDQoNCiAgICAgICAgICAgICAgICAgICAgb3JpZ2luYWxDb3Vyc2UuY29weSgNCiAgICAgICAgICAgICAgICAgICAgICAgIGRheSA9IHRhcmdldERheSwNCiAgICAgICAgICAgICAgICAgICAgICAgIGlzQ3VzdG9tVGltZSA9IGZhbHNlLA0KICAgICAgICAgICAgICAgICAgICAgICAgY3VzdG9tU3RhcnRUaW1lID0gbnVsbCwNCiAgICAgICAgICAgICAgICAgICAgICAgIGN1c3RvbUVuZFRpbWUgPSBudWxsLA0KICAgICAgICAgICAgICAgICAgICAgICAgc3RhcnRTZWN0aW9uID0gbmV3U3RhcnRTZWN0aW9uLA0KICAgICAgICAgICAgICAgICAgICAgICAgZW5kU2VjdGlvbiA9IG5ld0VuZFNlY3Rpb24NCiAgICAgICAgICAgICAgICAgICAgKQ0KICAgICAgICAgICAgICAgIH0NCg0KICAgICAgICAgICAgICAgIHZhbCBpc05vUG9zaXRpb25DaGFuZ2UgPSBvcmlnaW5hbENvdXJzZS5kYXkgPT0gdXBkYXRlZENvdXJzZUZvclRpbWUuZGF5ICYmDQogICAgICAgICAgICAgICAgICAgICAgICBvcmlnaW5hbENvdXJzZS5zdGFydFNlY3Rpb24gPT0gdXBkYXRlZENvdXJzZUZvclRpbWUuc3RhcnRTZWN0aW9uICYmDQogICAgICAgICAgICAgICAgICAgICAgICBvcmlnaW5hbENvdXJzZS5lbmRTZWN0aW9uID09IHVwZGF0ZWRDb3Vyc2VGb3JUaW1lLmVuZFNlY3Rpb24gJiYNCiAgICAgICAgICAgICAgICAgICAgICAgIG9yaWdpbmFsQ291cnNlLmN1c3RvbVN0YXJ0VGltZSA9PSB1cGRhdGVkQ291cnNlRm9yVGltZS5jdXN0b21TdGFydFRpbWUgJiYNCiAgICAgICAgICAgICAgICAgICAgICAgIG9yaWdpbmFsQ291cnNlLmN1c3RvbUVuZFRpbWUgPT0gdXBkYXRlZENvdXJzZUZvclRpbWUuY3VzdG9tRW5kVGltZQ0KDQogICAgICAgICAgICAgICAgaWYgKHNvdXJjZVdlZWsgPT0gdGFyZ2V0V2VlayAmJiBpc05vUG9zaXRpb25DaGFuZ2UpIHsNCiAgICAgICAgICAgICAgICAgICAgcmV0dXJuQGxhdW5jaA0KICAgICAgICAgICAgICAgIH0NCg0KICAgICAgICAgICAgICAgIHZhbCBpc1NpbmdsZVdlZWsgPSBjb3Vyc2VXcmFwcGVyLndlZWtzLnNpemUgPD0gMQ0KDQogICAgICAgICAgICAgICAgaWYgKGlzU2luZ2xlV2Vlaykgew0KICAgICAgICAgICAgICAgICAgICB2YWwgd2Vla051bWJlcnMgPSBsaXN0T2YodGFyZ2V0V2VlaykNCiAgICAgICAgICAgICAgICAgICAgY291cnNlVGFibGVSZXBvc2l0b3J5LnVwc2VydENvdXJzZSh1cGRhdGVkQ291cnNlRm9yVGltZSwgd2Vla051bWJlcnMpDQogICAgICAgICAgICAgICAgfSBlbHNlIHsNCiAgICAgICAgICAgICAgICAgICAgdmFsIHJlbWFpbmluZ1dlZWtzID0gY291cnNlV3JhcHBlci53ZWVrcw0KICAgICAgICAgICAgICAgICAgICAgICAgLm1hcCB7IGl0LndlZWtOdW1iZXIgfQ0KICAgICAgICAgICAgICAgICAgICAgICAgLmZpbHRlciB7IGl0ICE9IHNvdXJjZVdlZWsgfQ0KICAgICAgICAgICAgICAgICAgICBjb3Vyc2VUYWJsZVJlcG9zaXRvcnkudXBzZXJ0Q291cnNlKG9yaWdpbmFsQ291cnNlLCByZW1haW5pbmdXZWVrcykNCg0KICAgICAgICAgICAgICAgICAgICB2YWwgY2xvbmVkTmV3SWQgPSBVdWlkLnJhbmRvbSgpLnRvU3RyaW5nKCkNCiAgICAgICAgICAgICAgICAgICAgdmFsIGZpbmFsQ2xvbmVkQ291cnNlID0gdXBkYXRlZENvdXJzZUZvclRpbWUuY29weShpZCA9IGNsb25lZE5ld0lkKQ0KICAgICAgICAgICAgICAgICAgICBjb3Vyc2VUYWJsZVJlcG9zaXRvcnkudXBzZXJ0Q291cnNlKGZpbmFsQ2xvbmVkQ291cnNlLCBsaXN0T2YodGFyZ2V0V2VlaykpDQogICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgfSBjYXRjaCAoZTogRXhjZXB0aW9uKSB7DQogICAgICAgICAgICAgICAgZS5wcmludFN0YWNrVHJhY2UoKQ0KICAgICAgICAgICAgfSBmaW5hbGx5IHsNCiAgICAgICAgICAgICAgICBfdWlTdGF0ZS51cGRhdGUgew0KICAgICAgICAgICAgICAgICAgICBpdC5jb3B5KA0KICAgICAgICAgICAgICAgICAgICAgICAgZmxvYXRpbmdDb3Vyc2UgPSBudWxsLA0KICAgICAgICAgICAgICAgICAgICAgICAgZmxvYXRpbmdTb3VyY2VXZWVrID0gbnVsbA0KICAgICAgICAgICAgICAgICAgICApDQogICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgICAgIG9uQ29tcGxldGUoKQ0KICAgICAgICAgICAgfQ0KICAgICAgICB9DQogICAgfQ0KDQogICAgLyoqDQogICAgICog57uf5LiA5oyB5LmF5YyW6LCD5bqm5omL5Yq/6LCD6K++5pa55rOV77yI5ouG5YiG5bm25pu05paw5Y2V5ZGoL+WkmuWRqOWRqOasoemAu+i+ke+8iQ0KICAgICAqLw0KICAgIGZ1biB1cGRhdGVDb3Vyc2VUaW1lQnlHZXN0dXJlKA0KICAgICAgICBjb3Vyc2VJZDogU3RyaW5nLA0KICAgICAgICB0YXJnZXREYXk6IEludCwNCiAgICAgICAgc3RhcnRTZWN0aW9uOiBGbG9hdCwNCiAgICAgICAgZW5kU2VjdGlvbjogRmxvYXQsDQogICAgICAgIG9uQ29tcGxldGU6ICgpIC0+IFVuaXQgPSB7fQ0KICAgICkgew0KICAgICAgICB2aWV3TW9kZWxTY29wZS5sYXVuY2ggew0KICAgICAgICAgICAgdHJ5IHsNCiAgICAgICAgICAgICAgICB2YWwgc3RhdGUgPSBfdWlTdGF0ZS52YWx1ZQ0KICAgICAgICAgICAgICAgIHZhbCBtb2RlID0gc3RhdGUuc3R5bGUudG9Db21wb3NlZFN0eWxlKCkuc2NoZWR1bGVNb2RlDQogICAgICAgICAgICAgICAgdmFsIHNsb3RzID0gc3RhdGUudGltZVNsb3RzDQogICAgICAgICAgICAgICAgdmFsIGN1cnJlbnRXZWVrID0gc3RhdGUud2Vla0luZGV4SW5QYWdlciA/OiBzdGF0ZS5jdXJyZW50V2Vla051bWJlciA/OiByZXR1cm5AbGF1bmNoDQoNCiAgICAgICAgICAgICAgICB2YWwgY3VycmVudFNldHRpbmdzID0gYXBwU2V0dGluZ3NSZXBvc2l0b3J5LmdldEFwcFNldHRpbmdzT25jZSgpDQogICAgICAgICAgICAgICAgdmFsIHRhYmxlSWQgPSBjdXJyZW50U2V0dGluZ3MuY3VycmVudENvdXJzZVRhYmxlSWQNCiAgICAgICAgICAgICAgICBpZiAodGFibGVJZC5pc0JsYW5rKCkpIHJldHVybkBsYXVuY2gNCg0KICAgICAgICAgICAgICAgIHZhbCBhbGxDb3Vyc2VzV2l0aFdlZWtzID0gY291cnNlVGFibGVSZXBvc2l0b3J5LmdldENvdXJzZXNXaXRoV2Vla3NCeVRhYmxlSWQodGFibGVJZCkuZmlyc3RPck51bGwoKSA/OiByZXR1cm5AbGF1bmNoDQogICAgICAgICAgICAgICAgdmFsIHRhcmdldFdyYXBwZXIgPSBhbGxDb3Vyc2VzV2l0aFdlZWtzLmZpbmQgeyBpdC5jb3Vyc2UuaWQgPT0gY291cnNlSWQgfSA/OiByZXR1cm5AbGF1bmNoDQogICAgICAgICAgICAgICAgdmFsIG9yaWdpbmFsQ291cnNlID0gdGFyZ2V0V3JhcHBlci5jb3Vyc2UNCg0KICAgICAgICAgICAgICAgIHZhbCB1cGRhdGVkQ291cnNlRm9yVGltZSA9IGlmIChtb2RlID09IFNjaGVkdWxlTW9kZVByb3RvLlRJTUVfMjRIX01PREUpIHsNCiAgICAgICAgICAgICAgICAgICAgdmFsIG5ld1N0YXJ0VGltZSA9IGdyaWRTY2FsZVRvVGltZShzdGFydFNlY3Rpb24sIHNsb3RzLCBtb2RlKQ0KICAgICAgICAgICAgICAgICAgICB2YWwgbmV3RW5kVGltZSA9IGdyaWRTY2FsZVRvVGltZShlbmRTZWN0aW9uLCBzbG90cywgbW9kZSkNCg0KICAgICAgICAgICAgICAgICAgICBvcmlnaW5hbENvdXJzZS5jb3B5KA0KICAgICAgICAgICAgICAgICAgICAgICAgZGF5ID0gdGFyZ2V0RGF5LA0KICAgICAgICAgICAgICAgICAgICAgICAgaXNDdXN0b21UaW1lID0gdHJ1ZSwNCiAgICAgICAgICAgICAgICAgICAgICAgIGN1c3RvbVN0YXJ0VGltZSA9IG5ld1N0YXJ0VGltZS5mb3JtYXRUb0hIbW0oKSwNCiAgICAgICAgICAgICAgICAgICAgICAgIGN1c3RvbUVuZFRpbWUgPSBuZXdFbmRUaW1lLmZvcm1hdFRvSEhtbSgpLA0KICAgICAgICAgICAgICAgICAgICAgICAgc3RhcnRTZWN0aW9uID0gKHN0YXJ0U2VjdGlvbi50b0ludCgpICsgMSkuY29lcmNlSW4oMSwgMjQpLA0KICAgICAgICAgICAgICAgICAgICAgICAgZW5kU2VjdGlvbiA9IChlbmRTZWN0aW9uLnRvSW50KCkgKyAxKS5jb2VyY2VJbigxLCAyNCkNCiAgICAgICAgICAgICAgICAgICAgKQ0KICAgICAgICAgICAgICAgIH0gZWxzZSB7DQogICAgICAgICAgICAgICAgICAgIHZhbCBuZXdTdGFydFNlY3Rpb24gPSAoc3RhcnRTZWN0aW9uLnRvSW50KCkgKyAxKS5jb2VyY2VJbigxLCBzbG90cy5zaXplKQ0KICAgICAgICAgICAgICAgICAgICB2YWwgbmV3RW5kU2VjdGlvbiA9IGVuZFNlY3Rpb24udG9JbnQoKS5jb2VyY2VJbigxLCBzbG90cy5zaXplKQ0KICAgICAgICAgICAgICAgICAgICBpZiAobmV3U3RhcnRTZWN0aW9uID4gbmV3RW5kU2VjdGlvbikgcmV0dXJuQGxhdW5jaA0KDQogICAgICAgICAgICAgICAgICAgIG9yaWdpbmFsQ291cnNlLmNvcHkoDQogICAgICAgICAgICAgICAgICAgICAgICBkYXkgPSB0YXJnZXREYXksDQogICAgICAgICAgICAgICAgICAgICAgICBpc0N1c3RvbVRpbWUgPSBmYWxzZSwNCiAgICAgICAgICAgICAgICAgICAgICAgIGN1c3RvbVN0YXJ0VGltZSA9IG51bGwsDQogICAgICAgICAgICAgICAgICAgICAgICBjdXN0b21FbmRUaW1lID0gbnVsbCwNCiAgICAgICAgICAgICAgICAgICAgICAgIHN0YXJ0U2VjdGlvbiA9IG5ld1N0YXJ0U2VjdGlvbiwNCiAgICAgICAgICAgICAgICAgICAgICAgIGVuZFNlY3Rpb24gPSBuZXdFbmRTZWN0aW9uDQogICAgICAgICAgICAgICAgICAgICkNCiAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgdmFsIGlzTm9Qb3NpdGlvbkNoYW5nZSA9IG9yaWdpbmFsQ291cnNlLmRheSA9PSB1cGRhdGVkQ291cnNlRm9yVGltZS5kYXkgJiYNCiAgICAgICAgICAgICAgICAgICAgICAgIG9yaWdpbmFsQ291cnNlLnN0YXJ0U2VjdGlvbiA9PSB1cGRhdGVkQ291cnNlRm9yVGltZS5zdGFydFNlY3Rpb24gJiYNCiAgICAgICAgICAgICAgICAgICAgICAgIG9yaWdpbmFsQ291cnNlLmVuZFNlY3Rpb24gPT0gdXBkYXRlZENvdXJzZUZvclRpbWUuZW5kU2VjdGlvbiAmJg0KICAgICAgICAgICAgICAgICAgICAgICAgb3JpZ2luYWxDb3Vyc2UuY3VzdG9tU3RhcnRUaW1lID09IHVwZGF0ZWRDb3Vyc2VGb3JUaW1lLmN1c3RvbVN0YXJ0VGltZSAmJg0KICAgICAgICAgICAgICAgICAgICAgICAgb3JpZ2luYWxDb3Vyc2UuY3VzdG9tRW5kVGltZSA9PSB1cGRhdGVkQ291cnNlRm9yVGltZS5jdXN0b21FbmRUaW1lDQoNCiAgICAgICAgICAgICAgICBpZiAoaXNOb1Bvc2l0aW9uQ2hhbmdlKSB7DQogICAgICAgICAgICAgICAgICAgIHJldHVybkBsYXVuY2gNCiAgICAgICAgICAgICAgICB9DQoNCiAgICAgICAgICAgICAgICB2YWwgaXNTaW5nbGVXZWVrID0gdGFyZ2V0V3JhcHBlci53ZWVrcy5zaXplIDw9IDENCg0KICAgICAgICAgICAgICAgIGlmIChpc1NpbmdsZVdlZWspIHsNCiAgICAgICAgICAgICAgICAgICAgdmFsIHdlZWtOdW1iZXJzID0gdGFyZ2V0V3JhcHBlci53ZWVrcy5tYXAgeyBpdC53ZWVrTnVtYmVyIH0NCiAgICAgICAgICAgICAgICAgICAgY291cnNlVGFibGVSZXBvc2l0b3J5LnVwc2VydENvdXJzZSh1cGRhdGVkQ291cnNlRm9yVGltZSwgd2Vla051bWJlcnMpDQogICAgICAgICAgICAgICAgfSBlbHNlIHsNCiAgICAgICAgICAgICAgICAgICAgdmFsIHJlbWFpbmluZ1dlZWtzID0gdGFyZ2V0V3JhcHBlci53ZWVrcw0KICAgICAgICAgICAgICAgICAgICAgICAgLm1hcCB7IGl0LndlZWtOdW1iZXIgfQ0KICAgICAgICAgICAgICAgICAgICAgICAgLmZpbHRlciB7IGl0ICE9IGN1cnJlbnRXZWVrIH0NCiAgICAgICAgICAgICAgICAgICAgY291cnNlVGFibGVSZXBvc2l0b3J5LnVwc2VydENvdXJzZShvcmlnaW5hbENvdXJzZSwgcmVtYWluaW5nV2Vla3MpDQoNCiAgICAgICAgICAgICAgICAgICAgdmFsIGNsb25lZE5ld0lkID0gVXVpZC5yYW5kb20oKS50b1N0cmluZygpDQogICAgICAgICAgICAgICAgICAgIHZhbCBmaW5hbENsb25lZENvdXJzZSA9IHVwZGF0ZWRDb3Vyc2VGb3JUaW1lLmNvcHkoaWQgPSBjbG9uZWROZXdJZCkNCiAgICAgICAgICAgICAgICAgICAgY291cnNlVGFibGVSZXBvc2l0b3J5LnVwc2VydENvdXJzZShmaW5hbENsb25lZENvdXJzZSwgbGlzdE9mKGN1cnJlbnRXZWVrKSkNCiAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICB9IGNhdGNoIChlOiBFeGNlcHRpb24pIHsNCiAgICAgICAgICAgICAgICBlLnByaW50U3RhY2tUcmFjZSgpDQogICAgICAgICAgICB9IGZpbmFsbHkgew0KICAgICAgICAgICAgICAgIG9uQ29tcGxldGUoKQ0KICAgICAgICAgICAgfQ0KICAgICAgICB9DQogICAgfQ0KfQ==
+package com.xingheyuzhuan.shiguangschedule.ui.schedule
+
+import androidx.lifecycle.ViewModel
+import androidx.lifecycle.viewModelScope
+import com.xingheyuzhuan.shiguangschedule.data.db.main.CourseWithWeeks
+import com.xingheyuzhuan.shiguangschedule.data.model.ScheduleGridStyle
+import com.xingheyuzhuan.shiguangschedule.data.model.schedule_style.ScheduleModeProto
+import com.xingheyuzhuan.shiguangschedule.data.repository.AppSettingsRepository
+import com.xingheyuzhuan.shiguangschedule.data.repository.CourseTableRepository
+import com.xingheyuzhuan.shiguangschedule.data.repository.StyleSettingsRepository
+import com.xingheyuzhuan.shiguangschedule.data.repository.TimeScheduleRepository
+import com.xingheyuzhuan.shiguangschedule.ui.schedule.components.ScheduleGridStyleComposed.Companion.toComposedStyle
+import com.xingheyuzhuan.shiguangschedule.ui.schedule.model.ScheduleConfigPackage
+import com.xingheyuzhuan.shiguangschedule.ui.schedule.model.WeeklyScheduleUiState
+import com.xingheyuzhuan.shiguangschedule.ui.schedule.util.CourseMergeUtils.gridScaleToTime
+import com.xingheyuzhuan.shiguangschedule.ui.schedule.util.CourseMergeUtils.mergeCourses
+import com.xingheyuzhuan.shiguangschedule.ui.schedule.util.calculateCurrentSectionIndex
+import com.xingheyuzhuan.shiguangschedule.ui.schedule.util.formatToHHmm
+import com.xingheyuzhuan.shiguangschedule.ui.schedule.util.getTodayLocalDate
+import com.xingheyuzhuan.shiguangschedule.ui.schedule.util.startOfWeek
+import kotlinx.coroutines.ExperimentalCoroutinesApi
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.flow.combine
+import kotlinx.coroutines.flow.firstOrNull
+import kotlinx.coroutines.flow.flatMapLatest
+import kotlinx.coroutines.flow.flowOf
+import kotlinx.coroutines.flow.map
+import kotlinx.coroutines.flow.update
+import kotlinx.coroutines.launch
+import kotlinx.datetime.DateTimeUnit
+import kotlinx.datetime.DayOfWeek
+import kotlinx.datetime.LocalDate
+import kotlinx.datetime.LocalTime
+import kotlinx.datetime.daysUntil
+import kotlinx.datetime.isoDayNumber
+import kotlinx.datetime.minus
+import kotlinx.datetime.plus
+import org.koin.core.annotation.KoinViewModel
+import kotlin.uuid.ExperimentalUuidApi
+import kotlin.uuid.Uuid
+
+@OptIn(ExperimentalUuidApi::class, ExperimentalCoroutinesApi::class)
+@KoinViewModel
+class WeeklyScheduleViewModel(
+    private val appSettingsRepository: AppSettingsRepository,
+    private val courseTableRepository: CourseTableRepository,
+    private val timeScheduleRepository: TimeScheduleRepository,
+    private val styleSettingsRepository: StyleSettingsRepository
+) : ViewModel() {
+
+    private val _uiState = MutableStateFlow(WeeklyScheduleUiState())
+    val uiState: StateFlow<WeeklyScheduleUiState> = _uiState.asStateFlow()
+
+    private val _pagerMondayDate = MutableStateFlow(
+        getTodayLocalDate().startOfWeek(DayOfWeek.MONDAY)
+    )
+
+    private val _isDarkTheme = MutableStateFlow(false)
+
+    fun updateDarkTheme(isDark: Boolean) {
+        _isDarkTheme.value = isDark
+    }
+
+    private val appSettingsFlow = appSettingsRepository.getAppSettings()
+    private val styleFlow = styleSettingsRepository.styleFlow
+
+    private val courseTableConfigFlow = appSettingsFlow.flatMapLatest { settings ->
+        val tableId = settings.currentCourseTableId
+        if (tableId.isNotEmpty()) {
+            appSettingsRepository.getCourseTableConfigFlow(tableId)
+        } else {
+            flowOf(null)
+        }
+    }
+
+    // 侧边栏时间/节次流
+    private val timeSlotsFlow = combine(
+        appSettingsFlow,
+        _pagerMondayDate,
+        courseTableConfigFlow
+    ) { settings, pagerDate, config ->
+        val tableId = settings.currentCourseTableId
+        val today = getTodayLocalDate()
+
+        val firstDayOfWeekInt = config?.firstDayOfWeek ?: DayOfWeek.MONDAY.isoDayNumber
+        val firstDayOfWeek = DayOfWeek(firstDayOfWeekInt)
+
+        val currentWeekStart = today.startOfWeek(firstDayOfWeek)
+
+        val isCurrentWeek = pagerDate == currentWeekStart
+
+        // 本周使用真实的今天日期 today（以显示今天对应的特殊/轮番作息），非本周使用该周起始日 pagerDate
+        val targetDateForSidebar = if (isCurrentWeek) today else pagerDate
+        tableId to targetDateForSidebar
+    }.flatMapLatest { (tableId, targetDate) ->
+        if (tableId.isNotEmpty()) {
+            timeScheduleRepository.observeEffectiveTimeSlots(tableId, targetDate)
+        } else {
+            flowOf(emptyList())
+        }
+    }
+
+    private val currentCoursesFlow = combine(
+        _pagerMondayDate,
+        appSettingsFlow,
+        courseTableConfigFlow,
+        styleFlow
+    ) { date, settings, config, style ->
+        val tableId = settings.currentCourseTableId
+        val mode = style.toComposedStyle().scheduleMode
+
+        if (config != null && tableId.isNotEmpty()) {
+            val window = listOf(
+                date.minus(1, DateTimeUnit.WEEK),
+                date,
+                date.plus(1, DateTimeUnit.WEEK)
+            )
+
+            combine(window.map { day ->
+                val pageWeekNum = appSettingsRepository.getWeekIndexAtDate(
+                    targetDate = day,
+                    startDateStr = config.semesterStartDate,
+                    firstDayOfWeekInt = config.firstDayOfWeek
+                )
+
+                val isWithinSemester = pageWeekNum != null && pageWeekNum in 1..config.semesterTotalWeeks
+
+                val coursesFlow = if (settings.showNonCurrentWeekCourses && isWithinSemester) {
+                    courseTableRepository.getCoursesWithWeeksByTableId(tableId).map { allCourses ->
+                        allCourses.filter { cw ->
+                            // 只保留「这一周真的上」的课
+                            cw.weeks.any { it.weekNumber == pageWeekNum }
+                        }
+                    }
+                } else {
+                    courseTableRepository.getCoursesWithWeeksByDate(tableId, day, config)
+                }
+
+                val daySlotsFlow = timeScheduleRepository.observeEffectiveTimeSlots(tableId, day)
+
+                combine(coursesFlow, daySlotsFlow) { courses, daySlots ->
+                    day.toString() to mergeCourses(courses, daySlots, pageWeekNum ?: -1, mode)
+                }
+            }) { results -> results.toMap() }
+        } else {
+            flowOf(emptyMap())
+        }
+    }.flatMapLatest { it }
+
+    init {
+        viewModelScope.launch {
+            val configAndTimeFlow = combine(
+                appSettingsFlow,
+                courseTableConfigFlow,
+                styleFlow,
+                _pagerMondayDate
+            ) { settings, config, style, mondayDate ->
+                ScheduleConfigPackage(settings, config, style, mondayDate)
+            }
+
+            combine(configAndTimeFlow, currentCoursesFlow, timeSlotsFlow, _isDarkTheme) { configPkg, cache, timeSlots, isDark ->
+                val config = configPkg.config
+                val startDate = config?.semesterStartDate?.let { LocalDate.parse(it) }
+                val firstDayOfWeekInt = config?.firstDayOfWeek ?: DayOfWeek.MONDAY.isoDayNumber
+                val totalWeeks = config?.semesterTotalWeeks ?: 20
+                val today = getTodayLocalDate()
+
+                val currentWeekNum = appSettingsRepository.getWeekIndexAtDate(
+                    targetDate = today,
+                    startDateStr = config?.semesterStartDate,
+                    firstDayOfWeekInt = firstDayOfWeekInt
+                )
+
+                val weekIndex = appSettingsRepository.getWeekIndexAtDate(
+                    targetDate = configPkg.mondayDate,
+                    startDateStr = config?.semesterStartDate,
+                    firstDayOfWeekInt = firstDayOfWeekInt
+                )
+
+                val currentSectionIndex = calculateCurrentSectionIndex(timeSlots)
+
+                val daysUntil = if (startDate != null && today < startDate) {
+                    today.daysUntil(startDate).toLong()
+                } else 0L
+
+                val currentWeekCourses = cache[configPkg.mondayDate.toString()] ?: emptyList()
+                fixInvalidCourseColors(currentWeekCourses.flatMap { it.courses }, configPkg.style)
+
+                val wallpaperPath = appSettingsRepository.getActiveWallpaperPath(isDark)
+
+                val previousState = _uiState.value
+
+                WeeklyScheduleUiState(
+                    style = configPkg.style,
+                    showWeekends = config?.showWeekends ?: false,
+                    totalWeeks = totalWeeks,
+                    courseCache = cache,
+                    currentMergedCourses = cache[configPkg.mondayDate.toString()] ?: emptyList(),
+                    timeSlots = timeSlots,
+                    isSemesterSet = startDate != null,
+                    semesterStartDate = startDate,
+                    firstDayOfWeek = firstDayOfWeekInt,
+                    weekIndexInPager = weekIndex,
+                    currentWeekNumber = currentWeekNum,
+                    pagerMondayDate = configPkg.mondayDate,
+                    currentSectionIndex = currentSectionIndex,
+                    daysUntilStart = daysUntil,
+                    floatingCourse = previousState.floatingCourse,
+                    floatingSourceWeek = previousState.floatingSourceWeek,
+                    wallpaperPath = wallpaperPath
+                )
+            }.collect { _uiState.value = it }
+        }
+    }
+
+    fun updatePagerDate(newDate: LocalDate) = _pagerMondayDate.update { newDate }
+
+    fun switchCourseTable(tableId: String) {
+        viewModelScope.launch {
+            val currentSettings = appSettingsRepository.getAppSettingsOnce()
+            val newSettings = currentSettings.copy(currentCourseTableId = tableId)
+            appSettingsRepository.insertOrUpdateAppSettings(newSettings)
+        }
+    }
+
+    private fun fixInvalidCourseColors(courses: List<CourseWithWeeks>, style: ScheduleGridStyle) {
+        viewModelScope.launch {
+            val validRange = style.courseColorMaps.indices
+            courses.forEach { cw ->
+                if (cw.course.colorInt !in validRange) {
+                    courseTableRepository.updateCourseColor(cw.course.id, style.generateRandomColorIndex())
+                }
+            }
+        }
+    }
+
+    /**
+     * 进入跨周移动暂存状态
+     */
+    fun enterFloatingMode(course: CourseWithWeeks, sourceWeek: Int) {
+        _uiState.update {
+            it.copy(
+                floatingCourse = course,
+                floatingSourceWeek = sourceWeek
+            )
+        }
+    }
+
+    /**
+     * 全清空或取消挂起队列
+     */
+    fun exitFloatingMode() {
+        _uiState.update {
+            it.copy(
+                floatingCourse = null,
+                floatingSourceWeek = null
+            )
+        }
+    }
+
+    /**
+     * 配合跨周结算的最终持久化落地更新
+     */
+    fun updateCourseTimeByFloatingGesture(
+        targetWeek: Int,
+        targetDay: Int,
+        startSection: Float,
+        endSection: Float,
+        onComplete: () -> Unit = {}
+    ) {
+        viewModelScope.launch {
+            try {
+                val state = _uiState.value
+                val courseWrapper = state.floatingCourse ?: return@launch
+                val sourceWeek = state.floatingSourceWeek ?: return@launch
+                val mode = state.style.toComposedStyle().scheduleMode
+                val slots = state.timeSlots
+
+                val currentSettings = appSettingsRepository.getAppSettingsOnce()
+                val tableId = currentSettings.currentCourseTableId
+                if (tableId.isBlank()) return@launch
+
+                val originalCourse = courseWrapper.course
+
+                val updatedCourseForTime = if (mode == ScheduleModeProto.TIME_24H_MODE) {
+                    val baseStartTime = gridScaleToTime(startSection, slots, mode)
+                    val origStart = LocalTime.parse(originalCourse.customStartTime ?: "08:00")
+                    val origEnd = LocalTime.parse(originalCourse.customEndTime ?: "09:00")
+                    val originalDurationMinutes = ((origEnd.toSecondOfDay() - origStart.toSecondOfDay()) / 60).coerceAtLeast(1)
+                    val newStartTime = baseStartTime
+                    val startMinutesFromMidnight = newStartTime.hour * 60 + newStartTime.minute
+                    val rawEndMinutes = startMinutesFromMidnight + originalDurationMinutes
+
+                    val (finalEndTime, isTruncatedToMidnight) = if (rawEndMinutes >= 1440) {
+                        LocalTime(23, 59) to true
+                    } else {
+                        val endSec = (newStartTime.toSecondOfDay() + originalDurationMinutes * 60) % (24 * 3600)
+                        LocalTime(endSec / 3600, (endSec % 3600) / 60) to false
+                    }
+                    val calcStartSection = newStartTime.hour + 1
+
+                    val finalEndSection = if (isTruncatedToMidnight) {
+                        24
+                    } else {
+                        val calcEndSection = if (finalEndTime.minute > 0) finalEndTime.hour + 1 else finalEndTime.hour
+                        if (calcEndSection == 0) 24 else calcEndSection
+                    }
+
+                    originalCourse.copy(
+                        day = targetDay,
+                        isCustomTime = true,
+                        customStartTime = newStartTime.formatToHHmm(),
+                        customEndTime = finalEndTime.formatToHHmm(),
+                        startSection = calcStartSection.coerceIn(1, 24),
+                        endSection = finalEndSection.coerceIn(1, 24)
+                    )
+                } else {
+                    val newStartSection = startSection.toInt().coerceIn(1, slots.size)
+                    val newEndSection = endSection.toInt().coerceIn(1, slots.size)
+                    if (newStartSection > newEndSection) return@launch
+
+                    originalCourse.copy(
+                        day = targetDay,
+                        isCustomTime = false,
+                        customStartTime = null,
+                        customEndTime = null,
+                        startSection = newStartSection,
+                        endSection = newEndSection
+                    )
+                }
+
+                val isNoPositionChange = originalCourse.day == updatedCourseForTime.day &&
+                        originalCourse.startSection == updatedCourseForTime.startSection &&
+                        originalCourse.endSection == updatedCourseForTime.endSection &&
+                        originalCourse.customStartTime == updatedCourseForTime.customStartTime &&
+                        originalCourse.customEndTime == updatedCourseForTime.customEndTime
+
+                if (sourceWeek == targetWeek && isNoPositionChange) {
+                    return@launch
+                }
+
+                val isSingleWeek = courseWrapper.weeks.size <= 1
+
+                if (isSingleWeek) {
+                    val weekNumbers = listOf(targetWeek)
+                    courseTableRepository.upsertCourse(updatedCourseForTime, weekNumbers)
+                } else {
+                    val remainingWeeks = courseWrapper.weeks
+                        .map { it.weekNumber }
+                        .filter { it != sourceWeek }
+                    courseTableRepository.upsertCourse(originalCourse, remainingWeeks)
+
+                    val clonedNewId = Uuid.random().toString()
+                    val finalClonedCourse = updatedCourseForTime.copy(id = clonedNewId)
+                    courseTableRepository.upsertCourse(finalClonedCourse, listOf(targetWeek))
+                }
+            } catch (e: Exception) {
+                e.printStackTrace()
+            } finally {
+                _uiState.update {
+                    it.copy(
+                        floatingCourse = null,
+                        floatingSourceWeek = null
+                    )
+                }
+                onComplete()
+            }
+        }
+    }
+
+    /**
+     * 统一持久化调度手势调课方法（拆分并更新单周/多周周次逻辑）
+     */
+    fun updateCourseTimeByGesture(
+        courseId: String,
+        targetDay: Int,
+        startSection: Float,
+        endSection: Float,
+        onComplete: () -> Unit = {}
+    ) {
+        viewModelScope.launch {
+            try {
+                val state = _uiState.value
+                val mode = state.style.toComposedStyle().scheduleMode
+                val slots = state.timeSlots
+                val currentWeek = state.weekIndexInPager ?: state.currentWeekNumber ?: return@launch
+
+                val currentSettings = appSettingsRepository.getAppSettingsOnce()
+                val tableId = currentSettings.currentCourseTableId
+                if (tableId.isBlank()) return@launch
+
+                val allCoursesWithWeeks = courseTableRepository.getCoursesWithWeeksByTableId(tableId).firstOrNull() ?: return@launch
+                val targetWrapper = allCoursesWithWeeks.find { it.course.id == courseId } ?: return@launch
+                val originalCourse = targetWrapper.course
+
+                val updatedCourseForTime = if (mode == ScheduleModeProto.TIME_24H_MODE) {
+                    val newStartTime = gridScaleToTime(startSection, slots, mode)
+                    val newEndTime = gridScaleToTime(endSection, slots, mode)
+
+                    originalCourse.copy(
+                        day = targetDay,
+                        isCustomTime = true,
+                        customStartTime = newStartTime.formatToHHmm(),
+                        customEndTime = newEndTime.formatToHHmm(),
+                        startSection = (startSection.toInt() + 1).coerceIn(1, 24),
+                        endSection = (endSection.toInt() + 1).coerceIn(1, 24)
+                    )
+                } else {
+                    val newStartSection = (startSection.toInt() + 1).coerceIn(1, slots.size)
+                    val newEndSection = endSection.toInt().coerceIn(1, slots.size)
+                    if (newStartSection > newEndSection) return@launch
+
+                    originalCourse.copy(
+                        day = targetDay,
+                        isCustomTime = false,
+                        customStartTime = null,
+                        customEndTime = null,
+                        startSection = newStartSection,
+                        endSection = newEndSection
+                    )
+                }
+                val isNoPositionChange = originalCourse.day == updatedCourseForTime.day &&
+                        originalCourse.startSection == updatedCourseForTime.startSection &&
+                        originalCourse.endSection == updatedCourseForTime.endSection &&
+                        originalCourse.customStartTime == updatedCourseForTime.customStartTime &&
+                        originalCourse.customEndTime == updatedCourseForTime.customEndTime
+
+                if (isNoPositionChange) {
+                    return@launch
+                }
+
+                val isSingleWeek = targetWrapper.weeks.size <= 1
+
+                if (isSingleWeek) {
+                    val weekNumbers = targetWrapper.weeks.map { it.weekNumber }
+                    courseTableRepository.upsertCourse(updatedCourseForTime, weekNumbers)
+                } else {
+                    val remainingWeeks = targetWrapper.weeks
+                        .map { it.weekNumber }
+                        .filter { it != currentWeek }
+                    courseTableRepository.upsertCourse(originalCourse, remainingWeeks)
+
+                    val clonedNewId = Uuid.random().toString()
+                    val finalClonedCourse = updatedCourseForTime.copy(id = clonedNewId)
+                    courseTableRepository.upsertCourse(finalClonedCourse, listOf(currentWeek))
+                }
+            } catch (e: Exception) {
+                e.printStackTrace()
+            } finally {
+                onComplete()
+            }
+        }
+    }
+}

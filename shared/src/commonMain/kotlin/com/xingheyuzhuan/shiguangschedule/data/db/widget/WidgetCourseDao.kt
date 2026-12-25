@@ -1,1 +1,40 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEuZGIud2lkZ2V0DQoNCmltcG9ydCBhbmRyb2lkeC5yb29tMy5EYW8NCmltcG9ydCBhbmRyb2lkeC5yb29tMy5JbnNlcnQNCmltcG9ydCBhbmRyb2lkeC5yb29tMy5PbkNvbmZsaWN0U3RyYXRlZ3kNCmltcG9ydCBhbmRyb2lkeC5yb29tMy5RdWVyeQ0KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LkZsb3cNCg0KLyoqDQogKiBSb29tIOaVsOaNruiuv+mXruWvueixoSAoREFPKe+8jOeUqOS6juaTjeS9nCBXaWRnZXRDb3Vyc2Ug5pWw5o2u6KGo44CCDQogKi8NCkBEYW8NCmludGVyZmFjZSBXaWRnZXRDb3Vyc2VEYW8gew0KICAgIC8qKg0KICAgICAqIOiOt+WPluaJgOacieivvueoi++8jOi/lOWbnuS4gOS4quaVsOaNrua1geOAgg0KICAgICAqIOWug+WPr+S7peeUqOadpeebkeWQrOaVsOaNrueahOWPmOWMlu+8jOS7peS+vyBXaWRnZXQg6Ieq5Yqo5pu05paw44CCDQogICAgICovDQogICAgQFF1ZXJ5KCJTRUxFQ1QgKiBGUk9NIHdpZGdldF9jb3Vyc2VzIE9SREVSIEJZIGRhdGUgQVNDLCBzdGFydFRpbWUgQVNDIikNCiAgICBmdW4gZ2V0QWxsV2lkZ2V0Q291cnNlcygpOiBGbG93PExpc3Q8V2lkZ2V0Q291cnNlPj4NCg0KICAgIC8qKg0KICAgICAqIOagueaNruaMh+WumueahOaXpeacn+iMg+WbtOiOt+WPluivvueoi+OAgg0KICAgICAqLw0KICAgIEBRdWVyeSgiU0VMRUNUICogRlJPTSB3aWRnZXRfY291cnNlcyBXSEVSRSBkYXRlIEJFVFdFRU4gOnN0YXJ0RGF0ZSBBTkQgOmVuZERhdGUgT1JERVIgQlkgZGF0ZSBBU0MsIHN0YXJ0VGltZSBBU0MiKQ0KICAgIGZ1biBnZXRXaWRnZXRDb3Vyc2VzQnlEYXRlUmFuZ2Uoc3RhcnREYXRlOiBTdHJpbmcsIGVuZERhdGU6IFN0cmluZyk6IEZsb3c8TGlzdDxXaWRnZXRDb3Vyc2U+Pg0KDQogICAgLyoqDQogICAgICog5o+S5YWl5LiA5Liq5oiW5aSa5Liq6K++56iL44CCDQogICAgICog55Sx5LqO5ZCM5q2l5Zmo5Lya5aSE55CG5omA5pyJ5pWw5o2u77yM5oiR5Lus5L2/55SoIFJFUExBQ0Ug562W55Wl77yM5Zyo5Yay56qB5pe25pu/5o2i5pen5pWw5o2u44CCDQogICAgICovDQogICAgQEluc2VydChvbkNvbmZsaWN0ID0gT25Db25mbGljdFN0cmF0ZWd5LkNvbXBhbmlvbi5SRVBMQUNFKQ0KICAgIHN1c3BlbmQgZnVuIGluc2VydEFsbChjb3Vyc2VzOiBMaXN0PFdpZGdldENvdXJzZT4pDQoNCiAgICAvKioNCiAgICAgKiDliKDpmaTmiYDmnInor77nqIvjgIINCiAgICAgKiDlnKjlkIzmraXliY3vvIzmiJHku6zlj6/ku6XmuIXnqbrml6fmlbDmja7jgIINCiAgICAgKi8NCiAgICBAUXVlcnkoIkRFTEVURSBGUk9NIHdpZGdldF9jb3Vyc2VzIikNCiAgICBzdXNwZW5kIGZ1biBkZWxldGVBbGwoKQ0KfQ==
+package com.xingheyuzhuan.shiguangschedule.data.db.widget
+
+import androidx.room3.Dao
+import androidx.room3.Insert
+import androidx.room3.OnConflictStrategy
+import androidx.room3.Query
+import kotlinx.coroutines.flow.Flow
+
+/**
+ * Room 数据访问对象 (DAO)，用于操作 WidgetCourse 数据表。
+ */
+@Dao
+interface WidgetCourseDao {
+    /**
+     * 获取所有课程，返回一个数据流。
+     * 它可以用来监听数据的变化，以便 Widget 自动更新。
+     */
+    @Query("SELECT * FROM widget_courses ORDER BY date ASC, startTime ASC")
+    fun getAllWidgetCourses(): Flow<List<WidgetCourse>>
+
+    /**
+     * 根据指定的日期范围获取课程。
+     */
+    @Query("SELECT * FROM widget_courses WHERE date BETWEEN :startDate AND :endDate ORDER BY date ASC, startTime ASC")
+    fun getWidgetCoursesByDateRange(startDate: String, endDate: String): Flow<List<WidgetCourse>>
+
+    /**
+     * 插入一个或多个课程。
+     * 由于同步器会处理所有数据，我们使用 REPLACE 策略，在冲突时替换旧数据。
+     */
+    @Insert(onConflict = OnConflictStrategy.Companion.REPLACE)
+    suspend fun insertAll(courses: List<WidgetCourse>)
+
+    /**
+     * 删除所有课程。
+     * 在同步前，我们可以清空旧数据。
+     */
+    @Query("DELETE FROM widget_courses")
+    suspend fun deleteAll()
+}

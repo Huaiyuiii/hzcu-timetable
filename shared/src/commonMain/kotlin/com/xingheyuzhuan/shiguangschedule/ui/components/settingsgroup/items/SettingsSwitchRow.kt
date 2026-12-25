@@ -1,1 +1,48 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLmNvbXBvbmVudHMuc2V0dGluZ3Nncm91cC5pdGVtcw0KDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLnNoYXBlLlJvdW5kZWRDb3JuZXJTaGFwZQ0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlN3aXRjaA0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5Db21wb3NhYmxlDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5Nb2RpZmllcg0KaW1wb3J0IGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUudWkuY29tcG9uZW50cy5zZXR0aW5nc2dyb3VwLkxvY2FsQ2FyZFNoYXBlDQoNCi8qKg0KICog5bim5byA5YWz55qE6K6+572u6KGM5Y2h54mH44CCDQogKg0KICogQHBhcmFtIG1vZGlmaWVyIOS/rumlsOespg0KICogQHBhcmFtIHRpdGxlIOS4u+agh+mimA0KICogQHBhcmFtIGNoZWNrZWQg5b2T5YmN5byA5YWz54q25oCBDQogKiBAcGFyYW0gb25DaGVja2VkQ2hhbmdlIOW8gOWFs+eKtuaAgeWPmOWMluWbnuiwgw0KICogQHBhcmFtIHN1YnRpdGxlIOWPr+mAieWJr+agh+mimA0KICogQHBhcmFtIGxlYWRpbmcg5Y+v6YCJ5bem5L6n5Zu+5qCH5o+S5qe9DQogKiBAcGFyYW0gZW5hYmxlZCDmmK/lkKblkK/nlKjkuqTkupINCiAqIEBwYXJhbSBzaGFwZSDpu5jorqTkvJjlhYjor7vlj5bkuIrkuIvmlocgW0xvY2FsQ2FyZFNoYXBlXe+8jOS5n+aUr+aMgeWklumDqOaYvuW8j+S8oOWFpe+8iOWmguWcqCBMYXp5Q29sdW1uIOS4re+8iQ0KICovDQpAQ29tcG9zYWJsZQ0KZnVuIFNldHRpbmdzU3dpdGNoUm93KA0KICAgIG1vZGlmaWVyOiBNb2RpZmllciA9IE1vZGlmaWVyLA0KICAgIHRpdGxlOiBTdHJpbmcsDQogICAgY2hlY2tlZDogQm9vbGVhbiwNCiAgICBvbkNoZWNrZWRDaGFuZ2U6IChCb29sZWFuKSAtPiBVbml0LA0KICAgIHN1YnRpdGxlOiBTdHJpbmc/ID0gbnVsbCwNCiAgICBsZWFkaW5nOiAoQENvbXBvc2FibGUgKCkgLT4gVW5pdCk/ID0gbnVsbCwNCiAgICBlbmFibGVkOiBCb29sZWFuID0gdHJ1ZSwNCiAgICBzaGFwZTogUm91bmRlZENvcm5lclNoYXBlID0gTG9jYWxDYXJkU2hhcGUuY3VycmVudCwNCikgew0KICAgIFNldHRpbmdzUm93KA0KICAgICAgICBtb2RpZmllciA9IG1vZGlmaWVyLA0KICAgICAgICB0aXRsZSA9IHRpdGxlLA0KICAgICAgICBzdWJ0aXRsZSA9IHN1YnRpdGxlLA0KICAgICAgICBsZWFkaW5nID0gbGVhZGluZywNCiAgICAgICAgZW5hYmxlZCA9IGVuYWJsZWQsDQogICAgICAgIHNoYXBlID0gc2hhcGUsDQogICAgICAgIG9uQ2xpY2sgPSB7IG9uQ2hlY2tlZENoYW5nZSghY2hlY2tlZCkgfSwNCiAgICAgICAgdHJhaWxpbmcgPSB7DQogICAgICAgICAgICBTd2l0Y2goDQogICAgICAgICAgICAgICAgY2hlY2tlZCA9IGNoZWNrZWQsDQogICAgICAgICAgICAgICAgb25DaGVja2VkQ2hhbmdlID0gb25DaGVja2VkQ2hhbmdlLA0KICAgICAgICAgICAgICAgIGVuYWJsZWQgPSBlbmFibGVkDQogICAgICAgICAgICApDQogICAgICAgIH0NCiAgICApDQp9
+package com.xingheyuzhuan.shiguangschedule.ui.components.settingsgroup.items
+
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.Switch
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Modifier
+import com.xingheyuzhuan.shiguangschedule.ui.components.settingsgroup.LocalCardShape
+
+/**
+ * 带开关的设置行卡片。
+ *
+ * @param modifier 修饰符
+ * @param title 主标题
+ * @param checked 当前开关状态
+ * @param onCheckedChange 开关状态变化回调
+ * @param subtitle 可选副标题
+ * @param leading 可选左侧图标插槽
+ * @param enabled 是否启用交互
+ * @param shape 默认优先读取上下文 [LocalCardShape]，也支持外部显式传入（如在 LazyColumn 中）
+ */
+@Composable
+fun SettingsSwitchRow(
+    modifier: Modifier = Modifier,
+    title: String,
+    checked: Boolean,
+    onCheckedChange: (Boolean) -> Unit,
+    subtitle: String? = null,
+    leading: (@Composable () -> Unit)? = null,
+    enabled: Boolean = true,
+    shape: RoundedCornerShape = LocalCardShape.current,
+) {
+    SettingsRow(
+        modifier = modifier,
+        title = title,
+        subtitle = subtitle,
+        leading = leading,
+        enabled = enabled,
+        shape = shape,
+        onClick = { onCheckedChange(!checked) },
+        trailing = {
+            Switch(
+                checked = checked,
+                onCheckedChange = onCheckedChange,
+                enabled = enabled
+            )
+        }
+    )
+}

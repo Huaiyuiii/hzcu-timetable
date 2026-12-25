@@ -1,1 +1,16 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4NCjxyZXNvdXJjZXM+DQogICAgPHN0eWxlIG5hbWU9IlRoZW1lLnNoaWd1YW5nc2NoZWR1bGUiIHBhcmVudD0iVGhlbWUuQXBwQ29tcGF0LkRheU5pZ2h0Lk5vQWN0aW9uQmFyIj4NCiAgICAgICAgPGl0ZW0gbmFtZT0iYW5kcm9pZDp3aW5kb3dCYWNrZ3JvdW5kIj4/YW5kcm9pZDphdHRyL2NvbG9yQmFja2dyb3VuZDwvaXRlbT4NCiAgICAgICAgPGl0ZW0gbmFtZT0iYW5kcm9pZDpzdGF0dXNCYXJDb2xvciI+QGFuZHJvaWQ6Y29sb3IvdHJhbnNwYXJlbnQ8L2l0ZW0+DQogICAgICAgIDxpdGVtIG5hbWU9ImFuZHJvaWQ6d2luZG93QW5pbWF0aW9uU3R5bGUiPkBzdHlsZS9BbmltYXRpb24uQXBwLkFjdGl2aXR5PC9pdGVtPg0KICAgIDwvc3R5bGU+DQoNCiAgICA8c3R5bGUgbmFtZT0iQW5pbWF0aW9uLkFwcC5BY3Rpdml0eSIgcGFyZW50PSJAYW5kcm9pZDpzdHlsZS9BbmltYXRpb24uQWN0aXZpdHkiPg0KICAgICAgICA8IS0tIOemgeeUqCBBY3Rpdml0eSDnuqfliKvnmoTliqjnlLvvvIzlsIbovazlnLrliqjnlLvkuqTnu5kgQ29tcG9zZSBOYXZpZ2F0aW9uIOWkhOeQhiAtLT4NCiAgICAgICAgPGl0ZW0gbmFtZT0iYW5kcm9pZDphY3Rpdml0eU9wZW5FbnRlckFuaW1hdGlvbiI+QG51bGw8L2l0ZW0+DQogICAgICAgIDxpdGVtIG5hbWU9ImFuZHJvaWQ6YWN0aXZpdHlPcGVuRXhpdEFuaW1hdGlvbiI+QG51bGw8L2l0ZW0+DQogICAgICAgIDxpdGVtIG5hbWU9ImFuZHJvaWQ6YWN0aXZpdHlDbG9zZUVudGVyQW5pbWF0aW9uIj5AbnVsbDwvaXRlbT4NCiAgICAgICAgPGl0ZW0gbmFtZT0iYW5kcm9pZDphY3Rpdml0eUNsb3NlRXhpdEFuaW1hdGlvbiI+QG51bGw8L2l0ZW0+DQogICAgPC9zdHlsZT4NCjwvcmVzb3VyY2VzPg0K
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.shiguangschedule" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="android:windowBackground">?android:attr/colorBackground</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:windowAnimationStyle">@style/Animation.App.Activity</item>
+    </style>
+
+    <style name="Animation.App.Activity" parent="@android:style/Animation.Activity">
+        <!-- 禁用 Activity 级别的动画，将转场动画交给 Compose Navigation 处理 -->
+        <item name="android:activityOpenEnterAnimation">@null</item>
+        <item name="android:activityOpenExitAnimation">@null</item>
+        <item name="android:activityCloseEnterAnimation">@null</item>
+        <item name="android:activityCloseExitAnimation">@null</item>
+    </style>
+</resources>

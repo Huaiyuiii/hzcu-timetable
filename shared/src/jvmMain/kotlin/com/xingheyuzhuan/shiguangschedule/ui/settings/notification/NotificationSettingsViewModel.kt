@@ -1,1 +1,64 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLnNldHRpbmdzLm5vdGlmaWNhdGlvbg0KDQppbXBvcnQgYW5kcm9pZHgubGlmZWN5Y2xlLlZpZXdNb2RlbA0KaW1wb3J0IGFuZHJvaWR4LmxpZmVjeWNsZS52aWV3TW9kZWxTY29wZQ0KaW1wb3J0IGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUuZGF0YS5tb2RlbC5BcHBTZXR0aW5nc01vZGVsDQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS5kYXRhLnJlcG9zaXRvcnkuQXBwU2V0dGluZ3NSZXBvc2l0b3J5DQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuU2hhcmluZ1N0YXJ0ZWQNCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5TdGF0ZUZsb3cNCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5XaGlsZVN1YnNjcmliZWQNCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5tYXANCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5zdGF0ZUluDQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmxhdW5jaA0KaW1wb3J0IG9yZy5rb2luLmNvcmUuYW5ub3RhdGlvbi5Lb2luVmlld01vZGVsDQppbXBvcnQga290bGluLnRpbWUuRHVyYXRpb24uQ29tcGFuaW9uLnNlY29uZHMNCg0KLyoqDQogKiDpgJrnn6Xorr7nva7pobUgVUkg54q25oCB44CCDQogKi8NCmRhdGEgY2xhc3MgTm90aWZpY2F0aW9uVWlTdGF0ZSgNCiAgICB2YWwgYXBwU2V0dGluZ3M6IEFwcFNldHRpbmdzTW9kZWwgPSBBcHBTZXR0aW5nc01vZGVsKCksDQogICAgdmFsIGlzUmVhZHk6IEJvb2xlYW4gPSBmYWxzZQ0KKQ0KDQpAS29pblZpZXdNb2RlbA0KY2xhc3MgTm90aWZpY2F0aW9uU2V0dGluZ3NWaWV3TW9kZWwoDQogICAgcHJpdmF0ZSB2YWwgYXBwU2V0dGluZ3NSZXBvc2l0b3J5OiBBcHBTZXR0aW5nc1JlcG9zaXRvcnkNCikgOiBWaWV3TW9kZWwoKSB7DQoNCiAgICAvLyDmmKDlsITlhajlsYDorr7nva7mlbDmja7mtYHvvIzkv53mjIHljZXkuIDmlbDmja7mupANCiAgICB2YWwgdWlTdGF0ZTogU3RhdGVGbG93PE5vdGlmaWNhdGlvblVpU3RhdGU+ID0gYXBwU2V0dGluZ3NSZXBvc2l0b3J5DQogICAgICAgIC5nZXRBcHBTZXR0aW5ncygpDQogICAgICAgIC5tYXAgeyBzZXR0aW5ncyAtPg0KICAgICAgICAgICAgTm90aWZpY2F0aW9uVWlTdGF0ZShhcHBTZXR0aW5ncyA9IHNldHRpbmdzLCBpc1JlYWR5ID0gdHJ1ZSkNCiAgICAgICAgfQ0KICAgICAgICAuc3RhdGVJbigNCiAgICAgICAgICAgIHNjb3BlID0gdmlld01vZGVsU2NvcGUsDQogICAgICAgICAgICBzdGFydGVkID0gU2hhcmluZ1N0YXJ0ZWQuV2hpbGVTdWJzY3JpYmVkKDUuc2Vjb25kcyksDQogICAgICAgICAgICBpbml0aWFsVmFsdWUgPSBOb3RpZmljYXRpb25VaVN0YXRlKCkNCiAgICAgICAgKQ0KDQogICAgLyoqDQogICAgICog5pu05paw6K++56iL5o+Q6YaS55qE5oC75byA5YWz54q25oCB44CCDQogICAgICovDQogICAgZnVuIG9uUmVtaW5kZXJFbmFibGVkQ2hhbmdlZChlbmFibGVkOiBCb29sZWFuKSB7DQogICAgICAgIHZpZXdNb2RlbFNjb3BlLmxhdW5jaCB7DQogICAgICAgICAgICB2YWwgY3VycmVudFNldHRpbmdzID0gdWlTdGF0ZS52YWx1ZS5hcHBTZXR0aW5ncw0KICAgICAgICAgICAgYXBwU2V0dGluZ3NSZXBvc2l0b3J5Lmluc2VydE9yVXBkYXRlQXBwU2V0dGluZ3MoDQogICAgICAgICAgICAgICAgY3VycmVudFNldHRpbmdzLmNvcHkocmVtaW5kZXJFbmFibGVkID0gZW5hYmxlZCkNCiAgICAgICAgICAgICkNCiAgICAgICAgfQ0KICAgIH0NCg0KICAgIC8qKg0KICAgICAqIOabtOaWsOivvueoi+aPkOmGkueahOaPkOWJjeaXtumXtO+8iOWNleS9je+8muWIhumSn++8ieOAgg0KICAgICAqLw0KICAgIGZ1biBvblJlbWluZEJlZm9yZU1pbnV0ZXNDaGFuZ2VkKG1pbnV0ZXM6IEludCkgew0KICAgICAgICB2aWV3TW9kZWxTY29wZS5sYXVuY2ggew0KICAgICAgICAgICAgdmFsIGN1cnJlbnRTZXR0aW5ncyA9IHVpU3RhdGUudmFsdWUuYXBwU2V0dGluZ3MNCiAgICAgICAgICAgIGFwcFNldHRpbmdzUmVwb3NpdG9yeS5pbnNlcnRPclVwZGF0ZUFwcFNldHRpbmdzKA0KICAgICAgICAgICAgICAgIGN1cnJlbnRTZXR0aW5ncy5jb3B5KHJlbWluZEJlZm9yZU1pbnV0ZXMgPSBtaW51dGVzKQ0KICAgICAgICAgICAgKQ0KICAgICAgICB9DQogICAgfQ0KfQ==
+package com.xingheyuzhuan.shiguangschedule.ui.settings.notification
+
+import androidx.lifecycle.ViewModel
+import androidx.lifecycle.viewModelScope
+import com.xingheyuzhuan.shiguangschedule.data.model.AppSettingsModel
+import com.xingheyuzhuan.shiguangschedule.data.repository.AppSettingsRepository
+import kotlinx.coroutines.flow.SharingStarted
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.WhileSubscribed
+import kotlinx.coroutines.flow.map
+import kotlinx.coroutines.flow.stateIn
+import kotlinx.coroutines.launch
+import org.koin.core.annotation.KoinViewModel
+import kotlin.time.Duration.Companion.seconds
+
+/**
+ * 通知设置页 UI 状态。
+ */
+data class NotificationUiState(
+    val appSettings: AppSettingsModel = AppSettingsModel(),
+    val isReady: Boolean = false
+)
+
+@KoinViewModel
+class NotificationSettingsViewModel(
+    private val appSettingsRepository: AppSettingsRepository
+) : ViewModel() {
+
+    // 映射全局设置数据流，保持单一数据源
+    val uiState: StateFlow<NotificationUiState> = appSettingsRepository
+        .getAppSettings()
+        .map { settings ->
+            NotificationUiState(appSettings = settings, isReady = true)
+        }
+        .stateIn(
+            scope = viewModelScope,
+            started = SharingStarted.WhileSubscribed(5.seconds),
+            initialValue = NotificationUiState()
+        )
+
+    /**
+     * 更新课程提醒的总开关状态。
+     */
+    fun onReminderEnabledChanged(enabled: Boolean) {
+        viewModelScope.launch {
+            val currentSettings = uiState.value.appSettings
+            appSettingsRepository.insertOrUpdateAppSettings(
+                currentSettings.copy(reminderEnabled = enabled)
+            )
+        }
+    }
+
+    /**
+     * 更新课程提醒的提前时间（单位：分钟）。
+     */
+    fun onRemindBeforeMinutesChanged(minutes: Int) {
+        viewModelScope.launch {
+            val currentSettings = uiState.value.appSettings
+            appSettingsRepository.insertOrUpdateAppSettings(
+                currentSettings.copy(remindBeforeMinutes = minutes)
+            )
+        }
+    }
+}

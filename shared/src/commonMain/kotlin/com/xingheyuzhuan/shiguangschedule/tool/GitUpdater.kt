@@ -1,1 +1,332 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnRvb2wNCg0KaW1wb3J0IGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUuZGF0YS5tb2RlbC5SZXBvVHlwZQ0KaW1wb3J0IGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUuZGF0YS5tb2RlbC5SZXBvc2l0b3J5SW5mbw0KaW1wb3J0IGNvbS54aW5naGV5dXpodWFuLmtnaXQuRXh0DQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4ua2dpdC5sb2dnaW5nLlByb2dyZXNzTW9uaXRvcg0KaW1wb3J0IG9raW8uRmlsZVN5c3RlbQ0KaW1wb3J0IG9raW8uUGF0aA0KaW1wb3J0IG9raW8uUGF0aC5Db21wYW5pb24udG9QYXRoDQppbXBvcnQgb3JnLmtvaW4uY29yZS5hbm5vdGF0aW9uLk5hbWVkDQppbXBvcnQgb3JnLmtvaW4uY29yZS5hbm5vdGF0aW9uLlNpbmdsZQ0KaW1wb3J0IHNjaG9vbF9pbmRleC5TY2hvb2xJbmRleA0KDQovKioNCiAqIOWNleihjOWvuem9kOi/m+W6puebkeWQrOWZqA0KICovDQpwcml2YXRlIGNsYXNzIExvZ1Byb2dyZXNzTW9uaXRvcigNCiAgICBwcml2YXRlIHZhbCBzdGVwUHJlZml4OiBTdHJpbmcsDQogICAgcHJpdmF0ZSB2YWwgb25Mb2c6IChTdHJpbmcpIC0+IFVuaXQNCikgOiBQcm9ncmVzc01vbml0b3Igew0KDQogICAgcHJpdmF0ZSB2YXIgdG90YWxXb3JrID0gUHJvZ3Jlc3NNb25pdG9yLlVOS05PV04NCiAgICBwcml2YXRlIHZhciBjdXJyZW50V29yayA9IDANCg0KICAgIG92ZXJyaWRlIGZ1biBiZWdpblRhc2sodGl0bGU6IFN0cmluZywgdG90YWxXb3JrOiBJbnQpIHsNCiAgICAgICAgdGhpcy50b3RhbFdvcmsgPSB0b3RhbFdvcmsNCiAgICAgICAgdGhpcy5jdXJyZW50V29yayA9IDANCiAgICAgICAgcmVuZGVyUHJvZ3Jlc3MoKQ0KICAgIH0NCg0KICAgIG92ZXJyaWRlIGZ1biB1cGRhdGUoY29tcGxldGVkV29yazogSW50KSB7DQogICAgICAgIGN1cnJlbnRXb3JrICs9IGNvbXBsZXRlZFdvcmsNCiAgICAgICAgcmVuZGVyUHJvZ3Jlc3MoKQ0KICAgIH0NCg0KICAgIG92ZXJyaWRlIGZ1biBlbmRUYXNrKCkge30NCg0KICAgIHByaXZhdGUgZnVuIHJlbmRlclByb2dyZXNzKCkgew0KICAgICAgICB2YWwgbG9nTGluZSA9IGlmICh0b3RhbFdvcmsgPiAwKSB7DQogICAgICAgICAgICB2YWwgcGVyY2VudCA9IChjdXJyZW50V29yayAqIDEwMCAvIHRvdGFsV29yaykuY29lcmNlSW4oMCwgMTAwKQ0KICAgICAgICAgICAgIlxyJHN0ZXBQcmVmaXgg4p6cIOWQjOatpeS4rSAkcGVyY2VudCUiDQogICAgICAgIH0gZWxzZSB7DQogICAgICAgICAgICAiXHIkc3RlcFByZWZpeCDinpwg5aSE55CG5LitLi4uIg0KICAgICAgICB9DQogICAgICAgIG9uTG9nKGxvZ0xpbmUucGFkRW5kKDUwLCAnICcpKQ0KICAgIH0NCn0NCg0KLyoqDQogKiBHaXQg5LuT5bqT5pu05paw5LiO6LWE5rqQ5ZCM5q2l5bel5YW377yI5Z+65LqOIE9raW8g6Leo5bmz5Y+w5a6e546w77yJDQogKi8NCkBTaW5nbGUNCmNsYXNzIEdpdFVwZGF0ZXIoDQogICAgcHJpdmF0ZSB2YWwgZmlsZVN5c3RlbTogRmlsZVN5c3RlbSwNCiAgICBATmFtZWQoIkZpbGVzRGlyIikgcHJpdmF0ZSB2YWwgZmlsZXNEaXI6IFBhdGgsDQogICAgQE5hbWVkKCJDYWNoZURpciIpIHByaXZhdGUgdmFsIGNhY2hlRGlyOiBQYXRoDQopIHsNCg0KICAgIC8vIOWNh+e6p+WuouaIt+err+aUr+aMgeeahOacgOmrmOWNj+iurueJiOacrOS4uiAyDQogICAgcHJpdmF0ZSB2YWwgY2xpZW50UHJvdG9jb2xWZXJzaW9uOiBJbnQgPSAyDQoNCiAgICBwcml2YXRlIHZhbCBiYXNlTG9jYWxEaXI6IFBhdGgNCiAgICAgICAgZ2V0KCkgPSBmaWxlc0RpciAvICJyZXBvIg0KICAgIHByaXZhdGUgdmFsIGluZGV4RmlsZVRhcmdldERpcjogUGF0aA0KICAgICAgICBnZXQoKSA9IGJhc2VMb2NhbERpciAvICJpbmRleCINCiAgICBwcml2YXRlIHZhbCBzY2hvb2xzRmlsZVRhcmdldERpcjogUGF0aA0KICAgICAgICBnZXQoKSA9IGJhc2VMb2NhbERpciAvICJzY2hvb2xzIg0KDQogICAgcHJpdmF0ZSBkYXRhIGNsYXNzIEdpdFVwZGF0ZVJlc3VsdCgNCiAgICAgICAgdmFyIGluZGV4RmlsZUNvbnRlbnQ6IEJ5dGVBcnJheT8gPSBudWxsLA0KICAgICAgICB2YXIgaW5kZXhSZW1vdGVWZXJzaW9uSWQ6IFN0cmluZz8gPSBudWxsLA0KICAgICAgICB2YXIgcmVzb3VyY2VGaWxlczogTGlzdDxQYWlyPFBhdGgsIFBhdGg+PiA9IGVtcHR5TGlzdCgpLA0KICAgICAgICB2YXIgaXNGYXRhbEluZGV4RXJyb3I6IEJvb2xlYW4gPSBmYWxzZQ0KICAgICkNCg0KICAgIHByaXZhdGUgZnVuIHJlYWRTY2hvb2xJbmRleChwYXRoOiBQYXRoKTogU2Nob29sSW5kZXg/IHsNCiAgICAgICAgaWYgKCFmaWxlU3lzdGVtLmV4aXN0cyhwYXRoKSkgcmV0dXJuIG51bGwNCiAgICAgICAgcmV0dXJuIHRyeSB7DQogICAgICAgICAgICBmaWxlU3lzdGVtLnJlYWQocGF0aCkgew0KICAgICAgICAgICAgICAgIFNjaG9vbEluZGV4LkFEQVBURVIuZGVjb2RlKHRoaXMpDQogICAgICAgICAgICB9DQogICAgICAgIH0gY2F0Y2ggKGU6IEV4Y2VwdGlvbikgew0KICAgICAgICAgICAgbnVsbA0KICAgICAgICB9DQogICAgfQ0KDQogICAgcHJpdmF0ZSBmdW4gaXNOZXdlclZlcnNpb25JZChuZXdWZXJzaW9uSWQ6IFN0cmluZz8sIGxvY2FsVmVyc2lvbklkOiBTdHJpbmc/KTogQm9vbGVhbiB7DQogICAgICAgIGlmIChuZXdWZXJzaW9uSWQuaXNOdWxsT3JCbGFuaygpKSByZXR1cm4gZmFsc2UNCiAgICAgICAgaWYgKGxvY2FsVmVyc2lvbklkLmlzTnVsbE9yQmxhbmsoKSkgcmV0dXJuIHRydWUNCiAgICAgICAgcmV0dXJuIG5ld1ZlcnNpb25JZCA+IGxvY2FsVmVyc2lvbklkDQogICAgfQ0KDQogICAgcHJpdmF0ZSBmdW4gZXh0cmFjdFRva2VuKHJlcG9JbmZvOiBSZXBvc2l0b3J5SW5mbyk6IFN0cmluZz8gew0KICAgICAgICBpZiAocmVwb0luZm8ucmVwb1R5cGUgIT0gUmVwb1R5cGUuUFJJVkFURV9SRVBPICYmIHJlcG9JbmZvLmNyZWRlbnRpYWxzLmlzTnVsbE9yRW1wdHkoKSkgew0KICAgICAgICAgICAgcmV0dXJuIG51bGwNCiAgICAgICAgfQ0KICAgICAgICB2YWwgcGFzc3dvcmQgPSByZXBvSW5mby5jcmVkZW50aWFscz8uZ2V0KCJwYXNzd29yZCIpDQogICAgICAgIHZhbCB1c2VybmFtZSA9IHJlcG9JbmZvLmNyZWRlbnRpYWxzPy5nZXQoInVzZXJuYW1lIikNCiAgICAgICAgcmV0dXJuIHBhc3N3b3JkPy50YWtlSWYgeyBpdC5pc05vdEJsYW5rKCkgfSA/OiB1c2VybmFtZT8udGFrZUlmIHsgaXQuaXNOb3RCbGFuaygpIH0NCiAgICB9DQoNCiAgICBwcml2YXRlIGZ1biBwYXJzZU5ldHdvcmtFcnJvck1lc3NhZ2UoZTogRXhjZXB0aW9uKTogU3RyaW5nIHsNCiAgICAgICAgdmFsIGZ1bGxFcnIgPSAoKGUubWVzc2FnZSA/OiAiIikgKyAiICIgKyAoZS5jYXVzZT8ubWVzc2FnZSA/OiAiIikpLmxvd2VyY2FzZSgpDQogICAgICAgIHJldHVybiB3aGVuIHsNCiAgICAgICAgICAgIGZ1bGxFcnIuY29udGFpbnMoIjQwMSIpIHx8IGZ1bGxFcnIuY29udGFpbnMoIjQwMyIpIHx8IGZ1bGxFcnIuY29udGFpbnMoIm5vdCBhdXRob3JpemVkIikgfHwgZnVsbEVyci5jb250YWlucygiYXV0aGVudGljYXRpb24iKSAtPg0KICAgICAgICAgICAgICAgICLouqvku73pqozor4HlpLHotKXvvIzor7fmo4Dmn6Xlh63or4HphY3nva4iDQogICAgICAgICAgICBmdWxsRXJyLmNvbnRhaW5zKCI0MDQiKSB8fCBmdWxsRXJyLmNvbnRhaW5zKCJub3QgZm91bmQiKSAtPg0KICAgICAgICAgICAgICAgICLku5PlupPmiJbliIbmlK/kuI3lrZjlnKjvvIzor7fmo4Dmn6XphY3nva4iDQogICAgICAgICAgICBlbHNlIC0+ICLov57mjqXkuK3mlq3vvIzor7fmm7TmjaLku5PlupMiDQogICAgICAgIH0NCiAgICB9DQoNCiAgICBwcml2YXRlIHN1c3BlbmQgZnVuIHVwZGF0ZVJlc291cmNlRmlsZXMoDQogICAgICAgIHJlcG9JbmZvOiBSZXBvc2l0b3J5SW5mbywNCiAgICAgICAgdG9rZW46IFN0cmluZz8sDQogICAgICAgIG9uTG9nOiAoU3RyaW5nKSAtPiBVbml0LA0KICAgICAgICByZXN1bHQ6IEdpdFVwZGF0ZVJlc3VsdA0KICAgICk6IEJvb2xlYW4gew0KICAgICAgICB2YWwgcmVzb3VyY2VzUGF0aCA9ICJyZXNvdXJjZXMiDQogICAgICAgIHZhbCB0ZW1wU2Nob29sc1JlcG9EaXIgPSBjYWNoZURpciAvICJ0ZW1wX3NjaG9vbHNfcmVwbyINCiAgICAgICAgdmFsIHByb2dyZXNzTW9uaXRvciA9IExvZ1Byb2dyZXNzTW9uaXRvcigiWzEvM10iLCBvbkxvZykNCg0KICAgICAgICBvbkxvZygiWzEvM10g4p6cIOW8gOWni+aLieWPlui1hOa6kOW6kyAoJHtyZXBvSW5mby5icmFuY2h9KVxuIikNCg0KICAgICAgICB0cnkgew0KICAgICAgICAgICAgaWYgKGZpbGVTeXN0ZW0uZXhpc3RzKHRlbXBTY2hvb2xzUmVwb0RpcikpIHsNCiAgICAgICAgICAgICAgICBmaWxlU3lzdGVtLmRlbGV0ZVJlY3Vyc2l2ZWx5KHRlbXBTY2hvb2xzUmVwb0RpcikNCiAgICAgICAgICAgIH0NCg0KICAgICAgICAgICAgdmFsIGRvd25sb2FkQ21kID0gRXh0LmRvd25sb2FkUmVwb3NpdG9yeSgpDQogICAgICAgICAgICAgICAgLnNldFVyaShyZXBvSW5mby51cmwpDQogICAgICAgICAgICAgICAgLnNldERpcmVjdG9yeSh0ZW1wU2Nob29sc1JlcG9EaXIpDQogICAgICAgICAgICAgICAgLnNldEJyYW5jaChyZXBvSW5mby5icmFuY2gpDQogICAgICAgICAgICAgICAgLnNldFByb2dyZXNzTW9uaXRvcihwcm9ncmVzc01vbml0b3IpDQoNCiAgICAgICAgICAgIGlmICghdG9rZW4uaXNOdWxsT3JFbXB0eSgpKSB7DQogICAgICAgICAgICAgICAgZG93bmxvYWRDbWQuc2V0VG9rZW4odG9rZW4pDQogICAgICAgICAgICB9DQoNCiAgICAgICAgICAgIGRvd25sb2FkQ21kLmNhbGwoZmlsZVN5c3RlbSkNCg0KICAgICAgICAgICAgdmFsIHNvdXJjZVJlc291cmNlc0RpciA9IHRlbXBTY2hvb2xzUmVwb0RpciAvIHJlc291cmNlc1BhdGgNCiAgICAgICAgICAgIGlmICghZmlsZVN5c3RlbS5leGlzdHMoc291cmNlUmVzb3VyY2VzRGlyKSB8fCAhZmlsZVN5c3RlbS5tZXRhZGF0YShzb3VyY2VSZXNvdXJjZXNEaXIpLmlzRGlyZWN0b3J5KSB7DQogICAgICAgICAgICAgICAgb25Mb2coIlxyWzEvM10g4pyWIOmUmeivr++8muacquaJvuWIsCAnJHtyZXNvdXJjZXNQYXRofScg55uu5b2VXG4iKQ0KICAgICAgICAgICAgICAgIHJldHVybiBmYWxzZQ0KICAgICAgICAgICAgfQ0KDQogICAgICAgICAgICB2YWwgdGVtcEZpbGVzID0gbXV0YWJsZUxpc3RPZjxQYWlyPFBhdGgsIFBhdGg+PigpDQogICAgICAgICAgICBmaWxlU3lzdGVtLmxpc3RSZWN1cnNpdmVseShzb3VyY2VSZXNvdXJjZXNEaXIpLmZvckVhY2ggeyBzb3VyY2VQYXRoIC0+DQogICAgICAgICAgICAgICAgaWYgKGZpbGVTeXN0ZW0ubWV0YWRhdGEoc291cmNlUGF0aCkuaXNSZWd1bGFyRmlsZSkgew0KICAgICAgICAgICAgICAgICAgICBpZiAoc291cmNlUGF0aC5uYW1lLmVxdWFscygiYWRhcHRlcnMueWFtbCIsIGlnbm9yZUNhc2UgPSB0cnVlKSkgcmV0dXJuQGZvckVhY2gNCiAgICAgICAgICAgICAgICAgICAgdmFsIHJlbGF0aXZlU2VnbWVudHMgPSBzb3VyY2VQYXRoLnNlZ21lbnRzLmRyb3Aoc291cmNlUmVzb3VyY2VzRGlyLnNlZ21lbnRzLnNpemUpDQogICAgICAgICAgICAgICAgICAgIHZhbCByZWxhdGl2ZVBhdGggPSByZWxhdGl2ZVNlZ21lbnRzLmZvbGQoIiIudG9QYXRoKCkpIHsgYWNjLCBzZWdtZW50IC0+IGFjYyAvIHNlZ21lbnQgfQ0KICAgICAgICAgICAgICAgICAgICB2YWwgdGFyZ2V0UGF0aCA9IHNjaG9vbHNGaWxlVGFyZ2V0RGlyIC8gcmVzb3VyY2VzUGF0aCAvIHJlbGF0aXZlUGF0aA0KICAgICAgICAgICAgICAgICAgICB0ZW1wRmlsZXMuYWRkKFBhaXIoc291cmNlUGF0aCwgdGFyZ2V0UGF0aCkpDQogICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgfQ0KDQogICAgICAgICAgICByZXN1bHQucmVzb3VyY2VGaWxlcyA9IHRlbXBGaWxlcw0KICAgICAgICAgICAgdmFsIHN1Y2Nlc3NNc2cgPSAiXHJbMS8zXSDinJQg6LWE5rqQ5bqT5ZCM5q2l5a6M5oiQICgke3RlbXBGaWxlcy5zaXplfeS4quaWh+S7tilcbiINCiAgICAgICAgICAgIG9uTG9nKHN1Y2Nlc3NNc2cucGFkRW5kKDUwLCAnICcpKQ0KICAgICAgICAgICAgcmV0dXJuIHRydWUNCg0KICAgICAgICB9IGNhdGNoIChlOiBFeGNlcHRpb24pIHsNCiAgICAgICAgICAgIHZhbCBmcmllbmRseUVycm9yID0gcGFyc2VOZXR3b3JrRXJyb3JNZXNzYWdlKGUpDQogICAgICAgICAgICB2YWwgZXJyb3JNc2cgPSAiXHJbMS8zXSDinJYg5aSx6LSl77yaJGZyaWVuZGx5RXJyb3JcbiINCiAgICAgICAgICAgIG9uTG9nKGVycm9yTXNnLnBhZEVuZCg1MCwgJyAnKSkNCiAgICAgICAgICAgIHJldHVybiBmYWxzZQ0KICAgICAgICB9DQogICAgfQ0KDQogICAgcHJpdmF0ZSBzdXNwZW5kIGZ1biBkb3dubG9hZEluZGV4RmlsZSgNCiAgICAgICAgcmVwb0luZm86IFJlcG9zaXRvcnlJbmZvLA0KICAgICAgICB0b2tlbjogU3RyaW5nPywNCiAgICAgICAgb25Mb2c6IChTdHJpbmcpIC0+IFVuaXQsDQogICAgICAgIHJlc3VsdDogR2l0VXBkYXRlUmVzdWx0DQogICAgKSB7DQogICAgICAgIHZhbCBpbmRleEJyYW5jaCA9ICJpbmRleC1wYi1yZWxlYXNlIg0KICAgICAgICB2YWwgaW5kZXhGaWxlTmFtZSA9ICJzY2hvb2xfaW5kZXgucGIiDQogICAgICAgIHZhbCB0ZW1wSW5kZXhSZXBvRGlyID0gY2FjaGVEaXIgLyAidGVtcF9pbmRleF9yZXBvIg0KICAgICAgICB2YWwgcHJvZ3Jlc3NNb25pdG9yID0gTG9nUHJvZ3Jlc3NNb25pdG9yKCJbMi8zXSIsIG9uTG9nKQ0KDQogICAgICAgIG9uTG9nKCJbMi8zXSDinpwg5byA5aeL5qCh6aqM5pWw5o2u57Si5byVLi4uXG4iKQ0KDQogICAgICAgIHRyeSB7DQogICAgICAgICAgICBpZiAoZmlsZVN5c3RlbS5leGlzdHModGVtcEluZGV4UmVwb0RpcikpIHsNCiAgICAgICAgICAgICAgICBmaWxlU3lzdGVtLmRlbGV0ZVJlY3Vyc2l2ZWx5KHRlbXBJbmRleFJlcG9EaXIpDQogICAgICAgICAgICB9DQoNCiAgICAgICAgICAgIHZhbCBkb3dubG9hZENtZCA9IEV4dC5kb3dubG9hZFJlcG9zaXRvcnkoKQ0KICAgICAgICAgICAgICAgIC5zZXRVcmkocmVwb0luZm8udXJsKQ0KICAgICAgICAgICAgICAgIC5zZXREaXJlY3RvcnkodGVtcEluZGV4UmVwb0RpcikNCiAgICAgICAgICAgICAgICAuc2V0QnJhbmNoKGluZGV4QnJhbmNoKQ0KICAgICAgICAgICAgICAgIC5zZXRQcm9ncmVzc01vbml0b3IocHJvZ3Jlc3NNb25pdG9yKQ0KDQogICAgICAgICAgICBpZiAoIXRva2VuLmlzTnVsbE9yRW1wdHkoKSkgew0KICAgICAgICAgICAgICAgIGRvd25sb2FkQ21kLnNldFRva2VuKHRva2VuKQ0KICAgICAgICAgICAgfQ0KDQogICAgICAgICAgICBkb3dubG9hZENtZC5jYWxsKGZpbGVTeXN0ZW0pDQoNCiAgICAgICAgICAgIHZhbCBzb3VyY2VGaWxlID0gdGVtcEluZGV4UmVwb0RpciAvIGluZGV4RmlsZU5hbWUNCiAgICAgICAgICAgIGlmICghZmlsZVN5c3RlbS5leGlzdHMoc291cmNlRmlsZSkpIHsNCiAgICAgICAgICAgICAgICB2YWwgd2Fybk1zZyA9ICJcclsyLzNdIOKaoCDmnKrmib7liLDov5znqIvntKLlvJXvvIznu7TmjIHmnKzlnLDntKLlvJVcbiINCiAgICAgICAgICAgICAgICBvbkxvZyh3YXJuTXNnLnBhZEVuZCg1MCwgJyAnKSkNCiAgICAgICAgICAgICAgICByZXR1cm4NCiAgICAgICAgICAgIH0NCg0KICAgICAgICAgICAgdmFsIHJlbW90ZUluZGV4ID0gcmVhZFNjaG9vbEluZGV4KHNvdXJjZUZpbGUpDQogICAgICAgICAgICBpZiAocmVtb3RlSW5kZXggPT0gbnVsbCkgew0KICAgICAgICAgICAgICAgIHZhbCBlcnJvck1zZyA9ICJcclsyLzNdIOKcliDov5znqIvntKLlvJXop6PmnpDlpLHotKVcbiINCiAgICAgICAgICAgICAgICBvbkxvZyhlcnJvck1zZy5wYWRFbmQoNTAsICcgJykpDQogICAgICAgICAgICAgICAgcmV0dXJuDQogICAgICAgICAgICB9DQoNCiAgICAgICAgICAgIHZhbCByZW1vdGVQcm90b2NvbCA9IHJlbW90ZUluZGV4LnByb3RvY29sX3ZlcnNpb24NCiAgICAgICAgICAgIC8vIOWIpOaWrei/nOeoi+e0ouW8leWNj+iuruaYr+WQpuWkp+S6juWuouaIt+err+aUr+aMgeeahOacgOWkp+WNj+iurueJiOacrCAoMikNCiAgICAgICAgICAgIGlmIChyZW1vdGVQcm90b2NvbCA+IGNsaWVudFByb3RvY29sVmVyc2lvbikgew0KICAgICAgICAgICAgICAgIHZhbCBmYXRhbE1zZyA9ICJcclsyLzNdIOKcliDljY/orq7kuI3lhbzlrrkgKOi/nOeoiyB2JHJlbW90ZVByb3RvY29sID4g5pys5ZywIHYkY2xpZW50UHJvdG9jb2xWZXJzaW9uKe+8jOivt+WNh+e6pyBBcHBcbiINCiAgICAgICAgICAgICAgICBvbkxvZyhmYXRhbE1zZy5wYWRFbmQoNTAsICcgJykpDQogICAgICAgICAgICAgICAgcmVzdWx0LmlzRmF0YWxJbmRleEVycm9yID0gdHJ1ZQ0KICAgICAgICAgICAgICAgIHJldHVybg0KICAgICAgICAgICAgfQ0KDQogICAgICAgICAgICB2YWwgbG9jYWxJbmRleCA9IHJlYWRTY2hvb2xJbmRleChpbmRleEZpbGVUYXJnZXREaXIgLyBpbmRleEZpbGVOYW1lKQ0KICAgICAgICAgICAgdmFsIGxvY2FsVmVyc2lvbklkID0gbG9jYWxJbmRleD8udmVyc2lvbl9pZA0KDQogICAgICAgICAgICBpZiAoaXNOZXdlclZlcnNpb25JZChyZW1vdGVJbmRleC52ZXJzaW9uX2lkLCBsb2NhbFZlcnNpb25JZCkpIHsNCiAgICAgICAgICAgICAgICB2YWwgb2tNc2cgPSAiXHJbMi8zXSDinJQg5Y+R546w5paw54mI5pys57Si5byVICgke3JlbW90ZUluZGV4LnZlcnNpb25faWR9KVxuIg0KICAgICAgICAgICAgICAgIG9uTG9nKG9rTXNnLnBhZEVuZCg1MCwgJyAnKSkNCiAgICAgICAgICAgICAgICByZXN1bHQuaW5kZXhGaWxlQ29udGVudCA9IGZpbGVTeXN0ZW0ucmVhZChzb3VyY2VGaWxlKSB7IHJlYWRCeXRlQXJyYXkoKSB9DQogICAgICAgICAgICAgICAgcmVzdWx0LmluZGV4UmVtb3RlVmVyc2lvbklkID0gcmVtb3RlSW5kZXgudmVyc2lvbl9pZA0KICAgICAgICAgICAgfSBlbHNlIGlmIChyZW1vdGVJbmRleC52ZXJzaW9uX2lkID09IGxvY2FsVmVyc2lvbklkKSB7DQogICAgICAgICAgICAgICAgdmFsIG9rTXNnID0gIlxyWzIvM10g4pyUIOe0ouW8leW3suaYr+acgOaWsCAoJGxvY2FsVmVyc2lvbklkKVxuIg0KICAgICAgICAgICAgICAgIG9uTG9nKG9rTXNnLnBhZEVuZCg1MCwgJyAnKSkNCiAgICAgICAgICAgIH0gZWxzZSB7DQogICAgICAgICAgICAgICAgdmFsIGVycm9yTXNnID0gIlxyWzIvM10g4pyWIOi/nOeoi+e0ouW8leeJiOacrOW8guW4uO+8jOe7iOatouabtOaWsFxuIg0KICAgICAgICAgICAgICAgIG9uTG9nKGVycm9yTXNnLnBhZEVuZCg1MCwgJyAnKSkNCiAgICAgICAgICAgICAgICByZXN1bHQuaXNGYXRhbEluZGV4RXJyb3IgPSB0cnVlDQogICAgICAgICAgICAgICAgcmV0dXJuDQogICAgICAgICAgICB9DQoNCiAgICAgICAgfSBjYXRjaCAoZTogRXhjZXB0aW9uKSB7DQogICAgICAgICAgICB2YWwgZnJpZW5kbHlFcnJvciA9IHBhcnNlTmV0d29ya0Vycm9yTWVzc2FnZShlKQ0KICAgICAgICAgICAgdmFsIHdhcm5Nc2cgPSAiXHJbMi8zXSDimqAg6Lez6L+H57Si5byV5pu05paw77yaJGZyaWVuZGx5RXJyb3JcbiINCiAgICAgICAgICAgIG9uTG9nKHdhcm5Nc2cucGFkRW5kKDUwLCAnICcpKQ0KICAgICAgICB9DQogICAgfQ0KDQogICAgcHJpdmF0ZSBmdW4gY29tbWl0VXBkYXRlcyhyZXN1bHQ6IEdpdFVwZGF0ZVJlc3VsdCwgb25Mb2c6IChTdHJpbmcpIC0+IFVuaXQpOiBCb29sZWFuIHsNCiAgICAgICAgb25Mb2coIlszLzNdIOKenCDmraPlnKjlhpnlhaXmnKzlnLDlrZjlgqguLi5cbiIpDQoNCiAgICAgICAgdmFsIGluZGV4RmlsZU5hbWUgPSAic2Nob29sX2luZGV4LnBiIg0KDQogICAgICAgIHRyeSB7DQogICAgICAgICAgICBpZiAoIWZpbGVTeXN0ZW0uZXhpc3RzKGJhc2VMb2NhbERpcikpIHsNCiAgICAgICAgICAgICAgICBmaWxlU3lzdGVtLmNyZWF0ZURpcmVjdG9yaWVzKGJhc2VMb2NhbERpcikNCiAgICAgICAgICAgIH0NCiAgICAgICAgfSBjYXRjaCAoZTogRXhjZXB0aW9uKSB7DQogICAgICAgICAgICBvbkxvZygiWzMvM10g4pyWIOaXoOazleWIm+W7uuWtmOWCqOebruW9lTogJHtlLm1lc3NhZ2V9XG4iKQ0KICAgICAgICAgICAgcmV0dXJuIGZhbHNlDQogICAgICAgIH0NCg0KICAgICAgICBpZiAocmVzdWx0LnJlc291cmNlRmlsZXMuaXNOb3RFbXB0eSgpKSB7DQogICAgICAgICAgICB0cnkgew0KICAgICAgICAgICAgICAgIGlmICghZmlsZVN5c3RlbS5leGlzdHMoc2Nob29sc0ZpbGVUYXJnZXREaXIpKSB7DQogICAgICAgICAgICAgICAgICAgIGZpbGVTeXN0ZW0uY3JlYXRlRGlyZWN0b3JpZXMoc2Nob29sc0ZpbGVUYXJnZXREaXIpDQogICAgICAgICAgICAgICAgfQ0KDQogICAgICAgICAgICAgICAgcmVzdWx0LnJlc291cmNlRmlsZXMuZm9yRWFjaCB7IChzb3VyY2VGaWxlLCB0YXJnZXRGaWxlKSAtPg0KICAgICAgICAgICAgICAgICAgICB0YXJnZXRGaWxlLnBhcmVudD8ubGV0IHsgZmlsZVN5c3RlbS5jcmVhdGVEaXJlY3RvcmllcyhpdCkgfQ0KDQogICAgICAgICAgICAgICAgICAgIGlmIChmaWxlU3lzdGVtLmV4aXN0cyh0YXJnZXRGaWxlKSkgew0KICAgICAgICAgICAgICAgICAgICAgICAgZmlsZVN5c3RlbS5kZWxldGUodGFyZ2V0RmlsZSkNCiAgICAgICAgICAgICAgICAgICAgfQ0KDQogICAgICAgICAgICAgICAgICAgIGZpbGVTeXN0ZW0uY29weShzb3VyY2VGaWxlLCB0YXJnZXRGaWxlKQ0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgIH0gY2F0Y2ggKGU6IEV4Y2VwdGlvbikgew0KICAgICAgICAgICAgICAgIG9uTG9nKCJbMy8zXSDinJYg5YaZ5YWl6LWE5rqQ5paH5Lu25aSx6LSlOiAke2UubWVzc2FnZX1cbiIpDQogICAgICAgICAgICAgICAgcmV0dXJuIGZhbHNlDQogICAgICAgICAgICB9DQogICAgICAgIH0NCg0KICAgICAgICByZXN1bHQuaW5kZXhGaWxlQ29udGVudD8ubGV0IHsgbmV3SW5kZXhCeXRlcyAtPg0KICAgICAgICAgICAgdHJ5IHsNCiAgICAgICAgICAgICAgICBpZiAoIWZpbGVTeXN0ZW0uZXhpc3RzKGluZGV4RmlsZVRhcmdldERpcikpIHsNCiAgICAgICAgICAgICAgICAgICAgZmlsZVN5c3RlbS5jcmVhdGVEaXJlY3RvcmllcyhpbmRleEZpbGVUYXJnZXREaXIpDQogICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgICAgIGZpbGVTeXN0ZW0ud3JpdGUoaW5kZXhGaWxlVGFyZ2V0RGlyIC8gaW5kZXhGaWxlTmFtZSkgew0KICAgICAgICAgICAgICAgICAgICB3cml0ZShuZXdJbmRleEJ5dGVzLCAwLCBuZXdJbmRleEJ5dGVzLnNpemUpDQogICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgfSBjYXRjaCAoZTogRXhjZXB0aW9uKSB7DQogICAgICAgICAgICAgICAgb25Mb2coIlszLzNdIOKcliDlhpnlhaXntKLlvJXmlofku7blpLHotKU6ICR7ZS5tZXNzYWdlfVxuIikNCiAgICAgICAgICAgICAgICByZXR1cm4gZmFsc2UNCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KDQogICAgICAgIG9uTG9nKCJbMy8zXSDinJQg5pys5Zyw5a2Y5YKo5YaZ5YWl5a6M5oiQXG4iKQ0KICAgICAgICByZXR1cm4gdHJ1ZQ0KICAgIH0NCg0KICAgIHN1c3BlbmQgZnVuIHVwZGF0ZVJlcG9zaXRvcnkocmVwb0luZm86IFJlcG9zaXRvcnlJbmZvLCBvbkxvZzogKFN0cmluZykgLT4gVW5pdCkgew0KICAgICAgICB2YWwgdG9rZW4gPSBleHRyYWN0VG9rZW4ocmVwb0luZm8pDQogICAgICAgIHZhbCByZXN1bHQgPSBHaXRVcGRhdGVSZXN1bHQoKQ0KDQogICAgICAgIHZhbCB0ZW1wRGlyc1RvQ2xlYW4gPSBsaXN0T2YoDQogICAgICAgICAgICBjYWNoZURpciAvICJ0ZW1wX3NjaG9vbHNfcmVwbyIsDQogICAgICAgICAgICBjYWNoZURpciAvICJ0ZW1wX2luZGV4X3JlcG8iDQogICAgICAgICkNCg0KICAgICAgICB0cnkgew0KICAgICAgICAgICAgb25Mb2coIuKWtiDlkIzmraXku5PlupM6ICR7cmVwb0luZm8ubmFtZX1cbiIpDQoNCiAgICAgICAgICAgIGlmICghdXBkYXRlUmVzb3VyY2VGaWxlcyhyZXBvSW5mbywgdG9rZW4sIG9uTG9nLCByZXN1bHQpKSByZXR1cm4NCiAgICAgICAgICAgIGRvd25sb2FkSW5kZXhGaWxlKHJlcG9JbmZvLCB0b2tlbiwgb25Mb2csIHJlc3VsdCkNCg0KICAgICAgICAgICAgaWYgKHJlc3VsdC5pc0ZhdGFsSW5kZXhFcnJvcikgcmV0dXJuDQoNCiAgICAgICAgICAgIGlmIChjb21taXRVcGRhdGVzKHJlc3VsdCwgb25Mb2cpKSB7DQogICAgICAgICAgICAgICAgb25Mb2coIuKclCDku5PlupPmm7TmlrDlrozmiJDvvIFcbiIpDQogICAgICAgICAgICB9DQoNCiAgICAgICAgfSBmaW5hbGx5IHsNCiAgICAgICAgICAgIHRlbXBEaXJzVG9DbGVhbi5mb3JFYWNoIHsgZGlyIC0+DQogICAgICAgICAgICAgICAgaWYgKGZpbGVTeXN0ZW0uZXhpc3RzKGRpcikpIHsNCiAgICAgICAgICAgICAgICAgICAgZmlsZVN5c3RlbS5kZWxldGVSZWN1cnNpdmVseShkaXIpDQogICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgfQ0KICAgICAgICB9DQogICAgfQ0KfQ==
+package com.xingheyuzhuan.shiguangschedule.tool
+
+import com.xingheyuzhuan.shiguangschedule.data.model.RepoType
+import com.xingheyuzhuan.shiguangschedule.data.model.RepositoryInfo
+import com.xingheyuzhuan.kgit.Ext
+import com.xingheyuzhuan.kgit.logging.ProgressMonitor
+import okio.FileSystem
+import okio.Path
+import okio.Path.Companion.toPath
+import org.koin.core.annotation.Named
+import org.koin.core.annotation.Single
+import school_index.SchoolIndex
+
+/**
+ * 单行对齐进度监听器
+ */
+private class LogProgressMonitor(
+    private val stepPrefix: String,
+    private val onLog: (String) -> Unit
+) : ProgressMonitor {
+
+    private var totalWork = ProgressMonitor.UNKNOWN
+    private var currentWork = 0
+
+    override fun beginTask(title: String, totalWork: Int) {
+        this.totalWork = totalWork
+        this.currentWork = 0
+        renderProgress()
+    }
+
+    override fun update(completedWork: Int) {
+        currentWork += completedWork
+        renderProgress()
+    }
+
+    override fun endTask() {}
+
+    private fun renderProgress() {
+        val logLine = if (totalWork > 0) {
+            val percent = (currentWork * 100 / totalWork).coerceIn(0, 100)
+            "\r$stepPrefix ➜ 同步中 $percent%"
+        } else {
+            "\r$stepPrefix ➜ 处理中..."
+        }
+        onLog(logLine.padEnd(50, ' '))
+    }
+}
+
+/**
+ * Git 仓库更新与资源同步工具（基于 Okio 跨平台实现）
+ */
+@Single
+class GitUpdater(
+    private val fileSystem: FileSystem,
+    @Named("FilesDir") private val filesDir: Path,
+    @Named("CacheDir") private val cacheDir: Path
+) {
+
+    // 升级客户端支持的最高协议版本为 2
+    private val clientProtocolVersion: Int = 2
+
+    private val baseLocalDir: Path
+        get() = filesDir / "repo"
+    private val indexFileTargetDir: Path
+        get() = baseLocalDir / "index"
+    private val schoolsFileTargetDir: Path
+        get() = baseLocalDir / "schools"
+
+    private data class GitUpdateResult(
+        var indexFileContent: ByteArray? = null,
+        var indexRemoteVersionId: String? = null,
+        var resourceFiles: List<Pair<Path, Path>> = emptyList(),
+        var isFatalIndexError: Boolean = false
+    )
+
+    private fun readSchoolIndex(path: Path): SchoolIndex? {
+        if (!fileSystem.exists(path)) return null
+        return try {
+            fileSystem.read(path) {
+                SchoolIndex.ADAPTER.decode(this)
+            }
+        } catch (e: Exception) {
+            null
+        }
+    }
+
+    private fun isNewerVersionId(newVersionId: String?, localVersionId: String?): Boolean {
+        if (newVersionId.isNullOrBlank()) return false
+        if (localVersionId.isNullOrBlank()) return true
+        return newVersionId > localVersionId
+    }
+
+    private fun extractToken(repoInfo: RepositoryInfo): String? {
+        if (repoInfo.repoType != RepoType.PRIVATE_REPO && repoInfo.credentials.isNullOrEmpty()) {
+            return null
+        }
+        val password = repoInfo.credentials?.get("password")
+        val username = repoInfo.credentials?.get("username")
+        return password?.takeIf { it.isNotBlank() } ?: username?.takeIf { it.isNotBlank() }
+    }
+
+    private fun parseNetworkErrorMessage(e: Exception): String {
+        val fullErr = ((e.message ?: "") + " " + (e.cause?.message ?: "")).lowercase()
+        return when {
+            fullErr.contains("401") || fullErr.contains("403") || fullErr.contains("not authorized") || fullErr.contains("authentication") ->
+                "身份验证失败，请检查凭证配置"
+            fullErr.contains("404") || fullErr.contains("not found") ->
+                "仓库或分支不存在，请检查配置"
+            else -> "连接中断，请更换仓库"
+        }
+    }
+
+    private suspend fun updateResourceFiles(
+        repoInfo: RepositoryInfo,
+        token: String?,
+        onLog: (String) -> Unit,
+        result: GitUpdateResult
+    ): Boolean {
+        val resourcesPath = "resources"
+        val tempSchoolsRepoDir = cacheDir / "temp_schools_repo"
+        val progressMonitor = LogProgressMonitor("[1/3]", onLog)
+
+        onLog("[1/3] ➜ 开始拉取资源库 (${repoInfo.branch})\n")
+
+        try {
+            if (fileSystem.exists(tempSchoolsRepoDir)) {
+                fileSystem.deleteRecursively(tempSchoolsRepoDir)
+            }
+
+            val downloadCmd = Ext.downloadRepository()
+                .setUri(repoInfo.url)
+                .setDirectory(tempSchoolsRepoDir)
+                .setBranch(repoInfo.branch)
+                .setProgressMonitor(progressMonitor)
+
+            if (!token.isNullOrEmpty()) {
+                downloadCmd.setToken(token)
+            }
+
+            downloadCmd.call(fileSystem)
+
+            val sourceResourcesDir = tempSchoolsRepoDir / resourcesPath
+            if (!fileSystem.exists(sourceResourcesDir) || !fileSystem.metadata(sourceResourcesDir).isDirectory) {
+                onLog("\r[1/3] ✖ 错误：未找到 '${resourcesPath}' 目录\n")
+                return false
+            }
+
+            val tempFiles = mutableListOf<Pair<Path, Path>>()
+            fileSystem.listRecursively(sourceResourcesDir).forEach { sourcePath ->
+                if (fileSystem.metadata(sourcePath).isRegularFile) {
+                    if (sourcePath.name.equals("adapters.yaml", ignoreCase = true)) return@forEach
+                    val relativeSegments = sourcePath.segments.drop(sourceResourcesDir.segments.size)
+                    val relativePath = relativeSegments.fold("".toPath()) { acc, segment -> acc / segment }
+                    val targetPath = schoolsFileTargetDir / resourcesPath / relativePath
+                    tempFiles.add(Pair(sourcePath, targetPath))
+                }
+            }
+
+            result.resourceFiles = tempFiles
+            val successMsg = "\r[1/3] ✔ 资源库同步完成 (${tempFiles.size}个文件)\n"
+            onLog(successMsg.padEnd(50, ' '))
+            return true
+
+        } catch (e: Exception) {
+            val friendlyError = parseNetworkErrorMessage(e)
+            val errorMsg = "\r[1/3] ✖ 失败：$friendlyError\n"
+            onLog(errorMsg.padEnd(50, ' '))
+            return false
+        }
+    }
+
+    private suspend fun downloadIndexFile(
+        repoInfo: RepositoryInfo,
+        token: String?,
+        onLog: (String) -> Unit,
+        result: GitUpdateResult
+    ) {
+        val indexBranch = "index-pb-release"
+        val indexFileName = "school_index.pb"
+        val tempIndexRepoDir = cacheDir / "temp_index_repo"
+        val progressMonitor = LogProgressMonitor("[2/3]", onLog)
+
+        onLog("[2/3] ➜ 开始校验数据索引...\n")
+
+        try {
+            if (fileSystem.exists(tempIndexRepoDir)) {
+                fileSystem.deleteRecursively(tempIndexRepoDir)
+            }
+
+            val downloadCmd = Ext.downloadRepository()
+                .setUri(repoInfo.url)
+                .setDirectory(tempIndexRepoDir)
+                .setBranch(indexBranch)
+                .setProgressMonitor(progressMonitor)
+
+            if (!token.isNullOrEmpty()) {
+                downloadCmd.setToken(token)
+            }
+
+            downloadCmd.call(fileSystem)
+
+            val sourceFile = tempIndexRepoDir / indexFileName
+            if (!fileSystem.exists(sourceFile)) {
+                val warnMsg = "\r[2/3] ⚠ 未找到远程索引，维持本地索引\n"
+                onLog(warnMsg.padEnd(50, ' '))
+                return
+            }
+
+            val remoteIndex = readSchoolIndex(sourceFile)
+            if (remoteIndex == null) {
+                val errorMsg = "\r[2/3] ✖ 远程索引解析失败\n"
+                onLog(errorMsg.padEnd(50, ' '))
+                return
+            }
+
+            val remoteProtocol = remoteIndex.protocol_version
+            // 判断远程索引协议是否大于客户端支持的最大协议版本 (2)
+            if (remoteProtocol > clientProtocolVersion) {
+                val fatalMsg = "\r[2/3] ✖ 协议不兼容 (远程 v$remoteProtocol > 本地 v$clientProtocolVersion)，请升级 App\n"
+                onLog(fatalMsg.padEnd(50, ' '))
+                result.isFatalIndexError = true
+                return
+            }
+
+            val localIndex = readSchoolIndex(indexFileTargetDir / indexFileName)
+            val localVersionId = localIndex?.version_id
+
+            if (isNewerVersionId(remoteIndex.version_id, localVersionId)) {
+                val okMsg = "\r[2/3] ✔ 发现新版本索引 (${remoteIndex.version_id})\n"
+                onLog(okMsg.padEnd(50, ' '))
+                result.indexFileContent = fileSystem.read(sourceFile) { readByteArray() }
+                result.indexRemoteVersionId = remoteIndex.version_id
+            } else if (remoteIndex.version_id == localVersionId) {
+                val okMsg = "\r[2/3] ✔ 索引已是最新 ($localVersionId)\n"
+                onLog(okMsg.padEnd(50, ' '))
+            } else {
+                val errorMsg = "\r[2/3] ✖ 远程索引版本异常，终止更新\n"
+                onLog(errorMsg.padEnd(50, ' '))
+                result.isFatalIndexError = true
+                return
+            }
+
+        } catch (e: Exception) {
+            val friendlyError = parseNetworkErrorMessage(e)
+            val warnMsg = "\r[2/3] ⚠ 跳过索引更新：$friendlyError\n"
+            onLog(warnMsg.padEnd(50, ' '))
+        }
+    }
+
+    private fun commitUpdates(result: GitUpdateResult, onLog: (String) -> Unit): Boolean {
+        onLog("[3/3] ➜ 正在写入本地存储...\n")
+
+        val indexFileName = "school_index.pb"
+
+        try {
+            if (!fileSystem.exists(baseLocalDir)) {
+                fileSystem.createDirectories(baseLocalDir)
+            }
+        } catch (e: Exception) {
+            onLog("[3/3] ✖ 无法创建存储目录: ${e.message}\n")
+            return false
+        }
+
+        if (result.resourceFiles.isNotEmpty()) {
+            try {
+                if (!fileSystem.exists(schoolsFileTargetDir)) {
+                    fileSystem.createDirectories(schoolsFileTargetDir)
+                }
+
+                result.resourceFiles.forEach { (sourceFile, targetFile) ->
+                    targetFile.parent?.let { fileSystem.createDirectories(it) }
+
+                    if (fileSystem.exists(targetFile)) {
+                        fileSystem.delete(targetFile)
+                    }
+
+                    fileSystem.copy(sourceFile, targetFile)
+                }
+            } catch (e: Exception) {
+                onLog("[3/3] ✖ 写入资源文件失败: ${e.message}\n")
+                return false
+            }
+        }
+
+        result.indexFileContent?.let { newIndexBytes ->
+            try {
+                if (!fileSystem.exists(indexFileTargetDir)) {
+                    fileSystem.createDirectories(indexFileTargetDir)
+                }
+                fileSystem.write(indexFileTargetDir / indexFileName) {
+                    write(newIndexBytes, 0, newIndexBytes.size)
+                }
+            } catch (e: Exception) {
+                onLog("[3/3] ✖ 写入索引文件失败: ${e.message}\n")
+                return false
+            }
+        }
+
+        onLog("[3/3] ✔ 本地存储写入完成\n")
+        return true
+    }
+
+    suspend fun updateRepository(repoInfo: RepositoryInfo, onLog: (String) -> Unit) {
+        val token = extractToken(repoInfo)
+        val result = GitUpdateResult()
+
+        val tempDirsToClean = listOf(
+            cacheDir / "temp_schools_repo",
+            cacheDir / "temp_index_repo"
+        )
+
+        try {
+            onLog("▶ 同步仓库: ${repoInfo.name}\n")
+
+            if (!updateResourceFiles(repoInfo, token, onLog, result)) return
+            downloadIndexFile(repoInfo, token, onLog, result)
+
+            if (result.isFatalIndexError) return
+
+            if (commitUpdates(result, onLog)) {
+                onLog("✔ 仓库更新完成！\n")
+            }
+
+        } finally {
+            tempDirsToClean.forEach { dir ->
+                if (fileSystem.exists(dir)) {
+                    fileSystem.deleteRecursively(dir)
+                }
+            }
+        }
+    }
+}

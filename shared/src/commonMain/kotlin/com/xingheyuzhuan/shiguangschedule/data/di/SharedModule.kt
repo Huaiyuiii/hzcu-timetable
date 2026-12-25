@@ -1,1 +1,37 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEuZGkNCg0KaW1wb3J0IG9raW8uRmlsZVN5c3RlbQ0KaW1wb3J0IG9raW8uUGF0aA0KaW1wb3J0IG9raW8uU1lTVEVNDQppbXBvcnQgb3JnLmtvaW4uY29yZS5hbm5vdGF0aW9uLkNvbXBvbmVudFNjYW4NCmltcG9ydCBvcmcua29pbi5jb3JlLmFubm90YXRpb24uQ29uZmlndXJhdGlvbg0KaW1wb3J0IG9yZy5rb2luLmNvcmUuYW5ub3RhdGlvbi5Nb2R1bGUNCmltcG9ydCBvcmcua29pbi5jb3JlLmFubm90YXRpb24uTmFtZWQNCmltcG9ydCBvcmcua29pbi5jb3JlLmFubm90YXRpb24uU2luZ2xlDQoNCkBNb2R1bGUoaW5jbHVkZXMgPSBbDQogICAgRGF0YWJhc2VNb2R1bGU6OmNsYXNzLA0KICAgIERhdGFTdG9yZU1vZHVsZTo6Y2xhc3MNCl0pDQpAQ29uZmlndXJhdGlvbg0KQENvbXBvbmVudFNjYW4oImNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUiKQ0KY2xhc3MgU2hhcmVkTW9kdWxlIHsNCg0KICAgIEBTaW5nbGUNCiAgICBmdW4gcHJvdmlkZUZpbGVTeXN0ZW0oKTogRmlsZVN5c3RlbSA9IEZpbGVTeXN0ZW0uU1lTVEVNDQoNCiAgICBAU2luZ2xlDQogICAgQE5hbWVkKCJGaWxlc0RpciIpDQogICAgZnVuIHByb3ZpZGVGaWxlc0RpcihhcHBTdG9yYWdlOiBBcHBTdG9yYWdlKTogUGF0aCB7DQogICAgICAgIHJldHVybiBhcHBTdG9yYWdlLmZpbGVzRGlyDQogICAgfQ0KDQogICAgLyoqDQogICAgICog5o+Q5L6b5YWo5bGA5bqU55So57yT5a2Y55uu5b2V6Lev5b6EDQogICAgICovDQogICAgQFNpbmdsZQ0KICAgIEBOYW1lZCgiQ2FjaGVEaXIiKQ0KICAgIGZ1biBwcm92aWRlQ2FjaGVEaXIoYXBwU3RvcmFnZTogQXBwU3RvcmFnZSk6IFBhdGggew0KICAgICAgICByZXR1cm4gYXBwU3RvcmFnZS5jYWNoZURpcg0KICAgIH0NCn0=
+package com.xingheyuzhuan.shiguangschedule.data.di
+
+import okio.FileSystem
+import okio.Path
+import okio.SYSTEM
+import org.koin.core.annotation.ComponentScan
+import org.koin.core.annotation.Configuration
+import org.koin.core.annotation.Module
+import org.koin.core.annotation.Named
+import org.koin.core.annotation.Single
+
+@Module(includes = [
+    DatabaseModule::class,
+    DataStoreModule::class
+])
+@Configuration
+@ComponentScan("com.xingheyuzhuan.shiguangschedule")
+class SharedModule {
+
+    @Single
+    fun provideFileSystem(): FileSystem = FileSystem.SYSTEM
+
+    @Single
+    @Named("FilesDir")
+    fun provideFilesDir(appStorage: AppStorage): Path {
+        return appStorage.filesDir
+    }
+
+    /**
+     * 提供全局应用缓存目录路径
+     */
+    @Single
+    @Named("CacheDir")
+    fun provideCacheDir(appStorage: AppStorage): Path {
+        return appStorage.cacheDir
+    }
+}

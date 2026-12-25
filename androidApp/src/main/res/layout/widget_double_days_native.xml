@@ -1,1 +1,230 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4NCjxGcmFtZUxheW91dCB4bWxuczphbmRyb2lkPSJodHRwOi8vc2NoZW1hcy5hbmRyb2lkLmNvbS9hcGsvcmVzL2FuZHJvaWQiDQogICAgeG1sbnM6dG9vbHM9Imh0dHA6Ly9zY2hlbWFzLmFuZHJvaWQuY29tL3Rvb2xzIg0KICAgIGFuZHJvaWQ6aWQ9IkAraWQvd2lkZ2V0X3Jvb3QiDQogICAgYW5kcm9pZDpsYXlvdXRfd2lkdGg9Im1hdGNoX3BhcmVudCINCiAgICBhbmRyb2lkOmxheW91dF9oZWlnaHQ9Im1hdGNoX3BhcmVudCI+DQoNCiAgICA8IS0tIDEuIOa1heiJsuS4u+WNoeeJh+inhuWbvu+8muWMheWQq+iDjOaZryBJbWFnZVZpZXcg5LiO5Y+M5YiX5YaF5a655biD5bGAIC0tPg0KICAgIDxGcmFtZUxheW91dA0KICAgICAgICBhbmRyb2lkOmlkPSJAK2lkL2lubmVyX2NvbnRlbnRfY2FyZCINCiAgICAgICAgYW5kcm9pZDpsYXlvdXRfd2lkdGg9Im1hdGNoX3BhcmVudCINCiAgICAgICAgYW5kcm9pZDpsYXlvdXRfaGVpZ2h0PSJtYXRjaF9wYXJlbnQiPg0KDQogICAgICAgIDwhLS0g5LiT6Zeo5o6l5pS25rWF6Imy6IOM5pmv552A6Imy5LiO6YCP5piO5bqm55qEIEltYWdlVmlldyAtLT4NCiAgICAgICAgPEltYWdlVmlldw0KICAgICAgICAgICAgYW5kcm9pZDppZD0iQCtpZC9jYXJkX2JnX2ltYWdlIg0KICAgICAgICAgICAgYW5kcm9pZDpsYXlvdXRfd2lkdGg9Im1hdGNoX3BhcmVudCINCiAgICAgICAgICAgIGFuZHJvaWQ6bGF5b3V0X2hlaWdodD0ibWF0Y2hfcGFyZW50Ig0KICAgICAgICAgICAgYW5kcm9pZDpzcmM9IkBkcmF3YWJsZS93aWRnZXRfYmdfcm91bmRlZCIgLz4NCg0KICAgICAgICA8IS0tIOWPjOWIl+WGheWuueWuueWZqO+8iOS/neaMgeiDjOaZr+mAj+aYju+8iSAtLT4NCiAgICAgICAgPExpbmVhckxheW91dA0KICAgICAgICAgICAgYW5kcm9pZDpsYXlvdXRfd2lkdGg9Im1hdGNoX3BhcmVudCINCiAgICAgICAgICAgIGFuZHJvaWQ6bGF5b3V0X2hlaWdodD0ibWF0Y2hfcGFyZW50Ig0KICAgICAgICAgICAgYW5kcm9pZDpiYXNlbGluZUFsaWduZWQ9ImZhbHNlIg0KICAgICAgICAgICAgYW5kcm9pZDpvcmllbnRhdGlvbj0iaG9yaXpvbnRhbCINCiAgICAgICAgICAgIGFuZHJvaWQ6cGFkZGluZz0iMTBkcCI+DQoNCiAgICAgICAgICAgIDwhLS0g5bem5L6n77ya5LuK5pel6K++56iL5Yy65Z+fIC0tPg0KICAgICAgICAgICAgPFJlbGF0aXZlTGF5b3V0DQogICAgICAgICAgICAgICAgYW5kcm9pZDpsYXlvdXRfd2lkdGg9IjBkcCINCiAgICAgICAgICAgICAgICBhbmRyb2lkOmxheW91dF9oZWlnaHQ9Im1hdGNoX3BhcmVudCINCiAgICAgICAgICAgICAgICBhbmRyb2lkOmxheW91dF93ZWlnaHQ9IjEiPg0KDQogICAgICAgICAgICAgICAgPExpbmVhckxheW91dA0KICAgICAgICAgICAgICAgICAgICBhbmRyb2lkOmxheW91dF93aWR0aD0ibWF0Y2hfcGFyZW50Ig0KICAgICAgICAgICAgICAgICAgICBhbmRyb2lkOmxheW91dF9oZWlnaHQ9Im1hdGNoX3BhcmVudCINCiAgICAgICAgICAgICAgICAgICAgYW5kcm9pZDpvcmllbnRhdGlvbj0idmVydGljYWwiPg0KDQogICAgICAgICAgICAgICAgICAgIDwhLS0g5LuK5pel5aS06YOo77yI5pel5pyfICsg5ZGo5pWwICsg5bC+6YOo5o+Q56S677yJIC0tPg0KICAgICAgICAgICAgICAgICAgICA8TGluZWFyTGF5b3V0DQogICAgICAgICAgICAgICAgICAgICAgICBhbmRyb2lkOmxheW91dF93aWR0aD0ibWF0Y2hfcGFyZW50Ig0KICAgICAgICAgICAgICAgICAgICAgICAgYW5kcm9pZDpsYXlvdXRfaGVpZ2h0PSJ3cmFwX2NvbnRlbnQiDQogICAgICAgICAgICAgICAgICAgICAgICBhbmRyb2lkOmdyYXZpdHk9ImNlbnRlcl92ZXJ0aWNhbCINCiAgICAgICAgICAgICAgICAgICAgICAgIGFuZHJvaWQ6b3JpZW50YXRpb249Imhvcml6b250YWwiPg0KDQogICAgICAgICAgICAgICAgICAgICAgICA8VGV4dFZpZXcNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBhbmRyb2lkOmlkPSJAK2lkL3R2X3RvZGF5X2RhdGUiDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgYW5kcm9pZDpsYXlvdXRfd2lkdGg9IjBkcCINCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBhbmRyb2lkOmxheW91dF9oZWlnaHQ9IndyYXBfY29udGVudCINCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBhbmRyb2lkOmxheW91dF93ZWlnaHQ9IjEiDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgYW5kcm9pZDplbGxpcHNpemU9ImVuZCINCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBhbmRyb2lkOm1heExpbmVzPSIxIg0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIGFuZHJvaWQ6dGV4dENvbG9yPSJAY29sb3Ivd2lkZ2V0X3RleHRfc2Vjb25kYXJ5Ig0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIGFuZHJvaWQ6dGV4dFNpemU9IjEwZHAiDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgYW5kcm9pZDp0ZXh0U3R5bGU9ImJvbGQiDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgdG9vbHM6dGV4dD0i5LuK5pelIDAxLjA3IOWRqOS4iSDnrKwxOOWRqCIgLz4NCg0KICAgICAgICAgICAgICAgICAgICAgICAgPFRleHRWaWV3DQogICAgICAgICAgICAgICAgICAgICAgICAgICAgYW5kcm9pZDppZD0iQCtpZC90dl90b2RheV9mb290ZXIiDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgYW5kcm9pZDpsYXlvdXRfd2lkdGg9IndyYXBfY29udGVudCINCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBhbmRyb2lkOmxheW91dF9oZWlnaHQ9IndyYXBfY29udGVudCINCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBhbmRyb2lkOnRleHRDb2xvcj0iQGNvbG9yL3dpZGdldF90ZXh0X2hpbnQiDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgYW5kcm9pZDp0ZXh0U2l6ZT0iOGRwIg0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIHRvb2xzOnRleHQ9IuWJqeS9mSAyIOiKgiIgLz4NCiAgICAgICAgICAgICAgICAgICAgPC9MaW5lYXJMYXlvdXQ+DQoNCiAgICAgICAgICAgICAgICAgICAgPCEtLSDku4rml6Xor77nqIsgTGlzdFZpZXcgLS0+DQogICAgICAgICAgICAgICAgICAgIDxMaXN0Vmlldw0KICAgICAgICAgICAgICAgICAgICAgICAgYW5kcm9pZDppZD0iQCtpZC9saXN0X3ZpZXdfdG9kYXkiDQogICAgICAgICAgICAgICAgICAgICAgICBhbmRyb2lkOmxheW91dF93aWR0aD0ibWF0Y2hfcGFyZW50Ig0KICAgICAgICAgICAgICAgICAgICAgICAgYW5kcm9pZDpsYXlvdXRfaGVpZ2h0PSIwZHAiDQogICAgICAgICAgICAgICAgICAgICAgICBhbmRyb2lkOmxheW91dF9tYXJnaW5Ub3A9IjJkcCINCiAgICAgICAgICAgICAgICAgICAgICAgIGFuZHJvaWQ6bGF5b3V0X3dlaWdodD0iMSINCiAgICAgICAgICAgICAgICAgICAgICAgIGFuZHJvaWQ6ZGl2aWRlcj0iQG51bGwiDQogICAgICAgICAgICAgICAgICAgICAgICBhbmRyb2lkOmRpdmlkZXJIZWlnaHQ9IjBkcCIgLz4NCiAgICAgICAgICAgICAgICA8L0xpbmVhckxheW91dD4NCg0KICAgICAgICAgICAgICAgIDwhLS0g5LuK5pel5peg6K++5o+Q56S6IC0tPg0KICAgICAgICAgICAgICAgIDxMaW5lYXJMYXlvdXQNCiAgICAgICAgICAgICAgICAgICAgYW5kcm9pZDppZD0iQCtpZC9lbXB0eV90b2RheV9jb250YWluZXIiDQogICAgICAgICAgICAgICAgICAgIGFuZHJvaWQ6bGF5b3V0X3dpZHRoPSJtYXRjaF9wYXJlbnQiDQogICAgICAgICAgICAgICAgICAgIGFuZHJvaWQ6bGF5b3V0X2hlaWdodD0ibWF0Y2hfcGFyZW50Ig0KICAgICAgICAgICAgICAgICAgICBhbmRyb2lkOmdyYXZpdHk9ImNlbnRlciINCiAgICAgICAgICAgICAgICAgICAgYW5kcm9pZDp2aXNpYmlsaXR5PSJnb25lIg0KICAgICAgICAgICAgICAgICAgICB0b29sczp2aXNpYmlsaXR5PSJnb25lIj4NCg0KICAgICAgICAgICAgICAgICAgICA8VGV4dFZpZXcNCiAgICAgICAgICAgICAgICAgICAgICAgIGFuZHJvaWQ6aWQ9IkAraWQvZW1wdHlfdG9kYXkiDQogICAgICAgICAgICAgICAgICAgICAgICBhbmRyb2lkOmxheW91dF93aWR0aD0id3JhcF9jb250ZW50Ig0KICAgICAgICAgICAgICAgICAgICAgICAgYW5kcm9pZDpsYXlvdXRfaGVpZ2h0PSJ3cmFwX2NvbnRlbnQiDQogICAgICAgICAgICAgICAgICAgICAgICBhbmRyb2lkOnRleHQ9IuaXoOivvueoiyINCiAgICAgICAgICAgICAgICAgICAgICAgIGFuZHJvaWQ6dGV4dENvbG9yPSJAY29sb3Ivd2lkZ2V0X3RleHRfaGludCINCiAgICAgICAgICAgICAgICAgICAgICAgIGFuZHJvaWQ6dGV4dFNpemU9IjEyZHAiIC8+DQogICAgICAgICAgICAgICAgPC9MaW5lYXJMYXlvdXQ+DQogICAgICAgICAgICA8L1JlbGF0aXZlTGF5b3V0Pg0KDQogICAgICAgICAgICA8IS0tIOS4remXtOWIhuWJsue6vyAtLT4NCiAgICAgICAgICAgIDxJbWFnZVZpZXcNCiAgICAgICAgICAgICAgICBhbmRyb2lkOmlkPSJAK2lkL3dpZGdldF9kaXZpZGVyIg0KICAgICAgICAgICAgICAgIGFuZHJvaWQ6bGF5b3V0X3dpZHRoPSIxZHAiDQogICAgICAgICAgICAgICAgYW5kcm9pZDpsYXlvdXRfaGVpZ2h0PSJtYXRjaF9wYXJlbnQiDQogICAgICAgICAgICAgICAgYW5kcm9pZDpsYXlvdXRfbWFyZ2luSG9yaXpvbnRhbD0iNmRwIg0KICAgICAgICAgICAgICAgIGFuZHJvaWQ6bGF5b3V0X21hcmdpblZlcnRpY2FsPSI0ZHAiDQogICAgICAgICAgICAgICAgYW5kcm9pZDphbHBoYT0iMC4yIg0KICAgICAgICAgICAgICAgIGFuZHJvaWQ6YmFja2dyb3VuZD0iQGNvbG9yL3dpZGdldF9kaXZpZGVyIiAvPg0KDQogICAgICAgICAgICA8IS0tIOWPs+S+p++8muaYjuaXpeivvueoi+WMuuWfnyAtLT4NCiAgICAgICAgICAgIDxSZWxhdGl2ZUxheW91dA0KICAgICAgICAgICAgICAgIGFuZHJvaWQ6bGF5b3V0X3dpZHRoPSIwZHAiDQogICAgICAgICAgICAgICAgYW5kcm9pZDpsYXlvdXRfaGVpZ2h0PSJtYXRjaF9wYXJlbnQiDQogICAgICAgICAgICAgICAgYW5kcm9pZDpsYXlvdXRfd2VpZ2h0PSIxIj4NCg0KICAgICAgICAgICAgICAgIDxMaW5lYXJMYXlvdXQNCiAgICAgICAgICAgICAgICAgICAgYW5kcm9pZDpsYXlvdXRfd2lkdGg9Im1hdGNoX3BhcmVudCINCiAgICAgICAgICAgICAgICAgICAgYW5kcm9pZDpsYXlvdXRfaGVpZ2h0PSJtYXRjaF9wYXJlbnQiDQogICAgICAgICAgICAgICAgICAgIGFuZHJvaWQ6b3JpZW50YXRpb249InZlcnRpY2FsIj4NCg0KICAgICAgICAgICAgICAgICAgICA8IS0tIOaYjuaXpeWktOmDqO+8iOaXpeacnyArIOWRqOaVsCArIOWwvumDqOaPkOekuu+8iSAtLT4NCiAgICAgICAgICAgICAgICAgICAgPExpbmVhckxheW91dA0KICAgICAgICAgICAgICAgICAgICAgICAgYW5kcm9pZDpsYXlvdXRfd2lkdGg9Im1hdGNoX3BhcmVudCINCiAgICAgICAgICAgICAgICAgICAgICAgIGFuZHJvaWQ6bGF5b3V0X2hlaWdodD0id3JhcF9jb250ZW50Ig0KICAgICAgICAgICAgICAgICAgICAgICAgYW5kcm9pZDpncmF2aXR5PSJjZW50ZXJfdmVydGljYWwiDQogICAgICAgICAgICAgICAgICAgICAgICBhbmRyb2lkOm9yaWVudGF0aW9uPSJob3Jpem9udGFsIj4NCg0KICAgICAgICAgICAgICAgICAgICAgICAgPFRleHRWaWV3DQogICAgICAgICAgICAgICAgICAgICAgICAgICAgYW5kcm9pZDppZD0iQCtpZC90dl90b21vcnJvd19kYXRlIg0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIGFuZHJvaWQ6bGF5b3V0X3dpZHRoPSIwZHAiDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgYW5kcm9pZDpsYXlvdXRfaGVpZ2h0PSJ3cmFwX2NvbnRlbnQiDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgYW5kcm9pZDpsYXlvdXRfd2VpZ2h0PSIxIg0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIGFuZHJvaWQ6ZWxsaXBzaXplPSJlbmQiDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgYW5kcm9pZDptYXhMaW5lcz0iMSINCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBhbmRyb2lkOnRleHRDb2xvcj0iQGNvbG9yL3dpZGdldF90ZXh0X3NlY29uZGFyeSINCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBhbmRyb2lkOnRleHRTaXplPSIxMGRwIg0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIGFuZHJvaWQ6dGV4dFN0eWxlPSJib2xkIg0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIHRvb2xzOnRleHQ9IuaYjuaXpSAwMS4wOCDlkajlm5sg56ysMTjlkagiIC8+DQoNCiAgICAgICAgICAgICAgICAgICAgICAgIDxUZXh0Vmlldw0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIGFuZHJvaWQ6aWQ9IkAraWQvdHZfdG9tb3Jyb3dfZm9vdGVyIg0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIGFuZHJvaWQ6bGF5b3V0X3dpZHRoPSJ3cmFwX2NvbnRlbnQiDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgYW5kcm9pZDpsYXlvdXRfaGVpZ2h0PSJ3cmFwX2NvbnRlbnQiDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgYW5kcm9pZDp0ZXh0Q29sb3I9IkBjb2xvci93aWRnZXRfdGV4dF9oaW50Ig0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIGFuZHJvaWQ6dGV4dFNpemU9IjhkcCINCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB0b29sczp0ZXh0PSLlhbHmnIkgNCDoioIiIC8+DQogICAgICAgICAgICAgICAgICAgIDwvTGluZWFyTGF5b3V0Pg0KDQogICAgICAgICAgICAgICAgICAgIDwhLS0g5piO5pel6K++56iLIExpc3RWaWV3IC0tPg0KICAgICAgICAgICAgICAgICAgICA8TGlzdFZpZXcNCiAgICAgICAgICAgICAgICAgICAgICAgIGFuZHJvaWQ6aWQ9IkAraWQvbGlzdF92aWV3X3RvbW9ycm93Ig0KICAgICAgICAgICAgICAgICAgICAgICAgYW5kcm9pZDpsYXlvdXRfd2lkdGg9Im1hdGNoX3BhcmVudCINCiAgICAgICAgICAgICAgICAgICAgICAgIGFuZHJvaWQ6bGF5b3V0X2hlaWdodD0iMGRwIg0KICAgICAgICAgICAgICAgICAgICAgICAgYW5kcm9pZDpsYXlvdXRfbWFyZ2luVG9wPSIyZHAiDQogICAgICAgICAgICAgICAgICAgICAgICBhbmRyb2lkOmxheW91dF93ZWlnaHQ9IjEiDQogICAgICAgICAgICAgICAgICAgICAgICBhbmRyb2lkOmRpdmlkZXI9IkBudWxsIg0KICAgICAgICAgICAgICAgICAgICAgICAgYW5kcm9pZDpkaXZpZGVySGVpZ2h0PSIwZHAiIC8+DQogICAgICAgICAgICAgICAgPC9MaW5lYXJMYXlvdXQ+DQoNCiAgICAgICAgICAgICAgICA8IS0tIOaYjuaXpeaXoOivvuaPkOekuiAtLT4NCiAgICAgICAgICAgICAgICA8TGluZWFyTGF5b3V0DQogICAgICAgICAgICAgICAgICAgIGFuZHJvaWQ6aWQ9IkAraWQvZW1wdHlfdG9tb3Jyb3dfY29udGFpbmVyIg0KICAgICAgICAgICAgICAgICAgICBhbmRyb2lkOmxheW91dF93aWR0aD0ibWF0Y2hfcGFyZW50Ig0KICAgICAgICAgICAgICAgICAgICBhbmRyb2lkOmxheW91dF9oZWlnaHQ9Im1hdGNoX3BhcmVudCINCiAgICAgICAgICAgICAgICAgICAgYW5kcm9pZDpncmF2aXR5PSJjZW50ZXIiDQogICAgICAgICAgICAgICAgICAgIGFuZHJvaWQ6dmlzaWJpbGl0eT0iZ29uZSINCiAgICAgICAgICAgICAgICAgICAgdG9vbHM6dmlzaWJpbGl0eT0iZ29uZSI+DQoNCiAgICAgICAgICAgICAgICAgICAgPFRleHRWaWV3DQogICAgICAgICAgICAgICAgICAgICAgICBhbmRyb2lkOmlkPSJAK2lkL2VtcHR5X3RvbW9ycm93Ig0KICAgICAgICAgICAgICAgICAgICAgICAgYW5kcm9pZDpsYXlvdXRfd2lkdGg9IndyYXBfY29udGVudCINCiAgICAgICAgICAgICAgICAgICAgICAgIGFuZHJvaWQ6bGF5b3V0X2hlaWdodD0id3JhcF9jb250ZW50Ig0KICAgICAgICAgICAgICAgICAgICAgICAgYW5kcm9pZDp0ZXh0PSLml6Dor77nqIsiDQogICAgICAgICAgICAgICAgICAgICAgICBhbmRyb2lkOnRleHRDb2xvcj0iQGNvbG9yL3dpZGdldF90ZXh0X2hpbnQiDQogICAgICAgICAgICAgICAgICAgICAgICBhbmRyb2lkOnRleHRTaXplPSIxMmRwIiAvPg0KICAgICAgICAgICAgICAgIDwvTGluZWFyTGF5b3V0Pg0KICAgICAgICAgICAgPC9SZWxhdGl2ZUxheW91dD4NCiAgICAgICAgPC9MaW5lYXJMYXlvdXQ+DQogICAgPC9GcmFtZUxheW91dD4NCg0KICAgIDwhLS0gMi4g5rWF6Imy5YGH5pyf5YWo5bGP6KaG55uW6KeG5Zu+IC0tPg0KICAgIDxGcmFtZUxheW91dA0KICAgICAgICBhbmRyb2lkOmlkPSJAK2lkL2NvbnRhaW5lcl9mdWxsX3N0YXR1cyINCiAgICAgICAgYW5kcm9pZDpsYXlvdXRfd2lkdGg9Im1hdGNoX3BhcmVudCINCiAgICAgICAgYW5kcm9pZDpsYXlvdXRfaGVpZ2h0PSJtYXRjaF9wYXJlbnQiDQogICAgICAgIGFuZHJvaWQ6dmlzaWJpbGl0eT0iZ29uZSINCiAgICAgICAgdG9vbHM6dmlzaWJpbGl0eT0iZ29uZSI+DQoNCiAgICAgICAgPEltYWdlVmlldw0KICAgICAgICAgICAgYW5kcm9pZDppZD0iQCtpZC9mdWxsX3N0YXR1c19iZ19pbWFnZSINCiAgICAgICAgICAgIGFuZHJvaWQ6bGF5b3V0X3dpZHRoPSJtYXRjaF9wYXJlbnQiDQogICAgICAgICAgICBhbmRyb2lkOmxheW91dF9oZWlnaHQ9Im1hdGNoX3BhcmVudCINCiAgICAgICAgICAgIGFuZHJvaWQ6c3JjPSJAZHJhd2FibGUvd2lkZ2V0X2JnX3JvdW5kZWQiIC8+DQoNCiAgICAgICAgPExpbmVhckxheW91dA0KICAgICAgICAgICAgYW5kcm9pZDpsYXlvdXRfd2lkdGg9Im1hdGNoX3BhcmVudCINCiAgICAgICAgICAgIGFuZHJvaWQ6bGF5b3V0X2hlaWdodD0ibWF0Y2hfcGFyZW50Ig0KICAgICAgICAgICAgYW5kcm9pZDpncmF2aXR5PSJjZW50ZXIiDQogICAgICAgICAgICBhbmRyb2lkOm9yaWVudGF0aW9uPSJ2ZXJ0aWNhbCINCiAgICAgICAgICAgIGFuZHJvaWQ6cGFkZGluZz0iMTBkcCI+DQoNCiAgICAgICAgICAgIDxGcmFtZUxheW91dA0KICAgICAgICAgICAgICAgIGFuZHJvaWQ6bGF5b3V0X3dpZHRoPSJtYXRjaF9wYXJlbnQiDQogICAgICAgICAgICAgICAgYW5kcm9pZDpsYXlvdXRfaGVpZ2h0PSIwZHAiDQogICAgICAgICAgICAgICAgYW5kcm9pZDpsYXlvdXRfd2VpZ2h0PSIxIiAvPg0KDQogICAgICAgICAgICA8VGV4dFZpZXcNCiAgICAgICAgICAgICAgICBhbmRyb2lkOmlkPSJAK2lkL3R2X2Z1bGxfc3RhdHVzX3RpdGxlIg0KICAgICAgICAgICAgICAgIGFuZHJvaWQ6bGF5b3V0X3dpZHRoPSJ3cmFwX2NvbnRlbnQiDQogICAgICAgICAgICAgICAgYW5kcm9pZDpsYXlvdXRfaGVpZ2h0PSJ3cmFwX2NvbnRlbnQiDQogICAgICAgICAgICAgICAgYW5kcm9pZDp0ZXh0Q29sb3I9IkBjb2xvci93aWRnZXRfdGV4dF9wcmltYXJ5Ig0KICAgICAgICAgICAgICAgIGFuZHJvaWQ6dGV4dFNpemU9IjE4ZHAiDQogICAgICAgICAgICAgICAgYW5kcm9pZDp0ZXh0U3R5bGU9ImJvbGQiDQogICAgICAgICAgICAgICAgdG9vbHM6dGV4dD0i5YGH5pyf5LitIiAvPg0KDQogICAgICAgICAgICA8VGV4dFZpZXcNCiAgICAgICAgICAgICAgICBhbmRyb2lkOmlkPSJAK2lkL3R2X2Z1bGxfc3RhdHVzX21zZyINCiAgICAgICAgICAgICAgICBhbmRyb2lkOmxheW91dF93aWR0aD0id3JhcF9jb250ZW50Ig0KICAgICAgICAgICAgICAgIGFuZHJvaWQ6bGF5b3V0X2hlaWdodD0id3JhcF9jb250ZW50Ig0KICAgICAgICAgICAgICAgIGFuZHJvaWQ6bGF5b3V0X21hcmdpblRvcD0iOGRwIg0KICAgICAgICAgICAgICAgIGFuZHJvaWQ6dGV4dENvbG9yPSJAY29sb3Ivd2lkZ2V0X3RleHRfc2Vjb25kYXJ5Ig0KICAgICAgICAgICAgICAgIGFuZHJvaWQ6dGV4dFNpemU9IjEzZHAiDQogICAgICAgICAgICAgICAgdG9vbHM6dGV4dD0i5pyf5b6F5paw5a2m5pyfIiAvPg0KDQogICAgICAgICAgICA8RnJhbWVMYXlvdXQNCiAgICAgICAgICAgICAgICBhbmRyb2lkOmxheW91dF93aWR0aD0ibWF0Y2hfcGFyZW50Ig0KICAgICAgICAgICAgICAgIGFuZHJvaWQ6bGF5b3V0X2hlaWdodD0iMGRwIg0KICAgICAgICAgICAgICAgIGFuZHJvaWQ6bGF5b3V0X3dlaWdodD0iMSIgLz4NCiAgICAgICAgPC9MaW5lYXJMYXlvdXQ+DQogICAgPC9GcmFtZUxheW91dD4NCg0KPC9GcmFtZUxheW91dD4=
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/widget_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- 1. 浅色主卡片视图：包含背景 ImageView 与双列内容布局 -->
+    <FrameLayout
+        android:id="@+id/inner_content_card"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <!-- 专门接收浅色背景着色与透明度的 ImageView -->
+        <ImageView
+            android:id="@+id/card_bg_image"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:src="@drawable/widget_bg_rounded" />
+
+        <!-- 双列内容容器（保持背景透明） -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:baselineAligned="false"
+            android:orientation="horizontal"
+            android:padding="10dp">
+
+            <!-- 左侧：今日课程区域 -->
+            <RelativeLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical">
+
+                    <!-- 今日头部（日期 + 周数 + 尾部提示） -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:id="@+id/tv_today_date"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:ellipsize="end"
+                            android:maxLines="1"
+                            android:textColor="@color/widget_text_secondary"
+                            android:textSize="10dp"
+                            android:textStyle="bold"
+                            tools:text="今日 01.07 周三 第18周" />
+
+                        <TextView
+                            android:id="@+id/tv_today_footer"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:textColor="@color/widget_text_hint"
+                            android:textSize="8dp"
+                            tools:text="剩余 2 节" />
+                    </LinearLayout>
+
+                    <!-- 今日课程 ListView -->
+                    <ListView
+                        android:id="@+id/list_view_today"
+                        android:layout_width="match_parent"
+                        android:layout_height="0dp"
+                        android:layout_marginTop="2dp"
+                        android:layout_weight="1"
+                        android:divider="@null"
+                        android:dividerHeight="0dp" />
+                </LinearLayout>
+
+                <!-- 今日无课提示 -->
+                <LinearLayout
+                    android:id="@+id/empty_today_container"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:gravity="center"
+                    android:visibility="gone"
+                    tools:visibility="gone">
+
+                    <TextView
+                        android:id="@+id/empty_today"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="无课程"
+                        android:textColor="@color/widget_text_hint"
+                        android:textSize="12dp" />
+                </LinearLayout>
+            </RelativeLayout>
+
+            <!-- 中间分割线 -->
+            <ImageView
+                android:id="@+id/widget_divider"
+                android:layout_width="1dp"
+                android:layout_height="match_parent"
+                android:layout_marginHorizontal="6dp"
+                android:layout_marginVertical="4dp"
+                android:alpha="0.2"
+                android:background="@color/widget_divider" />
+
+            <!-- 右侧：明日课程区域 -->
+            <RelativeLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical">
+
+                    <!-- 明日头部（日期 + 周数 + 尾部提示） -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:id="@+id/tv_tomorrow_date"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:ellipsize="end"
+                            android:maxLines="1"
+                            android:textColor="@color/widget_text_secondary"
+                            android:textSize="10dp"
+                            android:textStyle="bold"
+                            tools:text="明日 01.08 周四 第18周" />
+
+                        <TextView
+                            android:id="@+id/tv_tomorrow_footer"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:textColor="@color/widget_text_hint"
+                            android:textSize="8dp"
+                            tools:text="共有 4 节" />
+                    </LinearLayout>
+
+                    <!-- 明日课程 ListView -->
+                    <ListView
+                        android:id="@+id/list_view_tomorrow"
+                        android:layout_width="match_parent"
+                        android:layout_height="0dp"
+                        android:layout_marginTop="2dp"
+                        android:layout_weight="1"
+                        android:divider="@null"
+                        android:dividerHeight="0dp" />
+                </LinearLayout>
+
+                <!-- 明日无课提示 -->
+                <LinearLayout
+                    android:id="@+id/empty_tomorrow_container"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:gravity="center"
+                    android:visibility="gone"
+                    tools:visibility="gone">
+
+                    <TextView
+                        android:id="@+id/empty_tomorrow"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="无课程"
+                        android:textColor="@color/widget_text_hint"
+                        android:textSize="12dp" />
+                </LinearLayout>
+            </RelativeLayout>
+        </LinearLayout>
+    </FrameLayout>
+
+    <!-- 2. 浅色假期全屏覆盖视图 -->
+    <FrameLayout
+        android:id="@+id/container_full_status"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="gone"
+        tools:visibility="gone">
+
+        <ImageView
+            android:id="@+id/full_status_bg_image"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:src="@drawable/widget_bg_rounded" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="10dp">
+
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1" />
+
+            <TextView
+                android:id="@+id/tv_full_status_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/widget_text_primary"
+                android:textSize="18dp"
+                android:textStyle="bold"
+                tools:text="假期中" />
+
+            <TextView
+                android:id="@+id/tv_full_status_msg"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:textColor="@color/widget_text_secondary"
+                android:textSize="13dp"
+                tools:text="期待新学期" />
+
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1" />
+        </LinearLayout>
+    </FrameLayout>
+
+</FrameLayout>

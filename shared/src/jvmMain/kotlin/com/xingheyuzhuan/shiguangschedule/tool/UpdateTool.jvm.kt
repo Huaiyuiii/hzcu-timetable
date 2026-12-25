@@ -1,1 +1,29 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnRvb2wNCg0KaW1wb3J0IGphdmEuYXd0LkRlc2t0b3ANCmltcG9ydCBqYXZhLm5ldC5VUkkNCg0KYWN0dWFsIG9iamVjdCBQbGF0Zm9ybVVwZGF0ZVN0cmF0ZWd5IHsNCiAgICBhY3R1YWwgdmFsIGlzVXBkYXRlU3VwcG9ydGVkOiBCb29sZWFuID0gdHJ1ZQ0KDQogICAgLyoqDQogICAgICogSlZNIOerr+ebtOaOpei/lOWbniBudWxs77yM6Ieq5Yqo6YCA5Zue5YiwIFJlbGVhc2VzIOagh+etvumhtemTvuaOpQ0KICAgICAqLw0KICAgIGFjdHVhbCBmdW4gcGFyc2VUYXJnZXRVcmwocmVzcG9uc2U6IEFwaVJlbGVhc2VSZXNwb25zZSk6IFN0cmluZz8gPSBudWxsDQoNCiAgICAvKioNCiAgICAgKiDosIPnlKjns7vnu5/pu5jorqTmtY/op4jlmajmiZPlvIDnvZHpobUNCiAgICAgKi8NCiAgICBhY3R1YWwgZnVuIG9wZW5VcmwodXJsOiBTdHJpbmcpIHsNCiAgICAgICAgdHJ5IHsNCiAgICAgICAgICAgIGlmIChEZXNrdG9wLmlzRGVza3RvcFN1cHBvcnRlZCgpKSB7DQogICAgICAgICAgICAgICAgdmFsIGRlc2t0b3AgPSBEZXNrdG9wLmdldERlc2t0b3AoKQ0KICAgICAgICAgICAgICAgIGlmIChkZXNrdG9wLmlzU3VwcG9ydGVkKERlc2t0b3AuQWN0aW9uLkJST1dTRSkpIHsNCiAgICAgICAgICAgICAgICAgICAgZGVza3RvcC5icm93c2UoVVJJKHVybCkpDQogICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgfQ0KICAgICAgICB9IGNhdGNoIChlOiBFeGNlcHRpb24pIHsNCiAgICAgICAgICAgIGUucHJpbnRTdGFja1RyYWNlKCkNCiAgICAgICAgfQ0KICAgIH0NCn0=
+package com.xingheyuzhuan.shiguangschedule.tool
+
+import java.awt.Desktop
+import java.net.URI
+
+actual object PlatformUpdateStrategy {
+    actual val isUpdateSupported: Boolean = true
+
+    /**
+     * JVM 端直接返回 null，自动退回到 Releases 标签页链接
+     */
+    actual fun parseTargetUrl(response: ApiReleaseResponse): String? = null
+
+    /**
+     * 调用系统默认浏览器打开网页
+     */
+    actual fun openUrl(url: String) {
+        try {
+            if (Desktop.isDesktopSupported()) {
+                val desktop = Desktop.getDesktop()
+                if (desktop.isSupported(Desktop.Action.BROWSE)) {
+                    desktop.browse(URI(url))
+                }
+            }
+        } catch (e: Exception) {
+            e.printStackTrace()
+        }
+    }
+}

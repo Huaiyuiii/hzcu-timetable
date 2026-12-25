@@ -1,1 +1,98 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmNvbXBvbmVudA0KDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuTGF1bmNoZWRFZmZlY3QNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuY29sbGVjdEFzU3RhdGUNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuZ2V0VmFsdWUNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUua2V5DQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLm11dGFibGVTdGF0ZU9mDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnJlbWVtYmVyDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnNldFZhbHVlDQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS5zZXJ2aWNlLkRlc2t0b3BBcHBDb250cm9sbGVyDQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS51aS5zZXR0aW5ncy5hZGRpdGlvbmFsLlBsYXRmb3JtTG9jYWxlTWFuYWdlcg0KaW1wb3J0IGRldi5udWNsZXVzZnJhbWV3b3JrLmF1dG9sYXVuY2guQXV0b0xhdW5jaA0KaW1wb3J0IGRldi5udWNsZXVzZnJhbWV3b3JrLmF1dG9sYXVuY2guQXV0b0xhdW5jaFJlc3VsdA0KaW1wb3J0IGRldi5udWNsZXVzZnJhbWV3b3JrLmF1dG9sYXVuY2guQXV0b0xhdW5jaFN0YXRlDQppbXBvcnQgZGV2Lm51Y2xldXNmcmFtZXdvcmsuY29tcG9zZW5hdGl2ZXRyYXkudHJheS5hcGkuVHJheQ0KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5kZWxheQ0KaW1wb3J0IG9yZy5qZXRicmFpbnMuY29tcG9zZS5yZXNvdXJjZXMucGFpbnRlclJlc291cmNlDQppbXBvcnQgb3JnLmpldGJyYWlucy5jb21wb3NlLnJlc291cmNlcy5zdHJpbmdSZXNvdXJjZQ0KaW1wb3J0IG9yZy5rb2luLmNvbXBvc2Uua29pbkluamVjdA0KaW1wb3J0IHNoaWd1YW5nc2NoZWR1bGUuc2hhcmVkLmdlbmVyYXRlZC5yZXNvdXJjZXMuUmVzDQppbXBvcnQgc2hpZ3VhbmdzY2hlZHVsZS5zaGFyZWQuZ2VuZXJhdGVkLnJlc291cmNlcy5hcHBfbmFtZQ0KaW1wb3J0IHNoaWd1YW5nc2NoZWR1bGUuc2hhcmVkLmdlbmVyYXRlZC5yZXNvdXJjZXMuaWNfbGF1bmNoZXINCmltcG9ydCBzaGlndWFuZ3NjaGVkdWxlLnNoYXJlZC5nZW5lcmF0ZWQucmVzb3VyY2VzLnRyYXlfYXV0b19sYXVuY2gNCmltcG9ydCBzaGlndWFuZ3NjaGVkdWxlLnNoYXJlZC5nZW5lcmF0ZWQucmVzb3VyY2VzLnRyYXlfYXV0b19sYXVuY2hfZGlzYWJsZWQNCmltcG9ydCBzaGlndWFuZ3NjaGVkdWxlLnNoYXJlZC5nZW5lcmF0ZWQucmVzb3VyY2VzLnRyYXlfY2xvc2VfYXBwDQppbXBvcnQgc2hpZ3VhbmdzY2hlZHVsZS5zaGFyZWQuZ2VuZXJhdGVkLnJlc291cmNlcy50cmF5X29wZW5fbWFpbl93aW5kb3cNCmltcG9ydCBrb3RsaW4udGltZS5EdXJhdGlvbi5Db21wYW5pb24ubWlsbGlzZWNvbmRzDQoNCkBDb21wb3NhYmxlDQpmdW4gRGVza3RvcFRyYXkoKSB7DQogICAgdmFsIGxhbmdWZXJzaW9uIGJ5IFBsYXRmb3JtTG9jYWxlTWFuYWdlci5sYW5ndWFnZVZlcnNpb24uY29sbGVjdEFzU3RhdGUoKQ0KICAgIHZhbCBhcHBDb250cm9sbGVyID0ga29pbkluamVjdDxEZXNrdG9wQXBwQ29udHJvbGxlcj4oKQ0KDQogICAgdmFyIGF1dG9MYXVuY2hTdGF0ZSBieSByZW1lbWJlciB7IG11dGFibGVTdGF0ZU9mKEF1dG9MYXVuY2guc3RhdGUoKSkgfQ0KDQogICAgTGF1bmNoZWRFZmZlY3QoVW5pdCkgew0KICAgICAgICB3aGlsZSAodHJ1ZSkgew0KICAgICAgICAgICAgZGVsYXkoMzAwMC5taWxsaXNlY29uZHMpDQogICAgICAgICAgICB2YWwgbmV3U3RhdGUgPSBBdXRvTGF1bmNoLnN0YXRlKCkNCiAgICAgICAgICAgIGlmIChuZXdTdGF0ZSAhPSBhdXRvTGF1bmNoU3RhdGUpIHsNCiAgICAgICAgICAgICAgICBhdXRvTGF1bmNoU3RhdGUgPSBuZXdTdGF0ZQ0KICAgICAgICAgICAgfQ0KICAgICAgICB9DQogICAgfQ0KDQogICAga2V5KGxhbmdWZXJzaW9uKSB7DQogICAgICAgIFRyYXkoDQogICAgICAgICAgICBpY29uID0gcGFpbnRlclJlc291cmNlKFJlcy5kcmF3YWJsZS5pY19sYXVuY2hlciksDQogICAgICAgICAgICB0b29sdGlwID0gc3RyaW5nUmVzb3VyY2UoUmVzLnN0cmluZy5hcHBfbmFtZSksDQogICAgICAgICAgICBwcmltYXJ5QWN0aW9uID0gew0KICAgICAgICAgICAgICAgIGFwcENvbnRyb2xsZXIucmVxdWVzdFNob3dXaW5kb3coKQ0KICAgICAgICAgICAgfQ0KICAgICAgICApIHsNCiAgICAgICAgICAgIEl0ZW0obGFiZWwgPSBzdHJpbmdSZXNvdXJjZShSZXMuc3RyaW5nLnRyYXlfb3Blbl9tYWluX3dpbmRvdykpIHsNCiAgICAgICAgICAgICAgICBhcHBDb250cm9sbGVyLnJlcXVlc3RTaG93V2luZG93KCkNCiAgICAgICAgICAgIH0NCg0KICAgICAgICAgICAgRGl2aWRlcigpDQoNCiAgICAgICAgICAgIC8vIOiHquWQr+WKqOW8gOWFsw0KICAgICAgICAgICAgdmFsIGlzVXNlckxvY2tlZCA9IGF1dG9MYXVuY2hTdGF0ZSA9PSBBdXRvTGF1bmNoU3RhdGUuRElTQUJMRURfQllfVVNFUg0KICAgICAgICAgICAgdmFsIGlzVW5zdXBwb3J0ZWQgPSBhdXRvTGF1bmNoU3RhdGUgPT0gQXV0b0xhdW5jaFN0YXRlLlVOU1VQUE9SVEVEDQoNCiAgICAgICAgICAgIGlmIChpc1VzZXJMb2NrZWQpIHsNCiAgICAgICAgICAgICAgICBJdGVtKGxhYmVsID0gc3RyaW5nUmVzb3VyY2UoUmVzLnN0cmluZy50cmF5X2F1dG9fbGF1bmNoX2Rpc2FibGVkKSkgew0KICAgICAgICAgICAgICAgICAgICBBdXRvTGF1bmNoLm9wZW5TeXN0ZW1TZXR0aW5ncygpDQogICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgfSBlbHNlIHsNCiAgICAgICAgICAgICAgICBDaGVja2FibGVJdGVtKA0KICAgICAgICAgICAgICAgICAgICBsYWJlbCA9IHN0cmluZ1Jlc291cmNlKFJlcy5zdHJpbmcudHJheV9hdXRvX2xhdW5jaCksDQogICAgICAgICAgICAgICAgICAgIGNoZWNrZWQgPSBhdXRvTGF1bmNoU3RhdGUgPT0gQXV0b0xhdW5jaFN0YXRlLkVOQUJMRUQgfHwNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBhdXRvTGF1bmNoU3RhdGUgPT0gQXV0b0xhdW5jaFN0YXRlLkVOQUJMRURfQllfUE9MSUNZLA0KICAgICAgICAgICAgICAgICAgICBpc0VuYWJsZWQgPSAhaXNVbnN1cHBvcnRlZCwNCiAgICAgICAgICAgICAgICAgICAgb25DaGVja2VkQ2hhbmdlID0geyBjaGVja2VkIC0+DQogICAgICAgICAgICAgICAgICAgICAgICBpZiAoY2hlY2tlZCkgew0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIHdoZW4gKEF1dG9MYXVuY2guZW5hYmxlKCkpIHsNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgQXV0b0xhdW5jaFJlc3VsdC5CTE9DS0VEX0JZX1VTRVIgLT4gew0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgQXV0b0xhdW5jaC5vcGVuU3lzdGVtU2V0dGluZ3MoKQ0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGVsc2UgLT4gVW5pdA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICAgICAgICAgIH0gZWxzZSB7DQogICAgICAgICAgICAgICAgICAgICAgICAgICAgQXV0b0xhdW5jaC5kaXNhYmxlKCkNCiAgICAgICAgICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICAgICAgICAgIGF1dG9MYXVuY2hTdGF0ZSA9IEF1dG9MYXVuY2guc3RhdGUoKQ0KICAgICAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgKQ0KICAgICAgICAgICAgfQ0KDQogICAgICAgICAgICBEaXZpZGVyKCkNCg0KICAgICAgICAgICAgSXRlbShsYWJlbCA9IHN0cmluZ1Jlc291cmNlKFJlcy5zdHJpbmcudHJheV9jbG9zZV9hcHApKSB7DQogICAgICAgICAgICAgICAgYXBwQ29udHJvbGxlci5leGl0QXBwKCkNCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KICAgIH0NCn0=
+package com.xingheyuzhuan.shiguangschedule.component
+
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.key
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import com.xingheyuzhuan.shiguangschedule.service.DesktopAppController
+import com.xingheyuzhuan.shiguangschedule.ui.settings.additional.PlatformLocaleManager
+import dev.nucleusframework.autolaunch.AutoLaunch
+import dev.nucleusframework.autolaunch.AutoLaunchResult
+import dev.nucleusframework.autolaunch.AutoLaunchState
+import dev.nucleusframework.composenativetray.tray.api.Tray
+import kotlinx.coroutines.delay
+import org.jetbrains.compose.resources.painterResource
+import org.jetbrains.compose.resources.stringResource
+import org.koin.compose.koinInject
+import shiguangschedule.shared.generated.resources.Res
+import shiguangschedule.shared.generated.resources.app_name
+import shiguangschedule.shared.generated.resources.ic_launcher
+import shiguangschedule.shared.generated.resources.tray_auto_launch
+import shiguangschedule.shared.generated.resources.tray_auto_launch_disabled
+import shiguangschedule.shared.generated.resources.tray_close_app
+import shiguangschedule.shared.generated.resources.tray_open_main_window
+import kotlin.time.Duration.Companion.milliseconds
+
+@Composable
+fun DesktopTray() {
+    val langVersion by PlatformLocaleManager.languageVersion.collectAsState()
+    val appController = koinInject<DesktopAppController>()
+
+    var autoLaunchState by remember { mutableStateOf(AutoLaunch.state()) }
+
+    LaunchedEffect(Unit) {
+        while (true) {
+            delay(3000.milliseconds)
+            val newState = AutoLaunch.state()
+            if (newState != autoLaunchState) {
+                autoLaunchState = newState
+            }
+        }
+    }
+
+    key(langVersion) {
+        Tray(
+            icon = painterResource(Res.drawable.ic_launcher),
+            tooltip = stringResource(Res.string.app_name),
+            primaryAction = {
+                appController.requestShowWindow()
+            }
+        ) {
+            Item(label = stringResource(Res.string.tray_open_main_window)) {
+                appController.requestShowWindow()
+            }
+
+            Divider()
+
+            // 自启动开关
+            val isUserLocked = autoLaunchState == AutoLaunchState.DISABLED_BY_USER
+            val isUnsupported = autoLaunchState == AutoLaunchState.UNSUPPORTED
+
+            if (isUserLocked) {
+                Item(label = stringResource(Res.string.tray_auto_launch_disabled)) {
+                    AutoLaunch.openSystemSettings()
+                }
+            } else {
+                CheckableItem(
+                    label = stringResource(Res.string.tray_auto_launch),
+                    checked = autoLaunchState == AutoLaunchState.ENABLED ||
+                            autoLaunchState == AutoLaunchState.ENABLED_BY_POLICY,
+                    isEnabled = !isUnsupported,
+                    onCheckedChange = { checked ->
+                        if (checked) {
+                            when (AutoLaunch.enable()) {
+                                AutoLaunchResult.BLOCKED_BY_USER -> {
+                                    AutoLaunch.openSystemSettings()
+                                }
+                                else -> Unit
+                            }
+                        } else {
+                            AutoLaunch.disable()
+                        }
+                        autoLaunchState = AutoLaunch.state()
+                    }
+                )
+            }
+
+            Divider()
+
+            Item(label = stringResource(Res.string.tray_close_app)) {
+                appController.exitApp()
+            }
+        }
+    }
+}

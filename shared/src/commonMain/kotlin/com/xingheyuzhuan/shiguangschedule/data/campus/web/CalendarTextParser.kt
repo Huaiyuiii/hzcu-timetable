@@ -1,1 +1,42 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEuY2FtcHVzLndlYg0KDQppbXBvcnQga290bGlueC5kYXRldGltZS5Mb2NhbERhdGUNCg0KLyoqDQogKiDku47moKHljobmiKrlm74gT0NSIOWHuuadpeeahOaWh+Wtl+mHjOaJvuOAjOW8gOWtpuaXpeacn+OAjeOAgg0KICoNCiAqIOagoeWOhumAmuW4uOWGmeOAjOesrOS4gOWtpuacnyA45pyIMzHml6Ug5byA5aeL5LiK6K++44CN77yMT0NSIOWQjuaYr+S4gOWghueijuihjO+8jA0KICog5omA5Lul6L+Z6YeM5pS+5a695Yy56YWN77ya5YWI5om+5ZCrIOW8gOWtpi/kuIror74v56ys5LiA5ZGoL+aKpeWIsCDnmoTooYzvvIzlho3lj5bor6XooYzph4znmoTmnIjml6XjgIINCiAqLw0KaW50ZXJuYWwgb2JqZWN0IENhbGVuZGFyVGV4dFBhcnNlciB7DQoNCiAgICBwcml2YXRlIHZhbCBGVUxMID0gUmVnZXgoIiIiKDIwXGR7Mn0pXHMqWy0v5bm0Ll1ccyooXGR7MSwyfSlccypbLS/mnIguXVxzKihcZHsxLDJ9KSIiIikNCiAgICBwcml2YXRlIHZhbCBTSE9SVCA9IFJlZ2V4KCIiIihcZHsxLDJ9KVxzKuaciFxzKihcZHsxLDJ9KVxzKuaXpSIiIikNCiAgICBwcml2YXRlIHZhbCBLRVlXT1JEUyA9IGxpc3RPZigi5byA5a2mIiwgIuS4iuivviIsICLnrKzkuIDlkagiLCAi56ysMeWRqCIsICLmiqXliLAiLCAi6L+U5qChIiwgIuW8gOivviIpDQoNCiAgICAvKiog6L+U5Zue6K+G5Yir5Yiw55qE5byA5a2m5pel5pyf77yI5Y+W5pyA5pep55qE5LiA5Liq77yJ77yM5aSx6LSl6L+U5ZueIG51bGzjgIIgKi8NCiAgICBmdW4gcGFyc2UodGV4dDogU3RyaW5nLCBkZWZhdWx0WWVhcjogSW50KTogTG9jYWxEYXRlPyB7DQogICAgICAgIGlmICh0ZXh0LmlzQmxhbmsoKSkgcmV0dXJuIG51bGwNCiAgICAgICAgdmFsIGNhbmRpZGF0ZXMgPSBtdXRhYmxlTGlzdE9mPExvY2FsRGF0ZT4oKQ0KDQogICAgICAgIHRleHQuc3BsaXQoJ1xuJywgJ1xyJykuZm9yRWFjaCB7IHJhdyAtPg0KICAgICAgICAgICAgdmFsIGxpbmUgPSByYXcudHJpbSgpDQogICAgICAgICAgICBpZiAobGluZS5sZW5ndGggPCAzKSByZXR1cm5AZm9yRWFjaA0KICAgICAgICAgICAgaWYgKEtFWVdPUkRTLm5vbmUgeyBsaW5lLmNvbnRhaW5zKGl0KSB9KSByZXR1cm5AZm9yRWFjaA0KDQogICAgICAgICAgICBGVUxMLmZpbmQobGluZSk/LmxldCB7IG0gLT4NCiAgICAgICAgICAgICAgICBydW5DYXRjaGluZyB7DQogICAgICAgICAgICAgICAgICAgIExvY2FsRGF0ZShtLmdyb3VwVmFsdWVzWzFdLnRvSW50KCksIG0uZ3JvdXBWYWx1ZXNbMl0udG9JbnQoKSwgbS5ncm91cFZhbHVlc1szXS50b0ludCgpKQ0KICAgICAgICAgICAgICAgIH0uZ2V0T3JOdWxsKCk/LmxldCB7IGNhbmRpZGF0ZXMgKz0gaXQgfQ0KICAgICAgICAgICAgICAgIHJldHVybkBmb3JFYWNoDQogICAgICAgICAgICB9DQogICAgICAgICAgICBTSE9SVC5maW5kKGxpbmUpPy5sZXQgeyBtIC0+DQogICAgICAgICAgICAgICAgcnVuQ2F0Y2hpbmcgew0KICAgICAgICAgICAgICAgICAgICBMb2NhbERhdGUoZGVmYXVsdFllYXIsIG0uZ3JvdXBWYWx1ZXNbMV0udG9JbnQoKSwgbS5ncm91cFZhbHVlc1syXS50b0ludCgpKQ0KICAgICAgICAgICAgICAgIH0uZ2V0T3JOdWxsKCk/LmxldCB7IGNhbmRpZGF0ZXMgKz0gaXQgfQ0KICAgICAgICAgICAgfQ0KICAgICAgICB9DQoNCiAgICAgICAgcmV0dXJuIGNhbmRpZGF0ZXMubWluT3JOdWxsKCkNCiAgICB9DQp9DQo=
+package com.xingheyuzhuan.shiguangschedule.data.campus.web
+
+import kotlinx.datetime.LocalDate
+
+/**
+ * 从校历截图 OCR 出来的文字里找「开学日期」。
+ *
+ * 校历通常写「第一学期 8月31日 开始上课」，OCR 后是一堆碎行，
+ * 所以这里放宽匹配：先找含 开学/上课/第一周/报到 的行，再取该行里的月日。
+ */
+internal object CalendarTextParser {
+
+    private val FULL = Regex("""(20\d{2})\s*[-/年.]\s*(\d{1,2})\s*[-/月.]\s*(\d{1,2})""")
+    private val SHORT = Regex("""(\d{1,2})\s*月\s*(\d{1,2})\s*日""")
+    private val KEYWORDS = listOf("开学", "上课", "第一周", "第1周", "报到", "返校", "开课")
+
+    /** 返回识别到的开学日期（取最早的一个），失败返回 null。 */
+    fun parse(text: String, defaultYear: Int): LocalDate? {
+        if (text.isBlank()) return null
+        val candidates = mutableListOf<LocalDate>()
+
+        text.split('\n', '\r').forEach { raw ->
+            val line = raw.trim()
+            if (line.length < 3) return@forEach
+            if (KEYWORDS.none { line.contains(it) }) return@forEach
+
+            FULL.find(line)?.let { m ->
+                runCatching {
+                    LocalDate(m.groupValues[1].toInt(), m.groupValues[2].toInt(), m.groupValues[3].toInt())
+                }.getOrNull()?.let { candidates += it }
+                return@forEach
+            }
+            SHORT.find(line)?.let { m ->
+                runCatching {
+                    LocalDate(defaultYear, m.groupValues[1].toInt(), m.groupValues[2].toInt())
+                }.getOrNull()?.let { candidates += it }
+            }
+        }
+
+        return candidates.minOrNull()
+    }
+}

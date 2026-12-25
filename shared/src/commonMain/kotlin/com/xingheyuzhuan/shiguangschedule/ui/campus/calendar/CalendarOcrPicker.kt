@@ -1,1 +1,11 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLmNhbXB1cy5jYWxlbmRhcg0KDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUNCg0KLyoqDQogKiDpgInkuIDlvKDmoKHljoblm77niYflubblgZrkuK3mlocgT0NS77yM5Zue6LCD6K+G5Yir5Ye655qE57qv5paH5pys44CCDQogKg0KICog5Zue6LCD5Y+C5pWw5Li6IG51bGwg6KGo56S655So5oi35Y+W5raI5oiW6K+G5Yir5aSx6LSl44CCDQogKi8NCkBDb21wb3NhYmxlDQppbnRlcm5hbCBleHBlY3QgZnVuIHJlbWVtYmVyQ2FsZW5kYXJPY3JQaWNrZXIob25UZXh0OiAoU3RyaW5nPykgLT4gVW5pdCk6ICgoKSAtPiBVbml0KT8NCg==
+package com.xingheyuzhuan.shiguangschedule.ui.campus.calendar
+
+import androidx.compose.runtime.Composable
+
+/**
+ * 选一张校历图片并做中文 OCR，回调识别出的纯文本。
+ *
+ * 回调参数为 null 表示用户取消或识别失败。
+ */
+@Composable
+internal expect fun rememberCalendarOcrPicker(onText: (String?) -> Unit): (() -> Unit)?

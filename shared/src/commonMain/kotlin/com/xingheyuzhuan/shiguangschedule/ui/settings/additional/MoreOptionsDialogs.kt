@@ -1,1 +1,213 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLnNldHRpbmdzLmFkZGl0aW9uYWwNCg0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5jbGlja2FibGUNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkNvbHVtbg0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuUm93DQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5TcGFjZXINCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LmZpbGxNYXhXaWR0aA0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuaGVpZ2h0SW4NCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LnNpemUNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LndpZHRoDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLnJlbWVtYmVyU2Nyb2xsU3RhdGUNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24udmVydGljYWxTY3JvbGwNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5BbGVydERpYWxvZw0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLkJ1dHRvbg0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLkNpcmN1bGFyUHJvZ3Jlc3NJbmRpY2F0b3INCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5MaXN0SXRlbQ0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLkxpc3RJdGVtRGVmYXVsdHMNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5NYXRlcmlhbFRoZW1lDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuUmFkaW9CdXR0b24NCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5UZXh0DQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuVGV4dEJ1dHRvbg0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5Db21wb3NhYmxlDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLmdldFZhbHVlDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLm11dGFibGVTdGF0ZU9mDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnJlbWVtYmVyDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnNldFZhbHVlDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5BbGlnbm1lbnQNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLk1vZGlmaWVyDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5ncmFwaGljcy5Db2xvcg0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5kcA0KaW1wb3J0IGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUuZGF0YS5tb2RlbC5TdGFydFNjcmVlbg0KaW1wb3J0IGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUudG9vbC5VcGRhdGVQbGF0Zm9ybQ0KaW1wb3J0IGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUudG9vbC5VcGRhdGVTdGF0dXMNCmltcG9ydCBvcmcuamV0YnJhaW5zLmNvbXBvc2UucmVzb3VyY2VzLnN0cmluZ1Jlc291cmNlDQppbXBvcnQgc2hpZ3VhbmdzY2hlZHVsZS5zaGFyZWQuZ2VuZXJhdGVkLnJlc291cmNlcy5SZXMNCmltcG9ydCBzaGlndWFuZ3NjaGVkdWxlLnNoYXJlZC5nZW5lcmF0ZWQucmVzb3VyY2VzLmFjdGlvbl9jYW5jZWwNCmltcG9ydCBzaGlndWFuZ3NjaGVkdWxlLnNoYXJlZC5nZW5lcmF0ZWQucmVzb3VyY2VzLmFjdGlvbl9jb25maXJtDQppbXBvcnQgc2hpZ3VhbmdzY2hlZHVsZS5zaGFyZWQuZ2VuZXJhdGVkLnJlc291cmNlcy5idG5fZG93bmxvYWRfdXBkYXRlDQppbXBvcnQgc2hpZ3VhbmdzY2hlZHVsZS5zaGFyZWQuZ2VuZXJhdGVkLnJlc291cmNlcy5kaWFsb2dfY2hlY2tpbmdfdXBkYXRlDQppbXBvcnQgc2hpZ3VhbmdzY2hlZHVsZS5zaGFyZWQuZ2VuZXJhdGVkLnJlc291cmNlcy5kaWFsb2dfY3VycmVudF92ZXJzaW9uX2xhdGVzdA0KaW1wb3J0IHNoaWd1YW5nc2NoZWR1bGUuc2hhcmVkLmdlbmVyYXRlZC5yZXNvdXJjZXMuZGlhbG9nX25ld192ZXJzaW9uX2ZvdW5kDQppbXBvcnQgc2hpZ3VhbmdzY2hlZHVsZS5zaGFyZWQuZ2VuZXJhdGVkLnJlc291cmNlcy5kaWFsb2dfc2VsZWN0X3N0YXJ0X3NjcmVlbg0KaW1wb3J0IHNoaWd1YW5nc2NoZWR1bGUuc2hhcmVkLmdlbmVyYXRlZC5yZXNvdXJjZXMuZGlhbG9nX3NlbGVjdF91cGRhdGVfY2hhbm5lbA0KaW1wb3J0IHNoaWd1YW5nc2NoZWR1bGUuc2hhcmVkLmdlbmVyYXRlZC5yZXNvdXJjZXMuZGlhbG9nX3VwZGF0ZV9jaGVja19mYWlsZWQNCmltcG9ydCBzaGlndWFuZ3NjaGVkdWxlLnNoYXJlZC5nZW5lcmF0ZWQucmVzb3VyY2VzLmxhYmVsX2Vycm9yX21lc3NhZ2UNCmltcG9ydCBzaGlndWFuZ3NjaGVkdWxlLnNoYXJlZC5nZW5lcmF0ZWQucmVzb3VyY2VzLmxhYmVsX3ZlcnNpb25fcHJlZml4DQppbXBvcnQgc2hpZ3VhbmdzY2hlZHVsZS5zaGFyZWQuZ2VuZXJhdGVkLnJlc291cmNlcy50aXBfcGxlYXNlX3dhaXQNCg0KLyoqDQogKiDlkK/liqjpobXpnaLpgInmi6nlvLnnqpcNCiAqLw0KQENvbXBvc2FibGUNCmZ1biBTdGFydFNjcmVlblNlbGVjdGlvbkRpYWxvZygNCiAgICBzaG93RGlhbG9nOiBCb29sZWFuLA0KICAgIGN1cnJlbnRTZWxlY3RlZDogU3RhcnRTY3JlZW4sDQogICAgb25EaXNtaXNzOiAoKSAtPiBVbml0LA0KICAgIG9uQ29uZmlybTogKFN0YXJ0U2NyZWVuKSAtPiBVbml0DQopIHsNCiAgICBpZiAoIXNob3dEaWFsb2cpIHJldHVybg0KDQogICAgQWxlcnREaWFsb2coDQogICAgICAgIG9uRGlzbWlzc1JlcXVlc3QgPSBvbkRpc21pc3MsDQogICAgICAgIHRpdGxlID0geyBUZXh0KHN0cmluZ1Jlc291cmNlKFJlcy5zdHJpbmcuZGlhbG9nX3NlbGVjdF9zdGFydF9zY3JlZW4pKSB9LA0KICAgICAgICB0ZXh0ID0gew0KICAgICAgICAgICAgQ29sdW1uKG1vZGlmaWVyID0gTW9kaWZpZXIuZmlsbE1heFdpZHRoKCkpIHsNCiAgICAgICAgICAgICAgICBTdGFydFNjcmVlbi5lbnRyaWVzLmZvckVhY2ggeyBzY3JlZW4gLT4NCiAgICAgICAgICAgICAgICAgICAgTGlzdEl0ZW0oDQogICAgICAgICAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgLmZpbGxNYXhXaWR0aCgpDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgLmNsaWNrYWJsZSB7IG9uQ29uZmlybShzY3JlZW4pIH0sDQogICAgICAgICAgICAgICAgICAgICAgICBoZWFkbGluZUNvbnRlbnQgPSB7IFRleHQoc3RyaW5nUmVzb3VyY2Uoc2NyZWVuLmxhYmVsUmVzKSkgfSwNCiAgICAgICAgICAgICAgICAgICAgICAgIGNvbG9ycyA9IExpc3RJdGVtRGVmYXVsdHMuY29sb3JzKGNvbnRhaW5lckNvbG9yID0gQ29sb3IuVHJhbnNwYXJlbnQpLA0KICAgICAgICAgICAgICAgICAgICAgICAgbGVhZGluZ0NvbnRlbnQgPSB7DQogICAgICAgICAgICAgICAgICAgICAgICAgICAgUmFkaW9CdXR0b24oDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHNlbGVjdGVkID0gc2NyZWVuID09IGN1cnJlbnRTZWxlY3RlZCwNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgb25DbGljayA9IHsgb25Db25maXJtKHNjcmVlbikgfQ0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICkNCiAgICAgICAgICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICAgICAgKQ0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgIH0NCiAgICAgICAgfSwNCiAgICAgICAgY29uZmlybUJ1dHRvbiA9IHsNCiAgICAgICAgICAgIFRleHRCdXR0b24ob25DbGljayA9IG9uRGlzbWlzcykgew0KICAgICAgICAgICAgICAgIFRleHQoc3RyaW5nUmVzb3VyY2UoUmVzLnN0cmluZy5hY3Rpb25fY2FuY2VsKSkNCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KICAgICkNCn0NCg0KLyoqDQogKiDmm7TmlrDmuKDpgZPpgInmi6nlvLnnqpcNCiAqLw0KQENvbXBvc2FibGUNCmZ1biBDaGFubmVsU2VsZWN0aW9uRGlhbG9nKA0KICAgIHNob3dEaWFsb2c6IEJvb2xlYW4sDQogICAgY3VycmVudFNlbGVjdGVkOiBVcGRhdGVQbGF0Zm9ybSwNCiAgICBvbkRpc21pc3M6ICgpIC0+IFVuaXQsDQogICAgb25Db25maXJtOiAoVXBkYXRlUGxhdGZvcm0pIC0+IFVuaXQNCikgew0KICAgIGlmICghc2hvd0RpYWxvZykgcmV0dXJuDQoNCiAgICB2YXIgc2VsZWN0ZWRQbGF0Zm9ybSBieSByZW1lbWJlcihjdXJyZW50U2VsZWN0ZWQpIHsgbXV0YWJsZVN0YXRlT2YoY3VycmVudFNlbGVjdGVkKSB9DQoNCiAgICBBbGVydERpYWxvZygNCiAgICAgICAgb25EaXNtaXNzUmVxdWVzdCA9IG9uRGlzbWlzcywNCiAgICAgICAgdGl0bGUgPSB7IFRleHQoc3RyaW5nUmVzb3VyY2UoUmVzLnN0cmluZy5kaWFsb2dfc2VsZWN0X3VwZGF0ZV9jaGFubmVsKSkgfSwNCiAgICAgICAgdGV4dCA9IHsNCiAgICAgICAgICAgIENvbHVtbihtb2RpZmllciA9IE1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpKSB7DQogICAgICAgICAgICAgICAgVXBkYXRlUGxhdGZvcm0uZW50cmllcy5mb3JFYWNoIHsgcGxhdGZvcm0gLT4NCiAgICAgICAgICAgICAgICAgICAgTGlzdEl0ZW0oDQogICAgICAgICAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgLmZpbGxNYXhXaWR0aCgpDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgLmNsaWNrYWJsZSB7IHNlbGVjdGVkUGxhdGZvcm0gPSBwbGF0Zm9ybSB9LA0KICAgICAgICAgICAgICAgICAgICAgICAgaGVhZGxpbmVDb250ZW50ID0geyBUZXh0KHRleHQgPSBwbGF0Zm9ybS50aXRsZSkgfSwNCiAgICAgICAgICAgICAgICAgICAgICAgIGNvbG9ycyA9IExpc3RJdGVtRGVmYXVsdHMuY29sb3JzKGNvbnRhaW5lckNvbG9yID0gQ29sb3IuVHJhbnNwYXJlbnQpLA0KICAgICAgICAgICAgICAgICAgICAgICAgbGVhZGluZ0NvbnRlbnQgPSB7DQogICAgICAgICAgICAgICAgICAgICAgICAgICAgUmFkaW9CdXR0b24oDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHNlbGVjdGVkID0gcGxhdGZvcm0gPT0gc2VsZWN0ZWRQbGF0Zm9ybSwNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgb25DbGljayA9IHsgc2VsZWN0ZWRQbGF0Zm9ybSA9IHBsYXRmb3JtIH0NCiAgICAgICAgICAgICAgICAgICAgICAgICAgICApDQogICAgICAgICAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgICAgICkNCiAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICB9DQogICAgICAgIH0sDQogICAgICAgIGNvbmZpcm1CdXR0b24gPSB7DQogICAgICAgICAgICBCdXR0b24ob25DbGljayA9IHsgb25Db25maXJtKHNlbGVjdGVkUGxhdGZvcm0pIH0pIHsNCiAgICAgICAgICAgICAgICBUZXh0KHN0cmluZ1Jlc291cmNlKFJlcy5zdHJpbmcuYWN0aW9uX2NvbmZpcm0pKQ0KICAgICAgICAgICAgfQ0KICAgICAgICB9LA0KICAgICAgICBkaXNtaXNzQnV0dG9uID0gew0KICAgICAgICAgICAgVGV4dEJ1dHRvbihvbkNsaWNrID0gb25EaXNtaXNzKSB7DQogICAgICAgICAgICAgICAgVGV4dChzdHJpbmdSZXNvdXJjZShSZXMuc3RyaW5nLmFjdGlvbl9jYW5jZWwpKQ0KICAgICAgICAgICAgfQ0KICAgICAgICB9DQogICAgKQ0KfQ0KDQovKioNCiAqIOabtOaWsOajgOafpee7k+aenOW8ueeqlw0KICovDQpAQ29tcG9zYWJsZQ0KZnVuIFVwZGF0ZVJlc3VsdERpYWxvZygNCiAgICBzaG93RGlhbG9nOiBCb29sZWFuLA0KICAgIHVwZGF0ZVN0YXR1czogVXBkYXRlU3RhdHVzLA0KICAgIG9uRGlzbWlzczogKCkgLT4gVW5pdCwNCiAgICBvbkRvd25sb2FkQ2xpY2s6IChTdHJpbmcpIC0+IFVuaXQNCikgew0KICAgIGlmICghc2hvd0RpYWxvZyB8fCB1cGRhdGVTdGF0dXMgaXMgVXBkYXRlU3RhdHVzLklkbGUgfHwgdXBkYXRlU3RhdHVzIGlzIFVwZGF0ZVN0YXR1cy5Ob3RTdXBwb3J0ZWQpIHJldHVybg0KDQogICAgaWYgKHVwZGF0ZVN0YXR1cyBpcyBVcGRhdGVTdGF0dXMuQ2hlY2tpbmcpIHsNCiAgICAgICAgQWxlcnREaWFsb2coDQogICAgICAgICAgICBvbkRpc21pc3NSZXF1ZXN0ID0geyB9LA0KICAgICAgICAgICAgdGl0bGUgPSB7IFRleHQoc3RyaW5nUmVzb3VyY2UoUmVzLnN0cmluZy5kaWFsb2dfY2hlY2tpbmdfdXBkYXRlKSkgfSwNCiAgICAgICAgICAgIHRleHQgPSB7DQogICAgICAgICAgICAgICAgUm93KHZlcnRpY2FsQWxpZ25tZW50ID0gQWxpZ25tZW50LkNlbnRlclZlcnRpY2FsbHkpIHsNCiAgICAgICAgICAgICAgICAgICAgQ2lyY3VsYXJQcm9ncmVzc0luZGljYXRvcihtb2RpZmllciA9IE1vZGlmaWVyLnNpemUoMjQuZHApLCBzdHJva2VXaWR0aCA9IDIuZHApDQogICAgICAgICAgICAgICAgICAgIFNwYWNlcihNb2RpZmllci53aWR0aCgxNi5kcCkpDQogICAgICAgICAgICAgICAgICAgIFRleHQoc3RyaW5nUmVzb3VyY2UoUmVzLnN0cmluZy50aXBfcGxlYXNlX3dhaXQpKQ0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgIH0sDQogICAgICAgICAgICBjb25maXJtQnV0dG9uID0ge30NCiAgICAgICAgKQ0KICAgICAgICByZXR1cm4NCiAgICB9DQoNCiAgICB2YWwgKHRpdGxlLCB0ZXh0LCBjb25maXJtQnRuKSA9IHdoZW4gKHVwZGF0ZVN0YXR1cykgew0KICAgICAgICBpcyBVcGRhdGVTdGF0dXMuRm91bmQgLT4gVHJpcGxlKA0KICAgICAgICAgICAgc3RyaW5nUmVzb3VyY2UoUmVzLnN0cmluZy5kaWFsb2dfbmV3X3ZlcnNpb25fZm91bmQsIHVwZGF0ZVN0YXR1cy52ZXJzaW9uTmFtZSksDQogICAgICAgICAgICB1cGRhdGVTdGF0dXMuY2hhbmdlbG9nLA0KICAgICAgICAgICAgQENvbXBvc2FibGUgew0KICAgICAgICAgICAgICAgIEJ1dHRvbihvbkNsaWNrID0geyBvbkRvd25sb2FkQ2xpY2sodXBkYXRlU3RhdHVzLnRhcmdldFVybCkgfSkgew0KICAgICAgICAgICAgICAgICAgICBUZXh0KHN0cmluZ1Jlc291cmNlKFJlcy5zdHJpbmcuYnRuX2Rvd25sb2FkX3VwZGF0ZSkpDQogICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgfQ0KICAgICAgICApDQogICAgICAgIGlzIFVwZGF0ZVN0YXR1cy5MYXRlc3QgLT4gVHJpcGxlKA0KICAgICAgICAgICAgc3RyaW5nUmVzb3VyY2UoUmVzLnN0cmluZy5kaWFsb2dfY3VycmVudF92ZXJzaW9uX2xhdGVzdCksDQogICAgICAgICAgICBzdHJpbmdSZXNvdXJjZShSZXMuc3RyaW5nLmxhYmVsX3ZlcnNpb25fcHJlZml4LCB1cGRhdGVTdGF0dXMuY3VycmVudFZlcnNpb24pLA0KICAgICAgICAgICAgbnVsbA0KICAgICAgICApDQogICAgICAgIGlzIFVwZGF0ZVN0YXR1cy5FcnJvciAtPiBUcmlwbGUoDQogICAgICAgICAgICBzdHJpbmdSZXNvdXJjZShSZXMuc3RyaW5nLmRpYWxvZ191cGRhdGVfY2hlY2tfZmFpbGVkKSwNCiAgICAgICAgICAgIHN0cmluZ1Jlc291cmNlKFJlcy5zdHJpbmcubGFiZWxfZXJyb3JfbWVzc2FnZSwgdXBkYXRlU3RhdHVzLm1lc3NhZ2UpLA0KICAgICAgICAgICAgbnVsbA0KICAgICAgICApDQogICAgfQ0KDQogICAgQWxlcnREaWFsb2coDQogICAgICAgIG9uRGlzbWlzc1JlcXVlc3QgPSBvbkRpc21pc3MsDQogICAgICAgIHRpdGxlID0geyBUZXh0KHRpdGxlKSB9LA0KICAgICAgICB0ZXh0ID0gew0KICAgICAgICAgICAgQ29sdW1uKA0KICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXINCiAgICAgICAgICAgICAgICAgICAgLmZpbGxNYXhXaWR0aCgpDQogICAgICAgICAgICAgICAgICAgIC5oZWlnaHRJbihtYXggPSAzNTAuZHApDQogICAgICAgICAgICAgICAgICAgIC52ZXJ0aWNhbFNjcm9sbChyZW1lbWJlclNjcm9sbFN0YXRlKCkpDQogICAgICAgICAgICApIHsNCiAgICAgICAgICAgICAgICBUZXh0KA0KICAgICAgICAgICAgICAgICAgICB0ZXh0ID0gdGV4dCwNCiAgICAgICAgICAgICAgICAgICAgc3R5bGUgPSBNYXRlcmlhbFRoZW1lLnR5cG9ncmFwaHkuYm9keU1lZGl1bQ0KICAgICAgICAgICAgICAgICkNCiAgICAgICAgICAgIH0NCiAgICAgICAgfSwNCiAgICAgICAgY29uZmlybUJ1dHRvbiA9IHsgY29uZmlybUJ0bj8uaW52b2tlKCkgfSwNCiAgICAgICAgZGlzbWlzc0J1dHRvbiA9IHsNCiAgICAgICAgICAgIFRleHRCdXR0b24ob25DbGljayA9IG9uRGlzbWlzcykgew0KICAgICAgICAgICAgICAgIFRleHQoc3RyaW5nUmVzb3VyY2UoaWYgKHVwZGF0ZVN0YXR1cyBpcyBVcGRhdGVTdGF0dXMuRm91bmQpIFJlcy5zdHJpbmcuYWN0aW9uX2NhbmNlbCBlbHNlIFJlcy5zdHJpbmcuYWN0aW9uX2NvbmZpcm0pKQ0KICAgICAgICAgICAgfQ0KICAgICAgICB9DQogICAgKQ0KfQ==
+package com.xingheyuzhuan.shiguangschedule.ui.settings.additional
+
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.Button
+import androidx.compose.material3.CircularProgressIndicator
+import androidx.compose.material3.ListItem
+import androidx.compose.material3.ListItemDefaults
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.RadioButton
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.unit.dp
+import com.xingheyuzhuan.shiguangschedule.data.model.StartScreen
+import com.xingheyuzhuan.shiguangschedule.tool.UpdatePlatform
+import com.xingheyuzhuan.shiguangschedule.tool.UpdateStatus
+import org.jetbrains.compose.resources.stringResource
+import shiguangschedule.shared.generated.resources.Res
+import shiguangschedule.shared.generated.resources.action_cancel
+import shiguangschedule.shared.generated.resources.action_confirm
+import shiguangschedule.shared.generated.resources.btn_download_update
+import shiguangschedule.shared.generated.resources.dialog_checking_update
+import shiguangschedule.shared.generated.resources.dialog_current_version_latest
+import shiguangschedule.shared.generated.resources.dialog_new_version_found
+import shiguangschedule.shared.generated.resources.dialog_select_start_screen
+import shiguangschedule.shared.generated.resources.dialog_select_update_channel
+import shiguangschedule.shared.generated.resources.dialog_update_check_failed
+import shiguangschedule.shared.generated.resources.label_error_message
+import shiguangschedule.shared.generated.resources.label_version_prefix
+import shiguangschedule.shared.generated.resources.tip_please_wait
+
+/**
+ * 启动页面选择弹窗
+ */
+@Composable
+fun StartScreenSelectionDialog(
+    showDialog: Boolean,
+    currentSelected: StartScreen,
+    onDismiss: () -> Unit,
+    onConfirm: (StartScreen) -> Unit
+) {
+    if (!showDialog) return
+
+    AlertDialog(
+        onDismissRequest = onDismiss,
+        title = { Text(stringResource(Res.string.dialog_select_start_screen)) },
+        text = {
+            Column(modifier = Modifier.fillMaxWidth()) {
+                StartScreen.entries.forEach { screen ->
+                    ListItem(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .clickable { onConfirm(screen) },
+                        headlineContent = { Text(stringResource(screen.labelRes)) },
+                        colors = ListItemDefaults.colors(containerColor = Color.Transparent),
+                        leadingContent = {
+                            RadioButton(
+                                selected = screen == currentSelected,
+                                onClick = { onConfirm(screen) }
+                            )
+                        }
+                    )
+                }
+            }
+        },
+        confirmButton = {
+            TextButton(onClick = onDismiss) {
+                Text(stringResource(Res.string.action_cancel))
+            }
+        }
+    )
+}
+
+/**
+ * 更新渠道选择弹窗
+ */
+@Composable
+fun ChannelSelectionDialog(
+    showDialog: Boolean,
+    currentSelected: UpdatePlatform,
+    onDismiss: () -> Unit,
+    onConfirm: (UpdatePlatform) -> Unit
+) {
+    if (!showDialog) return
+
+    var selectedPlatform by remember(currentSelected) { mutableStateOf(currentSelected) }
+
+    AlertDialog(
+        onDismissRequest = onDismiss,
+        title = { Text(stringResource(Res.string.dialog_select_update_channel)) },
+        text = {
+            Column(modifier = Modifier.fillMaxWidth()) {
+                UpdatePlatform.entries.forEach { platform ->
+                    ListItem(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .clickable { selectedPlatform = platform },
+                        headlineContent = { Text(text = platform.title) },
+                        colors = ListItemDefaults.colors(containerColor = Color.Transparent),
+                        leadingContent = {
+                            RadioButton(
+                                selected = platform == selectedPlatform,
+                                onClick = { selectedPlatform = platform }
+                            )
+                        }
+                    )
+                }
+            }
+        },
+        confirmButton = {
+            Button(onClick = { onConfirm(selectedPlatform) }) {
+                Text(stringResource(Res.string.action_confirm))
+            }
+        },
+        dismissButton = {
+            TextButton(onClick = onDismiss) {
+                Text(stringResource(Res.string.action_cancel))
+            }
+        }
+    )
+}
+
+/**
+ * 更新检查结果弹窗
+ */
+@Composable
+fun UpdateResultDialog(
+    showDialog: Boolean,
+    updateStatus: UpdateStatus,
+    onDismiss: () -> Unit,
+    onDownloadClick: (String) -> Unit
+) {
+    if (!showDialog || updateStatus is UpdateStatus.Idle || updateStatus is UpdateStatus.NotSupported) return
+
+    if (updateStatus is UpdateStatus.Checking) {
+        AlertDialog(
+            onDismissRequest = { },
+            title = { Text(stringResource(Res.string.dialog_checking_update)) },
+            text = {
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    CircularProgressIndicator(modifier = Modifier.size(24.dp), strokeWidth = 2.dp)
+                    Spacer(Modifier.width(16.dp))
+                    Text(stringResource(Res.string.tip_please_wait))
+                }
+            },
+            confirmButton = {}
+        )
+        return
+    }
+
+    val (title, text, confirmBtn) = when (updateStatus) {
+        is UpdateStatus.Found -> Triple(
+            stringResource(Res.string.dialog_new_version_found, updateStatus.versionName),
+            updateStatus.changelog,
+            @Composable {
+                Button(onClick = { onDownloadClick(updateStatus.targetUrl) }) {
+                    Text(stringResource(Res.string.btn_download_update))
+                }
+            }
+        )
+        is UpdateStatus.Latest -> Triple(
+            stringResource(Res.string.dialog_current_version_latest),
+            stringResource(Res.string.label_version_prefix, updateStatus.currentVersion),
+            null
+        )
+        is UpdateStatus.Error -> Triple(
+            stringResource(Res.string.dialog_update_check_failed),
+            stringResource(Res.string.label_error_message, updateStatus.message),
+            null
+        )
+    }
+
+    AlertDialog(
+        onDismissRequest = onDismiss,
+        title = { Text(title) },
+        text = {
+            Column(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .heightIn(max = 350.dp)
+                    .verticalScroll(rememberScrollState())
+            ) {
+                Text(
+                    text = text,
+                    style = MaterialTheme.typography.bodyMedium
+                )
+            }
+        },
+        confirmButton = { confirmBtn?.invoke() },
+        dismissButton = {
+            TextButton(onClick = onDismiss) {
+                Text(stringResource(if (updateStatus is UpdateStatus.Found) Res.string.action_cancel else Res.string.action_confirm))
+            }
+        }
+    )
+}

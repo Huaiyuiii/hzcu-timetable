@@ -1,1 +1,23 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEubW9kZWwNCg0KaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5TZXJpYWxOYW1lDQppbXBvcnQga290bGlueC5zZXJpYWxpemF0aW9uLlNlcmlhbGl6YWJsZQ0KDQpAU2VyaWFsaXphYmxlDQpkYXRhIGNsYXNzIFJlcG9zaXRvcnlJbmZvKA0KICAgIHZhbCBuYW1lOiBTdHJpbmcsIC8v55So5LqO5Yy56YWNIEpTT04g55qEICJuYW1lIiDplK4NCiAgICBAU2VyaWFsTmFtZSgidHlwZSIpDQogICAgdmFsIHJlcG9UeXBlOiBSZXBvVHlwZSwNCiAgICB2YWwgdXJsOiBTdHJpbmcsDQogICAgdmFsIGJyYW5jaDogU3RyaW5nLA0KICAgIHZhbCBlZGl0YWJsZTogQm9vbGVhbiwgLy8g55So5LqO5Yy56YWNIEpTT04g55qEICJlZGl0YWJsZSIg6ZSuDQogICAgdmFsIGNyZWRlbnRpYWxzOiBNYXA8U3RyaW5nLCBTdHJpbmc+PyA9IG51bGwgLy8g5Y+v6YCJ77yM55So5LqO56eB5pyJ5LuT5bqTDQopDQoNCkBTZXJpYWxpemFibGUNCmVudW0gY2xhc3MgUmVwb1R5cGUgew0KICAgIE9GRklDSUFMLA0KICAgIFBVQkxJQ19GT1JLLA0KICAgIFBSSVZBVEVfUkVQTywNCiAgICBDVVNUT00NCn0=
+package com.xingheyuzhuan.shiguangschedule.data.model
+
+import kotlinx.serialization.SerialName
+import kotlinx.serialization.Serializable
+
+@Serializable
+data class RepositoryInfo(
+    val name: String, //用于匹配 JSON 的 "name" 键
+    @SerialName("type")
+    val repoType: RepoType,
+    val url: String,
+    val branch: String,
+    val editable: Boolean, // 用于匹配 JSON 的 "editable" 键
+    val credentials: Map<String, String>? = null // 可选，用于私有仓库
+)
+
+@Serializable
+enum class RepoType {
+    OFFICIAL,
+    PUBLIC_FORK,
+    PRIVATE_REPO,
+    CUSTOM
+}

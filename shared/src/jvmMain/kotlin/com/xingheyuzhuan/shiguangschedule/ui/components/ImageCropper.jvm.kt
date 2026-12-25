@@ -1,1 +1,27 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLmNvbXBvbmVudHMNCg0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ3JhcGhpY3MuSW1hZ2VCaXRtYXANCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdyYXBoaWNzLmFzU2tpYUJpdG1hcA0KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5EaXNwYXRjaGVycw0KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy53aXRoQ29udGV4dA0KaW1wb3J0IG9yZy5qZXRicmFpbnMuc2tpYS5FbmNvZGVkSW1hZ2VGb3JtYXQNCmltcG9ydCBvcmcuamV0YnJhaW5zLnNraWEuSW1hZ2UNCg0KLyoqDQogKiBKVk0gLyBEZXNrdG9wIOW5s+WPsOWunueOsO+8muS4jei/m+ihjCBVSSDoo4HliIfvvIznm7TmjqXlsIbljp/lm77nvJbnoIHlr7zlh7rkuLogSlBFRyBCeXRlQXJyYXkg5a2X6IqC5rWBDQogKi8NCmFjdHVhbCBzdXNwZW5kIGZ1biBjcm9wSW1hZ2VCaXRtYXBOYXRpdmUoDQogICAgc291cmNlOiBJbWFnZUJpdG1hcCwNCiAgICBzcmNMZWZ0OiBJbnQsDQogICAgc3JjVG9wOiBJbnQsDQogICAgY3JvcFdpZHRoOiBJbnQsDQogICAgY3JvcEhlaWdodDogSW50DQopOiBCeXRlQXJyYXkgPSB3aXRoQ29udGV4dChEaXNwYXRjaGVycy5JTykgew0KICAgIHZhbCBza2lhQml0bWFwID0gc291cmNlLmFzU2tpYUJpdG1hcCgpDQoNCiAgICAvLyDnm7TmjqXnlKjljp/lm77liJvlu7ogSW1hZ2XvvIzkuI3lgZrku7vkvZXlnZDmoIfmj5Dlj5YNCiAgICB2YWwgaW1hZ2UgPSBJbWFnZS5tYWtlRnJvbUJpdG1hcChza2lhQml0bWFwKQ0KICAgIHZhbCBkYXRhID0gaW1hZ2UuZW5jb2RlVG9EYXRhKEVuY29kZWRJbWFnZUZvcm1hdC5KUEVHLCA5MCkNCg0KICAgIGRhdGE/LmJ5dGVzID86IHRocm93IElsbGVnYWxTdGF0ZUV4Y2VwdGlvbigiRGVza3RvcCBpbWFnZSBlbmNvZGluZyBmYWlsZWQiKQ0KfQ==
+package com.xingheyuzhuan.shiguangschedule.ui.components
+
+import androidx.compose.ui.graphics.ImageBitmap
+import androidx.compose.ui.graphics.asSkiaBitmap
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
+import org.jetbrains.skia.EncodedImageFormat
+import org.jetbrains.skia.Image
+
+/**
+ * JVM / Desktop 平台实现：不进行 UI 裁切，直接将原图编码导出为 JPEG ByteArray 字节流
+ */
+actual suspend fun cropImageBitmapNative(
+    source: ImageBitmap,
+    srcLeft: Int,
+    srcTop: Int,
+    cropWidth: Int,
+    cropHeight: Int
+): ByteArray = withContext(Dispatchers.IO) {
+    val skiaBitmap = source.asSkiaBitmap()
+
+    // 直接用原图创建 Image，不做任何坐标提取
+    val image = Image.makeFromBitmap(skiaBitmap)
+    val data = image.encodeToData(EncodedImageFormat.JPEG, 90)
+
+    data?.bytes ?: throw IllegalStateException("Desktop image encoding failed")
+}

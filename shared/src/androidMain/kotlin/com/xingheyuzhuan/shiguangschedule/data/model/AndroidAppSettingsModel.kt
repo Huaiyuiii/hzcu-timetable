@@ -1,1 +1,68 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEubW9kZWwNCg0KaW1wb3J0IGFuZHJvaWR4LmRhdGFzdG9yZS5wcmVmZXJlbmNlcy5jb3JlLlByZWZlcmVuY2VzDQppbXBvcnQgYW5kcm9pZHguZGF0YXN0b3JlLnByZWZlcmVuY2VzLmNvcmUuYm9vbGVhblByZWZlcmVuY2VzS2V5DQppbXBvcnQgYW5kcm9pZHguZGF0YXN0b3JlLnByZWZlcmVuY2VzLmNvcmUuc3RyaW5nUHJlZmVyZW5jZXNLZXkNCmltcG9ydCBhbmRyb2lkeC5kYXRhc3RvcmUucHJlZmVyZW5jZXMuY29yZS5zdHJpbmdTZXRQcmVmZXJlbmNlc0tleQ0KaW1wb3J0IG9yZy5qZXRicmFpbnMuY29tcG9zZS5yZXNvdXJjZXMuU3RyaW5nUmVzb3VyY2UNCmltcG9ydCBzaGlndWFuZ3NjaGVkdWxlLnNoYXJlZC5nZW5lcmF0ZWQucmVzb3VyY2VzLlJlcw0KaW1wb3J0IHNoaWd1YW5nc2NoZWR1bGUuc2hhcmVkLmdlbmVyYXRlZC5yZXNvdXJjZXMuYXV0b19tb2RlX2RuZA0KaW1wb3J0IHNoaWd1YW5nc2NoZWR1bGUuc2hhcmVkLmdlbmVyYXRlZC5yZXNvdXJjZXMuYXV0b19tb2RlX29mZg0KaW1wb3J0IHNoaWd1YW5nc2NoZWR1bGUuc2hhcmVkLmdlbmVyYXRlZC5yZXNvdXJjZXMuYXV0b19tb2RlX3NpbGVudA0KDQovKioNCiAqIOS4iuivvuaXtueahOiHquWKqOWMluaOp+WItuaooeW8j+OAgg0KICogW09GRl0g5Y2z5oC75byA5YWz5YWz6Zet77yM5YW25L2Z5YC86KGo56S65byA5ZCv5bm25bqU55So5a+55bqU5qih5byP44CCDQogKi8NCmVudW0gY2xhc3MgQXV0b0NvbnRyb2xNb2RlKHZhbCB2YWx1ZTogU3RyaW5nLCB2YWwgbGFiZWxSZXM6IFN0cmluZ1Jlc291cmNlKSB7DQogICAgLyoqIOWFs+mXreiHquWKqOWMluaOp+WItiAqLw0KICAgIE9GRigiT0ZGIiwgUmVzLnN0cmluZy5hdXRvX21vZGVfb2ZmKSwNCg0KICAgIC8qKiDor7fli7/miZPmibDmqKHlvI8gKi8NCiAgICBETkQoIkRORCIsIFJlcy5zdHJpbmcuYXV0b19tb2RlX2RuZCksDQoNCiAgICAvKiog6Z2Z6Z+z5qih5byPICovDQogICAgU0lMRU5UKCJTSUxFTlQiLCBSZXMuc3RyaW5nLmF1dG9fbW9kZV9zaWxlbnQpOw0KDQogICAgY29tcGFuaW9uIG9iamVjdCB7DQogICAgICAgIC8qKiDmoLnmja7lrZfnrKbkuLLojrflj5bmnprkuL7lgLzvvIzljLnphY3lpLHotKXvvIjlkKsgbnVsbO+8ieaXtui/lOWbniBbT0ZGXSAqLw0KICAgICAgICBmdW4gZnJvbVN0cmluZyh2YWx1ZTogU3RyaW5nPyk6IEF1dG9Db250cm9sTW9kZSA9DQogICAgICAgICAgICBlbnRyaWVzLmZpbmQgeyBpdC52YWx1ZSA9PSB2YWx1ZSB9ID86IE9GRg0KICAgIH0NCn0NCg0KLyoqDQogKiBBbmRyb2lkIOW5s+WPsOS4k+WxnuW6lOeUqOiuvue9ruS4muWKoeaooeWei+OAgg0KICovDQpkYXRhIGNsYXNzIEFuZHJvaWRBcHBTZXR0aW5nc01vZGVsKA0KICAgIC8qKiDoh6rliqjljJbmjqfliLbmqKHlvI/vvIjlkKvlhbPpl63mgIHvvInvvIxbQXV0b0NvbnRyb2xNb2RlLk9GRl0g5Y2z5YWz6ZetICovDQogICAgdmFsIGF1dG9Db250cm9sTW9kZTogQXV0b0NvbnRyb2xNb2RlID0gQXV0b0NvbnRyb2xNb2RlLk9GRiwNCg0KICAgIC8qKg0KICAgICAqIOWFvOWuueepv+aItOiuvuWkh+WQjOatpemAmuefpeOAgg0KICAgICAqIOW8gOWQr+WQjuWFs+mXrSBPbmdvaW5nIOmAmuefpeS7peaWueS+v+aJi+eOr+aKk+WPlu+8mw0KICAgICAqIOWFs+mXreWQjuS9v+eUqCBBbmRyb2lkIDE2IOWunuaXtuabtOaWsOeJueaAp+OAgg0KICAgICAqLw0KICAgIHZhbCBjb21wYXRXZWFyYWJsZVN5bmM6IEJvb2xlYW4gPSBmYWxzZSwNCiAgICAvLyBudWxsIOihqOekuuWFqOmDqOivvueoi++8jOepuumbhuWQiOihqOekuuW9k+WJjeayoeaciemAieS4reeahOivvueoi+OAgg0KICAgIHZhbCByZW1pbmRlckNvdXJzZU5hbWVzOiBTZXQ8U3RyaW5nPj8gPSBudWxsDQopIHsNCiAgICBmdW4gaW5jbHVkZXNSZW1pbmRlckZvcihjb3Vyc2VOYW1lOiBTdHJpbmcpOiBCb29sZWFuID0NCiAgICAgICAgcmVtaW5kZXJDb3Vyc2VOYW1lcz8uY29udGFpbnMoY291cnNlTmFtZSkgPzogdHJ1ZQ0KDQogICAgY29tcGFuaW9uIG9iamVjdCB7DQogICAgICAgIHZhbCBLRVlfQVVUT19DT05UUk9MX01PREUgPSBzdHJpbmdQcmVmZXJlbmNlc0tleSgiYXV0b19jb250cm9sX21vZGUiKQ0KICAgICAgICB2YWwgS0VZX0NPTVBBVF9XRUFSQUJMRV9TWU5DID0gYm9vbGVhblByZWZlcmVuY2VzS2V5KCJjb21wYXRfd2VhcmFibGVfc3luYyIpDQogICAgICAgIHZhbCBLRVlfUkVNSU5ERVJfQ09VUlNFX05BTUVTID0gc3RyaW5nU2V0UHJlZmVyZW5jZXNLZXkoInJlbWluZGVyX2NvdXJzZV9uYW1lcyIpDQoNCiAgICAgICAgLyoqIOS7jiBQcmVmZXJlbmNlcyDkuK3op6PmnpDlh7rmqKHlnovvvIznvLrlpLHplK7ml7bkvb/nlKjpu5jorqTlgLzjgIIgKi8NCiAgICAgICAgZnVuIGZyb21QcmVmZXJlbmNlcyhwcmVmczogUHJlZmVyZW5jZXMpOiBBbmRyb2lkQXBwU2V0dGluZ3NNb2RlbCB7DQogICAgICAgICAgICB2YWwgZCA9IEFuZHJvaWRBcHBTZXR0aW5nc01vZGVsKCkNCiAgICAgICAgICAgIHJldHVybiBBbmRyb2lkQXBwU2V0dGluZ3NNb2RlbCgNCiAgICAgICAgICAgICAgICBhdXRvQ29udHJvbE1vZGUgPSBBdXRvQ29udHJvbE1vZGUuZnJvbVN0cmluZyhwcmVmc1tLRVlfQVVUT19DT05UUk9MX01PREVdKSwNCiAgICAgICAgICAgICAgICBjb21wYXRXZWFyYWJsZVN5bmMgPSBwcmVmc1tLRVlfQ09NUEFUX1dFQVJBQkxFX1NZTkNdID86IGQuY29tcGF0V2VhcmFibGVTeW5jLA0KICAgICAgICAgICAgICAgIHJlbWluZGVyQ291cnNlTmFtZXMgPSBwcmVmc1tLRVlfUkVNSU5ERVJfQ09VUlNFX05BTUVTXQ0KICAgICAgICAgICAgKQ0KICAgICAgICB9DQogICAgfQ0KfQ0K
+package com.xingheyuzhuan.shiguangschedule.data.model
+
+import androidx.datastore.preferences.core.Preferences
+import androidx.datastore.preferences.core.booleanPreferencesKey
+import androidx.datastore.preferences.core.stringPreferencesKey
+import androidx.datastore.preferences.core.stringSetPreferencesKey
+import org.jetbrains.compose.resources.StringResource
+import shiguangschedule.shared.generated.resources.Res
+import shiguangschedule.shared.generated.resources.auto_mode_dnd
+import shiguangschedule.shared.generated.resources.auto_mode_off
+import shiguangschedule.shared.generated.resources.auto_mode_silent
+
+/**
+ * 上课时的自动化控制模式。
+ * [OFF] 即总开关关闭，其余值表示开启并应用对应模式。
+ */
+enum class AutoControlMode(val value: String, val labelRes: StringResource) {
+    /** 关闭自动化控制 */
+    OFF("OFF", Res.string.auto_mode_off),
+
+    /** 请勿打扰模式 */
+    DND("DND", Res.string.auto_mode_dnd),
+
+    /** 静音模式 */
+    SILENT("SILENT", Res.string.auto_mode_silent);
+
+    companion object {
+        /** 根据字符串获取枚举值，匹配失败（含 null）时返回 [OFF] */
+        fun fromString(value: String?): AutoControlMode =
+            entries.find { it.value == value } ?: OFF
+    }
+}
+
+/**
+ * Android 平台专属应用设置业务模型。
+ */
+data class AndroidAppSettingsModel(
+    /** 自动化控制模式（含关闭态），[AutoControlMode.OFF] 即关闭 */
+    val autoControlMode: AutoControlMode = AutoControlMode.OFF,
+
+    /**
+     * 兼容穿戴设备同步通知。
+     * 开启后关闭 Ongoing 通知以方便手环抓取；
+     * 关闭后使用 Android 16 实时更新特性。
+     */
+    val compatWearableSync: Boolean = false,
+    // null 表示全部课程，空集合表示当前没有选中的课程。
+    val reminderCourseNames: Set<String>? = null
+) {
+    fun includesReminderFor(courseName: String): Boolean =
+        reminderCourseNames?.contains(courseName) ?: true
+
+    companion object {
+        val KEY_AUTO_CONTROL_MODE = stringPreferencesKey("auto_control_mode")
+        val KEY_COMPAT_WEARABLE_SYNC = booleanPreferencesKey("compat_wearable_sync")
+        val KEY_REMINDER_COURSE_NAMES = stringSetPreferencesKey("reminder_course_names")
+
+        /** 从 Preferences 中解析出模型，缺失键时使用默认值。 */
+        fun fromPreferences(prefs: Preferences): AndroidAppSettingsModel {
+            val d = AndroidAppSettingsModel()
+            return AndroidAppSettingsModel(
+                autoControlMode = AutoControlMode.fromString(prefs[KEY_AUTO_CONTROL_MODE]),
+                compatWearableSync = prefs[KEY_COMPAT_WEARABLE_SYNC] ?: d.compatWearableSync,
+                reminderCourseNames = prefs[KEY_REMINDER_COURSE_NAMES]
+            )
+        }
+    }
+}

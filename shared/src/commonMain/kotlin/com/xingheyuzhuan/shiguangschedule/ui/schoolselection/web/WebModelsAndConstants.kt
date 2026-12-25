@@ -1,1 +1,52 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLnNjaG9vbHNlbGVjdGlvbi53ZWINCg0KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LkZsb3cNCg0KLy8gLS0tIOW4uOmHjyAtLS0NCmNvbnN0IHZhbCBERVNLVE9QX1VTRVJfQUdFTlQgPSAiTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzEyMC4wLjAuMCBTYWZhcmkvNTM3LjM2Ig0KDQovLyAtLS0gVUkg5pWw5o2u5LiO5LqL5Lu25qih5Z6LIC0tLQ0KZGF0YSBjbGFzcyBBbGVydERpYWxvZ0RhdGEoDQogICAgdmFsIHRpdGxlOiBTdHJpbmcsDQogICAgdmFsIGNvbnRlbnQ6IFN0cmluZywNCiAgICB2YWwgY29uZmlybVRleHQ6IFN0cmluZw0KKQ0KDQpkYXRhIGNsYXNzIFByb21wdERpYWxvZ0RhdGEoDQogICAgdmFsIHRpdGxlOiBTdHJpbmcsDQogICAgdmFsIHRpcDogU3RyaW5nLA0KICAgIHZhbCBkZWZhdWx0VGV4dDogU3RyaW5nLA0KICAgIHZhbCB2YWxpZGF0b3JKc0Z1bmN0aW9uOiBTdHJpbmc/DQopDQoNCmRhdGEgY2xhc3MgU2luZ2xlU2VsZWN0aW9uRGlhbG9nRGF0YSgNCiAgICB2YWwgdGl0bGU6IFN0cmluZywNCiAgICB2YWwgaXRlbXM6IExpc3Q8U3RyaW5nPiwNCiAgICB2YWwgZGVmYXVsdFNlbGVjdGVkSW5kZXg6IEludCA9IC0xDQopDQoNCnNlYWxlZCBpbnRlcmZhY2UgV2ViVWlFdmVudCB7DQogICAgZGF0YSBjbGFzcyBTaG93QWxlcnQoDQogICAgICAgIHZhbCBkYXRhOiBBbGVydERpYWxvZ0RhdGEsDQogICAgICAgIHZhbCBjYWxsYmFjazogKGNvbmZpcm1lZDogQm9vbGVhbikgLT4gVW5pdA0KICAgICkgOiBXZWJVaUV2ZW50DQoNCiAgICBkYXRhIGNsYXNzIFNob3dQcm9tcHQoDQogICAgICAgIHZhbCBkYXRhOiBQcm9tcHREaWFsb2dEYXRhLA0KICAgICAgICB2YWwgb25SZXF1ZXN0VmFsaWRhdGlvbjogKGlucHV0OiBTdHJpbmcsIG9uU3VjY2VzczogKCkgLT4gVW5pdCkgLT4gVW5pdCwNCiAgICAgICAgdmFsIGVycm9yRmVlZGJhY2tGbG93OiBGbG93PFN0cmluZz8+LA0KICAgICAgICB2YWwgb25DYW5jZWw6ICgpIC0+IFVuaXQNCiAgICApIDogV2ViVWlFdmVudA0KDQogICAgZGF0YSBjbGFzcyBTaG93U2luZ2xlU2VsZWN0aW9uKA0KICAgICAgICB2YWwgZGF0YTogU2luZ2xlU2VsZWN0aW9uRGlhbG9nRGF0YSwNCiAgICAgICAgdmFsIGNhbGxiYWNrOiAoc2VsZWN0ZWRJbmRleDogSW50PykgLT4gVW5pdA0KICAgICkgOiBXZWJVaUV2ZW50DQoNCiAgICAvKioNCiAgICAgKiDmmL7npLogU1NMIOivgeS5puWuieWFqOitpuWRiuW8ueeql+S6i+S7tg0KICAgICAqLw0KICAgIGRhdGEgY2xhc3MgU2hvd1NzbFdhcm5pbmcoDQogICAgICAgIHZhbCBob3N0OiBTdHJpbmcNCiAgICApIDogV2ViVWlFdmVudA0KfQ0K
+package com.xingheyuzhuan.shiguangschedule.ui.schoolselection.web
+
+import kotlinx.coroutines.flow.Flow
+
+// --- 常量 ---
+const val DESKTOP_USER_AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+
+// --- UI 数据与事件模型 ---
+data class AlertDialogData(
+    val title: String,
+    val content: String,
+    val confirmText: String
+)
+
+data class PromptDialogData(
+    val title: String,
+    val tip: String,
+    val defaultText: String,
+    val validatorJsFunction: String?
+)
+
+data class SingleSelectionDialogData(
+    val title: String,
+    val items: List<String>,
+    val defaultSelectedIndex: Int = -1
+)
+
+sealed interface WebUiEvent {
+    data class ShowAlert(
+        val data: AlertDialogData,
+        val callback: (confirmed: Boolean) -> Unit
+    ) : WebUiEvent
+
+    data class ShowPrompt(
+        val data: PromptDialogData,
+        val onRequestValidation: (input: String, onSuccess: () -> Unit) -> Unit,
+        val errorFeedbackFlow: Flow<String?>,
+        val onCancel: () -> Unit
+    ) : WebUiEvent
+
+    data class ShowSingleSelection(
+        val data: SingleSelectionDialogData,
+        val callback: (selectedIndex: Int?) -> Unit
+    ) : WebUiEvent
+
+    /**
+     * 显示 SSL 证书安全警告弹窗事件
+     */
+    data class ShowSslWarning(
+        val host: String
+    ) : WebUiEvent
+}

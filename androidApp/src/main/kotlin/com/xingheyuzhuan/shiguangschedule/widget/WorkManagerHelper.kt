@@ -1,1 +1,44 @@
-Ly8gV29ya01hbmFnZXJIZWxwZXIua3QNCnBhY2thZ2UgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS53aWRnZXQNCg0KaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0DQppbXBvcnQgYW5kcm9pZC51dGlsLkxvZw0KaW1wb3J0IGFuZHJvaWR4LndvcmsuRXhpc3RpbmdQZXJpb2RpY1dvcmtQb2xpY3kNCmltcG9ydCBhbmRyb2lkeC53b3JrLlBlcmlvZGljV29ya1JlcXVlc3RCdWlsZGVyDQppbXBvcnQgYW5kcm9pZHgud29yay5Xb3JrTWFuYWdlcg0KaW1wb3J0IGphdmEudXRpbC5jb25jdXJyZW50LlRpbWVVbml0DQoNCi8qKg0KICog6LSf6LSj6LCD5bqm5ZKM5Y+W5raI5bCP57uE5Lu255u45YWz5a6a5pyf5Lu75Yqh55qE6YCa55So5biu5Yqp57G744CCDQogKi8NCm9iamVjdCBXb3JrTWFuYWdlckhlbHBlciB7DQoNCiAgICBwcml2YXRlIGNvbnN0IHZhbCBVSV9VUERBVEVfV09SS19OQU1FID0gIldpZGdldFVpVXBkYXRlV29ya2VyX1BlcmlvZGljIg0KICAgIHByaXZhdGUgY29uc3QgdmFsIEZVTExfREFUQV9TWU5DX1dPUktfTkFNRSA9ICJGdWxsRGF0YVN5bmNXb3JrZXJfUGVyaW9kaWMiDQoNCiAgICBmdW4gc2NoZWR1bGVQZXJpb2RpY1dvcmsoY29udGV4dDogQ29udGV4dCkgew0KICAgICAgICBMb2cuZCgiV2lkZ2V0V29ya01hbmFnZXIiLCAi5q2j5Zyo6LCD5bqm5bCP57uE5Lu25a6a5pyf5Lu75YqhLi4uIikNCg0KICAgICAgICAvLyDosIPluqblsI/nu4Tku7ZVSeabtOaWsOS7u+WKoSAo5q+PMTXliIbpkp8pDQogICAgICAgIHZhbCB1aVVwZGF0ZVdvcmtSZXF1ZXN0ID0gUGVyaW9kaWNXb3JrUmVxdWVzdEJ1aWxkZXI8V2lkZ2V0VWlVcGRhdGVXb3JrZXI+KDE1LCBUaW1lVW5pdC5NSU5VVEVTKS5idWlsZCgpDQogICAgICAgIFdvcmtNYW5hZ2VyLmdldEluc3RhbmNlKGNvbnRleHQpLmVucXVldWVVbmlxdWVQZXJpb2RpY1dvcmsoDQogICAgICAgICAgICBVSV9VUERBVEVfV09SS19OQU1FLA0KICAgICAgICAgICAgRXhpc3RpbmdQZXJpb2RpY1dvcmtQb2xpY3kuS0VFUCwNCiAgICAgICAgICAgIHVpVXBkYXRlV29ya1JlcXVlc3QNCiAgICAgICAgKQ0KDQogICAgICAgIC8vIOiwg+W6puWujOaVtOaVsOaNruWQjOatpeS7u+WKoSAo5q+P5aSp5LiA5qyhKQ0KICAgICAgICB2YWwgZnVsbERhdGFTeW5jV29ya1JlcXVlc3QgPSBQZXJpb2RpY1dvcmtSZXF1ZXN0QnVpbGRlcjxGdWxsRGF0YVN5bmNXb3JrZXI+KDEsIFRpbWVVbml0LkRBWVMpLmJ1aWxkKCkNCiAgICAgICAgV29ya01hbmFnZXIuZ2V0SW5zdGFuY2UoY29udGV4dCkuZW5xdWV1ZVVuaXF1ZVBlcmlvZGljV29yaygNCiAgICAgICAgICAgIEZVTExfREFUQV9TWU5DX1dPUktfTkFNRSwNCiAgICAgICAgICAgIEV4aXN0aW5nUGVyaW9kaWNXb3JrUG9saWN5LlVQREFURSwNCiAgICAgICAgICAgIGZ1bGxEYXRhU3luY1dvcmtSZXF1ZXN0DQogICAgICAgICkNCiAgICB9DQoNCiAgICBmdW4gY2FuY2VsQWxsV29yayhjb250ZXh0OiBDb250ZXh0KSB7DQogICAgICAgIExvZy5kKCJXaWRnZXRXb3JrTWFuYWdlciIsICLmraPlnKjlj5bmtojmiYDmnInlsI/nu4Tku7blrprmnJ/ku7vliqEuLi4iKQ0KICAgICAgICBXb3JrTWFuYWdlci5nZXRJbnN0YW5jZShjb250ZXh0KS5jYW5jZWxVbmlxdWVXb3JrKFVJX1VQREFURV9XT1JLX05BTUUpDQogICAgICAgIFdvcmtNYW5hZ2VyLmdldEluc3RhbmNlKGNvbnRleHQpLmNhbmNlbFVuaXF1ZVdvcmsoRlVMTF9EQVRBX1NZTkNfV09SS19OQU1FKQ0KICAgIH0NCn0=
+// WorkManagerHelper.kt
+package com.xingheyuzhuan.shiguangschedule.widget
+
+import android.content.Context
+import android.util.Log
+import androidx.work.ExistingPeriodicWorkPolicy
+import androidx.work.PeriodicWorkRequestBuilder
+import androidx.work.WorkManager
+import java.util.concurrent.TimeUnit
+
+/**
+ * 负责调度和取消小组件相关定期任务的通用帮助类。
+ */
+object WorkManagerHelper {
+
+    private const val UI_UPDATE_WORK_NAME = "WidgetUiUpdateWorker_Periodic"
+    private const val FULL_DATA_SYNC_WORK_NAME = "FullDataSyncWorker_Periodic"
+
+    fun schedulePeriodicWork(context: Context) {
+        Log.d("WidgetWorkManager", "正在调度小组件定期任务...")
+
+        // 调度小组件UI更新任务 (每15分钟)
+        val uiUpdateWorkRequest = PeriodicWorkRequestBuilder<WidgetUiUpdateWorker>(15, TimeUnit.MINUTES).build()
+        WorkManager.getInstance(context).enqueueUniquePeriodicWork(
+            UI_UPDATE_WORK_NAME,
+            ExistingPeriodicWorkPolicy.KEEP,
+            uiUpdateWorkRequest
+        )
+
+        // 调度完整数据同步任务 (每天一次)
+        val fullDataSyncWorkRequest = PeriodicWorkRequestBuilder<FullDataSyncWorker>(1, TimeUnit.DAYS).build()
+        WorkManager.getInstance(context).enqueueUniquePeriodicWork(
+            FULL_DATA_SYNC_WORK_NAME,
+            ExistingPeriodicWorkPolicy.UPDATE,
+            fullDataSyncWorkRequest
+        )
+    }
+
+    fun cancelAllWork(context: Context) {
+        Log.d("WidgetWorkManager", "正在取消所有小组件定期任务...")
+        WorkManager.getInstance(context).cancelUniqueWork(UI_UPDATE_WORK_NAME)
+        WorkManager.getInstance(context).cancelUniqueWork(FULL_DATA_SYNC_WORK_NAME)
+    }
+}

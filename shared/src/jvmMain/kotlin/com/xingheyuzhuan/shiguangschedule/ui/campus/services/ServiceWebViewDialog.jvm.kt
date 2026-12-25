@@ -1,1 +1,10 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLmNhbXB1cy5zZXJ2aWNlcw0KDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUNCg0KQENvbXBvc2FibGUNCmludGVybmFsIGFjdHVhbCBmdW4gU2VydmljZVdlYlZpZXdEaWFsb2coDQogICAgdGl0bGU6IFN0cmluZywNCiAgICB1cmw6IFN0cmluZywNCiAgICBvbkRpc21pc3M6ICgpIC0+IFVuaXQsDQopID0gVW5pdA==
+package com.xingheyuzhuan.shiguangschedule.ui.campus.services
+
+import androidx.compose.runtime.Composable
+
+@Composable
+internal actual fun ServiceWebViewDialog(
+    title: String,
+    url: String,
+    onDismiss: () -> Unit,
+) = Unit

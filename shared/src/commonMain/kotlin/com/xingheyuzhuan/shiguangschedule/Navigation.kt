@@ -1,1 +1,168 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlDQoNCmltcG9ydCBhbmRyb2lkeC5uYXZpZ2F0aW9uMy5ydW50aW1lLk5hdktleQ0KaW1wb3J0IGFuZHJvaWR4Lm5hdmlnYXRpb24zLnJ1bnRpbWUuTmF2TWV0YWRhdGFLZXkNCmltcG9ydCBhbmRyb2lkeC5zYXZlZHN0YXRlLnNlcmlhbGl6YXRpb24uU2F2ZWRTdGF0ZUNvbmZpZ3VyYXRpb24NCmltcG9ydCBrb3RsaW54LnNlcmlhbGl6YXRpb24uU2VyaWFsaXphYmxlDQppbXBvcnQga290bGlueC5zZXJpYWxpemF0aW9uLm1vZHVsZXMuU2VyaWFsaXplcnNNb2R1bGUNCmltcG9ydCBrb3RsaW54LnNlcmlhbGl6YXRpb24ubW9kdWxlcy5wb2x5bW9ycGhpYw0KaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5tb2R1bGVzLnN1YmNsYXNzDQoNCi8qKg0KICog5a+86Iiq5YWD5pWw5o2uIEtleSDlrprkuYkNCiAqLw0Kb2JqZWN0IFNoaWd1YW5nTmF2TWV0YWRhdGEgew0KICAgIG9iamVjdCBJc01haW5TY3JlZW5LZXkgOiBOYXZNZXRhZGF0YUtleTxCb29sZWFuPg0KfQ0KDQovKioNCiAqIOW6lOeUqOaJgOacieebrueahOWcsO+8iOmhtemdou+8ieeahOWumuS5iQ0KICovDQpAU2VyaWFsaXphYmxlDQpzZWFsZWQgaW50ZXJmYWNlIERlc3RpbmF0aW9uIDogTmF2S2V5IHsNCg0KICAgIC8qKiDmoIforrDkuIDnuqfkuLvnlYzpnaLnmoTlrZDmjqXlj6MgKi8NCiAgICBzZWFsZWQgaW50ZXJmYWNlIE1haW5EZXN0aW5hdGlvbiA6IERlc3RpbmF0aW9uDQoNCiAgICAvLyAtLS0g5bmz5Y+w5LiT5bGe6aG16Z2i5qCH6K6w5o6l5Y+jIC0tLQ0KICAgIHNlYWxlZCBpbnRlcmZhY2UgQW5kcm9pZERlc3RpbmF0aW9uIDogRGVzdGluYXRpb24NCiAgICBzZWFsZWQgaW50ZXJmYWNlIElvc0Rlc3RpbmF0aW9uIDogRGVzdGluYXRpb24NCiAgICBzZWFsZWQgaW50ZXJmYWNlIERlc2t0b3BEZXN0aW5hdGlvbiA6IERlc3RpbmF0aW9uDQoNCiAgICAvLyAtLS0g5LiA57qn5a+86Iiq6aG16Z2i77yI5bqV5qCP5a+55bqU6aG16Z2i77yJIC0tLQ0KICAgIEBTZXJpYWxpemFibGUgZGF0YSBvYmplY3QgQ291cnNlU2NoZWR1bGUgOiBNYWluRGVzdGluYXRpb24NCiAgICBAU2VyaWFsaXphYmxlIGRhdGEgb2JqZWN0IFNldHRpbmdzIDogTWFpbkRlc3RpbmF0aW9uDQogICAgQFNlcmlhbGl6YWJsZSBkYXRhIG9iamVjdCBUb2RheVNjaGVkdWxlIDogTWFpbkRlc3RpbmF0aW9uDQogICAgQFNlcmlhbGl6YWJsZSBkYXRhIG9iamVjdCBDYW1wdXNMaWZlIDogTWFpbkRlc3RpbmF0aW9uDQogICAgQFNlcmlhbGl6YWJsZSBkYXRhIG9iamVjdCBDb3Vyc2VEZWFkbGluZXMgOiBEZXN0aW5hdGlvbg0KDQogICAgLy8gLS0tIOS6jOe6p+WKn+iDvemhtemdoiAtLS0NCiAgICBAU2VyaWFsaXphYmxlIGRhdGEgb2JqZWN0IFRpbWVTY2hlZHVsZU1hbmFnZW1lbnQgOiBEZXN0aW5hdGlvbg0KICAgIEBTZXJpYWxpemFibGUgZGF0YSBvYmplY3QgTWFuYWdlQ291cnNlVGFibGVzIDogRGVzdGluYXRpb24NCiAgICBAU2VyaWFsaXphYmxlIGRhdGEgb2JqZWN0IFNjaG9vbFNlbGVjdGlvbkxpc3RTY3JlZW4gOiBEZXN0aW5hdGlvbg0KICAgIEBTZXJpYWxpemFibGUgZGF0YSBvYmplY3QgQ291cnNlVGFibGVDb252ZXJzaW9uIDogRGVzdGluYXRpb24NCiAgICBAU2VyaWFsaXphYmxlIGRhdGEgb2JqZWN0IE1vcmVPcHRpb25zIDogRGVzdGluYXRpb24NCiAgICBAU2VyaWFsaXphYmxlIGRhdGEgb2JqZWN0IE9wZW5Tb3VyY2VMaWNlbnNlcyA6IERlc3RpbmF0aW9uDQogICAgQFNlcmlhbGl6YWJsZSBkYXRhIG9iamVjdCBVcGRhdGVSZXBvIDogRGVzdGluYXRpb24NCiAgICBAU2VyaWFsaXphYmxlIGRhdGEgb2JqZWN0IFF1aWNrQWN0aW9ucyA6IERlc3RpbmF0aW9uDQogICAgQFNlcmlhbGl6YWJsZSBkYXRhIG9iamVjdCBUd2Vha1NjaGVkdWxlIDogRGVzdGluYXRpb24NCiAgICBAU2VyaWFsaXphYmxlIGRhdGEgb2JqZWN0IFF1aWNrRGVsZXRlIDogRGVzdGluYXRpb24NCiAgICBAU2VyaWFsaXphYmxlIGRhdGEgb2JqZWN0IENvbnRyaWJ1dGlvbkxpc3QgOiBEZXN0aW5hdGlvbg0KICAgIEBTZXJpYWxpemFibGUgZGF0YSBvYmplY3QgQ291cnNlTWFuYWdlbWVudExpc3QgOiBEZXN0aW5hdGlvbg0KICAgIEBTZXJpYWxpemFibGUgZGF0YSBvYmplY3QgU3R5bGVTZXR0aW5ncyA6IERlc3RpbmF0aW9uDQogICAgQFNlcmlhbGl6YWJsZSBkYXRhIG9iamVjdCBUaGVtZVNldHRpbmdzIDogRGVzdGluYXRpb24NCiAgICBAU2VyaWFsaXphYmxlIGRhdGEgb2JqZWN0IEJhY2t1cEFuZFJlc3RvcmUgOiBEZXN0aW5hdGlvbg0KICAgIEBTZXJpYWxpemFibGUgZGF0YSBvYmplY3QgTGFuZ3VhZ2VTZXR0aW5ncyA6IERlc3RpbmF0aW9uDQogICAgQFNlcmlhbGl6YWJsZSBkYXRhIG9iamVjdCBXaWRnZXRTdHlsZVNldHRpbmdzIDogRGVzdGluYXRpb24NCiAgICBAU2VyaWFsaXphYmxlIGRhdGEgb2JqZWN0IEhvbGlkYXlNYW5hZ2VtZW50IDogRGVzdGluYXRpb24NCiAgICBAU2VyaWFsaXphYmxlIGRhdGEgb2JqZWN0IE15RXhhbXMgOiBNYWluRGVzdGluYXRpb24NCg0KICAgIC8vIC0tLSDliqjmgIHkvKDlj4LpobXpnaIgLS0tDQogICAgQFNlcmlhbGl6YWJsZQ0KICAgIGRhdGEgY2xhc3MgQWRhcHRlclNlbGVjdGlvbigNCiAgICAgICAgdmFsIHNjaG9vbElkOiBTdHJpbmcsDQogICAgICAgIHZhbCBzY2hvb2xOYW1lOiBTdHJpbmcsDQogICAgICAgIHZhbCBjYXRlZ29yeU51bWJlcjogSW50LA0KICAgICAgICB2YWwgcmVzb3VyY2VGb2xkZXI6IFN0cmluZw0KICAgICkgOiBEZXN0aW5hdGlvbg0KDQogICAgQFNlcmlhbGl6YWJsZQ0KICAgIGRhdGEgY2xhc3MgV2ViVmlldygNCiAgICAgICAgdmFsIGluaXRpYWxVcmw6IFN0cmluZz8gPSAiYWJvdXQ6YmxhbmsiLA0KICAgICAgICB2YWwgYXNzZXRKc1BhdGg6IFN0cmluZz8gPSBudWxsDQogICAgKSA6IERlc3RpbmF0aW9uDQoNCiAgICBAU2VyaWFsaXphYmxlDQogICAgZGF0YSBjbGFzcyBBZGRFZGl0Q291cnNlKA0KICAgICAgICB2YWwgY291cnNlSWQ6IFN0cmluZz8gPSBudWxsDQogICAgKSA6IERlc3RpbmF0aW9uDQoNCiAgICBAU2VyaWFsaXphYmxlDQogICAgZGF0YSBjbGFzcyBDb3Vyc2VNYW5hZ2VtZW50RGV0YWlsKA0KICAgICAgICB2YWwgY291cnNlTmFtZTogU3RyaW5nDQogICAgKSA6IERlc3RpbmF0aW9uDQoNCiAgICBAU2VyaWFsaXphYmxlDQogICAgZGF0YSBjbGFzcyBTaW5nbGVTY2hlZHVsZUVkaXQoDQogICAgICAgIHZhbCB0YWJsZUlkOiBTdHJpbmc/ID0gbnVsbCwNCiAgICAgICAgdmFsIGlzUHVibGljOiBCb29sZWFuID0gZmFsc2UsDQogICAgICAgIHZhbCBjb3B5RnJvbUlkOiBTdHJpbmc/ID0gbnVsbA0KICAgICkgOiBEZXN0aW5hdGlvbg0KDQogICAgQFNlcmlhbGl6YWJsZQ0KICAgIGRhdGEgY2xhc3MgQ29tYm9TY2hlZHVsZUVkaXQoDQogICAgICAgIHZhbCBjb21ib0lkOiBTdHJpbmc/ID0gbnVsbCwNCiAgICAgICAgdmFsIGNvcHlGcm9tSWQ6IFN0cmluZz8gPSBudWxsDQogICAgKSA6IERlc3RpbmF0aW9uDQoNCiAgICAvLyBBbmRyb2lkIOW5s+WPsOS4k+Wxnumhtemdog0KICAgIEBTZXJpYWxpemFibGUgZGF0YSBvYmplY3QgQW5kcm9pZE5vdGlmaWNhdGlvblNldHRpbmdzIDogQW5kcm9pZERlc3RpbmF0aW9uDQoNCiAgICAvLyBJb3Mg5bmz5Y+w5LiT5bGe6aG16Z2iDQogICAgQFNlcmlhbGl6YWJsZSBkYXRhIG9iamVjdCBJb3NOb3RpZmljYXRpb25TZXR0aW5ncyA6IElvc0Rlc3RpbmF0aW9uDQoNCiAgICAvLyBEZXNrdG9wIOW5s+WPsOS4k+Wxnumhtemdog0KICAgIEBTZXJpYWxpemFibGUgZGF0YSBvYmplY3QgRGVza3RvcE5vdGlmaWNhdGlvblNldHRpbmdzIDogRGVza3RvcERlc3RpbmF0aW9uDQp9DQoNCnZhbCBEZXN0aW5hdGlvbi5pc01haW5TY3JlZW46IEJvb2xlYW4NCiAgICBnZXQoKSA9IHRoaXMgaXMgRGVzdGluYXRpb24uTWFpbkRlc3RpbmF0aW9uDQoNCi8qKg0KICog6YWN572u5bm255Sf5oiQ5YyF5ZCr5omA5pyJIERlc3RpbmF0aW9uIOa0vueUn+exu+eahCBTZXJpYWxpemVyc01vZHVsZQ0KICovDQp2YWwgbmF2U2VyaWFsaXplcnNNb2R1bGUgPSBTZXJpYWxpemVyc01vZHVsZSB7DQogICAgcG9seW1vcnBoaWMoTmF2S2V5OjpjbGFzcykgew0KICAgICAgICAvLyDkuIDnuqfkuLvnlYzpnaINCiAgICAgICAgc3ViY2xhc3MoRGVzdGluYXRpb24uQ291cnNlU2NoZWR1bGU6OmNsYXNzKQ0KICAgICAgICBzdWJjbGFzcyhEZXN0aW5hdGlvbi5TZXR0aW5nczo6Y2xhc3MpDQogICAgICAgIHN1YmNsYXNzKERlc3RpbmF0aW9uLlRvZGF5U2NoZWR1bGU6OmNsYXNzKQ0KICAgICAgICBzdWJjbGFzcyhEZXN0aW5hdGlvbi5DYW1wdXNMaWZlOjpjbGFzcykNCiAgICAgICAgc3ViY2xhc3MoRGVzdGluYXRpb24uQ291cnNlRGVhZGxpbmVzOjpjbGFzcykNCg0KICAgICAgICAvLyDmma7pgJrlip/og73pobXpnaINCiAgICAgICAgc3ViY2xhc3MoRGVzdGluYXRpb24uVGltZVNjaGVkdWxlTWFuYWdlbWVudDo6Y2xhc3MpDQogICAgICAgIHN1YmNsYXNzKERlc3RpbmF0aW9uLk1hbmFnZUNvdXJzZVRhYmxlczo6Y2xhc3MpDQogICAgICAgIHN1YmNsYXNzKERlc3RpbmF0aW9uLlNjaG9vbFNlbGVjdGlvbkxpc3RTY3JlZW46OmNsYXNzKQ0KICAgICAgICBzdWJjbGFzcyhEZXN0aW5hdGlvbi5Db3Vyc2VUYWJsZUNvbnZlcnNpb246OmNsYXNzKQ0KICAgICAgICBzdWJjbGFzcyhEZXN0aW5hdGlvbi5Nb3JlT3B0aW9uczo6Y2xhc3MpDQogICAgICAgIHN1YmNsYXNzKERlc3RpbmF0aW9uLk9wZW5Tb3VyY2VMaWNlbnNlczo6Y2xhc3MpDQogICAgICAgIHN1YmNsYXNzKERlc3RpbmF0aW9uLlVwZGF0ZVJlcG86OmNsYXNzKQ0KICAgICAgICBzdWJjbGFzcyhEZXN0aW5hdGlvbi5RdWlja0FjdGlvbnM6OmNsYXNzKQ0KICAgICAgICBzdWJjbGFzcyhEZXN0aW5hdGlvbi5Ud2Vha1NjaGVkdWxlOjpjbGFzcykNCiAgICAgICAgc3ViY2xhc3MoRGVzdGluYXRpb24uUXVpY2tEZWxldGU6OmNsYXNzKQ0KICAgICAgICBzdWJjbGFzcyhEZXN0aW5hdGlvbi5Db250cmlidXRpb25MaXN0OjpjbGFzcykNCiAgICAgICAgc3ViY2xhc3MoRGVzdGluYXRpb24uQ291cnNlTWFuYWdlbWVudExpc3Q6OmNsYXNzKQ0KICAgICAgICBzdWJjbGFzcyhEZXN0aW5hdGlvbi5TdHlsZVNldHRpbmdzOjpjbGFzcykNCiAgICAgICAgc3ViY2xhc3MoRGVzdGluYXRpb24uVGhlbWVTZXR0aW5nczo6Y2xhc3MpDQogICAgICAgIHN1YmNsYXNzKERlc3RpbmF0aW9uLkJhY2t1cEFuZFJlc3RvcmU6OmNsYXNzKQ0KICAgICAgICBzdWJjbGFzcyhEZXN0aW5hdGlvbi5MYW5ndWFnZVNldHRpbmdzOjpjbGFzcykNCiAgICAgICAgc3ViY2xhc3MoRGVzdGluYXRpb24uV2lkZ2V0U3R5bGVTZXR0aW5nczo6Y2xhc3MpDQogICAgICAgIHN1YmNsYXNzKERlc3RpbmF0aW9uLkhvbGlkYXlNYW5hZ2VtZW50OjpjbGFzcykNCiAgICAgICAgc3ViY2xhc3MoRGVzdGluYXRpb24uTXlFeGFtczo6Y2xhc3MpDQoNCiAgICAgICAgLy8g5bim5Y+C5pWw5o2u57G7DQogICAgICAgIHN1YmNsYXNzKERlc3RpbmF0aW9uLkFkYXB0ZXJTZWxlY3Rpb246OmNsYXNzKQ0KICAgICAgICBzdWJjbGFzcyhEZXN0aW5hdGlvbi5XZWJWaWV3OjpjbGFzcykNCiAgICAgICAgc3ViY2xhc3MoRGVzdGluYXRpb24uQWRkRWRpdENvdXJzZTo6Y2xhc3MpDQogICAgICAgIHN1YmNsYXNzKERlc3RpbmF0aW9uLkNvdXJzZU1hbmFnZW1lbnREZXRhaWw6OmNsYXNzKQ0KICAgICAgICBzdWJjbGFzcyhEZXN0aW5hdGlvbi5TaW5nbGVTY2hlZHVsZUVkaXQ6OmNsYXNzKQ0KICAgICAgICBzdWJjbGFzcyhEZXN0aW5hdGlvbi5Db21ib1NjaGVkdWxlRWRpdDo6Y2xhc3MpDQoNCiAgICAgICAgLy8gQW5kcm9pZCDlubPlj7DkuJPlsZ7pobXpnaINCiAgICAgICAgc3ViY2xhc3MoRGVzdGluYXRpb24uQW5kcm9pZE5vdGlmaWNhdGlvblNldHRpbmdzOjpjbGFzcykNCg0KICAgICAgICAvLyBJb3Mg5bmz5Y+w5LiT5bGe6aG16Z2iDQogICAgICAgIHN1YmNsYXNzKERlc3RpbmF0aW9uLklvc05vdGlmaWNhdGlvblNldHRpbmdzOjpjbGFzcykNCg0KICAgICAgICAvLyBEZXNrdG9wIOW5s+WPsOS4k+Wxnumhtemdog0KICAgICAgICBzdWJjbGFzcyhEZXN0aW5hdGlvbi5EZXNrdG9wTm90aWZpY2F0aW9uU2V0dGluZ3M6OmNsYXNzKQ0KICAgIH0NCn0NCg0KLyoqDQogKiDkvb/nlKjlrpjmlrkgRFNMIOaehOW7uuWZqOWIm+W7uiBTYXZlZFN0YXRlQ29uZmlndXJhdGlvbg0KICovDQp2YWwgbmF2U2F2ZWRTdGF0ZUNvbmZpZyA9IFNhdmVkU3RhdGVDb25maWd1cmF0aW9uIHsNCiAgICBzZXJpYWxpemVyc01vZHVsZSA9IG5hdlNlcmlhbGl6ZXJzTW9kdWxlDQp9DQo=
+package com.xingheyuzhuan.shiguangschedule
+
+import androidx.navigation3.runtime.NavKey
+import androidx.navigation3.runtime.NavMetadataKey
+import androidx.savedstate.serialization.SavedStateConfiguration
+import kotlinx.serialization.Serializable
+import kotlinx.serialization.modules.SerializersModule
+import kotlinx.serialization.modules.polymorphic
+import kotlinx.serialization.modules.subclass
+
+/**
+ * 导航元数据 Key 定义
+ */
+object ShiguangNavMetadata {
+    object IsMainScreenKey : NavMetadataKey<Boolean>
+}
+
+/**
+ * 应用所有目的地（页面）的定义
+ */
+@Serializable
+sealed interface Destination : NavKey {
+
+    /** 标记一级主界面的子接口 */
+    sealed interface MainDestination : Destination
+
+    // --- 平台专属页面标记接口 ---
+    sealed interface AndroidDestination : Destination
+    sealed interface IosDestination : Destination
+    sealed interface DesktopDestination : Destination
+
+    // --- 一级导航页面（底栏对应页面） ---
+    @Serializable data object CourseSchedule : MainDestination
+    @Serializable data object Settings : MainDestination
+    @Serializable data object TodaySchedule : MainDestination
+    @Serializable data object CampusLife : MainDestination
+    @Serializable data object CourseDeadlines : Destination
+
+    // --- 二级功能页面 ---
+    @Serializable data object TimeScheduleManagement : Destination
+    @Serializable data object ManageCourseTables : Destination
+    @Serializable data object SchoolSelectionListScreen : Destination
+    @Serializable data object CourseTableConversion : Destination
+    @Serializable data object MoreOptions : Destination
+    @Serializable data object OpenSourceLicenses : Destination
+    @Serializable data object UpdateRepo : Destination
+    @Serializable data object QuickActions : Destination
+    @Serializable data object TweakSchedule : Destination
+    @Serializable data object QuickDelete : Destination
+    @Serializable data object ContributionList : Destination
+    @Serializable data object CourseManagementList : Destination
+    @Serializable data object StyleSettings : Destination
+    @Serializable data object ThemeSettings : Destination
+    @Serializable data object BackupAndRestore : Destination
+    @Serializable data object LanguageSettings : Destination
+    @Serializable data object WidgetStyleSettings : Destination
+    @Serializable data object HolidayManagement : Destination
+    @Serializable data object MyExams : MainDestination
+
+    // --- 动态传参页面 ---
+    @Serializable
+    data class AdapterSelection(
+        val schoolId: String,
+        val schoolName: String,
+        val categoryNumber: Int,
+        val resourceFolder: String
+    ) : Destination
+
+    @Serializable
+    data class WebView(
+        val initialUrl: String? = "about:blank",
+        val assetJsPath: String? = null
+    ) : Destination
+
+    @Serializable
+    data class AddEditCourse(
+        val courseId: String? = null
+    ) : Destination
+
+    @Serializable
+    data class CourseManagementDetail(
+        val courseName: String
+    ) : Destination
+
+    @Serializable
+    data class SingleScheduleEdit(
+        val tableId: String? = null,
+        val isPublic: Boolean = false,
+        val copyFromId: String? = null
+    ) : Destination
+
+    @Serializable
+    data class ComboScheduleEdit(
+        val comboId: String? = null,
+        val copyFromId: String? = null
+    ) : Destination
+
+    // Android 平台专属页面
+    @Serializable data object AndroidNotificationSettings : AndroidDestination
+
+    // Ios 平台专属页面
+    @Serializable data object IosNotificationSettings : IosDestination
+
+    // Desktop 平台专属页面
+    @Serializable data object DesktopNotificationSettings : DesktopDestination
+}
+
+val Destination.isMainScreen: Boolean
+    get() = this is Destination.MainDestination
+
+/**
+ * 配置并生成包含所有 Destination 派生类的 SerializersModule
+ */
+val navSerializersModule = SerializersModule {
+    polymorphic(NavKey::class) {
+        // 一级主界面
+        subclass(Destination.CourseSchedule::class)
+        subclass(Destination.Settings::class)
+        subclass(Destination.TodaySchedule::class)
+        subclass(Destination.CampusLife::class)
+        subclass(Destination.CourseDeadlines::class)
+
+        // 普通功能页面
+        subclass(Destination.TimeScheduleManagement::class)
+        subclass(Destination.ManageCourseTables::class)
+        subclass(Destination.SchoolSelectionListScreen::class)
+        subclass(Destination.CourseTableConversion::class)
+        subclass(Destination.MoreOptions::class)
+        subclass(Destination.OpenSourceLicenses::class)
+        subclass(Destination.UpdateRepo::class)
+        subclass(Destination.QuickActions::class)
+        subclass(Destination.TweakSchedule::class)
+        subclass(Destination.QuickDelete::class)
+        subclass(Destination.ContributionList::class)
+        subclass(Destination.CourseManagementList::class)
+        subclass(Destination.StyleSettings::class)
+        subclass(Destination.ThemeSettings::class)
+        subclass(Destination.BackupAndRestore::class)
+        subclass(Destination.LanguageSettings::class)
+        subclass(Destination.WidgetStyleSettings::class)
+        subclass(Destination.HolidayManagement::class)
+        subclass(Destination.MyExams::class)
+
+        // 带参数据类
+        subclass(Destination.AdapterSelection::class)
+        subclass(Destination.WebView::class)
+        subclass(Destination.AddEditCourse::class)
+        subclass(Destination.CourseManagementDetail::class)
+        subclass(Destination.SingleScheduleEdit::class)
+        subclass(Destination.ComboScheduleEdit::class)
+
+        // Android 平台专属页面
+        subclass(Destination.AndroidNotificationSettings::class)
+
+        // Ios 平台专属页面
+        subclass(Destination.IosNotificationSettings::class)
+
+        // Desktop 平台专属页面
+        subclass(Destination.DesktopNotificationSettings::class)
+    }
+}
+
+/**
+ * 使用官方 DSL 构建器创建 SavedStateConfiguration
+ */
+val navSavedStateConfig = SavedStateConfiguration {
+    serializersModule = navSerializersModule
+}

@@ -1,1 +1,171 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLnRoZW1lDQoNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5Db2xvclNjaGVtZQ0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLk1hdGVyaWFsVGhlbWUNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuQ29tcG9zYWJsZQ0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5Db21wb3NpdGlvbkxvY2FsUHJvdmlkZXINCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuc3RhdGljQ29tcG9zaXRpb25Mb2NhbE9mDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5ncmFwaGljcy5Db2xvcg0KaW1wb3J0IGNvbS5tYXRlcmlhbGtvbG9yLlBhbGV0dGVTdHlsZQ0KaW1wb3J0IGNvbS5tYXRlcmlhbGtvbG9yLm1hdGVyaWFsMy5yZW1lbWJlckR5bmFtaWNDb2xvclNjaGVtZQ0KaW1wb3J0IGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUuZGF0YS5tb2RlbC5BcHBTZXR0aW5nc01vZGVsDQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS5kYXRhLm1vZGVsLkFwcFRoZW1lTW9kZQ0KaW1wb3J0IGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUuZGF0YS5tb2RlbC5BcHBUaGVtZVByZXNldA0KDQovKioNCiAqIOWumuS5ieS4gOS4queUqOS6juWFqOWxgOWQjOatpea3seiJsuaooeW8j+eKtuaAgeeahCBMb2NhbCDlj5jph4/jgIINCiAqIOS+myBVSSDlsYLliKTmlq0i5b2T5YmN5pW05L2T5piv5LiN5piv5rex6ImyIu+8jOeUqOS6juaNouWbvuOAgUNhbnZhcyDnu5jliLbnrYnlnLrmma/jgIINCiAqLw0KdmFsIExvY2FsSXNEYXJrVGhlbWUgPSBzdGF0aWNDb21wb3NpdGlvbkxvY2FsT2YgeyBmYWxzZSB9DQp2YWwgTG9jYWxBcHBUaGVtZVByZXNldCA9IHN0YXRpY0NvbXBvc2l0aW9uTG9jYWxPZiB7IEFwcFRoZW1lUHJlc2V0Lk5BSUxPT05HIH0NCg0KLyoqDQogKiDlubPlj7Dog73lipvvvJrojrflj5blvZPliY3ns7vnu5/mt7HoibLnirbmgIHvvIjlk43lupTlvI/vvInjgIINCiAqLw0KQENvbXBvc2FibGUNCmV4cGVjdCBmdW4gcmVtZW1iZXJTeXN0ZW1EYXJrKCk6IEJvb2xlYW4NCg0KLyoqDQogKiDlpJbpg6josIPnlKjnmoTlv6vmjbfkuLvpopjlh73mlbANCiAqIOiHquWKqOagueaNriBBcHBTZXR0aW5nc01vZGVsIOWkhOeQhuaJgOacieS4u+mimOmAu+i+kQ0KICovDQpAQ29tcG9zYWJsZQ0KZnVuIFNoaWd1YW5nU2NoZWR1bGVUaGVtZSgNCiAgICBzZXR0aW5nczogQXBwU2V0dGluZ3NNb2RlbCwNCiAgICBjb250ZW50OiBAQ29tcG9zYWJsZSAoKSAtPiBVbml0DQopIHsNCiAgICB2YWwgc3lzdGVtRGFyayA9IHJlbWVtYmVyU3lzdGVtRGFyaygpDQoNCiAgICB2YWwgZGFya1RoZW1lID0gd2hlbiAoc2V0dGluZ3MudGhlbWVNb2RlKSB7DQogICAgICAgIEFwcFRoZW1lTW9kZS5GT0xMT1dfU1lTVEVNIC0+IHN5c3RlbURhcmsNCiAgICAgICAgQXBwVGhlbWVNb2RlLkxJR0hUIC0+IGZhbHNlDQogICAgICAgIEFwcFRoZW1lTW9kZS5EQVJLIC0+IHRydWUNCiAgICB9DQoNCiAgICBDb21wb3NpdGlvbkxvY2FsUHJvdmlkZXIoDQogICAgICAgIExvY2FsSXNEYXJrVGhlbWUgcHJvdmlkZXMgZGFya1RoZW1lLA0KICAgICAgICBMb2NhbEFwcFRoZW1lUHJlc2V0IHByb3ZpZGVzIHNldHRpbmdzLnRoZW1lUHJlc2V0DQogICAgKSB7DQogICAgICAgIFNoaWd1YW5nU2NoZWR1bGVUaGVtZSgNCiAgICAgICAgICAgIGRhcmtUaGVtZSA9IGRhcmtUaGVtZSwNCiAgICAgICAgICAgIGR5bmFtaWNDb2xvciA9IHNldHRpbmdzLnVzZUR5bmFtaWNDb2xvciwNCiAgICAgICAgICAgIGN1c3RvbUxpZ2h0UHJpbWFyeSA9IENvbG9yKHNldHRpbmdzLmN1c3RvbVByaW1hcnlDb2xvci5saWdodCksDQogICAgICAgICAgICBjdXN0b21EYXJrUHJpbWFyeSA9IENvbG9yKHNldHRpbmdzLmN1c3RvbVByaW1hcnlDb2xvci5kYXJrKSwNCiAgICAgICAgICAgIHRoZW1lTW9kZSA9IHNldHRpbmdzLnRoZW1lTW9kZSwNCiAgICAgICAgICAgIHRoZW1lUHJlc2V0ID0gc2V0dGluZ3MudGhlbWVQcmVzZXQsDQogICAgICAgICAgICBjb250ZW50ID0gY29udGVudA0KICAgICAgICApDQogICAgfQ0KfQ0KDQovKioNCiAqIOaguOW/g+S4u+mimOWunueOsOWHveaVsO+8iOi3qOW5s+WPsOmAmueUqO+8iQ0KICovDQpAQ29tcG9zYWJsZQ0KZnVuIFNoaWd1YW5nU2NoZWR1bGVUaGVtZSgNCiAgICBkYXJrVGhlbWU6IEJvb2xlYW4gPSByZW1lbWJlclN5c3RlbURhcmsoKSwNCiAgICBkeW5hbWljQ29sb3I6IEJvb2xlYW4gPSB0cnVlLA0KICAgIGN1c3RvbUxpZ2h0UHJpbWFyeTogQ29sb3IgPSBEZWZhdWx0VGhlbWVDb2xvciwNCiAgICBjdXN0b21EYXJrUHJpbWFyeTogQ29sb3IgPSBEZWZhdWx0VGhlbWVDb2xvciwNCiAgICB0aGVtZU1vZGU6IEFwcFRoZW1lTW9kZSA9IEFwcFRoZW1lTW9kZS5GT0xMT1dfU1lTVEVNLA0KICAgIHRoZW1lUHJlc2V0OiBBcHBUaGVtZVByZXNldCA9IEFwcFRoZW1lUHJlc2V0Lk5BSUxPT05HLA0KICAgIGNvbnRlbnQ6IEBDb21wb3NhYmxlICgpIC0+IFVuaXQNCikgew0KICAgIHZhbCBiYXNlU2NoZW1lID0gaWYgKHRoZW1lUHJlc2V0ID09IEFwcFRoZW1lUHJlc2V0Lk5BSUxPT05HKSB7DQogICAgICAgIHJlbWVtYmVyTWF0ZXJpYWxLb2xvclNjaGVtZShkYXJrVGhlbWUsIENvbG9yKDB4RkZGOUI3MkUpKQ0KICAgIH0gZWxzZSB7DQogICAgICAgIHJlbWVtYmVyQ29sb3JTY2hlbWUoZGFya1RoZW1lLCBkeW5hbWljQ29sb3IsIGN1c3RvbUxpZ2h0UHJpbWFyeSwgY3VzdG9tRGFya1ByaW1hcnkpDQogICAgfQ0KICAgIHZhbCBzZWVkID0gaWYgKGRhcmtUaGVtZSkgY3VzdG9tRGFya1ByaW1hcnkgZWxzZSBjdXN0b21MaWdodFByaW1hcnkNCiAgICB2YWwgY29sb3JTY2hlbWUgPSB3aGVuIHsNCiAgICAgICAgdGhlbWVQcmVzZXQgPT0gQXBwVGhlbWVQcmVzZXQuTkFJTE9PTkcgLT4gYmFzZVNjaGVtZS5uYWlsb29uZ1N1cmZhY2VzKGRhcmtUaGVtZSkNCiAgICAgICAgZHluYW1pY0NvbG9yIHx8IHNlZWQgIT0gRGVmYXVsdFRoZW1lQ29sb3IgLT4gYmFzZVNjaGVtZQ0KICAgICAgICBkYXJrVGhlbWUgLT4gYmFzZVNjaGVtZS5jb3B5KA0KICAgICAgICAgICAgcHJpbWFyeSA9IENvbG9yKDB4RkY2MUU3RDApLA0KICAgICAgICAgICAgb25QcmltYXJ5ID0gQ29sb3IoMHhGRjAwMzgyRSksDQogICAgICAgICAgICBwcmltYXJ5Q29udGFpbmVyID0gQ29sb3IoMHhGRjEzM0UzOSksDQogICAgICAgICAgICBvblByaW1hcnlDb250YWluZXIgPSBDb2xvcigweEZGQjFGNUU5KSwNCiAgICAgICAgICAgIGJhY2tncm91bmQgPSBDb2xvcigweEZGMTAxNTE5KSwNCiAgICAgICAgICAgIHN1cmZhY2UgPSBDb2xvcigweEZGMTAxNTE5KSwNCiAgICAgICAgICAgIHN1cmZhY2VDb250YWluZXJMb3dlc3QgPSBDb2xvcigweEZGMEQxMTE1KSwNCiAgICAgICAgICAgIHN1cmZhY2VDb250YWluZXJMb3cgPSBDb2xvcigweEZGMTcxRTI0KSwNCiAgICAgICAgICAgIHN1cmZhY2VDb250YWluZXIgPSBDb2xvcigweEZGMUQyNjJEKSwNCiAgICAgICAgICAgIHN1cmZhY2VDb250YWluZXJIaWdoID0gQ29sb3IoMHhGRjIzMkQzNSksDQogICAgICAgICAgICBzdXJmYWNlQ29udGFpbmVySGlnaGVzdCA9IENvbG9yKDB4RkYyQjM3NDApLA0KICAgICAgICAgICAgb3V0bGluZVZhcmlhbnQgPSBDb2xvcigweEZGMzc0OTUyKSwNCiAgICAgICAgICAgIG9uU3VyZmFjZSA9IENvbG9yKDB4RkZFOUYwRjMpLA0KICAgICAgICAgICAgb25TdXJmYWNlVmFyaWFudCA9IENvbG9yKDB4RkZCOEM4RDApDQogICAgICAgICkNCiAgICAgICAgZWxzZSAtPiBiYXNlU2NoZW1lLmNvcHkoDQogICAgICAgICAgICBwcmltYXJ5ID0gQ29sb3IoMHhGRjNGNjM1MSksDQogICAgICAgICAgICBvblByaW1hcnkgPSBDb2xvci5XaGl0ZSwNCiAgICAgICAgICAgIHByaW1hcnlDb250YWluZXIgPSBDb2xvcigweEZGRERFQkRGKSwNCiAgICAgICAgICAgIG9uUHJpbWFyeUNvbnRhaW5lciA9IENvbG9yKDB4RkYyNjQ5MzgpLA0KICAgICAgICAgICAgYmFja2dyb3VuZCA9IENvbG9yKDB4RkZGQkZBRjcpLA0KICAgICAgICAgICAgc3VyZmFjZSA9IENvbG9yLldoaXRlLA0KICAgICAgICAgICAgc3VyZmFjZUNvbnRhaW5lckxvd2VzdCA9IENvbG9yLldoaXRlLA0KICAgICAgICAgICAgc3VyZmFjZUNvbnRhaW5lckxvdyA9IENvbG9yKDB4RkZGMkYzRUQpLA0KICAgICAgICAgICAgc3VyZmFjZUNvbnRhaW5lciA9IENvbG9yKDB4RkZFREVGRTcpLA0KICAgICAgICAgICAgc3VyZmFjZUNvbnRhaW5lckhpZ2ggPSBDb2xvcigweEZGRTVFOERFKSwNCiAgICAgICAgICAgIHN1cmZhY2VDb250YWluZXJIaWdoZXN0ID0gQ29sb3IoMHhGRkRERTJENyksDQogICAgICAgICAgICBvdXRsaW5lVmFyaWFudCA9IENvbG9yKDB4RkZEMUQ5Q0MpLA0KICAgICAgICAgICAgb25TdXJmYWNlID0gQ29sb3IoMHhGRjI1MzEyQSksDQogICAgICAgICAgICBvblN1cmZhY2VWYXJpYW50ID0gQ29sb3IoMHhGRjU0NjI1NykNCiAgICAgICAgKQ0KICAgIH0NCg0KICAgIC8vIOW6lOeUqOW5s+WPsOeJueWumueahOeql+WPo+S4juezu+e7n+agj+WkluinguaOp+WItg0KICAgIFNldHVwUGxhdGZvcm1UaGVtZUVmZmVjdHMoDQogICAgICAgIGNvbG9yU2NoZW1lID0gY29sb3JTY2hlbWUsDQogICAgICAgIGRhcmtUaGVtZSA9IGRhcmtUaGVtZSwNCiAgICAgICAgdGhlbWVNb2RlID0gdGhlbWVNb2RlDQogICAgKQ0KDQogICAgTWF0ZXJpYWxUaGVtZSgNCiAgICAgICAgY29sb3JTY2hlbWUgPSBjb2xvclNjaGVtZSwNCiAgICAgICAgdHlwb2dyYXBoeSA9IFR5cG9ncmFwaHksDQogICAgICAgIGNvbnRlbnQgPSBjb250ZW50DQogICAgKQ0KfQ0KDQovKioNCiAqIOWFseS6q+eahCBNYXRlcmlhbEtvbG9yIOWKqOaAgemFjeiJsuaWueahiOeUn+aIkOWHveaVsA0KICovDQpAQ29tcG9zYWJsZQ0KZnVuIHJlbWVtYmVyTWF0ZXJpYWxLb2xvclNjaGVtZSgNCiAgICBkYXJrVGhlbWU6IEJvb2xlYW4sDQogICAgc2VlZENvbG9yOiBDb2xvciwNCiAgICBzdHlsZTogUGFsZXR0ZVN0eWxlID0gUGFsZXR0ZVN0eWxlLlRvbmFsU3BvdA0KKTogQ29sb3JTY2hlbWUgew0KICAgIHJldHVybiByZW1lbWJlckR5bmFtaWNDb2xvclNjaGVtZSgNCiAgICAgICAgc2VlZENvbG9yID0gc2VlZENvbG9yLA0KICAgICAgICBpc0RhcmsgPSBkYXJrVGhlbWUsDQogICAgICAgIHN0eWxlID0gc3R5bGUNCiAgICApDQp9DQoNCi8qKg0KICog5bmz5Y+w54m55a6a55qE6YWN6Imy55Sf5oiQ5aOw5piODQogKi8NCkBDb21wb3NhYmxlDQpleHBlY3QgZnVuIHJlbWVtYmVyQ29sb3JTY2hlbWUoDQogICAgZGFya1RoZW1lOiBCb29sZWFuLA0KICAgIGR5bmFtaWNDb2xvcjogQm9vbGVhbiwNCiAgICBjdXN0b21MaWdodFByaW1hcnk6IENvbG9yLA0KICAgIGN1c3RvbURhcmtQcmltYXJ5OiBDb2xvcg0KKTogQ29sb3JTY2hlbWUNCg0KLyoqDQogKiDlubPlj7DnibnlrprnmoTnqpflj6PkuI7ns7vnu5/moI/lpJbop4LmjqfliLblo7DmmI4NCiAqLw0KQENvbXBvc2FibGUNCmV4cGVjdCBmdW4gU2V0dXBQbGF0Zm9ybVRoZW1lRWZmZWN0cygNCiAgICBjb2xvclNjaGVtZTogQ29sb3JTY2hlbWUsDQogICAgZGFya1RoZW1lOiBCb29sZWFuLA0KICAgIHRoZW1lTW9kZTogQXBwVGhlbWVNb2RlDQopDQoNCi8qKg0KICog5bmz5Y+w54m55a6a55qE6IO95Yqb77ya5b2T5YmN57O757ufL+W5s+WPsOaYr+WQpuaUr+aMgSBEeW5hbWljIENvbG9yICjliqjmgIHlj5boibIpDQogKi8NCmV4cGVjdCB2YWwgc3VwcG9ydHNEeW5hbWljQ29sb3I6IEJvb2xlYW4NCg==
+package com.xingheyuzhuan.shiguangschedule.ui.theme
+
+import androidx.compose.material3.ColorScheme
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.runtime.staticCompositionLocalOf
+import androidx.compose.ui.graphics.Color
+import com.materialkolor.PaletteStyle
+import com.materialkolor.material3.rememberDynamicColorScheme
+import com.xingheyuzhuan.shiguangschedule.data.model.AppSettingsModel
+import com.xingheyuzhuan.shiguangschedule.data.model.AppThemeMode
+import com.xingheyuzhuan.shiguangschedule.data.model.AppThemePreset
+
+/**
+ * 定义一个用于全局同步深色模式状态的 Local 变量。
+ * 供 UI 层判断"当前整体是不是深色"，用于换图、Canvas 绘制等场景。
+ */
+val LocalIsDarkTheme = staticCompositionLocalOf { false }
+val LocalAppThemePreset = staticCompositionLocalOf { AppThemePreset.NAILOONG }
+
+/**
+ * 平台能力：获取当前系统深色状态（响应式）。
+ */
+@Composable
+expect fun rememberSystemDark(): Boolean
+
+/**
+ * 外部调用的快捷主题函数
+ * 自动根据 AppSettingsModel 处理所有主题逻辑
+ */
+@Composable
+fun ShiguangScheduleTheme(
+    settings: AppSettingsModel,
+    content: @Composable () -> Unit
+) {
+    val systemDark = rememberSystemDark()
+
+    val darkTheme = when (settings.themeMode) {
+        AppThemeMode.FOLLOW_SYSTEM -> systemDark
+        AppThemeMode.LIGHT -> false
+        AppThemeMode.DARK -> true
+    }
+
+    CompositionLocalProvider(
+        LocalIsDarkTheme provides darkTheme,
+        LocalAppThemePreset provides settings.themePreset
+    ) {
+        ShiguangScheduleTheme(
+            darkTheme = darkTheme,
+            dynamicColor = settings.useDynamicColor,
+            customLightPrimary = Color(settings.customPrimaryColor.light),
+            customDarkPrimary = Color(settings.customPrimaryColor.dark),
+            themeMode = settings.themeMode,
+            themePreset = settings.themePreset,
+            content = content
+        )
+    }
+}
+
+/**
+ * 核心主题实现函数（跨平台通用）
+ */
+@Composable
+fun ShiguangScheduleTheme(
+    darkTheme: Boolean = rememberSystemDark(),
+    dynamicColor: Boolean = true,
+    customLightPrimary: Color = DefaultThemeColor,
+    customDarkPrimary: Color = DefaultThemeColor,
+    themeMode: AppThemeMode = AppThemeMode.FOLLOW_SYSTEM,
+    themePreset: AppThemePreset = AppThemePreset.NAILOONG,
+    content: @Composable () -> Unit
+) {
+    val baseScheme = if (themePreset == AppThemePreset.NAILOONG) {
+        rememberMaterialKolorScheme(darkTheme, Color(0xFFF9B72E))
+    } else {
+        rememberColorScheme(darkTheme, dynamicColor, customLightPrimary, customDarkPrimary)
+    }
+    val seed = if (darkTheme) customDarkPrimary else customLightPrimary
+    val colorScheme = when {
+        themePreset == AppThemePreset.NAILOONG -> baseScheme.nailoongSurfaces(darkTheme)
+        dynamicColor || seed != DefaultThemeColor -> baseScheme
+        darkTheme -> baseScheme.copy(
+            primary = Color(0xFF61E7D0),
+            onPrimary = Color(0xFF00382E),
+            primaryContainer = Color(0xFF133E39),
+            onPrimaryContainer = Color(0xFFB1F5E9),
+            background = Color(0xFF101519),
+            surface = Color(0xFF101519),
+            surfaceContainerLowest = Color(0xFF0D1115),
+            surfaceContainerLow = Color(0xFF171E24),
+            surfaceContainer = Color(0xFF1D262D),
+            surfaceContainerHigh = Color(0xFF232D35),
+            surfaceContainerHighest = Color(0xFF2B3740),
+            outlineVariant = Color(0xFF374952),
+            onSurface = Color(0xFFE9F0F3),
+            onSurfaceVariant = Color(0xFFB8C8D0)
+        )
+        else -> baseScheme.copy(
+            primary = Color(0xFF3F6351),
+            onPrimary = Color.White,
+            primaryContainer = Color(0xFFDDEBDF),
+            onPrimaryContainer = Color(0xFF264938),
+            background = Color(0xFFFBFAF7),
+            surface = Color.White,
+            surfaceContainerLowest = Color.White,
+            surfaceContainerLow = Color(0xFFF2F3ED),
+            surfaceContainer = Color(0xFFEDEFE7),
+            surfaceContainerHigh = Color(0xFFE5E8DE),
+            surfaceContainerHighest = Color(0xFFDDE2D7),
+            outlineVariant = Color(0xFFD1D9CC),
+            onSurface = Color(0xFF25312A),
+            onSurfaceVariant = Color(0xFF546257)
+        )
+    }
+
+    // 应用平台特定的窗口与系统栏外观控制
+    SetupPlatformThemeEffects(
+        colorScheme = colorScheme,
+        darkTheme = darkTheme,
+        themeMode = themeMode
+    )
+
+    MaterialTheme(
+        colorScheme = colorScheme,
+        typography = Typography,
+        content = content
+    )
+}
+
+/**
+ * 共享的 MaterialKolor 动态配色方案生成函数
+ */
+@Composable
+fun rememberMaterialKolorScheme(
+    darkTheme: Boolean,
+    seedColor: Color,
+    style: PaletteStyle = PaletteStyle.TonalSpot
+): ColorScheme {
+    return rememberDynamicColorScheme(
+        seedColor = seedColor,
+        isDark = darkTheme,
+        style = style
+    )
+}
+
+/**
+ * 平台特定的配色生成声明
+ */
+@Composable
+expect fun rememberColorScheme(
+    darkTheme: Boolean,
+    dynamicColor: Boolean,
+    customLightPrimary: Color,
+    customDarkPrimary: Color
+): ColorScheme
+
+/**
+ * 平台特定的窗口与系统栏外观控制声明
+ */
+@Composable
+expect fun SetupPlatformThemeEffects(
+    colorScheme: ColorScheme,
+    darkTheme: Boolean,
+    themeMode: AppThemeMode
+)
+
+/**
+ * 平台特定的能力：当前系统/平台是否支持 Dynamic Color (动态取色)
+ */
+expect val supportsDynamicColor: Boolean

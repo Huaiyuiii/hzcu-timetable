@@ -1,1 +1,12 @@
-PHZlY3RvciB4bWxuczphbmRyb2lkPSJodHRwOi8vc2NoZW1hcy5hbmRyb2lkLmNvbS9hcGsvcmVzL2FuZHJvaWQiDQogICAgYW5kcm9pZDp3aWR0aD0iMjRkcCINCiAgICBhbmRyb2lkOmhlaWdodD0iMjRkcCINCiAgICBhbmRyb2lkOnZpZXdwb3J0V2lkdGg9IjI0Ig0KICAgIGFuZHJvaWQ6dmlld3BvcnRIZWlnaHQ9IjI0Ij4NCiAgICA8cGF0aA0KICAgICAgICBhbmRyb2lkOnBhdGhEYXRhPSJNMTgsOGE2LDYgMCwwIDAsLTEyIDB2NWwtMiwzdjFoMTZ2LTFsLTIsLTN6TTEwLDIwYTIsMiAwLDAgMCw0IDAiDQogICAgICAgIGFuZHJvaWQ6c3Ryb2tlQ29sb3I9IiMwMDAwMDAiDQogICAgICAgIGFuZHJvaWQ6c3Ryb2tlV2lkdGg9IjEuOCINCiAgICAgICAgYW5kcm9pZDpzdHJva2VMaW5lQ2FwPSJyb3VuZCINCiAgICAgICAgYW5kcm9pZDpzdHJva2VMaW5lSm9pbj0icm91bmQiIC8+DQo8L3ZlY3Rvcj4NCg==
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:pathData="M18,8a6,6 0,0 0,-12 0v5l-2,3v1h16v-1l-2,-3zM10,20a2,2 0,0 0,4 0"
+        android:strokeColor="#000000"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

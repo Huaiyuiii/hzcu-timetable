@@ -1,1 +1,383 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLmNhbXB1cy5waWNrdXANCg0KaW1wb3J0IGFuZHJvaWQuTWFuaWZlc3QNCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ2xpcGJvYXJkTWFuYWdlcg0KaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0DQppbXBvcnQgYW5kcm9pZC5jb250ZW50LkludGVudA0KaW1wb3J0IGFuZHJvaWQuY29udGVudC5wbS5QYWNrYWdlTWFuYWdlcg0KaW1wb3J0IGFuZHJvaWQucHJvdmlkZXIuU2V0dGluZ3MNCmltcG9ydCBhbmRyb2lkeC5hY3Rpdml0eS5jb21wb3NlLnJlbWVtYmVyTGF1bmNoZXJGb3JBY3Rpdml0eVJlc3VsdA0KaW1wb3J0IGFuZHJvaWR4LmFjdGl2aXR5LnJlc3VsdC5jb250cmFjdC5BY3Rpdml0eVJlc3VsdENvbnRyYWN0cw0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5iYWNrZ3JvdW5kDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5BcnJhbmdlbWVudA0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuQ29sdW1uDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Sb3cNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LlNwYWNlcg0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuZmlsbE1heFdpZHRoDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5oZWlnaHQNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LmhlaWdodEluDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5wYWRkaW5nDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLnNoYXBlLlJvdW5kZWRDb3JuZXJTaGFwZQ0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLkFsZXJ0RGlhbG9nDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuTWF0ZXJpYWxUaGVtZQ0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlN1cmZhY2UNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5UZXh0DQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuVGV4dEJ1dHRvbg0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5Db21wb3NhYmxlDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLmdldFZhbHVlDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLm11dGFibGVTdGF0ZU9mDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnJlbWVtYmVyDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnNldFZhbHVlDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5BbGlnbm1lbnQNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLk1vZGlmaWVyDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5wbGF0Zm9ybS5Mb2NhbENvbnRleHQNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnNlbWFudGljcy5jb250ZW50RGVzY3JpcHRpb24NCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnNlbWFudGljcy5zZW1hbnRpY3MNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnRleHQuZm9udC5Gb250RmFtaWx5DQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS50ZXh0LmZvbnQuRm9udFdlaWdodA0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudGV4dC5zdHlsZS5UZXh0T3ZlcmZsb3cNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnVuaXQuZHANCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnVuaXQuc3ANCmltcG9ydCBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEuY2FtcHVzLnBpY2t1cC5QaWNrdXBDb2RlDQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS5kYXRhLmNhbXB1cy5waWNrdXAuUGlja3VwQ29kZUJvYXJkDQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS5kYXRhLmNhbXB1cy5waWNrdXAuUGlja3VwQ29kZVBhcnNlcg0KDQovKioNCiAqIOW/q+mAkuWPluS7tu+8muWPluS7tueggeebtOaOpeaYvuekuuWcqOi/memHjO+8jOi6q+S7veeggemcgOimgeaXtuWGjei3s+i9rOWvueaWuSBBcHDjgIINCiAqDQogKiDlj5bku7bnoIHmnaXmupDvvJoNCiAqICAgMS4g6YCa55+l55uR5ZCs77yI6I+c6bifIC8g5ou85aSa5aSaIC8g5reY5a6dIC8g5oqW6Z+zIC8g5Lqs5Lic77yJDQogKiAgIDIuIOmpv+ermeefreS/oe+8iOeUqOaIt+S4u+WKqOW8gOWQr+WQjuaJjeeUs+ivt+adg+mZkO+8iQ0KICogICAzLiDliarotLTmnb8NCiAqIOWFqOmDqOacrOWcsOWkhOeQhu+8jOS4jeiBlOe9keOAgeS4jeS4iuS8oOOAgg0KICoNCiAqIOinhuinieaMiSBBcHBsZSBISUfvvJoyMnNwIOagh+mimCAvIDE3c3Ag5q2j5paHIC8gMTNzcCDovoXliqnvvIw0NGRwIOeCueWHu+WMuu+8jDhwdCDpl7Tot53vvIwNCiAqIOWPqueUqOS4u+mimOiJsu+8jOmZhOW4puaXoOmanOeijeivreS5ieOAgg0KICovDQpAQ29tcG9zYWJsZQ0KaW50ZXJuYWwgYWN0dWFsIGZ1biBQaWNrdXBJZGVudGl0eUNhcmQobW9kaWZpZXI6IE1vZGlmaWVyKSB7DQogICAgdmFsIGlkZW50aXR5ID0gcmVtZW1iZXJQaWNrdXBJZGVudGl0eSgpDQogICAgdmFsIGNvbnRleHQgPSBMb2NhbENvbnRleHQuY3VycmVudA0KDQogICAgdmFyIG1lc3NhZ2UgYnkgcmVtZW1iZXIgeyBtdXRhYmxlU3RhdGVPZjxTdHJpbmc/PihudWxsKSB9DQogICAgdmFyIGNvZGVzIGJ5IHJlbWVtYmVyIHsgbXV0YWJsZVN0YXRlT2YoUGlja3VwQ29kZUJvYXJkLnJlY2VudCgzKSkgfQ0KICAgIHZhciBsYXN0VXNlZCBieSByZW1lbWJlciB7IG11dGFibGVTdGF0ZU9mKFBpY2t1cENvZGVCb2FyZC5yZWNlbnQoMSkuZmlyc3RPck51bGwoKT8ucGxhdGZvcm0ub3JFbXB0eSgpKSB9DQogICAgdmFyIGFza1Ntc1Blcm1pc3Npb24gYnkgcmVtZW1iZXIgeyBtdXRhYmxlU3RhdGVPZihmYWxzZSkgfQ0KICAgIHZhciBzbXNHcmFudGVkIGJ5IHJlbWVtYmVyIHsNCiAgICAgICAgbXV0YWJsZVN0YXRlT2YoDQogICAgICAgICAgICBjb250ZXh0LmNoZWNrU2VsZlBlcm1pc3Npb24oTWFuaWZlc3QucGVybWlzc2lvbi5SRUNFSVZFX1NNUykgPT0gUGFja2FnZU1hbmFnZXIuUEVSTUlTU0lPTl9HUkFOVEVEDQogICAgICAgICkNCiAgICB9DQoNCiAgICBmdW4gcmVmcmVzaCgpIHsNCiAgICAgICAgY29kZXMgPSBQaWNrdXBDb2RlQm9hcmQucmVjZW50KDMpDQogICAgfQ0KDQogICAgdmFsIHNtc0xhdW5jaGVyID0gcmVtZW1iZXJMYXVuY2hlckZvckFjdGl2aXR5UmVzdWx0KA0KICAgICAgICBBY3Rpdml0eVJlc3VsdENvbnRyYWN0cy5SZXF1ZXN0UGVybWlzc2lvbigpDQogICAgKSB7IGdyYW50ZWQgLT4NCiAgICAgICAgc21zR3JhbnRlZCA9IGdyYW50ZWQgfHwgY29udGV4dC5jaGVja1NlbGZQZXJtaXNzaW9uKE1hbmlmZXN0LnBlcm1pc3Npb24uUkVDRUlWRV9TTVMpID09IFBhY2thZ2VNYW5hZ2VyLlBFUk1JU1NJT05fR1JBTlRFRA0KICAgICAgICBtZXNzYWdlID0gaWYgKHNtc0dyYW50ZWQpICLnn63kv6Hor7vlj5blt7LlvIDlkK/vvIzpqb/nq5nnn63kv6HliLDovr7ml7bkvJroh6rliqjlh7rnjrDlj5bku7bnoIEiIGVsc2UgIuayoeaLv+WIsOefreS/oeadg+mZkO+8jOWPr+S7peWPqueUqOmAmuefpeWSjOWJqui0tOadvyINCiAgICB9DQoNCiAgICBTdXJmYWNlKA0KICAgICAgICBtb2RpZmllciA9IG1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpLA0KICAgICAgICBzaGFwZSA9IFJvdW5kZWRDb3JuZXJTaGFwZSgxNi5kcCksDQogICAgICAgIGNvbG9yID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5zdXJmYWNlLA0KICAgICAgICBzaGFkb3dFbGV2YXRpb24gPSAxLmRwDQogICAgKSB7DQogICAgICAgIENvbHVtbihtb2RpZmllciA9IE1vZGlmaWVyLnBhZGRpbmcoMTYuZHApKSB7DQogICAgICAgICAgICBUZXh0KA0KICAgICAgICAgICAgICAgICLlv6vpgJLlj5bku7YiLA0KICAgICAgICAgICAgICAgIGZvbnRTaXplID0gMjIuc3AsDQogICAgICAgICAgICAgICAgZm9udFdlaWdodCA9IEZvbnRXZWlnaHQuU2VtaUJvbGQsDQogICAgICAgICAgICAgICAgY29sb3IgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLm9uU3VyZmFjZQ0KICAgICAgICAgICAgKQ0KICAgICAgICAgICAgVGV4dCgNCiAgICAgICAgICAgICAgICBpZiAoY29kZXMuaXNFbXB0eSgpKSAi6L+Y5rKh5pyJ5Y+W5Lu256CBIiBlbHNlICLlhbEgJHtjb2Rlcy5zaXplfSDkuKrlvoXlj5YiLA0KICAgICAgICAgICAgICAgIGZvbnRTaXplID0gMTMuc3AsDQogICAgICAgICAgICAgICAgY29sb3IgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLm9uU3VyZmFjZVZhcmlhbnQNCiAgICAgICAgICAgICkNCg0KICAgICAgICAgICAgU3BhY2VyKE1vZGlmaWVyLmhlaWdodCgxNi5kcCkpDQoNCiAgICAgICAgICAgIGlmIChjb2Rlcy5pc0VtcHR5KCkpIHsNCiAgICAgICAgICAgICAgICBFbXB0eVBpY2t1cCgpDQogICAgICAgICAgICB9IGVsc2Ugew0KICAgICAgICAgICAgICAgIGNvZGVzLmZvckVhY2hJbmRleGVkIHsgaW5kZXgsIGVudHJ5IC0+DQogICAgICAgICAgICAgICAgICAgIGlmIChpbmRleCA+IDApIFNwYWNlcihNb2RpZmllci5oZWlnaHQoOC5kcCkpDQogICAgICAgICAgICAgICAgICAgIFBpY2t1cENvZGVDYXJkKA0KICAgICAgICAgICAgICAgICAgICAgICAgZW50cnkgPSBlbnRyeSwNCiAgICAgICAgICAgICAgICAgICAgICAgIG9uQ29weSA9IHsNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB2YWwgbWFuYWdlciA9IGNvbnRleHQuZ2V0U3lzdGVtU2VydmljZShDb250ZXh0LkNMSVBCT0FSRF9TRVJWSUNFKSBhcz8gQ2xpcGJvYXJkTWFuYWdlcg0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIG1hbmFnZXI/LnNldFByaW1hcnlDbGlwKGFuZHJvaWQuY29udGVudC5DbGlwRGF0YS5uZXdQbGFpblRleHQoIuWPluS7tueggSIsIGVudHJ5LmNvZGUpKQ0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIG1lc3NhZ2UgPSAi5bey5aSN5Yi2ICR7ZW50cnkuY29kZX0iDQogICAgICAgICAgICAgICAgICAgICAgICB9LA0KICAgICAgICAgICAgICAgICAgICAgICAgb25PcGVuID0gew0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZhbCBzaG9wID0gUGlja3VwU2hvcC5lbnRyaWVzLmZpcnN0T3JOdWxsIHsgaXQubGFiZWwgPT0gZW50cnkucGxhdGZvcm0gfQ0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIGlmIChzaG9wICE9IG51bGwgJiYgaWRlbnRpdHkub3BlbihzaG9wKSkgbWVzc2FnZSA9IG51bGwNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBlbHNlIG1lc3NhZ2UgPSAi5omT5byAJHtlbnRyeS5wbGF0Zm9ybX3lpLHotKXvvIzlj6/miYvliqjmiZPlvIAgQXBwIg0KICAgICAgICAgICAgICAgICAgICAgICAgfSwNCiAgICAgICAgICAgICAgICAgICAgICAgIG9uRG9uZSA9IHsNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBQaWNrdXBDb2RlQm9hcmQucmVtb3ZlKGVudHJ5LmNvZGUpDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgcmVmcmVzaCgpDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgbWVzc2FnZSA9ICLlt7LmoIforrDlj5bku7bvvJoke2VudHJ5LmNvZGV9Ig0KICAgICAgICAgICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgICAgICAgICApDQogICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgfQ0KDQogICAgICAgICAgICBTcGFjZXIoTW9kaWZpZXIuaGVpZ2h0KDE2LmRwKSkNCg0KICAgICAgICAgICAgLy8g6K+75Y+W5pa55byP77ya55+t5L+h5oyJ6ZyA5byA5ZCvDQogICAgICAgICAgICBUZXh0KA0KICAgICAgICAgICAgICAgICLor7vlj5bmlrnlvI8iLA0KICAgICAgICAgICAgICAgIGZvbnRTaXplID0gMTMuc3AsDQogICAgICAgICAgICAgICAgY29sb3IgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLm9uU3VyZmFjZVZhcmlhbnQNCiAgICAgICAgICAgICkNCiAgICAgICAgICAgIFNwYWNlcihNb2RpZmllci5oZWlnaHQoNC5kcCkpDQogICAgICAgICAgICBSb3coDQogICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci5maWxsTWF4V2lkdGgoKSwNCiAgICAgICAgICAgICAgICBob3Jpem9udGFsQXJyYW5nZW1lbnQgPSBBcnJhbmdlbWVudC5zcGFjZWRCeSg0LmRwKQ0KICAgICAgICAgICAgKSB7DQogICAgICAgICAgICAgICAgU291cmNlQnV0dG9uKA0KICAgICAgICAgICAgICAgICAgICBsYWJlbCA9IGlmIChzbXNHcmFudGVkKSAi55+t5L+h5bey5byAIiBlbHNlICLlvIDnn63kv6EiLA0KICAgICAgICAgICAgICAgICAgICBhY3RpdmUgPSBzbXNHcmFudGVkLA0KICAgICAgICAgICAgICAgICAgICBkZXNjID0gIuW8gOWFs+mpv+ermeefreS/oeivu+WPliIsDQogICAgICAgICAgICAgICAgICAgIG9uQ2xpY2sgPSB7DQogICAgICAgICAgICAgICAgICAgICAgICBpZiAoc21zR3JhbnRlZCkgbWVzc2FnZSA9ICLnn63kv6Hor7vlj5blt7LlvIDlkK8iIGVsc2UgYXNrU21zUGVybWlzc2lvbiA9IHRydWUNCiAgICAgICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgICAgICkNCiAgICAgICAgICAgICAgICBTb3VyY2VCdXR0b24oDQogICAgICAgICAgICAgICAgICAgIGxhYmVsID0gIuivu+WJqui0tOadvyIsDQogICAgICAgICAgICAgICAgICAgIGFjdGl2ZSA9IGZhbHNlLA0KICAgICAgICAgICAgICAgICAgICBkZXNjID0gIuS7juWJqui0tOadv+ivu+WPluWPluS7tueggSIsDQogICAgICAgICAgICAgICAgICAgIG9uQ2xpY2sgPSB7DQogICAgICAgICAgICAgICAgICAgICAgICB2YWwgcmF3ID0gcmVhZENsaXBib2FyZChjb250ZXh0KQ0KICAgICAgICAgICAgICAgICAgICAgICAgdmFsIHBhcnNlZCA9IFBpY2t1cENvZGVQYXJzZXIucGFyc2UocmF3KQ0KICAgICAgICAgICAgICAgICAgICAgICAgaWYgKHBhcnNlZCA9PSBudWxsKSB7DQogICAgICAgICAgICAgICAgICAgICAgICAgICAgbWVzc2FnZSA9ICLliarotLTmnb/ph4zmsqHmib7liLDlj5bku7bnoIEiDQogICAgICAgICAgICAgICAgICAgICAgICB9IGVsc2Ugew0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIFBpY2t1cENvZGVCb2FyZC5wdXNoKA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBQaWNrdXBDb2RlKA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgY29kZSA9IHBhcnNlZCwNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHBsYXRmb3JtID0gUGlja3VwQ29kZVBhcnNlci5wbGF0Zm9ybU9mKHJhdyksDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBzdGF0aW9uID0gUGlja3VwQ29kZVBhcnNlci5zdGF0aW9uKHJhdyksDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBhdCA9IFN5c3RlbS5jdXJyZW50VGltZU1pbGxpcygpLA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICApDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgKQ0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIHJlZnJlc2goKQ0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIG1lc3NhZ2UgPSAi5bey6K6w5b2VICRwYXJzZWQiDQogICAgICAgICAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICApDQogICAgICAgICAgICAgICAgU291cmNlQnV0dG9uKA0KICAgICAgICAgICAgICAgICAgICBsYWJlbCA9ICLpgJrnn6Xor7vlj5YiLA0KICAgICAgICAgICAgICAgICAgICBhY3RpdmUgPSBmYWxzZSwNCiAgICAgICAgICAgICAgICAgICAgZGVzYyA9ICLmiZPlvIDpgJrnn6Xor7vlj5borr7nva4iLA0KICAgICAgICAgICAgICAgICAgICBvbkNsaWNrID0gew0KICAgICAgICAgICAgICAgICAgICAgICAgcnVuQ2F0Y2hpbmcgew0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNvbnRleHQuc3RhcnRBY3Rpdml0eSgNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgSW50ZW50KFNldHRpbmdzLkFDVElPTl9OT1RJRklDQVRJT05fTElTVEVORVJfU0VUVElOR1MpDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAuYWRkRmxhZ3MoSW50ZW50LkZMQUdfQUNUSVZJVFlfTkVXX1RBU0spDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgKQ0KICAgICAgICAgICAgICAgICAgICAgICAgfS5vbkZhaWx1cmUgeyBtZXNzYWdlID0gIuaJk+S4jeW8gOmAmuefpeivu+WPluiuvue9ru+8jOivt+WIsOezu+e7n+iuvue9rumHjOaJi+WKqOW8gOWQryIgfQ0KICAgICAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgKQ0KICAgICAgICAgICAgfQ0KDQogICAgICAgICAgICBTcGFjZXIoTW9kaWZpZXIuaGVpZ2h0KDE2LmRwKSkNCg0KICAgICAgICAgICAgVGV4dCgNCiAgICAgICAgICAgICAgICAi6Lqr5Lu956CBIiwNCiAgICAgICAgICAgICAgICBmb250U2l6ZSA9IDEzLnNwLA0KICAgICAgICAgICAgICAgIGNvbG9yID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5vblN1cmZhY2VWYXJpYW50DQogICAgICAgICAgICApDQogICAgICAgICAgICBTcGFjZXIoTW9kaWZpZXIuaGVpZ2h0KDQuZHApKQ0KICAgICAgICAgICAgUm93KA0KICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIuZmlsbE1heFdpZHRoKCksDQogICAgICAgICAgICAgICAgaG9yaXpvbnRhbEFycmFuZ2VtZW50ID0gQXJyYW5nZW1lbnQuc3BhY2VkQnkoNC5kcCkNCiAgICAgICAgICAgICkgew0KICAgICAgICAgICAgICAgIHZhbCBvcmRlcmVkID0gcmVtZW1iZXIobGFzdFVzZWQpIHsNCiAgICAgICAgICAgICAgICAgICAgUGlja3VwU2hvcC5lbnRyaWVzLnNvcnRlZEJ5RGVzY2VuZGluZyB7IGl0LmxhYmVsID09IGxhc3RVc2VkIH0NCiAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgb3JkZXJlZC5mb3JFYWNoIHsgc2hvcCAtPg0KICAgICAgICAgICAgICAgICAgICB2YWwgaW5zdGFsbGVkID0gcmVtZW1iZXIoc2hvcCwgaWRlbnRpdHkpIHsgaWRlbnRpdHkuaW5zdGFsbGVkKHNob3ApIH0NCiAgICAgICAgICAgICAgICAgICAgU291cmNlQnV0dG9uKA0KICAgICAgICAgICAgICAgICAgICAgICAgbGFiZWwgPSBpZiAoaW5zdGFsbGVkKSBzaG9wLmxhYmVsIGVsc2UgIiR7c2hvcC5sYWJlbH3Ct+acquijhSIsDQogICAgICAgICAgICAgICAgICAgICAgICBhY3RpdmUgPSBzaG9wLmxhYmVsID09IGxhc3RVc2VkLA0KICAgICAgICAgICAgICAgICAgICAgICAgZGVzYyA9ICLmiZPlvIAgJHtzaG9wLmxhYmVsfSDouqvku73noIEiLA0KICAgICAgICAgICAgICAgICAgICAgICAgZW5hYmxlZCA9IGluc3RhbGxlZCwNCiAgICAgICAgICAgICAgICAgICAgICAgIG9uQ2xpY2sgPSB7DQogICAgICAgICAgICAgICAgICAgICAgICAgICAgaWYgKGlkZW50aXR5Lm9wZW4oc2hvcCkpIHsNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgbGFzdFVzZWQgPSBzaG9wLmxhYmVsDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIG1lc3NhZ2UgPSBudWxsDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgfSBlbHNlIHsNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgbWVzc2FnZSA9ICIke3Nob3AubGFiZWx95ZSk6LW35aSx6LSl77yM5omL5Yqo5omT5byAIEFwcCDngrnjgIzouqvku73noIHjgI3ljbPlj68iDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgICAgICAgICApDQogICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgfQ0KDQogICAgICAgICAgICBpZiAoaWRlbnRpdHkuYWxpcGF5QXZhaWxhYmxlKCkpIHsNCiAgICAgICAgICAgICAgICBUZXh0QnV0dG9uKA0KICAgICAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLmhlaWdodEluKG1pbiA9IDQ0LmRwKSwNCiAgICAgICAgICAgICAgICAgICAgb25DbGljayA9IHsNCiAgICAgICAgICAgICAgICAgICAgICAgIGlmIChpZGVudGl0eS5vcGVuQWxpcGF5KCkpIG1lc3NhZ2UgPSAi5bey5Zyo5pSv5LuY5a6d5omT5byA77yM5pCc44CM6I+c6bif44CN6L+b6Lqr5Lu956CBIg0KICAgICAgICAgICAgICAgICAgICAgICAgZWxzZSBtZXNzYWdlID0gIuaUr+S7mOWuneWUpOi1t+Wksei0pSINCiAgICAgICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgICAgICkgeyBUZXh0KCLnlKjmlK/ku5jlrp3miZPlvIAiLCBmb250U2l6ZSA9IDE1LnNwKSB9DQogICAgICAgICAgICB9DQoNCiAgICAgICAgICAgIG1lc3NhZ2U/LmxldCB7DQogICAgICAgICAgICAgICAgU3BhY2VyKE1vZGlmaWVyLmhlaWdodCg4LmRwKSkNCiAgICAgICAgICAgICAgICBUZXh0KA0KICAgICAgICAgICAgICAgICAgICBpdCwNCiAgICAgICAgICAgICAgICAgICAgZm9udFNpemUgPSAxMy5zcCwNCiAgICAgICAgICAgICAgICAgICAgY29sb3IgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLnByaW1hcnkNCiAgICAgICAgICAgICAgICApDQogICAgICAgICAgICB9DQogICAgICAgIH0NCg0KICAgICAgICBpZiAoYXNrU21zUGVybWlzc2lvbikgew0KICAgICAgICAgICAgQWxlcnREaWFsb2coDQogICAgICAgICAgICAgICAgb25EaXNtaXNzUmVxdWVzdCA9IHsgYXNrU21zUGVybWlzc2lvbiA9IGZhbHNlIH0sDQogICAgICAgICAgICAgICAgdGl0bGUgPSB7IFRleHQoIuS4uuS7gOS5iOmcgOimgeivu+efreS/oSIsIGZvbnRTaXplID0gMjAuc3ApIH0sDQogICAgICAgICAgICAgICAgdGV4dCA9IHsNCiAgICAgICAgICAgICAgICAgICAgVGV4dCgNCiAgICAgICAgICAgICAgICAgICAgICAgICLpqb/nq5nkvJrnlKjnn63kv6Hlj5Hlj5bku7bnoIHjgILmjojmnYPlkI7vvIzlj6rmnInlkKvjgIzlj5bku7bnoIEgLyDpqb/nq5kgLyDlh7rlupPnoIHjgI3ov5nnsbvlhbPplK7or43nmoTnn63kv6HkvJrooqvor4bliKvvvIwiICsNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAi5oqK56CB5o+Q5Y+W5Ye65p2l5pi+56S65Zyo6L+Z5LiA6aG144CCXG5cbiIgKw0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICLlhbblroPnn63kv6HkuIDlvovkuI3or7vlj5bjgIHkuI3kv53lrZjvvJvmiYDmnInmlbDmja7lj6rlrZjlnKjmnKzmnLrvvIzkuI3ogZTnvZHjgIHkuI3kuIrkvKDvvIzpmo/ml7blj6/ku6XlhbPmjonjgIIiLA0KICAgICAgICAgICAgICAgICAgICAgICAgZm9udFNpemUgPSAxNS5zcA0KICAgICAgICAgICAgICAgICAgICApDQogICAgICAgICAgICAgICAgfSwNCiAgICAgICAgICAgICAgICBjb25maXJtQnV0dG9uID0gew0KICAgICAgICAgICAgICAgICAgICBUZXh0QnV0dG9uKG9uQ2xpY2sgPSB7DQogICAgICAgICAgICAgICAgICAgICAgICBhc2tTbXNQZXJtaXNzaW9uID0gZmFsc2UNCiAgICAgICAgICAgICAgICAgICAgICAgIHNtc0xhdW5jaGVyLmxhdW5jaChNYW5pZmVzdC5wZXJtaXNzaW9uLlJFQ0VJVkVfU01TKQ0KICAgICAgICAgICAgICAgICAgICB9KSB7IFRleHQoIuWFgeiuuOivu+WPliIsIGZvbnRTaXplID0gMTcuc3ApIH0NCiAgICAgICAgICAgICAgICB9LA0KICAgICAgICAgICAgICAgIGRpc21pc3NCdXR0b24gPSB7DQogICAgICAgICAgICAgICAgICAgIFRleHRCdXR0b24ob25DbGljayA9IHsgYXNrU21zUGVybWlzc2lvbiA9IGZhbHNlIH0pIHsgVGV4dCgi5LiN55So55+t5L+hIiwgZm9udFNpemUgPSAxNy5zcCkgfQ0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICkNCiAgICAgICAgfQ0KICAgIH0NCn0NCg0KcHJpdmF0ZSBmdW4gcmVhZENsaXBib2FyZChjb250ZXh0OiBDb250ZXh0KTogU3RyaW5nPyB7DQogICAgdmFsIG1hbmFnZXIgPSBjb250ZXh0LmdldFN5c3RlbVNlcnZpY2UoQ29udGV4dC5DTElQQk9BUkRfU0VSVklDRSkgYXM/IENsaXBib2FyZE1hbmFnZXINCiAgICB2YWwgY2xpcCA9IG1hbmFnZXI/LnByaW1hcnlDbGlwID86IHJldHVybiBudWxsDQogICAgaWYgKGNsaXAuaXRlbUNvdW50ID09IDApIHJldHVybiBudWxsDQogICAgcmV0dXJuIGNsaXAuZ2V0SXRlbUF0KDApLmNvZXJjZVRvVGV4dChjb250ZXh0KT8udG9TdHJpbmcoKQ0KfQ0KDQovKiog56m654q25oCB77ya6K+05riF5LiL5LiA5q2l44CCICovDQpAQ29tcG9zYWJsZQ0KcHJpdmF0ZSBmdW4gRW1wdHlQaWNrdXAoKSB7DQogICAgQ29sdW1uKA0KICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyDQogICAgICAgICAgICAuZmlsbE1heFdpZHRoKCkNCiAgICAgICAgICAgIC5iYWNrZ3JvdW5kKA0KICAgICAgICAgICAgICAgIE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUuc3VyZmFjZVZhcmlhbnQuY29weShhbHBoYSA9IDAuNDVmKSwNCiAgICAgICAgICAgICAgICBSb3VuZGVkQ29ybmVyU2hhcGUoMTIuZHApDQogICAgICAgICAgICApDQogICAgICAgICAgICAucGFkZGluZygxNi5kcCkNCiAgICApIHsNCiAgICAgICAgVGV4dCgi8J+TpiIsIGZvbnRTaXplID0gMjQuc3ApDQogICAgICAgIFNwYWNlcihNb2RpZmllci5oZWlnaHQoOC5kcCkpDQogICAgICAgIFRleHQoDQogICAgICAgICAgICAi5byA5ZCv5LiL6Z2i55qE6K+75Y+W5pa55byP5ZCO77yM6am/56uZ55+t5L+h5ZKM5b+r6YCSIEFwcCDnmoTmjqjpgIHkvJroh6rliqjlh7rnjrDlnKjov5nph4zjgIIiLA0KICAgICAgICAgICAgZm9udFNpemUgPSAxNS5zcCwNCiAgICAgICAgICAgIGNvbG9yID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5vblN1cmZhY2VWYXJpYW50DQogICAgICAgICkNCiAgICB9DQp9DQoNCi8qKiDkuIDmnaHlj5bku7bnoIHvvJrlpKflj7fnoIEgKyDmnaXmupAgKyDkuInkuKrliqjkvZzjgIIgKi8NCkBDb21wb3NhYmxlDQpwcml2YXRlIGZ1biBQaWNrdXBDb2RlQ2FyZCgNCiAgICBlbnRyeTogUGlja3VwQ29kZSwNCiAgICBvbkNvcHk6ICgpIC0+IFVuaXQsDQogICAgb25PcGVuOiAoKSAtPiBVbml0LA0KICAgIG9uRG9uZTogKCkgLT4gVW5pdCwNCikgew0KICAgIENvbHVtbigNCiAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllcg0KICAgICAgICAgICAgLmZpbGxNYXhXaWR0aCgpDQogICAgICAgICAgICAuYmFja2dyb3VuZCgNCiAgICAgICAgICAgICAgICBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLnN1cmZhY2VWYXJpYW50LmNvcHkoYWxwaGEgPSAwLjQ1ZiksDQogICAgICAgICAgICAgICAgUm91bmRlZENvcm5lclNoYXBlKDEyLmRwKQ0KICAgICAgICAgICAgKQ0KICAgICAgICAgICAgLnBhZGRpbmcoaG9yaXpvbnRhbCA9IDE2LmRwLCB2ZXJ0aWNhbCA9IDEyLmRwKQ0KICAgICAgICAgICAgLnNlbWFudGljcyB7IGNvbnRlbnREZXNjcmlwdGlvbiA9ICIke2VudHJ5LmNvZGV977yMJHtlbnRyeS5wbGF0Zm9ybX3vvIzlvoXlj5YiIH0NCiAgICApIHsNCiAgICAgICAgVGV4dCgNCiAgICAgICAgICAgIGVudHJ5LmNvZGUsDQogICAgICAgICAgICBmb250U2l6ZSA9IDI4LnNwLA0KICAgICAgICAgICAgZm9udEZhbWlseSA9IEZvbnRGYW1pbHkuTW9ub3NwYWNlLA0KICAgICAgICAgICAgZm9udFdlaWdodCA9IEZvbnRXZWlnaHQuQm9sZCwNCiAgICAgICAgICAgIGNvbG9yID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5vblN1cmZhY2UNCiAgICAgICAgKQ0KICAgICAgICBUZXh0KA0KICAgICAgICAgICAgYnVpbGRTdHJpbmcgew0KICAgICAgICAgICAgICAgIGFwcGVuZChlbnRyeS5wbGF0Zm9ybSkNCiAgICAgICAgICAgICAgICBpZiAoZW50cnkuc3RhdGlvbi5pc05vdEJsYW5rKCkpIGFwcGVuZCgiIMK3ICIpLmFwcGVuZChlbnRyeS5zdGF0aW9uKQ0KICAgICAgICAgICAgICAgIGlmIChlbnRyeS5hdCA+IDApIHsNCiAgICAgICAgICAgICAgICAgICAgdmFsIG1pbnV0ZXMgPSAoKFN5c3RlbS5jdXJyZW50VGltZU1pbGxpcygpIC0gZW50cnkuYXQpIC8gNjAwMDApLmNvZXJjZUF0TGVhc3QoMCkNCiAgICAgICAgICAgICAgICAgICAgYXBwZW5kKCIgwrcgIikNCiAgICAgICAgICAgICAgICAgICAgYXBwZW5kKGlmIChtaW51dGVzIDwgNjApICIke21pbnV0ZXN95YiG6ZKf5YmNIiBlbHNlICIke21pbnV0ZXMgLyA2MH3lsI/ml7bliY0iKQ0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgIH0sDQogICAgICAgICAgICBmb250U2l6ZSA9IDEzLnNwLA0KICAgICAgICAgICAgY29sb3IgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLm9uU3VyZmFjZVZhcmlhbnQsDQogICAgICAgICAgICBtYXhMaW5lcyA9IDEsDQogICAgICAgICAgICBvdmVyZmxvdyA9IFRleHRPdmVyZmxvdy5FbGxpcHNpcw0KICAgICAgICApDQogICAgICAgIFNwYWNlcihNb2RpZmllci5oZWlnaHQoNC5kcCkpDQogICAgICAgIFJvdyhob3Jpem9udGFsQXJyYW5nZW1lbnQgPSBBcnJhbmdlbWVudC5zcGFjZWRCeSg0LmRwKSkgew0KICAgICAgICAgICAgVGV4dEJ1dHRvbigNCiAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLmhlaWdodEluKG1pbiA9IDQ0LmRwKSwNCiAgICAgICAgICAgICAgICBvbkNsaWNrID0gb25Db3B5DQogICAgICAgICAgICApIHsgVGV4dCgi5aSN5Yi2IiwgZm9udFNpemUgPSAxNS5zcCkgfQ0KICAgICAgICAgICAgVGV4dEJ1dHRvbigNCiAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLmhlaWdodEluKG1pbiA9IDQ0LmRwKSwNCiAgICAgICAgICAgICAgICBvbkNsaWNrID0gb25Eb25lDQogICAgICAgICAgICApIHsgVGV4dCgi5bey5Y+WIiwgZm9udFNpemUgPSAxNS5zcCkgfQ0KICAgICAgICAgICAgVGV4dEJ1dHRvbigNCiAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLmhlaWdodEluKG1pbiA9IDQ0LmRwKSwNCiAgICAgICAgICAgICAgICBvbkNsaWNrID0gb25PcGVuDQogICAgICAgICAgICApIHsgVGV4dCgi5omT5byAIiwgZm9udFNpemUgPSAxNS5zcCkgfQ0KICAgICAgICB9DQogICAgfQ0KfQ0KDQovKiog6K+75Y+W5pa55byPL+W5s+WPsOaMiemSru+8mjQ0ZHAg54Ot5Yy677yM6YCJ5Lit5oCB55So5Li76Imy44CCICovDQpAQ29tcG9zYWJsZQ0KcHJpdmF0ZSBmdW4gU291cmNlQnV0dG9uKA0KICAgIGxhYmVsOiBTdHJpbmcsDQogICAgYWN0aXZlOiBCb29sZWFuLA0KICAgIGRlc2M6IFN0cmluZywNCiAgICBlbmFibGVkOiBCb29sZWFuID0gdHJ1ZSwNCiAgICBvbkNsaWNrOiAoKSAtPiBVbml0LA0KKSB7DQogICAgVGV4dEJ1dHRvbigNCiAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllcg0KICAgICAgICAgICAgLmhlaWdodEluKG1pbiA9IDQ0LmRwKQ0KICAgICAgICAgICAgLnNlbWFudGljcyB7IGNvbnRlbnREZXNjcmlwdGlvbiA9IGRlc2MgfSwNCiAgICAgICAgZW5hYmxlZCA9IGVuYWJsZWQsDQogICAgICAgIG9uQ2xpY2sgPSBvbkNsaWNrDQogICAgKSB7DQogICAgICAgIFRleHQoDQogICAgICAgICAgICBsYWJlbCwNCiAgICAgICAgICAgIGZvbnRTaXplID0gMTUuc3AsDQogICAgICAgICAgICBmb250V2VpZ2h0ID0gaWYgKGFjdGl2ZSkgRm9udFdlaWdodC5TZW1pQm9sZCBlbHNlIEZvbnRXZWlnaHQuTm9ybWFsLA0KICAgICAgICAgICAgY29sb3IgPSBpZiAoZW5hYmxlZCkgew0KICAgICAgICAgICAgICAgIGlmIChhY3RpdmUpIE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUucHJpbWFyeSBlbHNlIE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUub25TdXJmYWNlDQogICAgICAgICAgICB9IGVsc2Ugew0KICAgICAgICAgICAgICAgIE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUub25TdXJmYWNlVmFyaWFudC5jb3B5KGFscGhhID0gMC41ZikNCiAgICAgICAgICAgIH0NCiAgICAgICAgKQ0KICAgIH0NCn0NCg==
+package com.xingheyuzhuan.shiguangschedule.ui.campus.pickup
+
+import android.Manifest
+import android.content.ClipboardManager
+import android.content.Context
+import android.content.Intent
+import android.content.pm.PackageManager
+import android.provider.Settings
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.contract.ActivityResultContracts
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Surface
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.text.font.FontFamily
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import com.xingheyuzhuan.shiguangschedule.data.campus.pickup.PickupCode
+import com.xingheyuzhuan.shiguangschedule.data.campus.pickup.PickupCodeBoard
+import com.xingheyuzhuan.shiguangschedule.data.campus.pickup.PickupCodeParser
+
+/**
+ * 快递取件：取件码直接显示在这里，身份码需要时再跳转对方 App。
+ *
+ * 取件码来源：
+ *   1. 通知监听（菜鸟 / 拼多多 / 淘宝 / 抖音 / 京东）
+ *   2. 驿站短信（用户主动开启后才申请权限）
+ *   3. 剪贴板
+ * 全部本地处理，不联网、不上传。
+ *
+ * 视觉按 Apple HIG：22sp 标题 / 17sp 正文 / 13sp 辅助，44dp 点击区，8pt 间距，
+ * 只用主题色，附带无障碍语义。
+ */
+@Composable
+internal actual fun PickupIdentityCard(modifier: Modifier) {
+    val identity = rememberPickupIdentity()
+    val context = LocalContext.current
+
+    var message by remember { mutableStateOf<String?>(null) }
+    var codes by remember { mutableStateOf(PickupCodeBoard.recent(3)) }
+    var lastUsed by remember { mutableStateOf(PickupCodeBoard.recent(1).firstOrNull()?.platform.orEmpty()) }
+    var askSmsPermission by remember { mutableStateOf(false) }
+    var smsGranted by remember {
+        mutableStateOf(
+            context.checkSelfPermission(Manifest.permission.RECEIVE_SMS) == PackageManager.PERMISSION_GRANTED
+        )
+    }
+
+    fun refresh() {
+        codes = PickupCodeBoard.recent(3)
+    }
+
+    val smsLauncher = rememberLauncherForActivityResult(
+        ActivityResultContracts.RequestPermission()
+    ) { granted ->
+        smsGranted = granted || context.checkSelfPermission(Manifest.permission.RECEIVE_SMS) == PackageManager.PERMISSION_GRANTED
+        message = if (smsGranted) "短信读取已开启，驿站短信到达时会自动出现取件码" else "没拿到短信权限，可以只用通知和剪贴板"
+    }
+
+    Surface(
+        modifier = modifier.fillMaxWidth(),
+        shape = RoundedCornerShape(16.dp),
+        color = MaterialTheme.colorScheme.surface,
+        shadowElevation = 1.dp
+    ) {
+        Column(modifier = Modifier.padding(16.dp)) {
+            Text(
+                "快递取件",
+                fontSize = 22.sp,
+                fontWeight = FontWeight.SemiBold,
+                color = MaterialTheme.colorScheme.onSurface
+            )
+            Text(
+                if (codes.isEmpty()) "还没有取件码" else "共 ${codes.size} 个待取",
+                fontSize = 13.sp,
+                color = MaterialTheme.colorScheme.onSurfaceVariant
+            )
+
+            Spacer(Modifier.height(16.dp))
+
+            if (codes.isEmpty()) {
+                EmptyPickup()
+            } else {
+                codes.forEachIndexed { index, entry ->
+                    if (index > 0) Spacer(Modifier.height(8.dp))
+                    PickupCodeCard(
+                        entry = entry,
+                        onCopy = {
+                            val manager = context.getSystemService(Context.CLIPBOARD_SERVICE) as? ClipboardManager
+                            manager?.setPrimaryClip(android.content.ClipData.newPlainText("取件码", entry.code))
+                            message = "已复制 ${entry.code}"
+                        },
+                        onOpen = {
+                            val shop = PickupShop.entries.firstOrNull { it.label == entry.platform }
+                            if (shop != null && identity.open(shop)) message = null
+                            else message = "打开${entry.platform}失败，可手动打开 App"
+                        },
+                        onDone = {
+                            PickupCodeBoard.remove(entry.code)
+                            refresh()
+                            message = "已标记取件：${entry.code}"
+                        }
+                    )
+                }
+            }
+
+            Spacer(Modifier.height(16.dp))
+
+            // 读取方式：短信按需开启
+            Text(
+                "读取方式",
+                fontSize = 13.sp,
+                color = MaterialTheme.colorScheme.onSurfaceVariant
+            )
+            Spacer(Modifier.height(4.dp))
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.spacedBy(4.dp)
+            ) {
+                SourceButton(
+                    label = if (smsGranted) "短信已开" else "开短信",
+                    active = smsGranted,
+                    desc = "开关驿站短信读取",
+                    onClick = {
+                        if (smsGranted) message = "短信读取已开启" else askSmsPermission = true
+                    }
+                )
+                SourceButton(
+                    label = "读剪贴板",
+                    active = false,
+                    desc = "从剪贴板读取取件码",
+                    onClick = {
+                        val raw = readClipboard(context)
+                        val parsed = PickupCodeParser.parse(raw)
+                        if (parsed == null) {
+                            message = "剪贴板里没找到取件码"
+                        } else {
+                            PickupCodeBoard.push(
+                                PickupCode(
+                                    code = parsed,
+                                    platform = PickupCodeParser.platformOf(raw),
+                                    station = PickupCodeParser.station(raw),
+                                    at = System.currentTimeMillis(),
+                                )
+                            )
+                            refresh()
+                            message = "已记录 $parsed"
+                        }
+                    }
+                )
+                SourceButton(
+                    label = "通知读取",
+                    active = false,
+                    desc = "打开通知读取设置",
+                    onClick = {
+                        runCatching {
+                            context.startActivity(
+                                Intent(Settings.ACTION_NOTIFICATION_LISTENER_SETTINGS)
+                                    .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+                            )
+                        }.onFailure { message = "打不开通知读取设置，请到系统设置里手动开启" }
+                    }
+                )
+            }
+
+            Spacer(Modifier.height(16.dp))
+
+            Text(
+                "身份码",
+                fontSize = 13.sp,
+                color = MaterialTheme.colorScheme.onSurfaceVariant
+            )
+            Spacer(Modifier.height(4.dp))
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.spacedBy(4.dp)
+            ) {
+                val ordered = remember(lastUsed) {
+                    PickupShop.entries.sortedByDescending { it.label == lastUsed }
+                }
+                ordered.forEach { shop ->
+                    val installed = remember(shop, identity) { identity.installed(shop) }
+                    SourceButton(
+                        label = if (installed) shop.label else "${shop.label}·未装",
+                        active = shop.label == lastUsed,
+                        desc = "打开 ${shop.label} 身份码",
+                        enabled = installed,
+                        onClick = {
+                            if (identity.open(shop)) {
+                                lastUsed = shop.label
+                                message = null
+                            } else {
+                                message = "${shop.label}唤起失败，手动打开 App 点「身份码」即可"
+                            }
+                        }
+                    )
+                }
+            }
+
+            if (identity.alipayAvailable()) {
+                TextButton(
+                    modifier = Modifier.heightIn(min = 44.dp),
+                    onClick = {
+                        if (identity.openAlipay()) message = "已在支付宝打开，搜「菜鸟」进身份码"
+                        else message = "支付宝唤起失败"
+                    }
+                ) { Text("用支付宝打开", fontSize = 15.sp) }
+            }
+
+            message?.let {
+                Spacer(Modifier.height(8.dp))
+                Text(
+                    it,
+                    fontSize = 13.sp,
+                    color = MaterialTheme.colorScheme.primary
+                )
+            }
+        }
+
+        if (askSmsPermission) {
+            AlertDialog(
+                onDismissRequest = { askSmsPermission = false },
+                title = { Text("为什么需要读短信", fontSize = 20.sp) },
+                text = {
+                    Text(
+                        "驿站会用短信发取件码。授权后，只有含「取件码 / 驿站 / 出库码」这类关键词的短信会被识别，" +
+                            "把码提取出来显示在这一页。\n\n" +
+                            "其它短信一律不读取、不保存；所有数据只存在本机，不联网、不上传，随时可以关掉。",
+                        fontSize = 15.sp
+                    )
+                },
+                confirmButton = {
+                    TextButton(onClick = {
+                        askSmsPermission = false
+                        smsLauncher.launch(Manifest.permission.RECEIVE_SMS)
+                    }) { Text("允许读取", fontSize = 17.sp) }
+                },
+                dismissButton = {
+                    TextButton(onClick = { askSmsPermission = false }) { Text("不用短信", fontSize = 17.sp) }
+                }
+            )
+        }
+    }
+}
+
+private fun readClipboard(context: Context): String? {
+    val manager = context.getSystemService(Context.CLIPBOARD_SERVICE) as? ClipboardManager
+    val clip = manager?.primaryClip ?: return null
+    if (clip.itemCount == 0) return null
+    return clip.getItemAt(0).coerceToText(context)?.toString()
+}
+
+/** 空状态：说清下一步。 */
+@Composable
+private fun EmptyPickup() {
+    Column(
+        modifier = Modifier
+            .fillMaxWidth()
+            .background(
+                MaterialTheme.colorScheme.surfaceVariant.copy(alpha = 0.45f),
+                RoundedCornerShape(12.dp)
+            )
+            .padding(16.dp)
+    ) {
+        Text("📦", fontSize = 24.sp)
+        Spacer(Modifier.height(8.dp))
+        Text(
+            "开启下面的读取方式后，驿站短信和快递 App 的推送会自动出现在这里。",
+            fontSize = 15.sp,
+            color = MaterialTheme.colorScheme.onSurfaceVariant
+        )
+    }
+}
+
+/** 一条取件码：大号码 + 来源 + 三个动作。 */
+@Composable
+private fun PickupCodeCard(
+    entry: PickupCode,
+    onCopy: () -> Unit,
+    onOpen: () -> Unit,
+    onDone: () -> Unit,
+) {
+    Column(
+        modifier = Modifier
+            .fillMaxWidth()
+            .background(
+                MaterialTheme.colorScheme.surfaceVariant.copy(alpha = 0.45f),
+                RoundedCornerShape(12.dp)
+            )
+            .padding(horizontal = 16.dp, vertical = 12.dp)
+            .semantics { contentDescription = "${entry.code}，${entry.platform}，待取" }
+    ) {
+        Text(
+            entry.code,
+            fontSize = 28.sp,
+            fontFamily = FontFamily.Monospace,
+            fontWeight = FontWeight.Bold,
+            color = MaterialTheme.colorScheme.onSurface
+        )
+        Text(
+            buildString {
+                append(entry.platform)
+                if (entry.station.isNotBlank()) append(" · ").append(entry.station)
+                if (entry.at > 0) {
+                    val minutes = ((System.currentTimeMillis() - entry.at) / 60000).coerceAtLeast(0)
+                    append(" · ")
+                    append(if (minutes < 60) "${minutes}分钟前" else "${minutes / 60}小时前")
+                }
+            },
+            fontSize = 13.sp,
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+            maxLines = 1,
+            overflow = TextOverflow.Ellipsis
+        )
+        Spacer(Modifier.height(4.dp))
+        Row(horizontalArrangement = Arrangement.spacedBy(4.dp)) {
+            TextButton(
+                modifier = Modifier.heightIn(min = 44.dp),
+                onClick = onCopy
+            ) { Text("复制", fontSize = 15.sp) }
+            TextButton(
+                modifier = Modifier.heightIn(min = 44.dp),
+                onClick = onDone
+            ) { Text("已取", fontSize = 15.sp) }
+            TextButton(
+                modifier = Modifier.heightIn(min = 44.dp),
+                onClick = onOpen
+            ) { Text("打开", fontSize = 15.sp) }
+        }
+    }
+}
+
+/** 读取方式/平台按钮：44dp 热区，选中态用主色。 */
+@Composable
+private fun SourceButton(
+    label: String,
+    active: Boolean,
+    desc: String,
+    enabled: Boolean = true,
+    onClick: () -> Unit,
+) {
+    TextButton(
+        modifier = Modifier
+            .heightIn(min = 44.dp)
+            .semantics { contentDescription = desc },
+        enabled = enabled,
+        onClick = onClick
+    ) {
+        Text(
+            label,
+            fontSize = 15.sp,
+            fontWeight = if (active) FontWeight.SemiBold else FontWeight.Normal,
+            color = if (enabled) {
+                if (active) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.onSurface
+            } else {
+                MaterialTheme.colorScheme.onSurfaceVariant.copy(alpha = 0.5f)
+            }
+        )
+    }
+}

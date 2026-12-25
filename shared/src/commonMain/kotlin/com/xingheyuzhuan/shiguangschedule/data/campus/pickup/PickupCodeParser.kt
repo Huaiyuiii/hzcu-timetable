@@ -1,1 +1,74 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEuY2FtcHVzLnBpY2t1cA0KDQovKioNCiAqIOS7juS7u+aEj+aWh+acrOmHjOaKveWHuuWPluS7tueggeOAgg0KICoNCiAqIOWQhOW5s+WPsOaWh+ahiOS4jee7n+S4gO+8jOi/memHjOWPquWBmuS/neWuiOWMuemFje+8jOWMuemFjeS4jeWIsOWugeWPr+i/lOWbniBudWxs77yM5LiN54yc77yaDQogKiAgIOWPluS7tueggSAxMjM0NTYgLyDlj5botKfnoIHvvJpBMTIzNCAvIOWHuuW6k+eggSAzLTItMTIzNA0KICogICDluKbjgIzlj5bku7YgLyDlj5botKcgLyDpqb/nq5kgLyDotKfmnrYgLyDmn5zmnLogLyDlh7rlupPjgI3lhbPplK7or43nmoQgNH4xMiDkvY3mlbDlrZfkuLINCiAqLw0KaW50ZXJuYWwgb2JqZWN0IFBpY2t1cENvZGVQYXJzZXIgew0KDQogICAgcHJpdmF0ZSB2YWwga2V5d29yZFBhdHRlcm4gPSBSZWdleCgi5Y+W5Lu2fOWPlui0p3zlh7rlupN86am/56uZfOi0p+aetnzmn5zmnLp86Ieq5o+QfOW+heWPlnzljIXoo7kiKQ0KDQogICAgLyoqIOaYvuW8j+Wtl+aute+8muWFgeiuuOWtl+avjeOAgeaVsOWtl+WSjOaoquadoO+8iOmpv+ermeW4uOingSAzLTItMTIzNCDov5nnp43otKfmnrblj7fvvInjgIIgKi8NCiAgICBwcml2YXRlIHZhbCBleHBsaWNpdFBhdHRlcm4gPSBSZWdleCgNCiAgICAgICAgIig/OuWPluS7tueggXzlj5botKfnoIF85o+Q6LSn56CBfOWHuuW6k+eggXzlj5bku7blh63or4F86LSn5p625Y+3KVxccypbOu+8ml0/XFxzKihbMC05QS1aYS16XVswLTlBLVphLXotXXszLDE0fSkiDQogICAgKQ0KDQogICAgLyoqIOWFnOW6le+8muefreS/oemHjOW4uOingeOAjOWPluS7tueggSAzLTItMTIzNOOAjeaIlue6ryA2fjgg5L2N44CCICovDQogICAgcHJpdmF0ZSB2YWwgbG9vc2VQYXR0ZXJuID0gUmVnZXgoIihcXGR7MSwyfS1cXGR7MSwyfS1cXGR7Myw1fXxcXGJcXGR7Niw4fVxcYikiKQ0KDQogICAgcHJpdmF0ZSB2YWwgcGluZHVvZHVvID0gUmVnZXgoIuaLvOWkmuWkmnzlpJrlpJoiKQ0KICAgIHByaXZhdGUgdmFsIGNhaW5pYW8gPSBSZWdleCgi6I+c6bifIikNCiAgICBwcml2YXRlIHZhbCB0YW9iYW8gPSBSZWdleCgi5reY5a6dfOWkqeeMqyIpDQogICAgcHJpdmF0ZSB2YWwgZG91eWluID0gUmVnZXgoIuaKlumfsyIpDQogICAgcHJpdmF0ZSB2YWwgamQgPSBSZWdleCgi5Lqs5LicIikNCg0KICAgIGZ1biBwYXJzZSh0ZXh0OiBTdHJpbmc/KTogU3RyaW5nPyB7DQogICAgICAgIGlmICh0ZXh0LmlzTnVsbE9yQmxhbmsoKSkgcmV0dXJuIG51bGwNCiAgICAgICAgdmFsIG5vcm1hbGl6ZWQgPSB0ZXh0LnJlcGxhY2UoJ1x1MDBBMCcsICcgJykucmVwbGFjZSgnXHUzMDAwJywgJyAnKQ0KDQogICAgICAgIGV4cGxpY2l0UGF0dGVybi5maW5kKG5vcm1hbGl6ZWQpPy5ncm91cFZhbHVlcz8uZ2V0T3JOdWxsKDEpPy5sZXQgeyBoaXQgLT4NCiAgICAgICAgICAgIHZhbCBjbGVhbmVkID0gaGl0LnRyaW0oKS50cmltRW5kKCfvvIwnLCAnLCcsICfjgIInLCAnLicsICfvvIEnLCAnIScpDQogICAgICAgICAgICBpZiAoY2xlYW5lZC5sZW5ndGggPj0gNCkgcmV0dXJuIGNsZWFuZWQNCiAgICAgICAgfQ0KDQogICAgICAgIGlmIChrZXl3b3JkUGF0dGVybi5jb250YWluc01hdGNoSW4obm9ybWFsaXplZCkpIHsNCiAgICAgICAgICAgIGxvb3NlUGF0dGVybi5maW5kKG5vcm1hbGl6ZWQpPy5ncm91cFZhbHVlcz8uZ2V0T3JOdWxsKDEpPy5sZXQgeyByZXR1cm4gaXQgfQ0KICAgICAgICB9DQogICAgICAgIHJldHVybiBudWxsDQogICAgfQ0KDQogICAgLyoqIOi/meadoeaWh+acrOaYr+S4jeaYr+OAjOW3suWPluS7tuOAjemAmuefpeKAlOKAlOWRveS4reWwseaKiuWvueW6lOeggeS7jueci+adv+mHjOenu+mZpOOAgiAqLw0KICAgIGZ1biBpc1BpY2tlZFVwKHRleHQ6IFN0cmluZz8pOiBCb29sZWFuIHsNCiAgICAgICAgaWYgKHRleHQuaXNOdWxsT3JCbGFuaygpKSByZXR1cm4gZmFsc2UNCiAgICAgICAgcmV0dXJuIFJlZ2V4KCLlt7Llj5bku7Z85bey5Y+W5Ye6fOWPluS7tuaIkOWKn3zlt7Lnrb7mlLZ85bey6aKG5Y+WfOWPluWHuuaIkOWKn3zlt7LlrozmiJDlj5bku7YiKS5jb250YWluc01hdGNoSW4odGV4dCkNCiAgICB9DQoNCiAgICAvKiog54yc5bmz5Y+w77ya55+t5L+h6YeM5bi45YaZ44CM6I+c6bif6am/56uZ44CN44CM5ou85aSa5aSa44CN77yM5Y+35q615YWc5bqV44CCICovDQogICAgZnVuIHBsYXRmb3JtT2YodGV4dDogU3RyaW5nPywgc2VuZGVyOiBTdHJpbmc/ID0gbnVsbCk6IFN0cmluZyB7DQogICAgICAgIHZhbCBib2R5ID0gdGV4dC5vckVtcHR5KCkNCiAgICAgICAgcmV0dXJuIHdoZW4gew0KICAgICAgICAgICAgY2Fpbmlhby5jb250YWluc01hdGNoSW4oYm9keSkgLT4gIuiPnOm4nyINCiAgICAgICAgICAgIHBpbmR1b2R1by5jb250YWluc01hdGNoSW4oYm9keSkgLT4gIuaLvOWkmuWkmiINCiAgICAgICAgICAgIGpkLmNvbnRhaW5zTWF0Y2hJbihib2R5KSAtPiAi5Lqs5LicIg0KICAgICAgICAgICAgZG91eWluLmNvbnRhaW5zTWF0Y2hJbihib2R5KSAtPiAi5oqW6Z+zIg0KICAgICAgICAgICAgdGFvYmFvLmNvbnRhaW5zTWF0Y2hJbihib2R5KSAtPiAi5reY5a6dIg0KICAgICAgICAgICAgc2VuZGVyPy5zdGFydHNXaXRoKCIxMDYiKSA9PSB0cnVlIC0+ICLpqb/nq5nnn63kv6EiDQogICAgICAgICAgICBlbHNlIC0+ICLlv6vpgJIiDQogICAgICAgIH0NCiAgICB9DQoNCiAgICAvKiog5LuO5paH5pys6YeM54yc6am/56uZ5ZCN77yM5L6L5aaC44CM6I+c6bif6am/56uZ77yI5Y2X6Zeo77yJ44CN4oaSIOWNl+mXqOOAgiAqLw0KICAgIGZ1biBzdGF0aW9uKHRleHQ6IFN0cmluZz8pOiBTdHJpbmcgew0KICAgICAgICBpZiAodGV4dC5pc051bGxPckJsYW5rKCkpIHJldHVybiAiIg0KICAgICAgICBSZWdleCgi6am/56uZXFxzKlvvvIgoXShbXinvvIldezEsMTJ9KVsp77yJXSIpLmZpbmQodGV4dCk/Lmdyb3VwVmFsdWVzPy5nZXRPck51bGwoMSk/LmxldCB7DQogICAgICAgICAgICByZXR1cm4gaXQudHJpbSgpDQogICAgICAgIH0NCiAgICAgICAgUmVnZXgoIihbXFx1NGUwMC1cXHU5ZmE1XXsyLDZ9Kempv+ermSIpLmZpbmQodGV4dCk/Lmdyb3VwVmFsdWVzPy5nZXRPck51bGwoMSk/LmxldCB7DQogICAgICAgICAgICByZXR1cm4gaXQudHJpbSgpICsgIumpv+ermSINCiAgICAgICAgfQ0KICAgICAgICByZXR1cm4gIiINCiAgICB9DQp9DQo=
+package com.xingheyuzhuan.shiguangschedule.data.campus.pickup
+
+/**
+ * 从任意文本里抽出取件码。
+ *
+ * 各平台文案不统一，这里只做保守匹配，匹配不到宁可返回 null，不猜：
+ *   取件码 123456 / 取货码：A1234 / 出库码 3-2-1234
+ *   带「取件 / 取货 / 驿站 / 货架 / 柜机 / 出库」关键词的 4~12 位数字串
+ */
+internal object PickupCodeParser {
+
+    private val keywordPattern = Regex("取件|取货|出库|驿站|货架|柜机|自提|待取|包裹")
+
+    /** 显式字段：允许字母、数字和横杠（驿站常见 3-2-1234 这种货架号）。 */
+    private val explicitPattern = Regex(
+        "(?:取件码|取货码|提货码|出库码|取件凭证|货架号)\\s*[:：]?\\s*([0-9A-Za-z][0-9A-Za-z-]{3,14})"
+    )
+
+    /** 兜底：短信里常见「取件码 3-2-1234」或纯 6~8 位。 */
+    private val loosePattern = Regex("(\\d{1,2}-\\d{1,2}-\\d{3,5}|\\b\\d{6,8}\\b)")
+
+    private val pinduoduo = Regex("拼多多|多多")
+    private val cainiao = Regex("菜鸟")
+    private val taobao = Regex("淘宝|天猫")
+    private val douyin = Regex("抖音")
+    private val jd = Regex("京东")
+
+    fun parse(text: String?): String? {
+        if (text.isNullOrBlank()) return null
+        val normalized = text.replace('\u00A0', ' ').replace('\u3000', ' ')
+
+        explicitPattern.find(normalized)?.groupValues?.getOrNull(1)?.let { hit ->
+            val cleaned = hit.trim().trimEnd('，', ',', '。', '.', '！', '!')
+            if (cleaned.length >= 4) return cleaned
+        }
+
+        if (keywordPattern.containsMatchIn(normalized)) {
+            loosePattern.find(normalized)?.groupValues?.getOrNull(1)?.let { return it }
+        }
+        return null
+    }
+
+    /** 这条文本是不是「已取件」通知——命中就把对应码从看板里移除。 */
+    fun isPickedUp(text: String?): Boolean {
+        if (text.isNullOrBlank()) return false
+        return Regex("已取件|已取出|取件成功|已签收|已领取|取出成功|已完成取件").containsMatchIn(text)
+    }
+
+    /** 猜平台：短信里常写「菜鸟驿站」「拼多多」，号段兜底。 */
+    fun platformOf(text: String?, sender: String? = null): String {
+        val body = text.orEmpty()
+        return when {
+            cainiao.containsMatchIn(body) -> "菜鸟"
+            pinduoduo.containsMatchIn(body) -> "拼多多"
+            jd.containsMatchIn(body) -> "京东"
+            douyin.containsMatchIn(body) -> "抖音"
+            taobao.containsMatchIn(body) -> "淘宝"
+            sender?.startsWith("106") == true -> "驿站短信"
+            else -> "快递"
+        }
+    }
+
+    /** 从文本里猜驿站名，例如「菜鸟驿站（南门）」→ 南门。 */
+    fun station(text: String?): String {
+        if (text.isNullOrBlank()) return ""
+        Regex("驿站\\s*[（(]([^)）]{1,12})[)）]").find(text)?.groupValues?.getOrNull(1)?.let {
+            return it.trim()
+        }
+        Regex("([\\u4e00-\\u9fa5]{2,6})驿站").find(text)?.groupValues?.getOrNull(1)?.let {
+            return it.trim() + "驿站"
+        }
+        return ""
+    }
+}

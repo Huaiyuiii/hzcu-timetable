@@ -1,1 +1,20 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEuZGIud2lkZ2V0DQoNCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ29udGV4dA0KaW1wb3J0IGFuZHJvaWR4LnJvb20zLlJvb20NCmltcG9ydCBhbmRyb2lkeC5zcWxpdGUuZHJpdmVyLkFuZHJvaWRTUUxpdGVEcml2ZXINCmltcG9ydCBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEuZGkuQXBwU3RvcmFnZQ0KaW1wb3J0IG9yZy5rb2luLm1wLktvaW5QbGF0Zm9ybQ0KDQphY3R1YWwgZnVuIGNyZWF0ZVdpZGdldERhdGFiYXNlKGFwcFN0b3JhZ2U6IEFwcFN0b3JhZ2UpOiBXaWRnZXREYXRhYmFzZSB7DQogICAgdmFsIGNvbnRleHQgPSBLb2luUGxhdGZvcm0uZ2V0S29pbigpLmdldDxDb250ZXh0PigpDQogICAgdmFsIGRiUGF0aCA9IGFwcFN0b3JhZ2UuZ2V0RGF0YWJhc2VQYXRoKCJ3aWRnZXRfZGF0YWJhc2UiKQ0KICAgIHJldHVybiBSb29tLmRhdGFiYXNlQnVpbGRlcjxXaWRnZXREYXRhYmFzZT4oDQogICAgICAgIGNvbnRleHQgPSBjb250ZXh0LA0KICAgICAgICBuYW1lID0gZGJQYXRoLA0KICAgICAgICBmYWN0b3J5ID0geyBXaWRnZXREYXRhYmFzZUNvbnN0cnVjdG9yLmluaXRpYWxpemUoKSB9DQogICAgKQ0KICAgICAgICAuZmFsbGJhY2tUb0Rlc3RydWN0aXZlTWlncmF0aW9uKHRydWUpDQogICAgICAgIC5zZXREcml2ZXIoQW5kcm9pZFNRTGl0ZURyaXZlcigpKQ0KICAgICAgICAuYnVpbGQoKQ0KfQ==
+package com.xingheyuzhuan.shiguangschedule.data.db.widget
+
+import android.content.Context
+import androidx.room3.Room
+import androidx.sqlite.driver.AndroidSQLiteDriver
+import com.xingheyuzhuan.shiguangschedule.data.di.AppStorage
+import org.koin.mp.KoinPlatform
+
+actual fun createWidgetDatabase(appStorage: AppStorage): WidgetDatabase {
+    val context = KoinPlatform.getKoin().get<Context>()
+    val dbPath = appStorage.getDatabasePath("widget_database")
+    return Room.databaseBuilder<WidgetDatabase>(
+        context = context,
+        name = dbPath,
+        factory = { WidgetDatabaseConstructor.initialize() }
+    )
+        .fallbackToDestructiveMigration(true)
+        .setDriver(AndroidSQLiteDriver())
+        .build()
+}

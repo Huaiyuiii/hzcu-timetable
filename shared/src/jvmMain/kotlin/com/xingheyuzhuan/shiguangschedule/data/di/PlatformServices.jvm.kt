@@ -1,1 +1,55 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEuZGkNCg0KaW1wb3J0IGRldi5udWNsZXVzZnJhbWV3b3JrLmNvcmUucnVudGltZS5OdWNsZXVzQXBwDQppbXBvcnQgb2tpby5QYXRoDQppbXBvcnQgb2tpby5QYXRoLkNvbXBhbmlvbi50b09raW9QYXRoDQppbXBvcnQgb3JnLmFwYWNoZS5jb21tb25zLmxhbmczLlN5c3RlbVV0aWxzDQppbXBvcnQgb3JnLmtvaW4uY29yZS5hbm5vdGF0aW9uLk5hbWVkDQppbXBvcnQgb3JnLmtvaW4uY29yZS5hbm5vdGF0aW9uLlNpbmdsZQ0KaW1wb3J0IGphdmEuaW8uRmlsZQ0KDQovKioNCiAqIEpWTSAvIOahjOmdouerr+W5s+WPsOeahCBQbGF0Zm9ybUVudmlyb25tZW50IOWunueOsA0KICovDQphY3R1YWwgb2JqZWN0IFBsYXRmb3JtRW52aXJvbm1lbnQgew0KICAgIGFjdHVhbCB2YWwgY3VycmVudFBsYXRmb3JtOiBUYXJnZXRQbGF0Zm9ybQ0KICAgICAgICBnZXQoKSA9IHdoZW4gew0KICAgICAgICAgICAgU3lzdGVtVXRpbHMuSVNfT1NfV0lORE9XUyAtPiBUYXJnZXRQbGF0Zm9ybS5XSU5ET1dTDQogICAgICAgICAgICBTeXN0ZW1VdGlscy5JU19PU19NQUMgLT4gVGFyZ2V0UGxhdGZvcm0uTUFDT1MNCiAgICAgICAgICAgIFN5c3RlbVV0aWxzLklTX09TX0xJTlVYIC0+IFRhcmdldFBsYXRmb3JtLkxJTlVYDQogICAgICAgICAgICBlbHNlIC0+IHRocm93IElsbGVnYWxTdGF0ZUV4Y2VwdGlvbigiVW5zdXBwb3J0ZWQgb3BlcmF0aW5nIHN5c3RlbTogJHtTeXN0ZW0uZ2V0UHJvcGVydHkoIm9zLm5hbWUiKX0iKQ0KICAgICAgICB9DQp9DQoNCkBTaW5nbGUNCmNsYXNzIEp2bUFwcFN0b3JhZ2UgOiBBcHBTdG9yYWdlIHsNCiAgICBwcml2YXRlIHZhbCBhcHBEaXI6IEZpbGUgYnkgbGF6eSB7DQogICAgICAgIHZhbCB1c2VySG9tZSA9IFN5c3RlbS5nZXRQcm9wZXJ0eSgidXNlci5ob21lIikNCiAgICAgICAgdmFsIGJhc2VEaXIgPSB3aGVuIHsNCiAgICAgICAgICAgIFN5c3RlbVV0aWxzLklTX09TX1dJTkRPV1MgLT4gRmlsZShTeXN0ZW0uZ2V0ZW52KCJBUFBEQVRBIikgPzogIiR1c2VySG9tZS9BcHBEYXRhL1JvYW1pbmciKQ0KICAgICAgICAgICAgU3lzdGVtVXRpbHMuSVNfT1NfTUFDIC0+IEZpbGUoIiR1c2VySG9tZS9MaWJyYXJ5L0FwcGxpY2F0aW9uIFN1cHBvcnQiKQ0KICAgICAgICAgICAgZWxzZSAtPiBGaWxlKFN5c3RlbS5nZXRlbnYoIlhER19DT05GSUdfSE9NRSIpID86ICIkdXNlckhvbWUvLmNvbmZpZyIpDQogICAgICAgIH0NCiAgICAgICAgRmlsZShiYXNlRGlyLCAic2hpZ3VhbmdzY2hlZHVsZSIpLmFwcGx5IHsgbWtkaXJzKCkgfQ0KICAgIH0NCg0KICAgIG92ZXJyaWRlIHZhbCBmaWxlc0RpcjogUGF0aA0KICAgICAgICBnZXQoKSA9IEZpbGUoYXBwRGlyLCAiZmlsZXMiKS5hcHBseSB7IG1rZGlycygpIH0udG9QYXRoKCkudG9Pa2lvUGF0aCgpDQoNCiAgICBvdmVycmlkZSB2YWwgY2FjaGVEaXI6IFBhdGgNCiAgICAgICAgZ2V0KCkgPSBGaWxlKGFwcERpciwgImNhY2hlIikuYXBwbHkgeyBta2RpcnMoKSB9LnRvUGF0aCgpLnRvT2tpb1BhdGgoKQ0KDQogICAgb3ZlcnJpZGUgZnVuIGdldERhdGFiYXNlUGF0aChkYk5hbWU6IFN0cmluZyk6IFN0cmluZyB7DQogICAgICAgIHJldHVybiBGaWxlKEZpbGUoYXBwRGlyLCAiZGF0YWJhc2VzIikuYXBwbHkgeyBta2RpcnMoKSB9LCBkYk5hbWUpLmFic29sdXRlUGF0aA0KICAgIH0NCn0NCg0KDQovKioNCiAqIOahjOmdouerr+W6lOeUqOeJiOacrOWQjeensOaPkOS+mw0KICovDQpAU2luZ2xlDQpATmFtZWQoIkFwcFZlcnNpb25OYW1lIikNCmZ1biBwcm92aWRlQXBwVmVyc2lvbk5hbWUoKTogU3RyaW5nIHsNCiAgICByZXR1cm4gTnVjbGV1c0FwcC52ZXJzaW9uID86ICIxLjAuMCINCn0=
+package com.xingheyuzhuan.shiguangschedule.data.di
+
+import dev.nucleusframework.core.runtime.NucleusApp
+import okio.Path
+import okio.Path.Companion.toOkioPath
+import org.apache.commons.lang3.SystemUtils
+import org.koin.core.annotation.Named
+import org.koin.core.annotation.Single
+import java.io.File
+
+/**
+ * JVM / 桌面端平台的 PlatformEnvironment 实现
+ */
+actual object PlatformEnvironment {
+    actual val currentPlatform: TargetPlatform
+        get() = when {
+            SystemUtils.IS_OS_WINDOWS -> TargetPlatform.WINDOWS
+            SystemUtils.IS_OS_MAC -> TargetPlatform.MACOS
+            SystemUtils.IS_OS_LINUX -> TargetPlatform.LINUX
+            else -> throw IllegalStateException("Unsupported operating system: ${System.getProperty("os.name")}")
+        }
+}
+
+@Single
+class JvmAppStorage : AppStorage {
+    private val appDir: File by lazy {
+        val userHome = System.getProperty("user.home")
+        val baseDir = when {
+            SystemUtils.IS_OS_WINDOWS -> File(System.getenv("APPDATA") ?: "$userHome/AppData/Roaming")
+            SystemUtils.IS_OS_MAC -> File("$userHome/Library/Application Support")
+            else -> File(System.getenv("XDG_CONFIG_HOME") ?: "$userHome/.config")
+        }
+        File(baseDir, "shiguangschedule").apply { mkdirs() }
+    }
+
+    override val filesDir: Path
+        get() = File(appDir, "files").apply { mkdirs() }.toPath().toOkioPath()
+
+    override val cacheDir: Path
+        get() = File(appDir, "cache").apply { mkdirs() }.toPath().toOkioPath()
+
+    override fun getDatabasePath(dbName: String): String {
+        return File(File(appDir, "databases").apply { mkdirs() }, dbName).absolutePath
+    }
+}
+
+
+/**
+ * 桌面端应用版本名称提供
+ */
+@Single
+@Named("AppVersionName")
+fun provideAppVersionName(): String {
+    return NucleusApp.version ?: "1.0.0"
+}

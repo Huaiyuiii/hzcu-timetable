@@ -1,1 +1,306 @@
-Ly8g5LqM5qyh5byA5Y+R5L+u5pS577ya5rWZ5aSn5Z+O5biC5a2m6Zmi44CM5Z+O6Zmi6K++6KGo44CN5a6a5Yi277yM6K+m6KeB6aG555uu5qC555uu5b2VIE5PVElDRS5tZOOAgg0KLy8g5Z+65LqOIGNyaDIwMDc1MzAvYnJhdmUtdGltZXRhYmxlLXVuaXZlcnNhbO+8iEFwYWNoZS0yLjDvvIxDb3B5cmlnaHQgMjAyNSBYaW5nSGVZdVpodWFu77yJ44CCDQpwYWNrYWdlIGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUudWkud2VhdGhlcg0KDQppbXBvcnQga290bGlueC5kYXRldGltZS5UaW1lWm9uZQ0KaW1wb3J0IGtvdGxpbnguZGF0ZXRpbWUudG9Mb2NhbERhdGVUaW1lDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5hbmltYXRpb24uY29yZS5MaW5lYXJFYXNpbmcNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmFuaW1hdGlvbi5jb3JlLlJlcGVhdE1vZGUNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmFuaW1hdGlvbi5jb3JlLmFuaW1hdGVGbG9hdA0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuYW5pbWF0aW9uLmNvcmUuaW5maW5pdGVSZXBlYXRhYmxlDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5hbmltYXRpb24uY29yZS5yZW1lbWJlckluZmluaXRlVHJhbnNpdGlvbg0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuYW5pbWF0aW9uLmNvcmUudHdlZW4NCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24uQ2FudmFzDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmJhY2tncm91bmQNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24uY2xpY2thYmxlDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5BcnJhbmdlbWVudA0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuQm94DQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Db2x1bW4NCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LlJvdw0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuU3BhY2VyDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5maWxsTWF4U2l6ZQ0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuZmlsbE1heFdpZHRoDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5oZWlnaHQNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LmhlaWdodEluDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5wYWRkaW5nDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC53aWR0aA0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5zaGFwZS5Sb3VuZGVkQ29ybmVyU2hhcGUNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5NYXRlcmlhbFRoZW1lDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuU3VyZmFjZQ0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlRleHQNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5UZXh0QnV0dG9uDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuTGF1bmNoZWRFZmZlY3QNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuZ2V0VmFsdWUNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUubXV0YWJsZVN0YXRlT2YNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUucmVtZW1iZXINCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuc2V0VmFsdWUNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLkFsaWdubWVudA0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuTW9kaWZpZXINCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmRyYXcuY2xpcA0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ2VvbWV0cnkuT2Zmc2V0DQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5ncmFwaGljcy5CcnVzaA0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ3JhcGhpY3MuQ29sb3INCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdyYXBoaWNzLlN0cm9rZUNhcA0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudGV4dC5mb250LkZvbnRXZWlnaHQNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnVuaXQuZHANCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnVuaXQuc3ANCmltcG9ydCBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEud2VhdGhlci5XZWF0aGVyDQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS5kYXRhLndlYXRoZXIuV2VhdGhlckFwaQ0KaW1wb3J0IGlvLmt0b3IuY2xpZW50Lkh0dHBDbGllbnQNCmltcG9ydCBpby5rdG9yLmNsaWVudC5lbmdpbmUub2todHRwLk9rSHR0cA0KaW1wb3J0IGtvdGxpbi5tYXRoLmNvcw0KaW1wb3J0IGtvdGxpbi5tYXRoLnNpbg0KaW1wb3J0IGtvdGxpbi5yYW5kb20uUmFuZG9tDQoNCi8qKg0KICog5aSp5rCU5Y2h54mH77yI5Lu/5bCP57Gz6YKj56eN5LyaIuS4i+mbqCLnmoTmoLflvI/vvInjgIINCiAqDQogKiDnibnngrnvvJoNCiAqICAgwrcg6IOM5pmv6ZqP5aSp5rCUL+aYvOWknOWPmOiJsu+8iOmbqD3mt7Hok53ngbDvvIzmmbQ95pqW5qmZ77yM6Zi0PeeBsOiTne+8iQ0KICogICDCtyDkuIvpm6jml7bljaHniYfph4znnJ/nmoTlnKjkuIvpm6jvvIhDYW52YXMg55S76Zuo5ru077yM5bim6aOO5pac77yJDQogKiAgIMK3IOacquadpSAxMiDlsI/ml7bpmY3msLTmpoLnjofmnaHlvaLlm74NCiAqICAgwrcg5LiJ5pel6aKE5oql77yM54K55LiA5LiL5bGV5byAIDE1IOWkqQ0KICovDQpAQ29tcG9zYWJsZQ0KaW50ZXJuYWwgZnVuIFdlYXRoZXJIZXJvQ2FyZCgNCiAgICB3ZWF0aGVyOiBXZWF0aGVyLA0KICAgIG1vZGlmaWVyOiBNb2RpZmllciA9IE1vZGlmaWVyLA0KKSB7DQogICAgdmFyIGV4cGFuZGVkIGJ5IHJlbWVtYmVyIHsgbXV0YWJsZVN0YXRlT2YoZmFsc2UpIH0NCiAgICB2YWwgdyA9IHdlYXRoZXINCiAgICB2YWwgcGFsZXR0ZSA9IHBhbGV0dGVGb3IodykNCg0KICAgIFN1cmZhY2UoDQogICAgICAgIG1vZGlmaWVyID0gbW9kaWZpZXINCiAgICAgICAgICAgIC5maWxsTWF4V2lkdGgoKQ0KICAgICAgICAgICAgLmNsaXAoUm91bmRlZENvcm5lclNoYXBlKDIwLmRwKSkNCiAgICAgICAgICAgIC5jbGlja2FibGUgeyBleHBhbmRlZCA9ICFleHBhbmRlZCB9LA0KICAgICAgICBzaGFwZSA9IFJvdW5kZWRDb3JuZXJTaGFwZSgyMC5kcCksDQogICAgICAgIGNvbG9yID0gQ29sb3IuVHJhbnNwYXJlbnQNCiAgICApIHsNCiAgICAgICAgQm94KA0KICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllcg0KICAgICAgICAgICAgICAgIC5maWxsTWF4V2lkdGgoKQ0KICAgICAgICAgICAgICAgIC5iYWNrZ3JvdW5kKEJydXNoLnZlcnRpY2FsR3JhZGllbnQocGFsZXR0ZS5ncmFkaWVudCkpDQogICAgICAgICkgew0KICAgICAgICAgICAgLy8g6Zuo5ru0L+mbqu+8muWPquWcqOaciemZjeawtOaXtuWHuueOsA0KICAgICAgICAgICAgaWYgKHcuaXNSYWluaW5nKSB7DQogICAgICAgICAgICAgICAgUmFpbkNhbnZhcyhzZXZlcml0eSA9IHcucmFpbkNoYW5jZSkNCiAgICAgICAgICAgIH0NCg0KICAgICAgICAgICAgQ29sdW1uKG1vZGlmaWVyID0gTW9kaWZpZXIucGFkZGluZygxOC5kcCkpIHsNCiAgICAgICAgICAgICAgICAvLyDlpKflrZfmuKnluqYNCiAgICAgICAgICAgICAgICBSb3codmVydGljYWxBbGlnbm1lbnQgPSBBbGlnbm1lbnQuVG9wKSB7DQogICAgICAgICAgICAgICAgICAgIFRleHQoDQogICAgICAgICAgICAgICAgICAgICAgICAiJHt3LnRlbXB9IiwNCiAgICAgICAgICAgICAgICAgICAgICAgIGZvbnRTaXplID0gNzIuc3AsDQogICAgICAgICAgICAgICAgICAgICAgICBmb250V2VpZ2h0ID0gRm9udFdlaWdodC5MaWdodCwNCiAgICAgICAgICAgICAgICAgICAgICAgIGNvbG9yID0gcGFsZXR0ZS5pbmsNCiAgICAgICAgICAgICAgICAgICAgKQ0KICAgICAgICAgICAgICAgICAgICBUZXh0KCLCsCIsIGZvbnRTaXplID0gNDAuc3AsIGNvbG9yID0gcGFsZXR0ZS5pbmsuY29weShhbHBoYSA9IDAuOGYpKQ0KICAgICAgICAgICAgICAgICAgICBTcGFjZXIoTW9kaWZpZXIud2VpZ2h0KDFmKSkNCiAgICAgICAgICAgICAgICAgICAgQ29sdW1uKGhvcml6b250YWxBbGlnbm1lbnQgPSBBbGlnbm1lbnQuRW5kKSB7DQogICAgICAgICAgICAgICAgICAgICAgICBUZXh0KA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUuZGF0YS53ZWF0aGVyLldlYXRoZXJBcGkuQ0lUWV9MQUJFTCwNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBmb250U2l6ZSA9IDEyLnNwLA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNvbG9yID0gcGFsZXR0ZS5pbmsuY29weShhbHBoYSA9IDAuOGYpDQogICAgICAgICAgICAgICAgICAgICAgICApDQogICAgICAgICAgICAgICAgICAgICAgICBUZXh0KHcudGV4dCwgZm9udFNpemUgPSAxNy5zcCwgY29sb3IgPSBwYWxldHRlLmluaykNCiAgICAgICAgICAgICAgICAgICAgICAgIFRleHQoDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgIuacgOmrmCAke3cudG9kYXlNYXh9wrAgIOacgOS9jiAke3cudG9kYXlNaW59wrAiLA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIGZvbnRTaXplID0gMTMuc3AsDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgY29sb3IgPSBwYWxldHRlLmluay5jb3B5KGFscGhhID0gMC44ZikNCiAgICAgICAgICAgICAgICAgICAgICAgICkNCiAgICAgICAgICAgICAgICAgICAgICAgIGlmICh3LnJhaW5DaGFuY2UgPiAwKSB7DQogICAgICAgICAgICAgICAgICAgICAgICAgICAgVGV4dCgNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIumZjeawtOamgueOhyAke3cucmFpbkNoYW5jZX0lIiwNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgZm9udFNpemUgPSAxMy5zcCwNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgY29sb3IgPSBwYWxldHRlLmluay5jb3B5KGFscGhhID0gMC44ZikNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICApDQogICAgICAgICAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICB9DQoNCiAgICAgICAgICAgICAgICBpZiAody5pc1JhaW5pbmcpIHsNCiAgICAgICAgICAgICAgICAgICAgU3BhY2VyKE1vZGlmaWVyLmhlaWdodCg2LmRwKSkNCiAgICAgICAgICAgICAgICAgICAgdmFsIHRyZW5kID0gdy5ob3VybHkuZmlyc3RPck51bGwoKT8ucmFpbkNoYW5jZSA/OiB3LnJhaW5DaGFuY2UNCiAgICAgICAgICAgICAgICAgICAgVGV4dCgNCiAgICAgICAgICAgICAgICAgICAgICAgIGlmICh0cmVuZCA+PSA4MCkgIumbqOS4jeWwj++8jOWHuumXqOW4puS8nu+8jOi3r+S4iuaFoueCuSINCiAgICAgICAgICAgICAgICAgICAgICAgIGVsc2UgIuaciembqO+8jOW4puaKiuS8nueos+WmpSIsDQogICAgICAgICAgICAgICAgICAgICAgICBmb250U2l6ZSA9IDEzLnNwLA0KICAgICAgICAgICAgICAgICAgICAgICAgY29sb3IgPSBwYWxldHRlLmluay5jb3B5KGFscGhhID0gMC45ZikNCiAgICAgICAgICAgICAgICAgICAgKQ0KICAgICAgICAgICAgICAgIH0NCg0KICAgICAgICAgICAgICAgIC8vIOacquadpSAxMiDlsI/ml7bpmY3msLQNCiAgICAgICAgICAgICAgICBpZiAody5ob3VybHkuaXNOb3RFbXB0eSgpKSB7DQogICAgICAgICAgICAgICAgICAgIFNwYWNlcihNb2RpZmllci5oZWlnaHQoMTQuZHApKQ0KICAgICAgICAgICAgICAgICAgICBTdXJmYWNlKA0KICAgICAgICAgICAgICAgICAgICAgICAgc2hhcGUgPSBSb3VuZGVkQ29ybmVyU2hhcGUoMTQuZHApLA0KICAgICAgICAgICAgICAgICAgICAgICAgY29sb3IgPSBDb2xvci5XaGl0ZS5jb3B5KGFscGhhID0gMC4xOGYpDQogICAgICAgICAgICAgICAgICAgICkgew0KICAgICAgICAgICAgICAgICAgICAgICAgQ29sdW1uKE1vZGlmaWVyLnBhZGRpbmcoMTIuZHApKSB7DQogICAgICAgICAgICAgICAgICAgICAgICAgICAgVGV4dCgNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIuacquadpSAxMiDlsI/ml7bpmY3msLTmpoLnjociLA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBmb250U2l6ZSA9IDEyLnNwLA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBjb2xvciA9IHBhbGV0dGUuaW5rLmNvcHkoYWxwaGEgPSAwLjg1ZikNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICApDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgU3BhY2VyKE1vZGlmaWVyLmhlaWdodCg4LmRwKSkNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBSb3coDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXINCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIC5maWxsTWF4V2lkdGgoKQ0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgLmhlaWdodCg1Ni5kcCksDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZlcnRpY2FsQWxpZ25tZW50ID0gQWxpZ25tZW50LkJvdHRvbSwNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgaG9yaXpvbnRhbEFycmFuZ2VtZW50ID0gQXJyYW5nZW1lbnQuc3BhY2VkQnkoNi5kcCkNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICApIHsNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdy5ob3VybHkuZm9yRWFjaCB7IHBvaW50IC0+DQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBDb2x1bW4oDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci53ZWlnaHQoMWYpLA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGhvcml6b250YWxBbGlnbm1lbnQgPSBBbGlnbm1lbnQuQ2VudGVySG9yaXpvbnRhbGx5DQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICApIHsNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBCb3goDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXINCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIC53aWR0aCg2LmRwKQ0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgLmhlaWdodCgoNCArIHBvaW50LnJhaW5DaGFuY2UgLyAzKS5kcCkNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIC5jbGlwKFJvdW5kZWRDb3JuZXJTaGFwZSgzLmRwKSkNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIC5iYWNrZ3JvdW5kKHBhbGV0dGUuaW5rLmNvcHkoYWxwaGEgPSAwLjg1ZikpDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgKQ0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIFNwYWNlcihNb2RpZmllci5oZWlnaHQoNC5kcCkpDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgVGV4dCgNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgcG9pbnQuaG91ci50YWtlKDIpLA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBmb250U2l6ZSA9IDEwLnNwLA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBjb2xvciA9IHBhbGV0dGUuaW5rLmNvcHkoYWxwaGEgPSAwLjdmKQ0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICkNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgICAgIH0NCg0KICAgICAgICAgICAgICAgIFNwYWNlcihNb2RpZmllci5oZWlnaHQoMTIuZHApKQ0KDQogICAgICAgICAgICAgICAgLy8g6aKE5oql5YiX6KGoDQogICAgICAgICAgICAgICAgdmFsIGxpc3QgPSBpZiAoZXhwYW5kZWQpIHcuZGF5cyBlbHNlIHcuZGF5cy50YWtlKDMpDQogICAgICAgICAgICAgICAgbGlzdC5mb3JFYWNoSW5kZXhlZCB7IGluZGV4LCBkYXkgLT4NCiAgICAgICAgICAgICAgICAgICAgUm93KA0KICAgICAgICAgICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllcg0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIC5maWxsTWF4V2lkdGgoKQ0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIC5oZWlnaHRJbihtaW4gPSAzNC5kcCksDQogICAgICAgICAgICAgICAgICAgICAgICB2ZXJ0aWNhbEFsaWdubWVudCA9IEFsaWdubWVudC5DZW50ZXJWZXJ0aWNhbGx5DQogICAgICAgICAgICAgICAgICAgICkgew0KICAgICAgICAgICAgICAgICAgICAgICAgVGV4dCgNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB3aGVuIChpbmRleCkgew0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAwIC0+ICLku4rlpKkiDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDEgLT4gIuaYjuWkqSINCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgZWxzZSAtPiBkYXkubGFiZWwNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB9LA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIud2lkdGgoNjQuZHApLA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIGZvbnRTaXplID0gMTQuc3AsDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgY29sb3IgPSBwYWxldHRlLmluaw0KICAgICAgICAgICAgICAgICAgICAgICAgKQ0KICAgICAgICAgICAgICAgICAgICAgICAgVGV4dChkYXkudGV4dCwgbW9kaWZpZXIgPSBNb2RpZmllci53aWR0aCg2NC5kcCksIGZvbnRTaXplID0gMTQuc3AsIGNvbG9yID0gcGFsZXR0ZS5pbmsuY29weShhbHBoYSA9IDAuOWYpKQ0KICAgICAgICAgICAgICAgICAgICAgICAgU3BhY2VyKE1vZGlmaWVyLndlaWdodCgxZikpDQogICAgICAgICAgICAgICAgICAgICAgICBUZXh0KCIke2RheS5taW59wrAiLCBmb250U2l6ZSA9IDE0LnNwLCBjb2xvciA9IHBhbGV0dGUuaW5rLmNvcHkoYWxwaGEgPSAwLjc1ZikpDQogICAgICAgICAgICAgICAgICAgICAgICBCb3goDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllcg0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAucGFkZGluZyhob3Jpem9udGFsID0gOC5kcCkNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgLndpZHRoKDU2LmRwKQ0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAuaGVpZ2h0KDQuZHApDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIC5jbGlwKFJvdW5kZWRDb3JuZXJTaGFwZSgyLmRwKSkNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgLmJhY2tncm91bmQocGFsZXR0ZS5pbmsuY29weShhbHBoYSA9IDAuMjVmKSkNCiAgICAgICAgICAgICAgICAgICAgICAgICkNCiAgICAgICAgICAgICAgICAgICAgICAgIFRleHQoIiR7ZGF5Lm1heH3CsCIsIGZvbnRTaXplID0gMTQuc3AsIGNvbG9yID0gcGFsZXR0ZS5pbmspDQogICAgICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICB9DQoNCiAgICAgICAgICAgICAgICBTcGFjZXIoTW9kaWZpZXIuaGVpZ2h0KDYuZHApKQ0KICAgICAgICAgICAgICAgIFRleHQoDQogICAgICAgICAgICAgICAgICAgIGlmIChleHBhbmRlZCkgIuaUtui1tyIgZWxzZSAi5p+l55yL6L+RIDE1IOaXpeWkqeawlCIsDQogICAgICAgICAgICAgICAgICAgIGZvbnRTaXplID0gMTIuc3AsDQogICAgICAgICAgICAgICAgICAgIGNvbG9yID0gcGFsZXR0ZS5pbmsuY29weShhbHBoYSA9IDAuOGYpLA0KICAgICAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyDQogICAgICAgICAgICAgICAgICAgICAgICAuZmlsbE1heFdpZHRoKCkNCiAgICAgICAgICAgICAgICAgICAgICAgIC5jbGlja2FibGUgeyBleHBhbmRlZCA9ICFleHBhbmRlZCB9DQogICAgICAgICAgICAgICAgICAgICAgICAucGFkZGluZyh2ZXJ0aWNhbCA9IDYuZHApDQogICAgICAgICAgICAgICAgKQ0KDQogICAgICAgICAgICAgICAgU3BhY2VyKE1vZGlmaWVyLmhlaWdodCgxMC5kcCkpDQogICAgICAgICAgICAgICAgVGV4dCgNCiAgICAgICAgICAgICAgICAgICAgIuS7iuWkqeepv+S7gOS5iCIsDQogICAgICAgICAgICAgICAgICAgIGZvbnRTaXplID0gMTIuc3AsDQogICAgICAgICAgICAgICAgICAgIGNvbG9yID0gcGFsZXR0ZS5pbmsuY29weShhbHBoYSA9IDAuODVmKQ0KICAgICAgICAgICAgICAgICkNCiAgICAgICAgICAgICAgICBUZXh0KHcub3V0Zml0LCBmb250U2l6ZSA9IDE0LnNwLCBjb2xvciA9IHBhbGV0dGUuaW5rKQ0KICAgICAgICAgICAgfQ0KICAgICAgICB9DQogICAgfQ0KfQ0KDQovKiog6ZqP5aSp5rCU5Y+Y5YyW55qE6YWN6Imy44CCICovDQpwcml2YXRlIGRhdGEgY2xhc3MgUGFsZXR0ZSh2YWwgZ3JhZGllbnQ6IExpc3Q8Q29sb3I+LCB2YWwgaW5rOiBDb2xvcikNCg0KcHJpdmF0ZSBmdW4gcGFsZXR0ZUZvcih3OiBXZWF0aGVyKTogUGFsZXR0ZSB7DQogICAgdmFsIGhvdXIgPSBrb3RsaW4udGltZS5DbG9jay5TeXN0ZW0ubm93KCkNCiAgICAgICAgLnRvTG9jYWxEYXRlVGltZShrb3RsaW54LmRhdGV0aW1lLlRpbWVab25lLmN1cnJlbnRTeXN0ZW1EZWZhdWx0KCkpLmhvdXINCiAgICB2YWwgbmlnaHQgPSBob3VyIDwgNiB8fCBob3VyID49IDE5DQogICAgcmV0dXJuIHdoZW4gew0KICAgICAgICB3LmlzUmFpbmluZyAtPiBQYWxldHRlKA0KICAgICAgICAgICAgbGlzdE9mKENvbG9yKDB4RkYzQjRBNUEpLCBDb2xvcigweEZGNUM2RTgwKSksDQogICAgICAgICAgICBDb2xvci5XaGl0ZQ0KICAgICAgICApDQogICAgICAgIHcuY29kZSBpbiA3MS4uNzcgLT4gUGFsZXR0ZSgNCiAgICAgICAgICAgIGxpc3RPZihDb2xvcigweEZGNkU3RjkzKSwgQ29sb3IoMHhGRjlBQTlCQSkpLA0KICAgICAgICAgICAgQ29sb3IuV2hpdGUNCiAgICAgICAgKQ0KICAgICAgICBuaWdodCAtPiBQYWxldHRlKA0KICAgICAgICAgICAgbGlzdE9mKENvbG9yKDB4RkYyNjMyM0YpLCBDb2xvcigweEZGNDQ1NDY1KSksDQogICAgICAgICAgICBDb2xvci5XaGl0ZQ0KICAgICAgICApDQogICAgICAgIHcudGV4dCA9PSAi5pm0IiAtPiBQYWxldHRlKA0KICAgICAgICAgICAgbGlzdE9mKENvbG9yKDB4RkZGMkEyNUMpLCBDb2xvcigweEZGRjdDOThCKSksDQogICAgICAgICAgICBDb2xvcigweEZGM0EyQTE4KQ0KICAgICAgICApDQogICAgICAgIGVsc2UgLT4gUGFsZXR0ZSgNCiAgICAgICAgICAgIGxpc3RPZihDb2xvcigweEZGOEZBOEJGKSwgQ29sb3IoMHhGRkMzRDJERikpLA0KICAgICAgICAgICAgQ29sb3IoMHhGRjFGMkEzMykNCiAgICAgICAgKQ0KICAgIH0NCn0NCg0KLyoqIOWNoeeJh+mHjOeahOmbqOOAgiAqLw0KQENvbXBvc2FibGUNCnByaXZhdGUgZnVuIFJhaW5DYW52YXMoc2V2ZXJpdHk6IEludCkgew0KICAgIHZhbCBjb3VudCA9IChzZXZlcml0eSAvIDgpLmNvZXJjZUluKDgsIDI2KQ0KICAgIHZhbCBkcm9wcyA9IHJlbWVtYmVyKGNvdW50KSB7DQogICAgICAgIExpc3QoY291bnQpIHsgUmFuZG9tKGl0KS5sZXQgeyByIC0+IFRyaXBsZShyLm5leHRGbG9hdCgpLCByLm5leHRGbG9hdCgpLCByLm5leHRJbnQoMikgKyAxKSB9IH0NCiAgICB9DQogICAgdmFsIHRyYW5zaXRpb24gPSByZW1lbWJlckluZmluaXRlVHJhbnNpdGlvbihsYWJlbCA9ICJyYWluIikNCiAgICB2YWwgcHJvZ3Jlc3MgYnkgdHJhbnNpdGlvbi5hbmltYXRlRmxvYXQoDQogICAgICAgIGluaXRpYWxWYWx1ZSA9IDBmLA0KICAgICAgICB0YXJnZXRWYWx1ZSA9IDFmLA0KICAgICAgICBhbmltYXRpb25TcGVjID0gaW5maW5pdGVSZXBlYXRhYmxlKA0KICAgICAgICAgICAgYW5pbWF0aW9uID0gdHdlZW4oOTAwLCBlYXNpbmcgPSBMaW5lYXJFYXNpbmcpLA0KICAgICAgICAgICAgcmVwZWF0TW9kZSA9IFJlcGVhdE1vZGUuUmVzdGFydA0KICAgICAgICApLA0KICAgICAgICBsYWJlbCA9ICJyYWluUHJvZ3Jlc3MiDQogICAgKQ0KDQogICAgQ2FudmFzKG1vZGlmaWVyID0gTW9kaWZpZXIuZmlsbE1heFNpemUoKSkgew0KICAgICAgICB2YWwgdyA9IHNpemUud2lkdGgNCiAgICAgICAgdmFsIGggPSBzaXplLmhlaWdodA0KICAgICAgICBkcm9wcy5mb3JFYWNoIHsgKGZ4LCBmeSwgc3BlZWQpIC0+DQogICAgICAgICAgICB2YWwgc3RhcnRYID0gZnggKiB3ICsgc2luKChmeSArIHByb2dyZXNzKSAqIDZmKSAqIDEyZg0KICAgICAgICAgICAgdmFsIHkgPSAoKGZ5ICsgcHJvZ3Jlc3MgKiBzcGVlZCkgJSAxZikgKiBoDQogICAgICAgICAgICB2YWwgbGVuID0gMTRmICsgMTBmICogc3BlZWQNCiAgICAgICAgICAgIGRyYXdMaW5lKA0KICAgICAgICAgICAgICAgIGNvbG9yID0gQ29sb3IuV2hpdGUuY29weShhbHBoYSA9IDAuMzVmKSwNCiAgICAgICAgICAgICAgICBzdGFydCA9IE9mZnNldChzdGFydFgsIHkpLA0KICAgICAgICAgICAgICAgIGVuZCA9IE9mZnNldChzdGFydFggLSA2ZiwgeSArIGxlbiksDQogICAgICAgICAgICAgICAgc3Ryb2tlV2lkdGggPSAxLjZmLA0KICAgICAgICAgICAgICAgIGNhcCA9IFN0cm9rZUNhcC5Sb3VuZA0KICAgICAgICAgICAgKQ0KICAgICAgICB9DQogICAgfQ0KfQ0K
+// 二次开发修改：浙大城市学院「城院课表」定制，详见项目根目录 NOTICE.md。
+// 基于 crh2007530/brave-timetable-universal（Apache-2.0，Copyright 2025 XingHeYuZhuan）。
+package com.xingheyuzhuan.shiguangschedule.ui.weather
+
+import kotlinx.datetime.TimeZone
+import kotlinx.datetime.toLocalDateTime
+import androidx.compose.animation.core.LinearEasing
+import androidx.compose.animation.core.RepeatMode
+import androidx.compose.animation.core.animateFloat
+import androidx.compose.animation.core.infiniteRepeatable
+import androidx.compose.animation.core.rememberInfiniteTransition
+import androidx.compose.animation.core.tween
+import androidx.compose.foundation.Canvas
+import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Surface
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.graphics.Brush
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.StrokeCap
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import com.xingheyuzhuan.shiguangschedule.data.weather.Weather
+import com.xingheyuzhuan.shiguangschedule.data.weather.WeatherApi
+import io.ktor.client.HttpClient
+import io.ktor.client.engine.okhttp.OkHttp
+import kotlin.math.cos
+import kotlin.math.sin
+import kotlin.random.Random
+
+/**
+ * 天气卡片（仿小米那种会"下雨"的样式）。
+ *
+ * 特点：
+ *   · 背景随天气/昼夜变色（雨=深蓝灰，晴=暖橙，阴=灰蓝）
+ *   · 下雨时卡片里真的在下雨（Canvas 画雨滴，带风斜）
+ *   · 未来 12 小时降水概率条形图
+ *   · 三日预报，点一下展开 15 天
+ */
+@Composable
+internal fun WeatherHeroCard(
+    weather: Weather,
+    modifier: Modifier = Modifier,
+) {
+    var expanded by remember { mutableStateOf(false) }
+    val w = weather
+    val palette = paletteFor(w)
+
+    Surface(
+        modifier = modifier
+            .fillMaxWidth()
+            .clip(RoundedCornerShape(20.dp))
+            .clickable { expanded = !expanded },
+        shape = RoundedCornerShape(20.dp),
+        color = Color.Transparent
+    ) {
+        Box(
+            modifier = Modifier
+                .fillMaxWidth()
+                .background(Brush.verticalGradient(palette.gradient))
+        ) {
+            // 雨滴/雪：只在有降水时出现
+            if (w.isRaining) {
+                RainCanvas(severity = w.rainChance)
+            }
+
+            Column(modifier = Modifier.padding(18.dp)) {
+                // 大字温度
+                Row(verticalAlignment = Alignment.Top) {
+                    Text(
+                        "${w.temp}",
+                        fontSize = 72.sp,
+                        fontWeight = FontWeight.Light,
+                        color = palette.ink
+                    )
+                    Text("°", fontSize = 40.sp, color = palette.ink.copy(alpha = 0.8f))
+                    Spacer(Modifier.weight(1f))
+                    Column(horizontalAlignment = Alignment.End) {
+                        Text(
+                            com.xingheyuzhuan.shiguangschedule.data.weather.WeatherApi.CITY_LABEL,
+                            fontSize = 12.sp,
+                            color = palette.ink.copy(alpha = 0.8f)
+                        )
+                        Text(w.text, fontSize = 17.sp, color = palette.ink)
+                        Text(
+                            "最高 ${w.todayMax}°  最低 ${w.todayMin}°",
+                            fontSize = 13.sp,
+                            color = palette.ink.copy(alpha = 0.8f)
+                        )
+                        if (w.rainChance > 0) {
+                            Text(
+                                "降水概率 ${w.rainChance}%",
+                                fontSize = 13.sp,
+                                color = palette.ink.copy(alpha = 0.8f)
+                            )
+                        }
+                    }
+                }
+
+                if (w.isRaining) {
+                    Spacer(Modifier.height(6.dp))
+                    val trend = w.hourly.firstOrNull()?.rainChance ?: w.rainChance
+                    Text(
+                        if (trend >= 80) "雨不小，出门带伞，路上慢点"
+                        else "有雨，带把伞稳妥",
+                        fontSize = 13.sp,
+                        color = palette.ink.copy(alpha = 0.9f)
+                    )
+                }
+
+                // 未来 12 小时降水
+                if (w.hourly.isNotEmpty()) {
+                    Spacer(Modifier.height(14.dp))
+                    Surface(
+                        shape = RoundedCornerShape(14.dp),
+                        color = Color.White.copy(alpha = 0.18f)
+                    ) {
+                        Column(Modifier.padding(12.dp)) {
+                            Text(
+                                "未来 12 小时降水概率",
+                                fontSize = 12.sp,
+                                color = palette.ink.copy(alpha = 0.85f)
+                            )
+                            Spacer(Modifier.height(8.dp))
+                            Row(
+                                modifier = Modifier
+                                    .fillMaxWidth()
+                                    .height(56.dp),
+                                verticalAlignment = Alignment.Bottom,
+                                horizontalArrangement = Arrangement.spacedBy(6.dp)
+                            ) {
+                                w.hourly.forEach { point ->
+                                    Column(
+                                        modifier = Modifier.weight(1f),
+                                        horizontalAlignment = Alignment.CenterHorizontally
+                                    ) {
+                                        Box(
+                                            modifier = Modifier
+                                                .width(6.dp)
+                                                .height((4 + point.rainChance / 3).dp)
+                                                .clip(RoundedCornerShape(3.dp))
+                                                .background(palette.ink.copy(alpha = 0.85f))
+                                        )
+                                        Spacer(Modifier.height(4.dp))
+                                        Text(
+                                            point.hour.take(2),
+                                            fontSize = 10.sp,
+                                            color = palette.ink.copy(alpha = 0.7f)
+                                        )
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+
+                Spacer(Modifier.height(12.dp))
+
+                // 预报列表
+                val list = if (expanded) w.days else w.days.take(3)
+                list.forEachIndexed { index, day ->
+                    Row(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .heightIn(min = 34.dp),
+                        verticalAlignment = Alignment.CenterVertically
+                    ) {
+                        Text(
+                            when (index) {
+                                0 -> "今天"
+                                1 -> "明天"
+                                else -> day.label
+                            },
+                            modifier = Modifier.width(64.dp),
+                            fontSize = 14.sp,
+                            color = palette.ink
+                        )
+                        Text(day.text, modifier = Modifier.width(64.dp), fontSize = 14.sp, color = palette.ink.copy(alpha = 0.9f))
+                        Spacer(Modifier.weight(1f))
+                        Text("${day.min}°", fontSize = 14.sp, color = palette.ink.copy(alpha = 0.75f))
+                        Box(
+                            modifier = Modifier
+                                .padding(horizontal = 8.dp)
+                                .width(56.dp)
+                                .height(4.dp)
+                                .clip(RoundedCornerShape(2.dp))
+                                .background(palette.ink.copy(alpha = 0.25f))
+                        )
+                        Text("${day.max}°", fontSize = 14.sp, color = palette.ink)
+                    }
+                }
+
+                Spacer(Modifier.height(6.dp))
+                Text(
+                    if (expanded) "收起" else "查看近 15 日天气",
+                    fontSize = 12.sp,
+                    color = palette.ink.copy(alpha = 0.8f),
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .clickable { expanded = !expanded }
+                        .padding(vertical = 6.dp)
+                )
+
+                Spacer(Modifier.height(10.dp))
+                Text(
+                    "今天穿什么",
+                    fontSize = 12.sp,
+                    color = palette.ink.copy(alpha = 0.85f)
+                )
+                Text(w.outfit, fontSize = 14.sp, color = palette.ink)
+            }
+        }
+    }
+}
+
+/** 随天气变化的配色。 */
+private data class Palette(val gradient: List<Color>, val ink: Color)
+
+private fun paletteFor(w: Weather): Palette {
+    val hour = kotlin.time.Clock.System.now()
+        .toLocalDateTime(kotlinx.datetime.TimeZone.currentSystemDefault()).hour
+    val night = hour < 6 || hour >= 19
+    return when {
+        w.isRaining -> Palette(
+            listOf(Color(0xFF3B4A5A), Color(0xFF5C6E80)),
+            Color.White
+        )
+        w.code in 71..77 -> Palette(
+            listOf(Color(0xFF6E7F93), Color(0xFF9AA9BA)),
+            Color.White
+        )
+        night -> Palette(
+            listOf(Color(0xFF26323F), Color(0xFF445465)),
+            Color.White
+        )
+        w.text == "晴" -> Palette(
+            listOf(Color(0xFFF2A25C), Color(0xFFF7C98B)),
+            Color(0xFF3A2A18)
+        )
+        else -> Palette(
+            listOf(Color(0xFF8FA8BF), Color(0xFFC3D2DF)),
+            Color(0xFF1F2A33)
+        )
+    }
+}
+
+/** 卡片里的雨。 */
+@Composable
+private fun RainCanvas(severity: Int) {
+    val count = (severity / 8).coerceIn(8, 26)
+    val drops = remember(count) {
+        List(count) { Random(it).let { r -> Triple(r.nextFloat(), r.nextFloat(), r.nextInt(2) + 1) } }
+    }
+    val transition = rememberInfiniteTransition(label = "rain")
+    val progress by transition.animateFloat(
+        initialValue = 0f,
+        targetValue = 1f,
+        animationSpec = infiniteRepeatable(
+            animation = tween(900, easing = LinearEasing),
+            repeatMode = RepeatMode.Restart
+        ),
+        label = "rainProgress"
+    )
+
+    Canvas(modifier = Modifier.fillMaxSize()) {
+        val w = size.width
+        val h = size.height
+        drops.forEach { (fx, fy, speed) ->
+            val startX = fx * w + sin((fy + progress) * 6f) * 12f
+            val y = ((fy + progress * speed) % 1f) * h
+            val len = 14f + 10f * speed
+            drawLine(
+                color = Color.White.copy(alpha = 0.35f),
+                start = Offset(startX, y),
+                end = Offset(startX - 6f, y + len),
+                strokeWidth = 1.6f,
+                cap = StrokeCap.Round
+            )
+        }
+    }
+}

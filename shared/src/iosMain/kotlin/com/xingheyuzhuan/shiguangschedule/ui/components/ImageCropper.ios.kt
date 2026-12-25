@@ -1,1 +1,42 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLmNvbXBvbmVudHMNCg0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ3JhcGhpY3MuSW1hZ2VCaXRtYXANCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdyYXBoaWNzLmFzU2tpYUJpdG1hcA0KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5EaXNwYXRjaGVycw0KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5JTw0KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy53aXRoQ29udGV4dA0KaW1wb3J0IG9yZy5qZXRicmFpbnMuc2tpYS5CaXRtYXANCmltcG9ydCBvcmcuamV0YnJhaW5zLnNraWEuRW5jb2RlZEltYWdlRm9ybWF0DQppbXBvcnQgb3JnLmpldGJyYWlucy5za2lhLklSZWN0DQppbXBvcnQgb3JnLmpldGJyYWlucy5za2lhLkltYWdlDQoNCg0KLyoqDQogKiBpT1Mg5bmz5Y+w5a6e546w77ya5Yip55So5bqV5bGCIFNraWEg5byV5pOO6L+b6KGM54mp55CG6KOB5Ymq5bm25a+85Ye65Li6IEpQRUcgQnl0ZUFycmF5IOWtl+iKgua1gQ0KICovDQphY3R1YWwgc3VzcGVuZCBmdW4gY3JvcEltYWdlQml0bWFwTmF0aXZlKA0KICAgIHNvdXJjZTogSW1hZ2VCaXRtYXAsDQogICAgc3JjTGVmdDogSW50LA0KICAgIHNyY1RvcDogSW50LA0KICAgIGNyb3BXaWR0aDogSW50LA0KICAgIGNyb3BIZWlnaHQ6IEludA0KKTogQnl0ZUFycmF5ID0gd2l0aENvbnRleHQoRGlzcGF0Y2hlcnMuSU8pIHsNCiAgICB2YWwgc2tpYUJpdG1hcCA9IHNvdXJjZS5hc1NraWFCaXRtYXAoKQ0KDQogICAgLy8g6L6555WM5a6J5YWo5Z2Q5qCH6K6h566X77yM6Ziy5q2i5p6B5YC85Ye655WM5byV5Y+RIENvcmVHcmFwaGljcy9Ta2lhIOW0qea6gw0KICAgIHZhbCBzYWZlTGVmdCA9IHNyY0xlZnQuY29lcmNlSW4oMCwgc2tpYUJpdG1hcC53aWR0aCAtIDEpDQogICAgdmFsIHNhZmVUb3AgPSBzcmNUb3AuY29lcmNlSW4oMCwgc2tpYUJpdG1hcC5oZWlnaHQgLSAxKQ0KICAgIHZhbCBzYWZlV2lkdGggPSBjcm9wV2lkdGguY29lcmNlQXRMZWFzdCgxKS5jb2VyY2VBdE1vc3Qoc2tpYUJpdG1hcC53aWR0aCAtIHNhZmVMZWZ0KQ0KICAgIHZhbCBzYWZlSGVpZ2h0ID0gY3JvcEhlaWdodC5jb2VyY2VBdExlYXN0KDEpLmNvZXJjZUF0TW9zdChza2lhQml0bWFwLmhlaWdodCAtIHNhZmVUb3ApDQoNCiAgICAvLyAxLiDmj5Dlj5blg4/ntKDlrZDpm4YgKFN1YnNldCkg5a6M5oiQ54mp55CG6KOB5YiHDQogICAgdmFsIGRlc3RCaXRtYXAgPSBCaXRtYXAoKQ0KICAgIHZhbCBjcm9wUmVjdCA9IElSZWN0Lm1ha2VYWVdIKHNhZmVMZWZ0LCBzYWZlVG9wLCBzYWZlV2lkdGgsIHNhZmVIZWlnaHQpDQogICAgc2tpYUJpdG1hcC5leHRyYWN0U3Vic2V0KGRlc3RCaXRtYXAsIGNyb3BSZWN0KQ0KDQogICAgLy8gMi4g5bCG6KOB5YiH5ZCO55qEIFNraWEgQml0bWFwIOe8lueggeWvvOWHuuS4uiBKUEVHIOWtl+iKguaVsOe7hA0KICAgIHZhbCBpbWFnZSA9IEltYWdlLm1ha2VGcm9tQml0bWFwKGRlc3RCaXRtYXApDQogICAgdmFsIGRhdGEgPSBpbWFnZS5lbmNvZGVUb0RhdGEoRW5jb2RlZEltYWdlRm9ybWF0LkpQRUcsIDkwKQ0KDQogICAgZGF0YT8uYnl0ZXMgPzogdGhyb3cgSWxsZWdhbFN0YXRlRXhjZXB0aW9uKCJpT1MgaW1hZ2UgY3JvcHBpbmcvZW5jb2RpbmcgZmFpbGVkIikNCn0=
+package com.xingheyuzhuan.shiguangschedule.ui.components
+
+import androidx.compose.ui.graphics.ImageBitmap
+import androidx.compose.ui.graphics.asSkiaBitmap
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.IO
+import kotlinx.coroutines.withContext
+import org.jetbrains.skia.Bitmap
+import org.jetbrains.skia.EncodedImageFormat
+import org.jetbrains.skia.IRect
+import org.jetbrains.skia.Image
+
+
+/**
+ * iOS 平台实现：利用底层 Skia 引擎进行物理裁剪并导出为 JPEG ByteArray 字节流
+ */
+actual suspend fun cropImageBitmapNative(
+    source: ImageBitmap,
+    srcLeft: Int,
+    srcTop: Int,
+    cropWidth: Int,
+    cropHeight: Int
+): ByteArray = withContext(Dispatchers.IO) {
+    val skiaBitmap = source.asSkiaBitmap()
+
+    // 边界安全坐标计算，防止极值出界引发 CoreGraphics/Skia 崩溃
+    val safeLeft = srcLeft.coerceIn(0, skiaBitmap.width - 1)
+    val safeTop = srcTop.coerceIn(0, skiaBitmap.height - 1)
+    val safeWidth = cropWidth.coerceAtLeast(1).coerceAtMost(skiaBitmap.width - safeLeft)
+    val safeHeight = cropHeight.coerceAtLeast(1).coerceAtMost(skiaBitmap.height - safeTop)
+
+    // 1. 提取像素子集 (Subset) 完成物理裁切
+    val destBitmap = Bitmap()
+    val cropRect = IRect.makeXYWH(safeLeft, safeTop, safeWidth, safeHeight)
+    skiaBitmap.extractSubset(destBitmap, cropRect)
+
+    // 2. 将裁切后的 Skia Bitmap 编码导出为 JPEG 字节数组
+    val image = Image.makeFromBitmap(destBitmap)
+    val data = image.encodeToData(EncodedImageFormat.JPEG, 90)
+
+    data?.bytes ?: throw IllegalStateException("iOS image cropping/encoding failed")
+}

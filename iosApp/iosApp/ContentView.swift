@@ -1,1 +1,18 @@
-aW1wb3J0IFVJS2l0DQppbXBvcnQgU3dpZnRVSQ0KaW1wb3J0IFNoYXJlZA0KDQpzdHJ1Y3QgQ29tcG9zZVZpZXc6IFVJVmlld0NvbnRyb2xsZXJSZXByZXNlbnRhYmxlIHsNCiAgICBmdW5jIG1ha2VVSVZpZXdDb250cm9sbGVyKGNvbnRleHQ6IFNlbGYuQ29udGV4dCkgLT4gVUlWaWV3Q29udHJvbGxlciB7DQogICAgICAgIE1haW5WaWV3Q29udHJvbGxlckt0Lk1haW5WaWV3Q29udHJvbGxlcigpDQogICAgfQ0KDQogICAgZnVuYyB1cGRhdGVVSVZpZXdDb250cm9sbGVyKF8gdWlWaWV3Q29udHJvbGxlcjogVUlWaWV3Q29udHJvbGxlciwgY29udGV4dDogU2VsZi5Db250ZXh0KSB7fQ0KfQ0KDQpzdHJ1Y3QgQ29udGVudFZpZXc6IFZpZXcgew0KICAgIHZhciBib2R5OiBzb21lIFZpZXcgew0KICAgICAgICBDb21wb3NlVmlldygpDQogICAgICAgICAgICAuaWdub3Jlc1NhZmVBcmVhKCkNCiAgICB9DQp9
+import UIKit
+import SwiftUI
+import Shared
+
+struct ComposeView: UIViewControllerRepresentable {
+    func makeUIViewController(context: Self.Context) -> UIViewController {
+        MainViewControllerKt.MainViewController()
+    }
+
+    func updateUIViewController(_ uiViewController: UIViewController, context: Self.Context) {}
+}
+
+struct ContentView: View {
+    var body: some View {
+        ComposeView()
+            .ignoresSafeArea()
+    }
+}

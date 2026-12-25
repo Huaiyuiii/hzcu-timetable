@@ -1,1 +1,16 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEuZGIud2lkZ2V0DQoNCmltcG9ydCBhbmRyb2lkeC5yb29tMy5Sb29tDQppbXBvcnQgYW5kcm9pZHguc3FsaXRlLmRyaXZlci5OYXRpdmVTUUxpdGVEcml2ZXINCmltcG9ydCBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEuZGkuQXBwU3RvcmFnZQ0KDQphY3R1YWwgZnVuIGNyZWF0ZVdpZGdldERhdGFiYXNlKGFwcFN0b3JhZ2U6IEFwcFN0b3JhZ2UpOiBXaWRnZXREYXRhYmFzZSB7DQogICAgdmFsIGRiUGF0aCA9IGFwcFN0b3JhZ2UuZ2V0RGF0YWJhc2VQYXRoKCJ3aWRnZXRfZGF0YWJhc2UiKQ0KICAgIHJldHVybiBSb29tLmRhdGFiYXNlQnVpbGRlcjxXaWRnZXREYXRhYmFzZT4oDQogICAgICAgIG5hbWUgPSBkYlBhdGgsDQogICAgICAgIGZhY3RvcnkgPSB7IFdpZGdldERhdGFiYXNlQ29uc3RydWN0b3IuaW5pdGlhbGl6ZSgpIH0NCiAgICApDQogICAgICAgIC5mYWxsYmFja1RvRGVzdHJ1Y3RpdmVNaWdyYXRpb24odHJ1ZSkNCiAgICAgICAgLnNldERyaXZlcihOYXRpdmVTUUxpdGVEcml2ZXIoKSkNCiAgICAgICAgLmJ1aWxkKCkNCn0=
+package com.xingheyuzhuan.shiguangschedule.data.db.widget
+
+import androidx.room3.Room
+import androidx.sqlite.driver.NativeSQLiteDriver
+import com.xingheyuzhuan.shiguangschedule.data.di.AppStorage
+
+actual fun createWidgetDatabase(appStorage: AppStorage): WidgetDatabase {
+    val dbPath = appStorage.getDatabasePath("widget_database")
+    return Room.databaseBuilder<WidgetDatabase>(
+        name = dbPath,
+        factory = { WidgetDatabaseConstructor.initialize() }
+    )
+        .fallbackToDestructiveMigration(true)
+        .setDriver(NativeSQLiteDriver())
+        .build()
+}

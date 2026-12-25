@@ -1,1 +1,27 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEubW9kZWwNCg0KaW1wb3J0IGFuZHJvaWR4LmRhdGFzdG9yZS5wcmVmZXJlbmNlcy5jb3JlLlByZWZlcmVuY2VzDQppbXBvcnQgYW5kcm9pZHguZGF0YXN0b3JlLnByZWZlcmVuY2VzLmNvcmUuc3RyaW5nUHJlZmVyZW5jZXNLZXkNCg0KLyoqDQogKiBKVk0gLyDmoYzpnaLlubPlj7DkuJPlsZ7lupTnlKjorr7nva7kuJrliqHmqKHlnosNCiAqLw0KZGF0YSBjbGFzcyBKdm1BcHBTZXR0aW5nc01vZGVsKA0KICAgIC8qKiDlupTnlKjor63oqIDmoIfnrb7vvIjlpoIgInpoLUNOIiwgImVuIiDnrYnvvIznqbrlrZfnrKbkuLLooajnpLrot5/pmo/ns7vnu5/vvIkgKi8NCiAgICB2YWwgbGFuZ3VhZ2VUYWc6IFN0cmluZyA9ICIiDQopIHsNCiAgICBjb21wYW5pb24gb2JqZWN0IHsNCiAgICAgICAgLyoqIOivreiogOiuvue9rueahOWtmOWCqOmUriAqLw0KICAgICAgICB2YWwgS0VZX0xBTkdVQUdFX1RBRyA9IHN0cmluZ1ByZWZlcmVuY2VzS2V5KCJhcHBfbGFuZ3VhZ2VfdGFnIikNCg0KICAgICAgICAvKioNCiAgICAgICAgICog5LuOIFByZWZlcmVuY2VzIOS4reino+aekOWHuuaooeWeiw0KICAgICAgICAgKi8NCiAgICAgICAgZnVuIGZyb21QcmVmZXJlbmNlcyhwcmVmczogUHJlZmVyZW5jZXMpOiBKdm1BcHBTZXR0aW5nc01vZGVsIHsNCiAgICAgICAgICAgIHZhbCBkZWZhdWx0TW9kZWwgPSBKdm1BcHBTZXR0aW5nc01vZGVsKCkNCiAgICAgICAgICAgIHJldHVybiBKdm1BcHBTZXR0aW5nc01vZGVsKA0KICAgICAgICAgICAgICAgIGxhbmd1YWdlVGFnID0gcHJlZnNbS0VZX0xBTkdVQUdFX1RBR10gPzogZGVmYXVsdE1vZGVsLmxhbmd1YWdlVGFnDQogICAgICAgICAgICApDQogICAgICAgIH0NCiAgICB9DQp9
+package com.xingheyuzhuan.shiguangschedule.data.model
+
+import androidx.datastore.preferences.core.Preferences
+import androidx.datastore.preferences.core.stringPreferencesKey
+
+/**
+ * JVM / 桌面平台专属应用设置业务模型
+ */
+data class JvmAppSettingsModel(
+    /** 应用语言标签（如 "zh-CN", "en" 等，空字符串表示跟随系统） */
+    val languageTag: String = ""
+) {
+    companion object {
+        /** 语言设置的存储键 */
+        val KEY_LANGUAGE_TAG = stringPreferencesKey("app_language_tag")
+
+        /**
+         * 从 Preferences 中解析出模型
+         */
+        fun fromPreferences(prefs: Preferences): JvmAppSettingsModel {
+            val defaultModel = JvmAppSettingsModel()
+            return JvmAppSettingsModel(
+                languageTag = prefs[KEY_LANGUAGE_TAG] ?: defaultModel.languageTag
+            )
+        }
+    }
+}

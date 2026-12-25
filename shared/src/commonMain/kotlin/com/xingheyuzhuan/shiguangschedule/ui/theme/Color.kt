@@ -1,1 +1,10 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLnRoZW1lDQoNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdyYXBoaWNzLkNvbG9yDQoNCi8vIOm7mOiupOS4u+mimOiJsg0KdmFsIERlZmF1bHRUaGVtZUNvbG9yID0gQ29sb3IoMHhGRjAwQTk4RikNCg0KLy8g5Yqo5oCBIEFwcCDlm77moIfog4zmma/oibLvvIjmma7pgJrmqKHlvI/kuI7lvIDlj5HogIXmqKHlvI/vvIkNCnZhbCBOb3JtYWxJY29uQmdDb2xvciA9IENvbG9yKDB4RkY3M0NBRjgpDQp2YWwgRGV2ZWxvcGVySWNvbkJnQ29sb3IgPSBDb2xvcigweEZGQkQwMDAwKQ0K
+package com.xingheyuzhuan.shiguangschedule.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+// 默认主题色
+val DefaultThemeColor = Color(0xFF00A98F)
+
+// 动态 App 图标背景色（普通模式与开发者模式）
+val NormalIconBgColor = Color(0xFF73CAF8)
+val DeveloperIconBgColor = Color(0xFFBD0000)

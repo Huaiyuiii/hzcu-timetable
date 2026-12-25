@@ -1,1 +1,53 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEudXBkYXRlDQoNCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ29udGV4dA0KaW1wb3J0IGFuZHJvaWQuY29udGVudC5JbnRlbnQNCmltcG9ydCBhbmRyb2lkLm5ldC5VcmkNCmltcG9ydCBhbmRyb2lkeC5jb3JlLmNvbnRlbnQuRmlsZVByb3ZpZGVyDQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS5kYXRhLmNhbXB1cy5waWNrdXAuQXBwQ29udGV4dEhvbGRlcg0KaW1wb3J0IGlvLmt0b3IuY2xpZW50Lkh0dHBDbGllbnQNCmltcG9ydCBpby5rdG9yLmNsaWVudC5yZXF1ZXN0LmdldA0KaW1wb3J0IGlvLmt0b3IuY2xpZW50LmNhbGwuYm9keQ0KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5EaXNwYXRjaGVycw0KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy53aXRoQ29udGV4dA0KaW1wb3J0IGphdmEuaW8uRmlsZQ0KDQovKioNCiAqIOW6lOeUqOWGheabtOaWsO+8muaKiiBBUEsg5LiL5Yiw57yT5a2Y55uu5b2V77yM5YaN5Lqk57uZ57O757uf5a6J6KOF5Zmo44CCDQogKg0KICog5LiL6L295a6M5Lya5by55Ye657O757uf55qE44CM6KaB5a6J6KOF5q2k5bqU55So5ZCX44CN4oCU4oCU6L+Z5LiA5q2l5b+F6aG755So5oi354K577yM57O757uf5LiN5YWB6K646Z2Z6buY5a6J6KOF44CCDQogKi8NCmludGVybmFsIG9iamVjdCBJbkFwcFVwZGF0ZSB7DQoNCiAgICAvKiog6L+U5Zue5LiL6L295aW955qEIEFQSyDot6/lvoTvvIzlpLHotKXov5Tlm54gbnVsbOOAgiAqLw0KICAgIHN1c3BlbmQgZnVuIGRvd25sb2FkKA0KICAgICAgICBjbGllbnQ6IEh0dHBDbGllbnQsDQogICAgICAgIHVybDogU3RyaW5nLA0KICAgICAgICBvblByb2dyZXNzOiAoRmxvYXQpIC0+IFVuaXQgPSB7fSwNCiAgICApOiBGaWxlPyA9IHdpdGhDb250ZXh0KERpc3BhdGNoZXJzLklPKSB7DQogICAgICAgIHZhbCBjb250ZXh0OiBDb250ZXh0ID0gQXBwQ29udGV4dEhvbGRlci5yZXF1aXJlKCkNCiAgICAgICAgdmFsIGRpciA9IEZpbGUoY29udGV4dC5jYWNoZURpciwgInVwZGF0ZSIpLmFwcGx5IHsgbWtkaXJzKCkgfQ0KICAgICAgICB2YWwgdGFyZ2V0ID0gRmlsZShkaXIsICJicmF2ZS11cGRhdGUuYXBrIikNCiAgICAgICAgcnVuQ2F0Y2hpbmcgew0KICAgICAgICAgICAgdmFsIGJ5dGVzID0gY2xpZW50LmdldCh1cmwpIHsgfS5ib2R5PEJ5dGVBcnJheT4oKQ0KICAgICAgICAgICAgdGFyZ2V0LndyaXRlQnl0ZXMoYnl0ZXMpDQogICAgICAgICAgICBvblByb2dyZXNzKDFmKQ0KICAgICAgICAgICAgdGFyZ2V0LnRha2VJZiB7IGl0Lmxlbmd0aCgpID4gMV8wMDBfMDAwIH0NCiAgICAgICAgfS5nZXRPck51bGwoKQ0KICAgIH0NCg0KICAgIC8qKiDop6blj5Hns7vnu5/lronoo4XnlYzpnaLjgIIgKi8NCiAgICBmdW4gaW5zdGFsbChjb250ZXh0OiBDb250ZXh0LCBhcGs6IEZpbGUpOiBCb29sZWFuID0gcnVuQ2F0Y2hpbmcgew0KICAgICAgICB2YWwgdXJpOiBVcmkgPSBGaWxlUHJvdmlkZXIuZ2V0VXJpRm9yRmlsZSgNCiAgICAgICAgICAgIGNvbnRleHQsDQogICAgICAgICAgICBjb250ZXh0LnBhY2thZ2VOYW1lICsgIi5maWxlcHJvdmlkZXIiLA0KICAgICAgICAgICAgYXBrDQogICAgICAgICkNCiAgICAgICAgdmFsIGludGVudCA9IEludGVudChJbnRlbnQuQUNUSU9OX1ZJRVcpLmFwcGx5IHsNCiAgICAgICAgICAgIHNldERhdGFBbmRUeXBlKHVyaSwgImFwcGxpY2F0aW9uL3ZuZC5hbmRyb2lkLnBhY2thZ2UtYXJjaGl2ZSIpDQogICAgICAgICAgICBhZGRGbGFncyhJbnRlbnQuRkxBR19HUkFOVF9SRUFEX1VSSV9QRVJNSVNTSU9OIG9yIEludGVudC5GTEFHX0FDVElWSVRZX05FV19UQVNLKQ0KICAgICAgICB9DQogICAgICAgIGNvbnRleHQuc3RhcnRBY3Rpdml0eShpbnRlbnQpDQogICAgICAgIHRydWUNCiAgICB9LmdldE9yRGVmYXVsdChmYWxzZSkNCn0NCg==
+package com.xingheyuzhuan.shiguangschedule.data.update
+
+import android.content.Context
+import android.content.Intent
+import android.net.Uri
+import androidx.core.content.FileProvider
+import com.xingheyuzhuan.shiguangschedule.data.campus.pickup.AppContextHolder
+import io.ktor.client.HttpClient
+import io.ktor.client.request.get
+import io.ktor.client.call.body
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
+import java.io.File
+
+/**
+ * 应用内更新：把 APK 下到缓存目录，再交给系统安装器。
+ *
+ * 下载完会弹出系统的「要安装此应用吗」——这一步必须用户点，系统不允许静默安装。
+ */
+internal object InAppUpdate {
+
+    /** 返回下载好的 APK 路径，失败返回 null。 */
+    suspend fun download(
+        client: HttpClient,
+        url: String,
+        onProgress: (Float) -> Unit = {},
+    ): File? = withContext(Dispatchers.IO) {
+        val context: Context = AppContextHolder.require()
+        val dir = File(context.cacheDir, "update").apply { mkdirs() }
+        val target = File(dir, "brave-update.apk")
+        runCatching {
+            val bytes = client.get(url) { }.body<ByteArray>()
+            target.writeBytes(bytes)
+            onProgress(1f)
+            target.takeIf { it.length() > 1_000_000 }
+        }.getOrNull()
+    }
+
+    /** 触发系统安装界面。 */
+    fun install(context: Context, apk: File): Boolean = runCatching {
+        val uri: Uri = FileProvider.getUriForFile(
+            context,
+            context.packageName + ".fileprovider",
+            apk
+        )
+        val intent = Intent(Intent.ACTION_VIEW).apply {
+            setDataAndType(uri, "application/vnd.android.package-archive")
+            addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION or Intent.FLAG_ACTIVITY_NEW_TASK)
+        }
+        context.startActivity(intent)
+        true
+    }.getOrDefault(false)
+}

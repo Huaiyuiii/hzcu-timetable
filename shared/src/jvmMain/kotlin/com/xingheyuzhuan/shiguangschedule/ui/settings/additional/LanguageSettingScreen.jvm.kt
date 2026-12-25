@@ -1,1 +1,88 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLnNldHRpbmdzLmFkZGl0aW9uYWwNCg0KaW1wb3J0IGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUuZGF0YS5yZXBvc2l0b3J5Lkp2bUFwcFNldHRpbmdzUmVwb3NpdG9yeQ0KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5Db3JvdXRpbmVTY29wZQ0KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5EaXNwYXRjaGVycw0KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5TdXBlcnZpc29ySm9iDQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuTXV0YWJsZVN0YXRlRmxvdw0KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LlN0YXRlRmxvdw0KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LmFzU3RhdGVGbG93DQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuZmlyc3QNCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMubGF1bmNoDQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLnJ1bkJsb2NraW5nDQppbXBvcnQgb3JnLmtvaW4uY29yZS5jb21wb25lbnQuS29pbkNvbXBvbmVudA0KaW1wb3J0IG9yZy5rb2luLmNvcmUuY29tcG9uZW50LmluamVjdA0KaW1wb3J0IGphdmEudXRpbC5Mb2NhbGUNCmltcG9ydCBqYXZhLnV0aWwuUmVzb3VyY2VCdW5kbGUNCg0KLyoqDQogKiBKVk0gLyBEZXNrdG9wIOW5s+WPsOeahOivreiogOmFjee9rueuoeeQhuWZqCBhY3R1YWwg5a6e546wDQogKi8NCmFjdHVhbCBvYmplY3QgUGxhdGZvcm1Mb2NhbGVNYW5hZ2VyIDogS29pbkNvbXBvbmVudCB7DQoNCiAgICBwcml2YXRlIHZhbCBhcHBTZXR0aW5nc1JlcG9zaXRvcnk6IEp2bUFwcFNldHRpbmdzUmVwb3NpdG9yeSBieSBpbmplY3QoKQ0KICAgIHByaXZhdGUgdmFsIHNjb3BlID0gQ29yb3V0aW5lU2NvcGUoU3VwZXJ2aXNvckpvYigpICsgRGlzcGF0Y2hlcnMuSU8pDQoNCiAgICBwcml2YXRlIHZhbCBfbGFuZ3VhZ2VWZXJzaW9uID0gTXV0YWJsZVN0YXRlRmxvdygwTCkNCiAgICB2YWwgbGFuZ3VhZ2VWZXJzaW9uOiBTdGF0ZUZsb3c8TG9uZz4gPSBfbGFuZ3VhZ2VWZXJzaW9uLmFzU3RhdGVGbG93KCkNCg0KICAgIHByaXZhdGUgdmFyIGNhY2hlZExhbmd1YWdlVGFnOiBTdHJpbmcgPSAiIg0KDQogICAgaW5pdCB7DQogICAgICAgIC8vIOWcqOWIneWni+WMluaXtuWuieWFqOWQjOatpeivu+WPlummlumAiemhue+8jOehruS/nSBVSSDmuLLmn5PliY3mnKzlnLDljJbphY3nva7lt7LnlJ/mlYgNCiAgICAgICAgcnVuQmxvY2tpbmcgew0KICAgICAgICAgICAgdmFsIHNldHRpbmdzID0gYXBwU2V0dGluZ3NSZXBvc2l0b3J5LmdldFNldHRpbmdzKCkuZmlyc3QoKQ0KICAgICAgICAgICAgY2FjaGVkTGFuZ3VhZ2VUYWcgPSBzZXR0aW5ncy5sYW5ndWFnZVRhZw0KICAgICAgICAgICAgYXBwbHlMb2NhbGUoY2FjaGVkTGFuZ3VhZ2VUYWcpDQogICAgICAgIH0NCiAgICB9DQoNCiAgICBmdW4gaW5pdGlhbGl6ZSgpIHt9DQoNCiAgICAvKioNCiAgICAgKiDlupTnlKjmjIflrprnmoTor63oqIDmoIfnrb7liLAgSlZNIOi/kOihjOaXtg0KICAgICAqLw0KICAgIHByaXZhdGUgZnVuIGFwcGx5TG9jYWxlKHRhZzogU3RyaW5nKSB7DQogICAgICAgIHZhbCB0YXJnZXRMb2NhbGUgPSBpZiAodGFnLmlzRW1wdHkoKSkgew0KICAgICAgICAgICAgZ2V0VHJ1ZVN5c3RlbUxvY2FsZSgpDQogICAgICAgIH0gZWxzZSB7DQogICAgICAgICAgICBMb2NhbGUuZm9yTGFuZ3VhZ2VUYWcodGFnKQ0KICAgICAgICB9DQogICAgICAgIExvY2FsZS5zZXREZWZhdWx0KHRhcmdldExvY2FsZSkNCiAgICAgICAgUmVzb3VyY2VCdW5kbGUuY2xlYXJDYWNoZSgpDQogICAgfQ0KDQogICAgLyoqDQogICAgICog6I635Y+W57O757uf5bqV5bGC55qE55yf5a6eIExvY2FsZQ0KICAgICAqLw0KICAgIHByaXZhdGUgZnVuIGdldFRydWVTeXN0ZW1Mb2NhbGUoKTogTG9jYWxlIHsNCiAgICAgICAgdmFsIGxhbmd1YWdlID0gU3lzdGVtLmdldFByb3BlcnR5KCJ1c2VyLmxhbmd1YWdlIikgPzogImVuIg0KICAgICAgICB2YWwgc2NyaXB0ID0gU3lzdGVtLmdldFByb3BlcnR5KCJ1c2VyLnNjcmlwdCIpID86ICIiDQogICAgICAgIHZhbCBjb3VudHJ5ID0gU3lzdGVtLmdldFByb3BlcnR5KCJ1c2VyLmNvdW50cnkiKSA/OiAiIg0KICAgICAgICB2YWwgdmFyaWFudCA9IFN5c3RlbS5nZXRQcm9wZXJ0eSgidXNlci52YXJpYW50IikgPzogIiINCg0KICAgICAgICByZXR1cm4gTG9jYWxlLkJ1aWxkZXIoKS5hcHBseSB7DQogICAgICAgICAgICBpZiAobGFuZ3VhZ2UuaXNOb3RFbXB0eSgpKSBzZXRMYW5ndWFnZShsYW5ndWFnZSkNCiAgICAgICAgICAgIGlmIChzY3JpcHQuaXNOb3RFbXB0eSgpKSBzZXRTY3JpcHQoc2NyaXB0KQ0KICAgICAgICAgICAgaWYgKGNvdW50cnkuaXNOb3RFbXB0eSgpKSBzZXRSZWdpb24oY291bnRyeSkNCiAgICAgICAgICAgIGlmICh2YXJpYW50LmlzTm90RW1wdHkoKSkgc2V0VmFyaWFudCh2YXJpYW50KQ0KICAgICAgICB9LmJ1aWxkKCkNCiAgICB9DQoNCiAgICBhY3R1YWwgZnVuIHNldExhbmd1YWdlVGFnKHRhZzogU3RyaW5nKSB7DQogICAgICAgIGNhY2hlZExhbmd1YWdlVGFnID0gdGFnDQogICAgICAgIGFwcGx5TG9jYWxlKHRhZykNCiAgICAgICAgX2xhbmd1YWdlVmVyc2lvbi52YWx1ZSsrDQoNCiAgICAgICAgLy8g5byC5q2l5bCG5L+u5pS55oyB5LmF5YyW5YiwIERhdGFTdG9yZQ0KICAgICAgICBzY29wZS5sYXVuY2ggew0KICAgICAgICAgICAgYXBwU2V0dGluZ3NSZXBvc2l0b3J5LnVwZGF0ZVNldHRpbmdzIHsgY3VycmVudCAtPg0KICAgICAgICAgICAgICAgIGN1cnJlbnQuY29weShsYW5ndWFnZVRhZyA9IHRhZykNCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KICAgIH0NCg0KICAgIGFjdHVhbCBmdW4gZ2V0Q3VycmVudExhbmd1YWdlVGFnKCk6IFN0cmluZyB7DQogICAgICAgIHJldHVybiBjYWNoZWRMYW5ndWFnZVRhZw0KICAgIH0NCn0=
+package com.xingheyuzhuan.shiguangschedule.ui.settings.additional
+
+import com.xingheyuzhuan.shiguangschedule.data.repository.JvmAppSettingsRepository
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.SupervisorJob
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.runBlocking
+import org.koin.core.component.KoinComponent
+import org.koin.core.component.inject
+import java.util.Locale
+import java.util.ResourceBundle
+
+/**
+ * JVM / Desktop 平台的语言配置管理器 actual 实现
+ */
+actual object PlatformLocaleManager : KoinComponent {
+
+    private val appSettingsRepository: JvmAppSettingsRepository by inject()
+    private val scope = CoroutineScope(SupervisorJob() + Dispatchers.IO)
+
+    private val _languageVersion = MutableStateFlow(0L)
+    val languageVersion: StateFlow<Long> = _languageVersion.asStateFlow()
+
+    private var cachedLanguageTag: String = ""
+
+    init {
+        // 在初始化时安全同步读取首选项，确保 UI 渲染前本地化配置已生效
+        runBlocking {
+            val settings = appSettingsRepository.getSettings().first()
+            cachedLanguageTag = settings.languageTag
+            applyLocale(cachedLanguageTag)
+        }
+    }
+
+    fun initialize() {}
+
+    /**
+     * 应用指定的语言标签到 JVM 运行时
+     */
+    private fun applyLocale(tag: String) {
+        val targetLocale = if (tag.isEmpty()) {
+            getTrueSystemLocale()
+        } else {
+            Locale.forLanguageTag(tag)
+        }
+        Locale.setDefault(targetLocale)
+        ResourceBundle.clearCache()
+    }
+
+    /**
+     * 获取系统底层的真实 Locale
+     */
+    private fun getTrueSystemLocale(): Locale {
+        val language = System.getProperty("user.language") ?: "en"
+        val script = System.getProperty("user.script") ?: ""
+        val country = System.getProperty("user.country") ?: ""
+        val variant = System.getProperty("user.variant") ?: ""
+
+        return Locale.Builder().apply {
+            if (language.isNotEmpty()) setLanguage(language)
+            if (script.isNotEmpty()) setScript(script)
+            if (country.isNotEmpty()) setRegion(country)
+            if (variant.isNotEmpty()) setVariant(variant)
+        }.build()
+    }
+
+    actual fun setLanguageTag(tag: String) {
+        cachedLanguageTag = tag
+        applyLocale(tag)
+        _languageVersion.value++
+
+        // 异步将修改持久化到 DataStore
+        scope.launch {
+            appSettingsRepository.updateSettings { current ->
+                current.copy(languageTag = tag)
+            }
+        }
+    }
+
+    actual fun getCurrentLanguageTag(): String {
+        return cachedLanguageTag
+    }
+}

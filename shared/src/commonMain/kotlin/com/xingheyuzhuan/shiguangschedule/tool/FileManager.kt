@@ -1,1 +1,44 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnRvb2wNCg0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5Db21wb3NhYmxlDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5ncmFwaGljcy5JbWFnZUJpdG1hcA0KDQovKioNCiAqIOWFqOWxgOe7n+S4gOaWh+S7tuS4juW5s+WPsOi1hOa6kOeuoeeQhuWZqOaOpeWPow0KICog6LSf6LSj6Kej6ICm5bqV5bGCIE9TIOaWh+S7tuezu+e7n++8jOaPkOS+m+eugOa0geeahOWOn+eUn+mjjuagvCBBUEkNCiAqLw0KaW50ZXJmYWNlIEZpbGVNYW5hZ2VyIHsNCiAgICAvKioNCiAgICAgKiDllKTotbfns7vnu5/lm77niYfpgInmi6nlmagNCiAgICAgKi8NCiAgICBmdW4gcGlja0ltYWdlKCkNCg0KICAgIC8qKg0KICAgICAqIOWUpOi1t+ezu+e7n+aWh+S7tuWvvOWFpeWZqO+8iOWmguWvvOWFpeivvueoi+ihqCAuanNvbiAvIC5pY3Mg5aSH5Lu977yJDQogICAgICogQHBhcmFtIGFsbG93ZWRFeHRlbnNpb25zIOWFgeiuuOeahOaWh+S7tuWQjue8gOWQje+8iOWmgiAianNvbiIsICJpY3Mi77yJDQogICAgICovDQogICAgZnVuIGltcG9ydEZpbGUoYWxsb3dlZEV4dGVuc2lvbnM6IExpc3Q8U3RyaW5nPiA9IGVtcHR5TGlzdCgpKQ0KDQogICAgLyoqDQogICAgICog5ZSk6LW357O757uf5paH5Lu25a+85Ye6L+S/neWtmOWZqO+8iOWmguWvvOWHuuWkh+S7veaWh+S7tu+8iQ0KICAgICAqIEBwYXJhbSBkZWZhdWx0RmlsZU5hbWUg6buY6K6k5paH5Lu25ZCN77yI5aaCICJzY2hlZHVsZV9iYWNrdXAuanNvbiLvvIkNCiAgICAgKiBAcGFyYW0gYnl0ZXMg6KaB5L+d5a2Y55qE5paH5Lu25LqM6L+b5Yi25pWw5o2uDQogICAgICovDQogICAgZnVuIGV4cG9ydEZpbGUoZGVmYXVsdEZpbGVOYW1lOiBTdHJpbmcsIGJ5dGVzOiBCeXRlQXJyYXkpDQp9DQoNCi8qKg0KICog5bmz5Y+w5paH5Lu2L+i1hOa6kOWbnuiwg+ebkeWQrOWZqA0KICovDQpkYXRhIGNsYXNzIEZpbGVNYW5hZ2VyQ2FsbGJhY2tzKA0KICAgIHZhbCBvbkltYWdlUGlja2VkOiAoKEltYWdlQml0bWFwPykgLT4gVW5pdCk/ID0gbnVsbCwNCiAgICB2YWwgb25GaWxlSW1wb3J0ZWQ6ICgoYnl0ZXM6IEJ5dGVBcnJheT8sIGZpbGVOYW1lOiBTdHJpbmc/KSAtPiBVbml0KT8gPSBudWxsLA0KICAgIHZhbCBvbkZpbGVFeHBvcnRlZDogKChzdWNjZXNzOiBCb29sZWFuKSAtPiBVbml0KT8gPSBudWxsDQopDQoNCi8qKg0KICog5ZyoIENvbXBvc2FibGUg5LitcmVtZW1iZXIg5bm26I635Y+W5YWo5bGAIEZpbGVNYW5hZ2VyIOWunuS+iw0KICog5Lia5Yqh6aG16Z2i5Y+q6ZyA6LCD55So5q2k5Ye95pWw77yM5Lyg5YWl6ZyA6KaB55qE5Zue6LCD5Y2z5Y+vDQogKi8NCkBDb21wb3NhYmxlDQpleHBlY3QgZnVuIHJlbWVtYmVyRmlsZU1hbmFnZXIoY2FsbGJhY2tzOiBGaWxlTWFuYWdlckNhbGxiYWNrcyk6IEZpbGVNYW5hZ2Vy
+package com.xingheyuzhuan.shiguangschedule.tool
+
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.graphics.ImageBitmap
+
+/**
+ * 全局统一文件与平台资源管理器接口
+ * 负责解耦底层 OS 文件系统，提供简洁的原生风格 API
+ */
+interface FileManager {
+    /**
+     * 唤起系统图片选择器
+     */
+    fun pickImage()
+
+    /**
+     * 唤起系统文件导入器（如导入课程表 .json / .ics 备份）
+     * @param allowedExtensions 允许的文件后缀名（如 "json", "ics"）
+     */
+    fun importFile(allowedExtensions: List<String> = emptyList())
+
+    /**
+     * 唤起系统文件导出/保存器（如导出备份文件）
+     * @param defaultFileName 默认文件名（如 "schedule_backup.json"）
+     * @param bytes 要保存的文件二进制数据
+     */
+    fun exportFile(defaultFileName: String, bytes: ByteArray)
+}
+
+/**
+ * 平台文件/资源回调监听器
+ */
+data class FileManagerCallbacks(
+    val onImagePicked: ((ImageBitmap?) -> Unit)? = null,
+    val onFileImported: ((bytes: ByteArray?, fileName: String?) -> Unit)? = null,
+    val onFileExported: ((success: Boolean) -> Unit)? = null
+)
+
+/**
+ * 在 Composable 中remember 并获取全局 FileManager 实例
+ * 业务页面只需调用此函数，传入需要的回调即可
+ */
+@Composable
+expect fun rememberFileManager(callbacks: FileManagerCallbacks): FileManager

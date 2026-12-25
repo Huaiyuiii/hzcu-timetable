@@ -1,1 +1,23 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEuZGIud2lkZ2V0DQoNCmltcG9ydCBhbmRyb2lkeC5yb29tMy5EYW8NCmltcG9ydCBhbmRyb2lkeC5yb29tMy5JbnNlcnQNCmltcG9ydCBhbmRyb2lkeC5yb29tMy5PbkNvbmZsaWN0U3RyYXRlZ3kNCmltcG9ydCBhbmRyb2lkeC5yb29tMy5RdWVyeQ0KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LkZsb3cNCg0KQERhbw0KaW50ZXJmYWNlIFdpZGdldEFwcFNldHRpbmdzRGFvIHsNCiAgICAvKioNCiAgICAgKiDojrflj5blsI/nu4Tku7borr7nva7vvIzov5Tlm57kuIDkuKrlj6/ku6XkuLrnqbrnmoTmlbDmja7mtYHjgIINCiAgICAgKiDlvZPooajkuK3msqHmnInmlbDmja7ml7bvvIzlroPkvJrlj5Hlh7rkuIDkuKogbnVsbCDlgLzjgIINCiAgICAgKi8NCiAgICBAUXVlcnkoIlNFTEVDVCAqIEZST00gd2lkZ2V0X3NlbWVzdGVyX3N0YXJ0X2RhdGUgV0hFUkUgaWQgPSAxIikNCiAgICBmdW4gZ2V0QXBwU2V0dGluZ3MoKTogRmxvdzxXaWRnZXRBcHBTZXR0aW5ncz8+DQoNCiAgICAvKioNCiAgICAgKiDmj5LlhaXmiJbmm7TmlrDlsI/nu4Tku7borr7nva7jgIINCiAgICAgKi8NCiAgICBASW5zZXJ0KG9uQ29uZmxpY3QgPSBPbkNvbmZsaWN0U3RyYXRlZ3kuUkVQTEFDRSkNCiAgICBzdXNwZW5kIGZ1biBpbnNlcnRPclVwZGF0ZShzZXR0aW5nczogV2lkZ2V0QXBwU2V0dGluZ3MpDQp9
+package com.xingheyuzhuan.shiguangschedule.data.db.widget
+
+import androidx.room3.Dao
+import androidx.room3.Insert
+import androidx.room3.OnConflictStrategy
+import androidx.room3.Query
+import kotlinx.coroutines.flow.Flow
+
+@Dao
+interface WidgetAppSettingsDao {
+    /**
+     * 获取小组件设置，返回一个可以为空的数据流。
+     * 当表中没有数据时，它会发出一个 null 值。
+     */
+    @Query("SELECT * FROM widget_semester_start_date WHERE id = 1")
+    fun getAppSettings(): Flow<WidgetAppSettings?>
+
+    /**
+     * 插入或更新小组件设置。
+     */
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    suspend fun insertOrUpdate(settings: WidgetAppSettings)
+}

@@ -1,1 +1,15 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLmNhbXB1cy5kZXZpY2UNCg0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ3JhcGhpY3MuSW1hZ2VCaXRtYXANCg0KLyoqDQogKiDor7vlj5bnlKjmiLfoh6rlpIfnmoTlrqDnianlm77niYfjgIINCiAqDQogKiDnuqblrprvvJrmiorlm77niYflkb3lkI3kuLogYHBldC5wbmdg77yM5pS+5Yiw5bqU55So56eB5pyJ5paH5Lu255uu5b2VDQogKiDvvIhgL3NkY2FyZC9BbmRyb2lkL2RhdGEvPOWMheWQjT4vZmlsZXMvcGV0LnBuZ2DvvInmiJbnm7TmjqXosIPnlKggW3NhdmVQZXRJbWFnZVNwZWNd77yMDQogKiBBcHAg5bCx5Lya55So6L+Z5byg5Zu+5pu/5o2i5omL57uY5b2i6LGh44CC6L+U5ZueIG51bGwg5pe26YCA5Zue5YaF572u55qE5omL57uY54mI5pys44CCDQogKi8NCmludGVybmFsIGV4cGVjdCBmdW4gbG9hZFBldEltYWdlKCk6IEltYWdlQml0bWFwPw0KDQovKiog5L6b6LCD6K+VL+abv+aNoueUqO+8mui/lOWbnuacn+acm+eahOi3r+W+hOivtOaYju+8jOWxleekuuWcqOiuvue9rumHjOOAgiAqLw0KaW50ZXJuYWwgZXhwZWN0IGZ1biBwZXRJbWFnZVBhdGgoKTogU3RyaW5nDQo=
+package com.xingheyuzhuan.shiguangschedule.ui.campus.device
+
+import androidx.compose.ui.graphics.ImageBitmap
+
+/**
+ * 读取用户自备的宠物图片。
+ *
+ * 约定：把图片命名为 `pet.png`，放到应用私有文件目录
+ * （`/sdcard/Android/data/<包名>/files/pet.png`）或直接调用 [savePetImageSpec]，
+ * App 就会用这张图替换手绘形象。返回 null 时退回内置的手绘版本。
+ */
+internal expect fun loadPetImage(): ImageBitmap?
+
+/** 供调试/替换用：返回期望的路径说明，展示在设置里。 */
+internal expect fun petImagePath(): String

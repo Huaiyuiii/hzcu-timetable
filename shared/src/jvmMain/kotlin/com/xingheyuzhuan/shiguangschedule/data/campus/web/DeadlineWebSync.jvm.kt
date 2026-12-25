@@ -1,1 +1,6 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEuY2FtcHVzLndlYg0KDQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS5kYXRhLnJlcG9zaXRvcnkuRGVhZGxpbmVQbGF0Zm9ybQ0KDQovKiog6K+l5bmz5Y+w5rKh5pyJ5YaF572u5rWP6KeI5Zmo77yM5ZCO5Y+w5ZCM5q2l5LiN5Y+v55So44CCICovDQppbnRlcm5hbCBhY3R1YWwgc3VzcGVuZCBmdW4gZmV0Y2hEZWFkbGluZVBhZ2UocGxhdGZvcm06IERlYWRsaW5lUGxhdGZvcm0pOiBTdHJpbmc/ID0gbnVsbA==
+package com.xingheyuzhuan.shiguangschedule.data.campus.web
+
+import com.xingheyuzhuan.shiguangschedule.data.repository.DeadlinePlatform
+
+/** 该平台没有内置浏览器，后台同步不可用。 */
+internal actual suspend fun fetchDeadlinePage(platform: DeadlinePlatform): String? = null

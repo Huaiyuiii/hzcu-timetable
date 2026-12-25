@@ -1,1 +1,69 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLnNjaGVkdWxlLnV0aWwNCg0KaW1wb3J0IGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUuZGF0YS5kYi5tYWluLlRpbWVTbG90DQppbXBvcnQga290bGlueC5kYXRldGltZS5EYXRlVGltZVVuaXQNCmltcG9ydCBrb3RsaW54LmRhdGV0aW1lLkRheU9mV2Vlaw0KaW1wb3J0IGtvdGxpbnguZGF0ZXRpbWUuTG9jYWxEYXRlDQppbXBvcnQga290bGlueC5kYXRldGltZS5Mb2NhbFRpbWUNCmltcG9ydCBrb3RsaW54LmRhdGV0aW1lLlRpbWVab25lDQppbXBvcnQga290bGlueC5kYXRldGltZS5pc29EYXlOdW1iZXINCmltcG9ydCBrb3RsaW54LmRhdGV0aW1lLm1pbnVzDQppbXBvcnQga290bGlueC5kYXRldGltZS50b0xvY2FsRGF0ZVRpbWUNCmltcG9ydCBrb3RsaW4udGltZS5DbG9jaw0KDQovKioNCiAqIOiOt+WPluW9k+WJjeezu+e7n+aXtuWMuueahOW9k+WJjeaXpeacnw0KICovDQpmdW4gZ2V0VG9kYXlMb2NhbERhdGUoKTogTG9jYWxEYXRlIHsNCiAgICByZXR1cm4gQ2xvY2suU3lzdGVtLm5vdygpLnRvTG9jYWxEYXRlVGltZShUaW1lWm9uZS5jdXJyZW50U3lzdGVtRGVmYXVsdCgpKS5kYXRlDQp9DQoNCi8qKg0KICog6I635Y+W5b2T5YmN57O757uf5pe25Yy655qE5b2T5YmN5pe26Ze0DQogKi8NCmZ1biBnZXRDdXJyZW50TG9jYWxUaW1lKCk6IExvY2FsVGltZSB7DQogICAgcmV0dXJuIENsb2NrLlN5c3RlbS5ub3coKS50b0xvY2FsRGF0ZVRpbWUoVGltZVpvbmUuY3VycmVudFN5c3RlbURlZmF1bHQoKSkudGltZQ0KfQ0KDQovKioNCiAqIOiuoeeul+W9k+WJjeaXpeacn+aJgOWcqOWRqOeahOi1t+Wni+aXpeacn++8iOWRqOS4gC/lkajml6XnrYnvvIkNCiAqLw0KZnVuIExvY2FsRGF0ZS5zdGFydE9mV2VlayhmaXJzdERheU9mV2VlazogRGF5T2ZXZWVrID0gRGF5T2ZXZWVrLk1PTkRBWSk6IExvY2FsRGF0ZSB7DQogICAgdmFsIGRheU9mV2VlayA9IHRoaXMuZGF5T2ZXZWVrLmlzb0RheU51bWJlcg0KICAgIHZhbCB0YXJnZXRJc28gPSBmaXJzdERheU9mV2Vlay5pc29EYXlOdW1iZXINCiAgICB2YWwgZGlmZiA9IChkYXlPZldlZWsgLSB0YXJnZXRJc28gKyA3KSAlIDcNCiAgICByZXR1cm4gdGhpcy5taW51cyhkaWZmLCBEYXRlVGltZVVuaXQuREFZKQ0KfQ0KDQovKioNCiAqIOagvOW8j+WMliBMb2NhbFRpbWUg5Li6IEhIOm1tIOagvOW8jw0KICovDQpmdW4gTG9jYWxUaW1lLmZvcm1hdFRvSEhtbSgpOiBTdHJpbmcgew0KICAgIHZhbCBob3VyU3RyID0gaG91ci50b1N0cmluZygpLnBhZFN0YXJ0KDIsICcwJykNCiAgICB2YWwgbWludXRlU3RyID0gbWludXRlLnRvU3RyaW5nKCkucGFkU3RhcnQoMiwgJzAnKQ0KICAgIHJldHVybiAiJGhvdXJTdHI6JG1pbnV0ZVN0ciINCn0NCg0KLyoqDQogKiDmoLnmja7lvZPliY3ns7vnu5/ml7bpl7TkuI4gVGltZVNsb3RzIOWMuemFjeiuoeeul+W9k+WJjeWxnuS6juesrOWHoOiKguivvg0KICovDQpmdW4gY2FsY3VsYXRlQ3VycmVudFNlY3Rpb25JbmRleCh0aW1lU2xvdHM6IExpc3Q8VGltZVNsb3Q+KTogSW50IHsNCiAgICBpZiAodGltZVNsb3RzLmlzRW1wdHkoKSkgcmV0dXJuIC0xDQogICAgdmFsIG5vdyA9IGdldEN1cnJlbnRMb2NhbFRpbWUoKQ0KICAgIHZhbCBjdXJyZW50TWludXRlcyA9IG5vdy5ob3VyICogNjAgKyBub3cubWludXRlDQoNCiAgICB0aW1lU2xvdHMuZm9yRWFjaEluZGV4ZWQgeyBpbmRleCwgc2xvdCAtPg0KICAgICAgICB2YWwgc3RhcnRQYXJ0cyA9IHNsb3Quc3RhcnRUaW1lLnNwbGl0KCI6IikNCiAgICAgICAgdmFsIGVuZFBhcnRzID0gc2xvdC5lbmRUaW1lLnNwbGl0KCI6IikNCg0KICAgICAgICBpZiAoc3RhcnRQYXJ0cy5zaXplID09IDIgJiYgZW5kUGFydHMuc2l6ZSA9PSAyKSB7DQogICAgICAgICAgICB2YWwgc3RhcnRNaW51dGVzID0gc3RhcnRQYXJ0c1swXS50b0ludCgpICogNjAgKyBzdGFydFBhcnRzWzFdLnRvSW50KCkNCiAgICAgICAgICAgIHZhbCBlbmRNaW51dGVzID0gZW5kUGFydHNbMF0udG9JbnQoKSAqIDYwICsgZW5kUGFydHNbMV0udG9JbnQoKQ0KDQogICAgICAgICAgICBpZiAoY3VycmVudE1pbnV0ZXMgaW4gc3RhcnRNaW51dGVzIHVudGlsIGVuZE1pbnV0ZXMpIHsNCiAgICAgICAgICAgICAgICByZXR1cm4gaW5kZXggKyAxDQogICAgICAgICAgICB9DQogICAgICAgIH0NCiAgICB9DQogICAgcmV0dXJuIC0xDQp9
+package com.xingheyuzhuan.shiguangschedule.ui.schedule.util
+
+import com.xingheyuzhuan.shiguangschedule.data.db.main.TimeSlot
+import kotlinx.datetime.DateTimeUnit
+import kotlinx.datetime.DayOfWeek
+import kotlinx.datetime.LocalDate
+import kotlinx.datetime.LocalTime
+import kotlinx.datetime.TimeZone
+import kotlinx.datetime.isoDayNumber
+import kotlinx.datetime.minus
+import kotlinx.datetime.toLocalDateTime
+import kotlin.time.Clock
+
+/**
+ * 获取当前系统时区的当前日期
+ */
+fun getTodayLocalDate(): LocalDate {
+    return Clock.System.now().toLocalDateTime(TimeZone.currentSystemDefault()).date
+}
+
+/**
+ * 获取当前系统时区的当前时间
+ */
+fun getCurrentLocalTime(): LocalTime {
+    return Clock.System.now().toLocalDateTime(TimeZone.currentSystemDefault()).time
+}
+
+/**
+ * 计算当前日期所在周的起始日期（周一/周日等）
+ */
+fun LocalDate.startOfWeek(firstDayOfWeek: DayOfWeek = DayOfWeek.MONDAY): LocalDate {
+    val dayOfWeek = this.dayOfWeek.isoDayNumber
+    val targetIso = firstDayOfWeek.isoDayNumber
+    val diff = (dayOfWeek - targetIso + 7) % 7
+    return this.minus(diff, DateTimeUnit.DAY)
+}
+
+/**
+ * 格式化 LocalTime 为 HH:mm 格式
+ */
+fun LocalTime.formatToHHmm(): String {
+    val hourStr = hour.toString().padStart(2, '0')
+    val minuteStr = minute.toString().padStart(2, '0')
+    return "$hourStr:$minuteStr"
+}
+
+/**
+ * 根据当前系统时间与 TimeSlots 匹配计算当前属于第几节课
+ */
+fun calculateCurrentSectionIndex(timeSlots: List<TimeSlot>): Int {
+    if (timeSlots.isEmpty()) return -1
+    val now = getCurrentLocalTime()
+    val currentMinutes = now.hour * 60 + now.minute
+
+    timeSlots.forEachIndexed { index, slot ->
+        val startParts = slot.startTime.split(":")
+        val endParts = slot.endTime.split(":")
+
+        if (startParts.size == 2 && endParts.size == 2) {
+            val startMinutes = startParts[0].toInt() * 60 + startParts[1].toInt()
+            val endMinutes = endParts[0].toInt() * 60 + endParts[1].toInt()
+
+            if (currentMinutes in startMinutes until endMinutes) {
+                return index + 1
+            }
+        }
+    }
+    return -1
+}

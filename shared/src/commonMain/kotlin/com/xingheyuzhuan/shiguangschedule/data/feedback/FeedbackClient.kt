@@ -1,1 +1,48 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEuZmVlZGJhY2sNCg0KaW1wb3J0IGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUudWkuY2FtcHVzLmZyZWVyb29tLkJ1aWxkU2Nob29sQ29uZmlnDQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS51aS5zY2hvb2xzZWxlY3Rpb24ubGlzdC5TY2hvb2xJbXBvcnRVcmwNCmltcG9ydCBpby5rdG9yLmNsaWVudC5IdHRwQ2xpZW50DQppbXBvcnQgaW8ua3Rvci5jbGllbnQucmVxdWVzdC5wb3N0DQppbXBvcnQgaW8ua3Rvci5jbGllbnQucmVxdWVzdC5zZXRCb2R5DQppbXBvcnQgaW8ua3Rvci5odHRwLkNvbnRlbnRUeXBlDQppbXBvcnQgaW8ua3Rvci5odHRwLmNvbnRlbnRUeXBlDQppbXBvcnQga290bGlueC5zZXJpYWxpemF0aW9uLmpzb24uYnVpbGRKc29uT2JqZWN0DQppbXBvcnQga290bGlueC5zZXJpYWxpemF0aW9uLmpzb24ucHV0DQoNCi8qKg0KICog5oSP6KeB5Y+N6aaI77ya5Y+R6YCB5Yiw5p6E5bu66YWN572u5oyH5a6a55qE5pyN5Yqh44CCDQogKg0KICog5Y+q5bim77ya5YaF5a6544CB54mI5pys5Y+344CB6K6+5aSH5Z6L5Y+344CB5Y+v6YCJ6IGU57O75pa55byP44CC5LiN5bim6LSm5Y+344CB5LiN5bim5L2N572u44CB5LiN5bim6K++6KGo44CCDQogKi8NCmludGVybmFsIG9iamVjdCBGZWVkYmFja0NsaWVudCB7DQoNCiAgICBwcml2YXRlIHZhbCBlbmRwb2ludCA9IEJ1aWxkU2Nob29sQ29uZmlnLkZFRURCQUNLX1VSTA0KICAgICAgICAudGFrZUlmIHsgaXQuc3RhcnRzV2l0aCgiaHR0cHM6Ly8iLCBpZ25vcmVDYXNlID0gdHJ1ZSkgfQ0KICAgICAgICA/LmxldCB7IFNjaG9vbEltcG9ydFVybC5wYXJzZShpdCk/LmZ1bGxVcmwgfQ0KICAgIHZhbCBlbmFibGVkIGdldCgpID0gZW5kcG9pbnQgIT0gbnVsbA0KDQogICAgc3VzcGVuZCBmdW4gc2VuZCgNCiAgICAgICAgY2xpZW50OiBIdHRwQ2xpZW50LA0KICAgICAgICB0ZXh0OiBTdHJpbmcsDQogICAgICAgIHZlcnNpb246IFN0cmluZywNCiAgICAgICAgZGV2aWNlOiBTdHJpbmcgPSAiIiwNCiAgICAgICAgY29udGFjdDogU3RyaW5nID0gIiIsDQogICAgKTogQm9vbGVhbiB7DQogICAgICAgIHZhbCB1cmwgPSBlbmRwb2ludCA/OiByZXR1cm4gZmFsc2UNCiAgICAgICAgaWYgKHRleHQuaXNCbGFuaygpKSByZXR1cm4gZmFsc2UNCiAgICAgICAgdmFsIHBheWxvYWQgPSBidWlsZEpzb25PYmplY3Qgew0KICAgICAgICAgICAgcHV0KCJ0ZXh0IiwgdGV4dC50YWtlKDIwMDApKQ0KICAgICAgICAgICAgcHV0KCJ2ZXJzaW9uIiwgdmVyc2lvbi50YWtlKDIwKSkNCiAgICAgICAgICAgIHB1dCgiZGV2aWNlIiwgZGV2aWNlLnRha2UoNjApKQ0KICAgICAgICAgICAgcHV0KCJjb250YWN0IiwgY29udGFjdC50YWtlKDYwKSkNCiAgICAgICAgfQ0KICAgICAgICByZXR1cm4gcnVuQ2F0Y2hpbmcgew0KICAgICAgICAgICAgdmFsIHJlc3AgPSBjbGllbnQucG9zdCh1cmwpIHsNCiAgICAgICAgICAgICAgICBjb250ZW50VHlwZShDb250ZW50VHlwZS5BcHBsaWNhdGlvbi5Kc29uKQ0KICAgICAgICAgICAgICAgIHNldEJvZHkocGF5bG9hZC50b1N0cmluZygpKQ0KICAgICAgICAgICAgfQ0KICAgICAgICAgICAgcmVzcC5zdGF0dXMudmFsdWUgaW4gMjAwLi4yOTkNCiAgICAgICAgfS5nZXRPckRlZmF1bHQoZmFsc2UpDQogICAgfQ0KfQ0K
+package com.xingheyuzhuan.shiguangschedule.data.feedback
+
+import com.xingheyuzhuan.shiguangschedule.ui.campus.freeroom.BuildSchoolConfig
+import com.xingheyuzhuan.shiguangschedule.ui.schoolselection.list.SchoolImportUrl
+import io.ktor.client.HttpClient
+import io.ktor.client.request.post
+import io.ktor.client.request.setBody
+import io.ktor.http.ContentType
+import io.ktor.http.contentType
+import kotlinx.serialization.json.buildJsonObject
+import kotlinx.serialization.json.put
+
+/**
+ * 意见反馈：发送到构建配置指定的服务。
+ *
+ * 只带：内容、版本号、设备型号、可选联系方式。不带账号、不带位置、不带课表。
+ */
+internal object FeedbackClient {
+
+    private val endpoint = BuildSchoolConfig.FEEDBACK_URL
+        .takeIf { it.startsWith("https://", ignoreCase = true) }
+        ?.let { SchoolImportUrl.parse(it)?.fullUrl }
+    val enabled get() = endpoint != null
+
+    suspend fun send(
+        client: HttpClient,
+        text: String,
+        version: String,
+        device: String = "",
+        contact: String = "",
+    ): Boolean {
+        val url = endpoint ?: return false
+        if (text.isBlank()) return false
+        val payload = buildJsonObject {
+            put("text", text.take(2000))
+            put("version", version.take(20))
+            put("device", device.take(60))
+            put("contact", contact.take(60))
+        }
+        return runCatching {
+            val resp = client.post(url) {
+                contentType(ContentType.Application.Json)
+                setBody(payload.toString())
+            }
+            resp.status.value in 200..299
+        }.getOrDefault(false)
+    }
+}

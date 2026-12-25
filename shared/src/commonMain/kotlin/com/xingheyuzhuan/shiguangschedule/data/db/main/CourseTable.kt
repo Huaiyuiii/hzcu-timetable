@@ -1,1 +1,18 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEuZGIubWFpbg0KDQppbXBvcnQgYW5kcm9pZHgucm9vbTMuRW50aXR5DQppbXBvcnQgYW5kcm9pZHgucm9vbTMuUHJpbWFyeUtleQ0KaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5TZXJpYWxpemFibGUNCg0KLyoqDQogKiBSb29tIOWunuS9k+exu++8jOS7o+ihqOKAnOivvuihqOWFg+aVsOaNruKAneaVsOaNruihqOOAgg0KICog5a2Y5YKo5q+P5Liq6K++6KGo55qE5ZSv5LiA5L+h5oGv77yM5L6L5aaC5ZCN56ew5ZKMIElE44CCDQogKi8NCkBTZXJpYWxpemFibGUNCkBFbnRpdHkodGFibGVOYW1lID0gImNvdXJzZV90YWJsZXMiKQ0KZGF0YSBjbGFzcyBDb3Vyc2VUYWJsZSgNCiAgICBAUHJpbWFyeUtleQ0KICAgIHZhbCBpZDogU3RyaW5nLCAvLyDkvb/nlKggU3RyaW5nIOS9nOS4uuS4u+mUru+8jOS4jueOsOaciemAu+i+keWFvOWuuQ0KICAgIHZhbCBuYW1lOiBTdHJpbmcsIC8vIOivvuihqOWQjeensA0KICAgIHZhbCBjcmVhdGVkQXQ6IExvbmcgLy8g5Yib5bu65pe26Ze05oiz77yM5pyJ5Yqp5LqO5o6S5bqPDQop
+package com.xingheyuzhuan.shiguangschedule.data.db.main
+
+import androidx.room3.Entity
+import androidx.room3.PrimaryKey
+import kotlinx.serialization.Serializable
+
+/**
+ * Room 实体类，代表“课表元数据”数据表。
+ * 存储每个课表的唯一信息，例如名称和 ID。
+ */
+@Serializable
+@Entity(tableName = "course_tables")
+data class CourseTable(
+    @PrimaryKey
+    val id: String, // 使用 String 作为主键，与现有逻辑兼容
+    val name: String, // 课表名称
+    val createdAt: Long // 创建时间戳，有助于排序
+)

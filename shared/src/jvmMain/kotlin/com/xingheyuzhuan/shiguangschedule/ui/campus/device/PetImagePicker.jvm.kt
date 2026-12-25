@@ -1,1 +1,6 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLmNhbXB1cy5kZXZpY2UNCg0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5Db21wb3NhYmxlDQoNCkBDb21wb3NhYmxlDQppbnRlcm5hbCBhY3R1YWwgZnVuIHJlbWVtYmVyUGV0SW1hZ2VQaWNrZXIob25QaWNrZWQ6IChCb29sZWFuKSAtPiBVbml0KTogKCgpIC0+IFVuaXQpPyA9IG51bGw=
+package com.xingheyuzhuan.shiguangschedule.ui.campus.device
+
+import androidx.compose.runtime.Composable
+
+@Composable
+internal actual fun rememberPetImagePicker(onPicked: (Boolean) -> Unit): (() -> Unit)? = null

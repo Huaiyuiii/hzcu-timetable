@@ -1,1 +1,30 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEuZGIud2lkZ2V0DQoNCmltcG9ydCBhbmRyb2lkeC5yb29tMy5Db25zdHJ1Y3RlZEJ5DQppbXBvcnQgYW5kcm9pZHgucm9vbTMuRGF0YWJhc2UNCmltcG9ydCBhbmRyb2lkeC5yb29tMy5Sb29tRGF0YWJhc2UNCmltcG9ydCBhbmRyb2lkeC5yb29tMy5Sb29tRGF0YWJhc2VDb25zdHJ1Y3Rvcg0KaW1wb3J0IGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUuZGF0YS5kaS5BcHBTdG9yYWdlDQoNCkBEYXRhYmFzZSgNCiAgICBlbnRpdGllcyA9IFtXaWRnZXRDb3Vyc2U6OmNsYXNzLCBXaWRnZXRBcHBTZXR0aW5nczo6Y2xhc3NdLA0KICAgIHZlcnNpb24gPSAzLA0KICAgIGV4cG9ydFNjaGVtYSA9IGZhbHNlDQopDQpAQ29uc3RydWN0ZWRCeShXaWRnZXREYXRhYmFzZUNvbnN0cnVjdG9yOjpjbGFzcykNCmFic3RyYWN0IGNsYXNzIFdpZGdldERhdGFiYXNlIDogUm9vbURhdGFiYXNlKCkgew0KDQogICAgYWJzdHJhY3QgZnVuIHdpZGdldENvdXJzZURhbygpOiBXaWRnZXRDb3Vyc2VEYW8NCiAgICBhYnN0cmFjdCBmdW4gd2lkZ2V0QXBwU2V0dGluZ3NEYW8oKTogV2lkZ2V0QXBwU2V0dGluZ3NEYW8NCg0KICAgIGNvbXBhbmlvbiBvYmplY3Qgew0KICAgICAgICBmdW4gZ2V0RGF0YWJhc2UoYXBwU3RvcmFnZTogQXBwU3RvcmFnZSk6IFdpZGdldERhdGFiYXNlIHsNCiAgICAgICAgICAgIHJldHVybiBjcmVhdGVXaWRnZXREYXRhYmFzZShhcHBTdG9yYWdlKQ0KICAgICAgICB9DQogICAgfQ0KfQ0KDQpleHBlY3QgZnVuIGNyZWF0ZVdpZGdldERhdGFiYXNlKGFwcFN0b3JhZ2U6IEFwcFN0b3JhZ2UpOiBXaWRnZXREYXRhYmFzZQ0KDQpAU3VwcHJlc3MoIk5PX0FDVFVBTF9GT1JfRVhQRUNUIikNCmV4cGVjdCBvYmplY3QgV2lkZ2V0RGF0YWJhc2VDb25zdHJ1Y3RvciA6IFJvb21EYXRhYmFzZUNvbnN0cnVjdG9yPFdpZGdldERhdGFiYXNlPg==
+package com.xingheyuzhuan.shiguangschedule.data.db.widget
+
+import androidx.room3.ConstructedBy
+import androidx.room3.Database
+import androidx.room3.RoomDatabase
+import androidx.room3.RoomDatabaseConstructor
+import com.xingheyuzhuan.shiguangschedule.data.di.AppStorage
+
+@Database(
+    entities = [WidgetCourse::class, WidgetAppSettings::class],
+    version = 3,
+    exportSchema = false
+)
+@ConstructedBy(WidgetDatabaseConstructor::class)
+abstract class WidgetDatabase : RoomDatabase() {
+
+    abstract fun widgetCourseDao(): WidgetCourseDao
+    abstract fun widgetAppSettingsDao(): WidgetAppSettingsDao
+
+    companion object {
+        fun getDatabase(appStorage: AppStorage): WidgetDatabase {
+            return createWidgetDatabase(appStorage)
+        }
+    }
+}
+
+expect fun createWidgetDatabase(appStorage: AppStorage): WidgetDatabase
+
+@Suppress("NO_ACTUAL_FOR_EXPECT")
+expect object WidgetDatabaseConstructor : RoomDatabaseConstructor<WidgetDatabase>

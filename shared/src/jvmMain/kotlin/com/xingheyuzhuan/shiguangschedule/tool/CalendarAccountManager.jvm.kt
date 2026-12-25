@@ -1,1 +1,19 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnRvb2wNCg0KaW1wb3J0IGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUuZGF0YS5kYi5tYWluLkNvdXJzZVdpdGhXZWVrcw0KaW1wb3J0IGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUuZGF0YS5kYi5tYWluLlRpbWVTbG90DQppbXBvcnQga290bGlueC5kYXRldGltZS5Mb2NhbERhdGUNCg0KYWN0dWFsIG9iamVjdCBDYWxlbmRhckFjY291bnRNYW5hZ2VyIHsNCiAgICBhY3R1YWwgc3VzcGVuZCBmdW4gc3luY0N1cnJlbnRUYWJsZVRvU3lzdGVtQ2FsZW5kYXIoDQogICAgICAgIGNvdXJzZXM6IExpc3Q8Q291cnNlV2l0aFdlZWtzPiwNCiAgICAgICAgZ2V0VGltZVNsb3RzRm9yRGF0ZTogc3VzcGVuZCAoTG9jYWxEYXRlKSAtPiBMaXN0PFRpbWVTbG90PiwNCiAgICAgICAgc2VtZXN0ZXJTdGFydERhdGU6IExvY2FsRGF0ZSwNCiAgICAgICAgc2VtZXN0ZXJUb3RhbFdlZWtzOiBJbnQsDQogICAgICAgIGZpcnN0RGF5T2ZXZWVrSW50OiBJbnQsDQogICAgICAgIGFsYXJtTWludXRlczogSW50PywNCiAgICAgICAgaXNIb2xpZGF5RGF0ZTogc3VzcGVuZCAoTG9jYWxEYXRlKSAtPiBCb29sZWFuDQogICAgKTogQm9vbGVhbiB7DQogICAgICAgIHJldHVybiBmYWxzZQ0KICAgIH0NCn0=
+package com.xingheyuzhuan.shiguangschedule.tool
+
+import com.xingheyuzhuan.shiguangschedule.data.db.main.CourseWithWeeks
+import com.xingheyuzhuan.shiguangschedule.data.db.main.TimeSlot
+import kotlinx.datetime.LocalDate
+
+actual object CalendarAccountManager {
+    actual suspend fun syncCurrentTableToSystemCalendar(
+        courses: List<CourseWithWeeks>,
+        getTimeSlotsForDate: suspend (LocalDate) -> List<TimeSlot>,
+        semesterStartDate: LocalDate,
+        semesterTotalWeeks: Int,
+        firstDayOfWeekInt: Int,
+        alarmMinutes: Int?,
+        isHolidayDate: suspend (LocalDate) -> Boolean
+    ): Boolean {
+        return false
+    }
+}

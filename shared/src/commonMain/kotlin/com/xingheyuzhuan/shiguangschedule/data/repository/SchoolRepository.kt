@@ -1,1 +1,176 @@
-Ly8g5LqM5qyh5byA5Y+R5L+u5pS577ya5rWZ5aSn5Z+O5biC5a2m6Zmi44CM5Z+O6Zmi6K++6KGo44CN5a6a5Yi277yM6K+m6KeB6aG555uu5qC555uu5b2VIE5PVElDRS5tZOOAgg0KLy8g5Z+65LqOIGNyaDIwMDc1MzAvYnJhdmUtdGltZXRhYmxlLXVuaXZlcnNhbO+8iEFwYWNoZS0yLjDvvIxDb3B5cmlnaHQgMjAyNSBYaW5nSGVZdVpodWFu77yJ44CCDQpwYWNrYWdlIGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUuZGF0YS5yZXBvc2l0b3J5DQoNCmltcG9ydCBhbmRyb2lkeC5kYXRhc3RvcmUuY29yZS5EYXRhU3RvcmUNCmltcG9ydCBhbmRyb2lkeC5kYXRhc3RvcmUucHJlZmVyZW5jZXMuY29yZS5QcmVmZXJlbmNlcw0KaW1wb3J0IGFuZHJvaWR4LmRhdGFzdG9yZS5wcmVmZXJlbmNlcy5jb3JlLmVkaXQNCmltcG9ydCBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEubW9kZWwuU2Nob29sSGlzdG9yeU1vZGVsDQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkRpc3BhdGNoZXJzDQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLklPDQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuRmxvdw0KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93Lk11dGFibGVTaGFyZWRGbG93DQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuZGlzdGluY3RVbnRpbENoYW5nZWQNCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5tYXANCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5vblN0YXJ0DQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLndpdGhDb250ZXh0DQppbXBvcnQgb2tpby5GaWxlU3lzdGVtDQppbXBvcnQgb2tpby5QYXRoDQppbXBvcnQgb2tpby5idWZmZXINCmltcG9ydCBva2lvLnVzZQ0KaW1wb3J0IG9yZy5rb2luLmNvcmUuYW5ub3RhdGlvbi5OYW1lZA0KaW1wb3J0IG9yZy5rb2luLmNvcmUuYW5ub3RhdGlvbi5TaW5nbGUNCmltcG9ydCBzY2hvb2xfaW5kZXguQWRhcHRlcg0KaW1wb3J0IHNjaG9vbF9pbmRleC5BZGFwdGVyQ2F0ZWdvcnkNCmltcG9ydCBzY2hvb2xfaW5kZXguU2Nob29sDQppbXBvcnQgc2Nob29sX2luZGV4LlNjaG9vbEluZGV4DQoNCi8qKg0KICog5a2m5qCh5pWw5o2u5LuT5bqT44CCDQogKiDogYzotKPvvJrlpITnkIblhoXpg6jlrZjlgqjkuK0gUHJvdG9idWYg5a2m5qCh57Si5byV5paH5Lu255qE6K+75Y+W44CB6Kej5p6Q5LiO5ZON5bqU5byP5rWB5rS+5Y+R44CCDQogKi8NCkBTaW5nbGUNCmNsYXNzIFNjaG9vbFJlcG9zaXRvcnkoDQogICAgcHJpdmF0ZSB2YWwgZmlsZVN5c3RlbTogRmlsZVN5c3RlbSwNCiAgICBATmFtZWQoIkZpbGVzRGlyIikgcHJpdmF0ZSB2YWwgZmlsZXNEaXI6IFBhdGgNCikgew0KDQogICAgLy8g5a6a5LmJ6ZyA6KaB5Zyo5LiA57qn6I+c5Y2V5Lit5pi+56S655qE5pWZ5Yqh57G75YirDQogICAgcHJpdmF0ZSB2YWwgUkVMRVZBTlRfTUVOVV9DQVRFR09SSUVTID0gc2V0T2YoDQogICAgICAgIEFkYXB0ZXJDYXRlZ29yeS5CQUNIRUxPUl9BTkRfQVNTT0NJQVRFLA0KICAgICAgICBBZGFwdGVyQ2F0ZWdvcnkuUE9TVEdSQURVQVRFLA0KICAgICAgICBBZGFwdGVyQ2F0ZWdvcnkuR0VORVJBTF9UT09MDQogICAgKQ0KDQogICAgLy8g55So5LqO6Kem5Y+R5paH5Lu26YeN5paw5Yqg6L295L+h5Y+355qE6YCa55+l5rWBDQogICAgcHJpdmF0ZSB2YWwgX3JlbG9hZFNpZ25hbCA9IE11dGFibGVTaGFyZWRGbG93PFVuaXQ+KGV4dHJhQnVmZmVyQ2FwYWNpdHkgPSAxKQ0KDQogICAgLyoqDQogICAgICog5omL5Yqo6Kem5Y+R5LuT5bqT6YeN5paw6Kej5p6QIFByb3RvYnVm77yI5L6L5aaC5pu05paw5LuT5bqT5paH5Lu25oiQ5Yqf5ZCO6LCD55So77yJDQogICAgICovDQogICAgZnVuIHJlZnJlc2goKSB7DQogICAgICAgIF9yZWxvYWRTaWduYWwudHJ5RW1pdChVbml0KQ0KICAgIH0NCg0KICAgIC8qKg0KICAgICAqIOaguOW/g+WKoOi9veWHveaVsO+8muS7juWGhemDqOWtmOWCqOaWh+S7tuivu+WPliBQcm90b2J1ZiDntKLlvJXjgIINCiAgICAgKi8NCiAgICBwcml2YXRlIHN1c3BlbmQgZnVuIGxvYWRJbmRleCgpOiBTY2hvb2xJbmRleD8gew0KICAgICAgICByZXR1cm4gd2l0aENvbnRleHQoRGlzcGF0Y2hlcnMuSU8pIHsNCiAgICAgICAgICAgIHZhbCBpbnRlcm5hbFBhdGggPSBmaWxlc0RpciAvICJyZXBvL2luZGV4L3NjaG9vbF9pbmRleC5wYiINCg0KICAgICAgICAgICAgaWYgKCFmaWxlU3lzdGVtLmV4aXN0cyhpbnRlcm5hbFBhdGgpKSB7DQogICAgICAgICAgICAgICAgcHJpbnRsbigi6ZSZ6K+v77yaUHJvdG9idWYg57Si5byV5paH5Lu25pyq5om+5YiwOiAkaW50ZXJuYWxQYXRoIikNCiAgICAgICAgICAgICAgICByZXR1cm5Ad2l0aENvbnRleHQgbnVsbA0KICAgICAgICAgICAgfQ0KDQogICAgICAgICAgICB0cnkgew0KICAgICAgICAgICAgICAgIGZpbGVTeXN0ZW0uc291cmNlKGludGVybmFsUGF0aCkudXNlIHsgc291cmNlIC0+DQogICAgICAgICAgICAgICAgICAgIHJldHVybkB3aXRoQ29udGV4dCBTY2hvb2xJbmRleC5BREFQVEVSLmRlY29kZShzb3VyY2UuYnVmZmVyKCkpDQogICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgfSBjYXRjaCAoZTogRXhjZXB0aW9uKSB7DQogICAgICAgICAgICAgICAgZS5wcmludFN0YWNrVHJhY2UoKQ0KICAgICAgICAgICAgICAgIG51bGwNCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KICAgIH0NCg0KICAgIC8qKg0KICAgICAqIOOAkOWTjeW6lOW8j+aguOW/g+OAkeaPkOS+m+WtpuagoeWIl+ihqOeahOinguWvnyBGbG9344CCDQogICAgICog5b2T5pS25YiwIGByZWZyZXNoKClgIOS/oeWPt+aIluWIneWni+WMluaXtu+8jOiHquWKqOivu+WPluacrOWcsOaWh+S7tuW5tuWPkeWwhOacgOaWsOWtpuagoeaVsOaNruOAgg0KICAgICAqLw0KICAgIGZ1biBnZXRTY2hvb2xzRmxvdygpOiBGbG93PExpc3Q8U2Nob29sPj4gew0KICAgICAgICByZXR1cm4gX3JlbG9hZFNpZ25hbA0KICAgICAgICAgICAgLm9uU3RhcnQgeyBlbWl0KFVuaXQpIH0gLy8g6aaW5qyh6K6i6ZiF5pe256uL5Y2z6Kem5Y+R5LiA5qyh5Yqg6L29DQogICAgICAgICAgICAubWFwIHsNCiAgICAgICAgICAgICAgICBnZXRTY2hvb2xzKCkNCiAgICAgICAgICAgIH0NCiAgICAgICAgICAgIC5kaXN0aW5jdFVudGlsQ2hhbmdlZCgpDQogICAgfQ0KDQogICAgLyoqDQogICAgICog6I635Y+W5a2m5qCh5YiX6KGo44CCDQogICAgICog5pys5qCh5LiT5bGe5a6a5Yi277ya5Y+q5L+d55WZ5rWZ5aSn5Z+O5biC5a2m6Zmi77yM6ZqQ6JeP5YaF572uIDUwMCsg6auY5qCh5bqT5Lit55qE5YW25LuW5a2m5qCh44CCDQogICAgICovDQogICAgc3VzcGVuZCBmdW4gZ2V0U2Nob29scygpOiBMaXN0PFNjaG9vbD4gPSBsaXN0T2YoSFpDVV9TQ0hPT0wpDQoNCiAgICBjb21wYW5pb24gb2JqZWN0IHsNCiAgICAgICAgLyoqIOa1meWkp+WfjuW4guWtpumZouS4k+Wxnuadoeebru+8iOWIl+ihqOS4juaQnOe0ouWdh+WPquaYvuekuui/meS4gOaJgOWtpuagoe+8ieOAgiAqLw0KICAgICAgICB2YWwgSFpDVV9TQ0hPT0wgPSBTY2hvb2woDQogICAgICAgICAgICBpZCA9ICJIWkNVIiwNCiAgICAgICAgICAgIG5hbWUgPSAi5rWZ5aSn5Z+O5biC5a2m6ZmiIiwNCiAgICAgICAgICAgIGluaXRpYWwgPSAiWiIsDQogICAgICAgICAgICByZXNvdXJjZV9mb2xkZXIgPSAiSFpDVSIsDQogICAgICAgICAgICBhZGFwdGVycyA9IGxpc3RPZigNCiAgICAgICAgICAgICAgICBBZGFwdGVyKA0KICAgICAgICAgICAgICAgICAgICBhZGFwdGVyX2lkID0gIkhaQ1VfMDEiLA0KICAgICAgICAgICAgICAgICAgICBhZGFwdGVyX25hbWUgPSAi5rWZ5aSn5Z+O5biC5a2m6Zmi5pWZ5Yqh57O757ufIiwNCiAgICAgICAgICAgICAgICAgICAgY2F0ZWdvcnkgPSBBZGFwdGVyQ2F0ZWdvcnkuQkFDSEVMT1JfQU5EX0FTU09DSUFURSwNCiAgICAgICAgICAgICAgICAgICAgYXNzZXRfanNfcGF0aCA9ICIiLA0KICAgICAgICAgICAgICAgICAgICBpbXBvcnRfdXJsID0gImh0dHBzOi8vaWp3Lmh6Y3UuZWR1LmNuLyIsDQogICAgICAgICAgICAgICAgICAgIGRlc2NyaXB0aW9uID0gIuaVmeWtpueuoeeQhuS/oeaBr+acjeWKoeW5s+WPsO+8iOato+aWue+8ie+8jOaUr+aMgeWGhee9rua1j+iniOWZqOaKk+WPluivvuihqCIsDQogICAgICAgICAgICAgICAgICAgIG1haW50YWluZXIgPSAiV29ya0J1ZGR5IiwNCiAgICAgICAgICAgICAgICApDQogICAgICAgICAgICApLA0KICAgICAgICApDQogICAgfQ0KDQogICAgLyoqDQogICAgICog44CQ5LqM57qn6aG16Z2i5pWw5o2u44CR5qC55o2u5a2m5qChIElEIOiOt+WPluWFtuaJgOacieeahOmAgumFjeWZqOWIl+ihqOOAgg0KICAgICAqLw0KICAgIHN1c3BlbmQgZnVuIGdldEFkYXB0ZXJzRm9yU2Nob29sKHNjaG9vbElkOiBTdHJpbmcpOiBMaXN0PEFkYXB0ZXI+IHsNCiAgICAgICAgaWYgKHNjaG9vbElkID09IEhaQ1VfU0NIT09MLmlkKSByZXR1cm4gSFpDVV9TQ0hPT0wuYWRhcHRlcnMNCiAgICAgICAgcmV0dXJuIHdpdGhDb250ZXh0KERpc3BhdGNoZXJzLklPKSB7DQogICAgICAgICAgICB2YWwgaW5kZXggPSBsb2FkSW5kZXgoKQ0KICAgICAgICAgICAgdmFsIHNjaG9vbCA9IGluZGV4Py5zY2hvb2xzPy5maW5kIHsgaXQuaWQgPT0gc2Nob29sSWQgfQ0KICAgICAgICAgICAgcmV0dXJuQHdpdGhDb250ZXh0IHNjaG9vbD8uYWRhcHRlcnMgPzogZW1wdHlMaXN0KCkNCiAgICAgICAgfQ0KICAgIH0NCg0KICAgIC8qKg0KICAgICAqIOi+heWKqeaWueazle+8mumAmui/hyBJRCDojrflj5bljZXkuKrlrabmoKHlr7nosaENCiAgICAgKi8NCiAgICBzdXNwZW5kIGZ1biBnZXRTY2hvb2xCeUlkKGlkOiBTdHJpbmcpOiBTY2hvb2w/IHsNCiAgICAgICAgaWYgKGlkID09IEhaQ1VfU0NIT09MLmlkKSByZXR1cm4gSFpDVV9TQ0hPT0wNCiAgICAgICAgcmV0dXJuIHdpdGhDb250ZXh0KERpc3BhdGNoZXJzLklPKSB7DQogICAgICAgICAgICB2YWwgaW5kZXggPSBsb2FkSW5kZXgoKQ0KICAgICAgICAgICAgcmV0dXJuQHdpdGhDb250ZXh0IGluZGV4Py5zY2hvb2xzPy5maW5kIHsgaXQuaWQgPT0gaWQgfQ0KICAgICAgICB9DQogICAgfQ0KfQ0KDQovKioNCiAqIOeUqOaIt+iusOW9leS7k+W6kw0KICovDQpAU2luZ2xlDQpjbGFzcyBTY2hvb2xIaXN0b3J5UmVwb3NpdG9yeSgNCiAgICBATmFtZWQoIlNjaG9vbEhpc3RvcnkiKSBwcml2YXRlIHZhbCBkYXRhU3RvcmU6IERhdGFTdG9yZTxQcmVmZXJlbmNlcz4NCikgew0KICAgIHZhbCBoaXN0b3J5RmxvdzogRmxvdzxTY2hvb2xIaXN0b3J5TW9kZWw+ID0gZGF0YVN0b3JlLmRhdGEubWFwIHsgcHJlZnMgLT4NCiAgICAgICAgU2Nob29sSGlzdG9yeU1vZGVsLmZyb21QcmVmZXJlbmNlcyhwcmVmcykNCiAgICB9DQoNCiAgICAvKioNCiAgICAgKiDkv53lrZjkuIrmrKHpgInmi6nnmoTlrabmoKENCiAgICAgKi8NCiAgICBzdXNwZW5kIGZ1biBzYXZlTGFzdFNjaG9vbChjYXRlZ29yeTogQWRhcHRlckNhdGVnb3J5LCBzY2hvb2w6IFNjaG9vbCkgew0KICAgICAgICBkYXRhU3RvcmUuZWRpdCB7IHByZWZzIC0+DQogICAgICAgICAgICB2YWwga2V5cyA9IFNjaG9vbEhpc3RvcnlNb2RlbC5nZXRLZXlzRm9yQ2F0ZWdvcnkoY2F0ZWdvcnkpDQogICAgICAgICAgICBwcmVmc1trZXlzLmZpcnN0XSA9IHNjaG9vbC5pZA0KICAgICAgICAgICAgcHJlZnNba2V5cy5zZWNvbmRdID0gc2Nob29sLm5hbWUNCiAgICAgICAgICAgIHByZWZzW2tleXMudGhpcmRdID0gc2Nob29sLnJlc291cmNlX2ZvbGRlcg0KICAgICAgICB9DQogICAgfQ0KDQogICAgLyoqDQogICAgICog5riF6Zmk5Y6G5Y+y6K6w5b2VDQogICAgICovDQogICAgc3VzcGVuZCBmdW4gY2xlYXJIaXN0b3J5KGNhdGVnb3J5OiBBZGFwdGVyQ2F0ZWdvcnkpIHsNCiAgICAgICAgZGF0YVN0b3JlLmVkaXQgeyBwcmVmcyAtPg0KICAgICAgICAgICAgdmFsIGtleXMgPSBTY2hvb2xIaXN0b3J5TW9kZWwuZ2V0S2V5c0ZvckNhdGVnb3J5KGNhdGVnb3J5KQ0KICAgICAgICAgICAgcHJlZnMucmVtb3ZlKGtleXMuZmlyc3QpDQogICAgICAgICAgICBwcmVmcy5yZW1vdmUoa2V5cy5zZWNvbmQpDQogICAgICAgICAgICBwcmVmcy5yZW1vdmUoa2V5cy50aGlyZCkNCiAgICAgICAgfQ0KICAgIH0NCn0=
+// 二次开发修改：浙大城市学院「城院课表」定制，详见项目根目录 NOTICE.md。
+// 基于 crh2007530/brave-timetable-universal（Apache-2.0，Copyright 2025 XingHeYuZhuan）。
+package com.xingheyuzhuan.shiguangschedule.data.repository
+
+import androidx.datastore.core.DataStore
+import androidx.datastore.preferences.core.Preferences
+import androidx.datastore.preferences.core.edit
+import com.xingheyuzhuan.shiguangschedule.data.model.SchoolHistoryModel
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.IO
+import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.MutableSharedFlow
+import kotlinx.coroutines.flow.distinctUntilChanged
+import kotlinx.coroutines.flow.map
+import kotlinx.coroutines.flow.onStart
+import kotlinx.coroutines.withContext
+import okio.FileSystem
+import okio.Path
+import okio.buffer
+import okio.use
+import org.koin.core.annotation.Named
+import org.koin.core.annotation.Single
+import school_index.Adapter
+import school_index.AdapterCategory
+import school_index.School
+import school_index.SchoolIndex
+
+/**
+ * 学校数据仓库。
+ * 职责：处理内部存储中 Protobuf 学校索引文件的读取、解析与响应式流派发。
+ */
+@Single
+class SchoolRepository(
+    private val fileSystem: FileSystem,
+    @Named("FilesDir") private val filesDir: Path
+) {
+
+    // 定义需要在一级菜单中显示的教务类别
+    private val RELEVANT_MENU_CATEGORIES = setOf(
+        AdapterCategory.BACHELOR_AND_ASSOCIATE,
+        AdapterCategory.POSTGRADUATE,
+        AdapterCategory.GENERAL_TOOL
+    )
+
+    // 用于触发文件重新加载信号的通知流
+    private val _reloadSignal = MutableSharedFlow<Unit>(extraBufferCapacity = 1)
+
+    /**
+     * 手动触发仓库重新解析 Protobuf（例如更新仓库文件成功后调用）
+     */
+    fun refresh() {
+        _reloadSignal.tryEmit(Unit)
+    }
+
+    /**
+     * 核心加载函数：从内部存储文件读取 Protobuf 索引。
+     */
+    private suspend fun loadIndex(): SchoolIndex? {
+        return withContext(Dispatchers.IO) {
+            val internalPath = filesDir / "repo/index/school_index.pb"
+
+            if (!fileSystem.exists(internalPath)) {
+                println("错误：Protobuf 索引文件未找到: $internalPath")
+                return@withContext null
+            }
+
+            try {
+                fileSystem.source(internalPath).use { source ->
+                    return@withContext SchoolIndex.ADAPTER.decode(source.buffer())
+                }
+            } catch (e: Exception) {
+                e.printStackTrace()
+                null
+            }
+        }
+    }
+
+    /**
+     * 【响应式核心】提供学校列表的观察 Flow。
+     * 当收到 `refresh()` 信号或初始化时，自动读取本地文件并发射最新学校数据。
+     */
+    fun getSchoolsFlow(): Flow<List<School>> {
+        return _reloadSignal
+            .onStart { emit(Unit) } // 首次订阅时立即触发一次加载
+            .map {
+                getSchools()
+            }
+            .distinctUntilChanged()
+    }
+
+    /**
+     * 获取学校列表。
+     * 本校专属定制：只保留浙大城市学院，隐藏内置 500+ 高校库中的其他学校。
+     */
+    suspend fun getSchools(): List<School> = listOf(HZCU_SCHOOL)
+
+    companion object {
+        /** 浙大城市学院专属条目（列表与搜索均只显示这一所学校）。 */
+        val HZCU_SCHOOL = School(
+            id = "HZCU",
+            name = "浙大城市学院",
+            initial = "Z",
+            resource_folder = "HZCU",
+            adapters = listOf(
+                Adapter(
+                    adapter_id = "HZCU_01",
+                    adapter_name = "浙大城市学院教务系统",
+                    category = AdapterCategory.BACHELOR_AND_ASSOCIATE,
+                    asset_js_path = "",
+                    import_url = "https://ijw.hzcu.edu.cn/",
+                    description = "教学管理信息服务平台（正方），支持内置浏览器抓取课表",
+                    maintainer = "WorkBuddy",
+                )
+            ),
+        )
+    }
+
+    /**
+     * 【二级页面数据】根据学校 ID 获取其所有的适配器列表。
+     */
+    suspend fun getAdaptersForSchool(schoolId: String): List<Adapter> {
+        if (schoolId == HZCU_SCHOOL.id) return HZCU_SCHOOL.adapters
+        return withContext(Dispatchers.IO) {
+            val index = loadIndex()
+            val school = index?.schools?.find { it.id == schoolId }
+            return@withContext school?.adapters ?: emptyList()
+        }
+    }
+
+    /**
+     * 辅助方法：通过 ID 获取单个学校对象
+     */
+    suspend fun getSchoolById(id: String): School? {
+        if (id == HZCU_SCHOOL.id) return HZCU_SCHOOL
+        return withContext(Dispatchers.IO) {
+            val index = loadIndex()
+            return@withContext index?.schools?.find { it.id == id }
+        }
+    }
+}
+
+/**
+ * 用户记录仓库
+ */
+@Single
+class SchoolHistoryRepository(
+    @Named("SchoolHistory") private val dataStore: DataStore<Preferences>
+) {
+    val historyFlow: Flow<SchoolHistoryModel> = dataStore.data.map { prefs ->
+        SchoolHistoryModel.fromPreferences(prefs)
+    }
+
+    /**
+     * 保存上次选择的学校
+     */
+    suspend fun saveLastSchool(category: AdapterCategory, school: School) {
+        dataStore.edit { prefs ->
+            val keys = SchoolHistoryModel.getKeysForCategory(category)
+            prefs[keys.first] = school.id
+            prefs[keys.second] = school.name
+            prefs[keys.third] = school.resource_folder
+        }
+    }
+
+    /**
+     * 清除历史记录
+     */
+    suspend fun clearHistory(category: AdapterCategory) {
+        dataStore.edit { prefs ->
+            val keys = SchoolHistoryModel.getKeysForCategory(category)
+            prefs.remove(keys.first)
+            prefs.remove(keys.second)
+            prefs.remove(keys.third)
+        }
+    }
+}

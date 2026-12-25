@@ -1,1 +1,43 @@
-Ly8gY29tL3hpbmdoZXl1emh1YW4vc2hpZ3VhbmdzY2hlZHVsZS9uYXZpZ2F0aW9uL0FwcENoYW5uZWxzLmt0DQpwYWNrYWdlIGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUubmF2aWdhdGlvbg0KDQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmNoYW5uZWxzLkNoYW5uZWwNCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5yZWNlaXZlQXNGbG93DQoNCg0KLyoqDQogKiDkvKDpgJLor77nqIvnvJbovpEv5re75Yqg6aG16Z2i55qE6aKE6K6+5pWw5o2u44CCDQogKiDmiYDmnInlj4LmlbDlnYfkuLrlj6/nqbrnsbvlnovvvIzmlK/mjIHpgInmi6nmgKfpooTloavlhYXjgIINCiAqLw0KZGF0YSBjbGFzcyBQcmVzZXRDb3Vyc2VEYXRhKA0KICAgIC8vIC0tLSDln7rnoYDlhazlhbHkv6Hmga8gLS0tDQogICAgdmFsIG5hbWU6IFN0cmluZz8gPSBudWxsLA0KICAgIHZhbCB0ZWFjaGVyOiBTdHJpbmc/ID0gbnVsbCwNCiAgICB2YWwgcG9zaXRpb246IFN0cmluZz8gPSBudWxsLA0KICAgIHZhbCBjcmVkaXQ6IEZsb2F0PyA9IG51bGwsICAgICAgICAgIC8vIOWtpuWIhumihOiuvg0KICAgIHZhbCByZW1hcms6IFN0cmluZz8gPSBudWxsLCAgICAgICAgIC8vIOWkh+azqOS/oeaBr+eahOmihOiuvg0KICAgIHZhbCBkYXk6IEludD8gPSBudWxsLCAgICAgICAgICAgICAgIC8vIOWRqOWHoCAoMT3lkajkuIAsIDc95ZGo5pelKQ0KDQogICAgLy8g6K++6IqC5qih5byP5omA6ZyA5a2X5q61DQogICAgdmFsIHN0YXJ0U2VjdGlvbjogSW50PyA9IG51bGwsICAgICAgLy8g6aKE6K6+5byA5aeL6IqC5qyhDQogICAgdmFsIGVuZFNlY3Rpb246IEludD8gPSBudWxsLCAgICAgICAgLy8g6aKE6K6+57uT5p2f6IqC5qyhDQoNCiAgICAvLyDoh6rlrprkuYnml7bpl7TmqKHlvI/miYDpnIDlrZfmrrUNCiAgICB2YWwgaXNDdXN0b21UaW1lOiBCb29sZWFuID0gZmFsc2UsICAvLyDoh6rlrprkuYnml7bpl7TlvIDlhbMNCiAgICB2YWwgY3VzdG9tU3RhcnRUaW1lOiBTdHJpbmc/ID0gbnVsbCwvLyDpooTorr7otbflp4vml7bpl7TvvIzmoLzlvI8gIkhIOk1NIg0KICAgIHZhbCBjdXN0b21FbmRUaW1lOiBTdHJpbmc/ID0gbnVsbCwgIC8vIOmihOiuvue7k+adn+aXtumXtO+8jOagvOW8jyAiSEg6TU0iDQoNCiAgICB2YWwgcHJlc2V0V2Vla3M6IFNldDxJbnQ+PyA9IG51bGwsICAvLyDpooTorr7lkajmrKENCiAgICB2YWwgY29sb3JJbmRleDogSW50PyA9IG51bGwgICAgICAgICAvLyDpooTorr7popzoibINCikNCg0KLyoqDQogKiDlronlhajkvKDpgJLkuIDmrKHmgKfmlbDmja7nmoTpgJrpgZPjgIINCiAqLw0Kb2JqZWN0IEFkZEVkaXRDb3Vyc2VDaGFubmVsIHsNCiAgICBwcml2YXRlIHZhbCBjaGFubmVsID0gQ2hhbm5lbDxQcmVzZXRDb3Vyc2VEYXRhPihDaGFubmVsLkNPTkZMQVRFRCkNCiAgICBmdW4gc2VuZEV2ZW50KGRhdGE6IFByZXNldENvdXJzZURhdGEpIHsNCiAgICAgICAgY2hhbm5lbC50cnlTZW5kKGRhdGEpDQogICAgfQ0KICAgIHZhbCBwcmVzZXREYXRhRmxvdyA9IGNoYW5uZWwucmVjZWl2ZUFzRmxvdygpDQp9
+// com/xingheyuzhuan/shiguangschedule/navigation/AppChannels.kt
+package com.xingheyuzhuan.shiguangschedule.navigation
+
+import kotlinx.coroutines.channels.Channel
+import kotlinx.coroutines.flow.receiveAsFlow
+
+
+/**
+ * 传递课程编辑/添加页面的预设数据。
+ * 所有参数均为可空类型，支持选择性预填充。
+ */
+data class PresetCourseData(
+    // --- 基础公共信息 ---
+    val name: String? = null,
+    val teacher: String? = null,
+    val position: String? = null,
+    val credit: Float? = null,          // 学分预设
+    val remark: String? = null,         // 备注信息的预设
+    val day: Int? = null,               // 周几 (1=周一, 7=周日)
+
+    // 课节模式所需字段
+    val startSection: Int? = null,      // 预设开始节次
+    val endSection: Int? = null,        // 预设结束节次
+
+    // 自定义时间模式所需字段
+    val isCustomTime: Boolean = false,  // 自定义时间开关
+    val customStartTime: String? = null,// 预设起始时间，格式 "HH:MM"
+    val customEndTime: String? = null,  // 预设结束时间，格式 "HH:MM"
+
+    val presetWeeks: Set<Int>? = null,  // 预设周次
+    val colorIndex: Int? = null         // 预设颜色
+)
+
+/**
+ * 安全传递一次性数据的通道。
+ */
+object AddEditCourseChannel {
+    private val channel = Channel<PresetCourseData>(Channel.CONFLATED)
+    fun sendEvent(data: PresetCourseData) {
+        channel.trySend(data)
+    }
+    val presetDataFlow = channel.receiveAsFlow()
+}

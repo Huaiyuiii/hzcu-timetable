@@ -1,1 +1,136 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnNlcnZpY2UNCg0KaW1wb3J0IGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUuZGF0YS5yZXBvc2l0b3J5LkFwcFNldHRpbmdzUmVwb3NpdG9yeQ0KaW1wb3J0IGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUuZGF0YS5yZXBvc2l0b3J5LldpZGdldFJlcG9zaXRvcnkNCmltcG9ydCBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEuc3luYy5XaWRnZXREYXRhU3luY2hyb25pemVyDQppbXBvcnQgZGV2Lm51Y2xldXNmcmFtZXdvcmsubm90aWZpY2F0aW9uLmNvbW1vbi5Ob3RpZmljYXRpb25NYW5hZ2VyDQppbXBvcnQgZGV2Lm51Y2xldXNmcmFtZXdvcmsubm90aWZpY2F0aW9uLmNvbW1vbi5Ob3RpZmljYXRpb25SZXN1bHQNCmltcG9ydCBkZXYubnVjbGV1c2ZyYW1ld29yay5ub3RpZmljYXRpb24uY29tbW9uLm5vdGlmaWNhdGlvbg0KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5Db3JvdXRpbmVTY29wZQ0KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5EaXNwYXRjaGVycw0KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5Kb2INCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuU3VwZXJ2aXNvckpvYg0KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5kZWxheQ0KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LmZpcnN0DQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cubGF1bmNoSW4NCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5vbkVhY2gNCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMubGF1bmNoDQppbXBvcnQgb3JnLmpldGJyYWlucy5jb21wb3NlLnJlc291cmNlcy5nZXRTdHJpbmcNCmltcG9ydCBvcmcua29pbi5jb3JlLmFubm90YXRpb24uU2luZ2xlDQppbXBvcnQgc2hpZ3VhbmdzY2hlZHVsZS5zaGFyZWQuZ2VuZXJhdGVkLnJlc291cmNlcy5SZXMNCmltcG9ydCBzaGlndWFuZ3NjaGVkdWxlLnNoYXJlZC5nZW5lcmF0ZWQucmVzb3VyY2VzLmNvdXJzZV9wb3NpdGlvbl9wcmVmaXgNCmltcG9ydCBzaGlndWFuZ3NjaGVkdWxlLnNoYXJlZC5nZW5lcmF0ZWQucmVzb3VyY2VzLmNvdXJzZV90ZWFjaGVyX3ByZWZpeA0KaW1wb3J0IGphdmEudGltZS5Mb2NhbERhdGUNCmltcG9ydCBqYXZhLnRpbWUuTG9jYWxEYXRlVGltZQ0KaW1wb3J0IGphdmEudGltZS5Mb2NhbFRpbWUNCmltcG9ydCBqYXZhLnRpbWUuZm9ybWF0LkRhdGVUaW1lRm9ybWF0dGVyDQppbXBvcnQgamF2YS50aW1lLnRlbXBvcmFsLkNocm9ub1VuaXQNCmltcG9ydCBqYXZhLnV0aWwuY29uY3VycmVudC5Db25jdXJyZW50SGFzaE1hcA0KaW1wb3J0IGphdmEudXRpbC5sb2dnaW5nLkxvZ2dlcg0KaW1wb3J0IGtvdGxpbi50aW1lLkR1cmF0aW9uLkNvbXBhbmlvbi5taWxsaXNlY29uZHMNCg0KQFNpbmdsZShjcmVhdGVkQXRTdGFydCA9IHRydWUpDQpjbGFzcyBEZXNrdG9wTm90aWZpY2F0aW9uTWFuYWdlcigNCiAgICBwcml2YXRlIHZhbCB3aWRnZXREYXRhU3luY2hyb25pemVyOiBXaWRnZXREYXRhU3luY2hyb25pemVyLA0KICAgIHByaXZhdGUgdmFsIGFwcFNldHRpbmdzUmVwb3NpdG9yeTogQXBwU2V0dGluZ3NSZXBvc2l0b3J5LA0KICAgIHByaXZhdGUgdmFsIHdpZGdldFJlcG9zaXRvcnk6IFdpZGdldFJlcG9zaXRvcnksDQogICAgcHJpdmF0ZSB2YWwgYXBwQ29udHJvbGxlcjogRGVza3RvcEFwcENvbnRyb2xsZXINCikgew0KICAgIHByaXZhdGUgdmFsIHNjb3BlID0gQ29yb3V0aW5lU2NvcGUoRGlzcGF0Y2hlcnMuSU8gKyBTdXBlcnZpc29ySm9iKCkpDQogICAgcHJpdmF0ZSB2YWwgc2NoZWR1bGVkSm9icyA9IENvbmN1cnJlbnRIYXNoTWFwPFN0cmluZywgSm9iPigpDQogICAgcHJpdmF0ZSB2YWwgbG9nZ2VyID0gTG9nZ2VyLmdldExvZ2dlcigiRGVza3RvcE5vdGlmaWNhdGlvbk1hbmFnZXIiKQ0KDQogICAgaW5pdCB7DQogICAgICAgIE5vdGlmaWNhdGlvbk1hbmFnZXIuaW5pdGlhbGl6ZSgpDQoNCiAgICAgICAgaWYgKCFOb3RpZmljYXRpb25NYW5hZ2VyLmlzQXZhaWxhYmxlKCkpIHsNCiAgICAgICAgICAgIGxvZ2dlci53YXJuaW5nKCLpgJrnn6XlrZDns7vnu5/kuI3lj6/nlKggKGlzQXZhaWxhYmxlPWZhbHNlKSIpDQogICAgICAgIH0NCg0KICAgICAgICB3aWRnZXREYXRhU3luY2hyb25pemVyLnN5bmNDb21wbGV0ZWRGbG93DQogICAgICAgICAgICAub25FYWNoIHsNCiAgICAgICAgICAgICAgICBzY2hlZHVsZU5vdGlmaWNhdGlvbnMoKQ0KICAgICAgICAgICAgfQ0KICAgICAgICAgICAgLmxhdW5jaEluKHNjb3BlKQ0KICAgIH0NCg0KICAgIHByaXZhdGUgZnVuIHNjaGVkdWxlTm90aWZpY2F0aW9ucygpIHsNCiAgICAgICAgc2NvcGUubGF1bmNoIHsNCiAgICAgICAgICAgIHRyeSB7DQogICAgICAgICAgICAgICAgdmFsIGFwcFNldHRpbmdzID0gYXBwU2V0dGluZ3NSZXBvc2l0b3J5LmdldEFwcFNldHRpbmdzKCkuZmlyc3QoKQ0KICAgICAgICAgICAgICAgIGlmICghYXBwU2V0dGluZ3MucmVtaW5kZXJFbmFibGVkKSB7DQogICAgICAgICAgICAgICAgICAgIGNhbmNlbEFsbEpvYnMoKQ0KICAgICAgICAgICAgICAgICAgICByZXR1cm5AbGF1bmNoDQogICAgICAgICAgICAgICAgfQ0KDQogICAgICAgICAgICAgICAgdmFsIHJlbWluZEJlZm9yZU1pbnV0ZXMgPSBhcHBTZXR0aW5ncy5yZW1pbmRCZWZvcmVNaW51dGVzLnRvTG9uZygpDQogICAgICAgICAgICAgICAgdmFsIG5vdyA9IExvY2FsRGF0ZVRpbWUubm93KCkNCiAgICAgICAgICAgICAgICB2YWwgc3RhcnREYXRlID0gbm93LnRvTG9jYWxEYXRlKCkuZm9ybWF0KERhdGVUaW1lRm9ybWF0dGVyLklTT19MT0NBTF9EQVRFKQ0KICAgICAgICAgICAgICAgIHZhbCBlbmREYXRlID0gbm93LnRvTG9jYWxEYXRlKCkucGx1c0RheXMoNykuZm9ybWF0KERhdGVUaW1lRm9ybWF0dGVyLklTT19MT0NBTF9EQVRFKQ0KDQogICAgICAgICAgICAgICAgdmFsIGNvdXJzZXMgPSB3aWRnZXRSZXBvc2l0b3J5LmdldFdpZGdldENvdXJzZXNCeURhdGVSYW5nZShzdGFydERhdGUsIGVuZERhdGUpLmZpcnN0KCkNCiAgICAgICAgICAgICAgICAgICAgLmZpbHRlciB7ICFpdC5pc1NraXBwZWQgfQ0KDQogICAgICAgICAgICAgICAgY2FuY2VsQWxsSm9icygpDQoNCiAgICAgICAgICAgICAgICBmb3IgKGNvdXJzZSBpbiBjb3Vyc2VzKSB7DQogICAgICAgICAgICAgICAgICAgIHZhbCBjb3Vyc2VEYXRlID0gTG9jYWxEYXRlLnBhcnNlKGNvdXJzZS5kYXRlKQ0KICAgICAgICAgICAgICAgICAgICB2YWwgc3RhcnREYXRlVGltZSA9IExvY2FsRGF0ZVRpbWUub2YoY291cnNlRGF0ZSwgTG9jYWxUaW1lLnBhcnNlKGNvdXJzZS5zdGFydFRpbWUpKQ0KICAgICAgICAgICAgICAgICAgICB2YWwgcmVtaW5kRGF0ZVRpbWUgPSBzdGFydERhdGVUaW1lLm1pbnVzTWludXRlcyhyZW1pbmRCZWZvcmVNaW51dGVzKQ0KDQogICAgICAgICAgICAgICAgICAgIHZhbCBkZWxheU1pbGxpcyA9IENocm9ub1VuaXQuTUlMTElTLmJldHdlZW4obm93LCByZW1pbmREYXRlVGltZSkNCiAgICAgICAgICAgICAgICAgICAgaWYgKGRlbGF5TWlsbGlzID4gMCkgew0KICAgICAgICAgICAgICAgICAgICAgICAgdmFsIGpvYiA9IHNjb3BlLmxhdW5jaCB7DQogICAgICAgICAgICAgICAgICAgICAgICAgICAgZGVsYXkoZGVsYXlNaWxsaXMubWlsbGlzZWNvbmRzKQ0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIHNlbmRDb3Vyc2VOb3RpZmljYXRpb24oY291cnNlLm5hbWUsIGNvdXJzZS5wb3NpdGlvbiwgY291cnNlLnRlYWNoZXIpDQogICAgICAgICAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgICAgICAgICBzY2hlZHVsZWRKb2JzW2NvdXJzZS5pZF0gPSBqb2INCiAgICAgICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgIH0gY2F0Y2ggKGU6IEV4Y2VwdGlvbikgew0KICAgICAgICAgICAgICAgIGxvZ2dlci5zZXZlcmUoIuiwg+W6puahjOmdoumAmuefpeaXtuWPkeeUn+W8guW4uDogJHtlLm1lc3NhZ2V9IikNCiAgICAgICAgICAgICAgICBlLnByaW50U3RhY2tUcmFjZSgpDQogICAgICAgICAgICB9DQogICAgICAgIH0NCiAgICB9DQoNCiAgICBwcml2YXRlIHN1c3BlbmQgZnVuIHNlbmRDb3Vyc2VOb3RpZmljYXRpb24obmFtZTogU3RyaW5nLCBwb3NpdGlvbjogU3RyaW5nLCB0ZWFjaGVyOiBTdHJpbmcpIHsNCiAgICAgICAgdHJ5IHsNCiAgICAgICAgICAgIGlmICghTm90aWZpY2F0aW9uTWFuYWdlci5pc0F2YWlsYWJsZSgpKSB7DQogICAgICAgICAgICAgICAgbG9nZ2VyLndhcm5pbmcoIumAmuefpeWtkOezu+e7n+S4jeWPr+eUqO+8jOi3s+i/h+WPkemAgeivvueoi+mAmuefpe+8miRuYW1lIikNCiAgICAgICAgICAgICAgICByZXR1cm4NCiAgICAgICAgICAgIH0NCg0KICAgICAgICAgICAgdmFsIHBvc2l0aW9uVGV4dCA9IGdldFN0cmluZyhSZXMuc3RyaW5nLmNvdXJzZV9wb3NpdGlvbl9wcmVmaXgsIHBvc2l0aW9uKQ0KICAgICAgICAgICAgdmFsIHRlYWNoZXJUZXh0ID0gaWYgKHRlYWNoZXIuaXNOb3RCbGFuaygpKSBnZXRTdHJpbmcoUmVzLnN0cmluZy5jb3Vyc2VfdGVhY2hlcl9wcmVmaXgsIHRlYWNoZXIpIGVsc2UgbnVsbA0KDQogICAgICAgICAgICB2YWwgbWVzc2FnZVRleHQgPSBpZiAodGVhY2hlclRleHQgIT0gbnVsbCkgIiRwb3NpdGlvblRleHRcbiR0ZWFjaGVyVGV4dCIgZWxzZSBwb3NpdGlvblRleHQNCg0KICAgICAgICAgICAgdmFsIG4gPSBub3RpZmljYXRpb24oDQogICAgICAgICAgICAgICAgdGl0bGUgPSBuYW1lLA0KICAgICAgICAgICAgICAgIG1lc3NhZ2UgPSBtZXNzYWdlVGV4dCwNCiAgICAgICAgICAgICAgICBvbkFjdGl2YXRlZCA9IHsNCiAgICAgICAgICAgICAgICAgICAgYXBwQ29udHJvbGxlci5yZXF1ZXN0U2hvd1dpbmRvdygpDQogICAgICAgICAgICAgICAgfSwNCiAgICAgICAgICAgICAgICBvbkZhaWxlZCA9IHsNCiAgICAgICAgICAgICAgICAgICAgbG9nZ2VyLnNldmVyZSgi6K++56iL6YCa55+l5pi+56S65aSx6LSlOiAkbmFtZSIpDQogICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgKQ0KDQogICAgICAgICAgICB3aGVuICh2YWwgcmVzdWx0ID0gbi5zZW5kKCkpIHsNCiAgICAgICAgICAgICAgICBpcyBOb3RpZmljYXRpb25SZXN1bHQuU3VjY2VzcyAtPiBVbml0DQogICAgICAgICAgICAgICAgaXMgTm90aWZpY2F0aW9uUmVzdWx0LkZhaWx1cmUgLT4gew0KICAgICAgICAgICAgICAgICAgICBsb2dnZXIuc2V2ZXJlKCLmoYzpnaLpgJrnn6Xlj5HpgIHlpLHotKU6ICRuYW1lLCDljp/lm6A9JHtyZXN1bHQucmVhc29ufSIpDQogICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgfQ0KICAgICAgICB9IGNhdGNoIChlOiBFeGNlcHRpb24pIHsNCiAgICAgICAgICAgIGxvZ2dlci5zZXZlcmUoIuWPkemAgeivvueoi+mAmuefpeaXtuWPkeeUn+W8guW4uDogJHtlLm1lc3NhZ2V9IikNCiAgICAgICAgICAgIGUucHJpbnRTdGFja1RyYWNlKCkNCiAgICAgICAgfQ0KICAgIH0NCg0KICAgIHByaXZhdGUgZnVuIGNhbmNlbEFsbEpvYnMoKSB7DQogICAgICAgIHNjaGVkdWxlZEpvYnMudmFsdWVzLmZvckVhY2ggeyBpdC5jYW5jZWwoKSB9DQogICAgICAgIHNjaGVkdWxlZEpvYnMuY2xlYXIoKQ0KICAgIH0NCn0=
+package com.xingheyuzhuan.shiguangschedule.service
+
+import com.xingheyuzhuan.shiguangschedule.data.repository.AppSettingsRepository
+import com.xingheyuzhuan.shiguangschedule.data.repository.WidgetRepository
+import com.xingheyuzhuan.shiguangschedule.data.sync.WidgetDataSynchronizer
+import dev.nucleusframework.notification.common.NotificationManager
+import dev.nucleusframework.notification.common.NotificationResult
+import dev.nucleusframework.notification.common.notification
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.Job
+import kotlinx.coroutines.SupervisorJob
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.flow.launchIn
+import kotlinx.coroutines.flow.onEach
+import kotlinx.coroutines.launch
+import org.jetbrains.compose.resources.getString
+import org.koin.core.annotation.Single
+import shiguangschedule.shared.generated.resources.Res
+import shiguangschedule.shared.generated.resources.course_position_prefix
+import shiguangschedule.shared.generated.resources.course_teacher_prefix
+import java.time.LocalDate
+import java.time.LocalDateTime
+import java.time.LocalTime
+import java.time.format.DateTimeFormatter
+import java.time.temporal.ChronoUnit
+import java.util.concurrent.ConcurrentHashMap
+import java.util.logging.Logger
+import kotlin.time.Duration.Companion.milliseconds
+
+@Single(createdAtStart = true)
+class DesktopNotificationManager(
+    private val widgetDataSynchronizer: WidgetDataSynchronizer,
+    private val appSettingsRepository: AppSettingsRepository,
+    private val widgetRepository: WidgetRepository,
+    private val appController: DesktopAppController
+) {
+    private val scope = CoroutineScope(Dispatchers.IO + SupervisorJob())
+    private val scheduledJobs = ConcurrentHashMap<String, Job>()
+    private val logger = Logger.getLogger("DesktopNotificationManager")
+
+    init {
+        NotificationManager.initialize()
+
+        if (!NotificationManager.isAvailable()) {
+            logger.warning("通知子系统不可用 (isAvailable=false)")
+        }
+
+        widgetDataSynchronizer.syncCompletedFlow
+            .onEach {
+                scheduleNotifications()
+            }
+            .launchIn(scope)
+    }
+
+    private fun scheduleNotifications() {
+        scope.launch {
+            try {
+                val appSettings = appSettingsRepository.getAppSettings().first()
+                if (!appSettings.reminderEnabled) {
+                    cancelAllJobs()
+                    return@launch
+                }
+
+                val remindBeforeMinutes = appSettings.remindBeforeMinutes.toLong()
+                val now = LocalDateTime.now()
+                val startDate = now.toLocalDate().format(DateTimeFormatter.ISO_LOCAL_DATE)
+                val endDate = now.toLocalDate().plusDays(7).format(DateTimeFormatter.ISO_LOCAL_DATE)
+
+                val courses = widgetRepository.getWidgetCoursesByDateRange(startDate, endDate).first()
+                    .filter { !it.isSkipped }
+
+                cancelAllJobs()
+
+                for (course in courses) {
+                    val courseDate = LocalDate.parse(course.date)
+                    val startDateTime = LocalDateTime.of(courseDate, LocalTime.parse(course.startTime))
+                    val remindDateTime = startDateTime.minusMinutes(remindBeforeMinutes)
+
+                    val delayMillis = ChronoUnit.MILLIS.between(now, remindDateTime)
+                    if (delayMillis > 0) {
+                        val job = scope.launch {
+                            delay(delayMillis.milliseconds)
+                            sendCourseNotification(course.name, course.position, course.teacher)
+                        }
+                        scheduledJobs[course.id] = job
+                    }
+                }
+            } catch (e: Exception) {
+                logger.severe("调度桌面通知时发生异常: ${e.message}")
+                e.printStackTrace()
+            }
+        }
+    }
+
+    private suspend fun sendCourseNotification(name: String, position: String, teacher: String) {
+        try {
+            if (!NotificationManager.isAvailable()) {
+                logger.warning("通知子系统不可用，跳过发送课程通知：$name")
+                return
+            }
+
+            val positionText = getString(Res.string.course_position_prefix, position)
+            val teacherText = if (teacher.isNotBlank()) getString(Res.string.course_teacher_prefix, teacher) else null
+
+            val messageText = if (teacherText != null) "$positionText\n$teacherText" else positionText
+
+            val n = notification(
+                title = name,
+                message = messageText,
+                onActivated = {
+                    appController.requestShowWindow()
+                },
+                onFailed = {
+                    logger.severe("课程通知显示失败: $name")
+                }
+            )
+
+            when (val result = n.send()) {
+                is NotificationResult.Success -> Unit
+                is NotificationResult.Failure -> {
+                    logger.severe("桌面通知发送失败: $name, 原因=${result.reason}")
+                }
+            }
+        } catch (e: Exception) {
+            logger.severe("发送课程通知时发生异常: ${e.message}")
+            e.printStackTrace()
+        }
+    }
+
+    private fun cancelAllJobs() {
+        scheduledJobs.values.forEach { it.cancel() }
+        scheduledJobs.clear()
+    }
+}

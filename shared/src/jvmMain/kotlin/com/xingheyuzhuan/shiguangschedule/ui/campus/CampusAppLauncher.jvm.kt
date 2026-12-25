@@ -1,1 +1,6 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLmNhbXB1cw0KDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUNCg0KQENvbXBvc2FibGUNCmludGVybmFsIGFjdHVhbCBmdW4gcmVtZW1iZXJDYW1wdXNBcHBMYXVuY2hlcigpOiAoTGlzdDxTdHJpbmc+KSAtPiBCb29sZWFuID0geyBmYWxzZSB9DQo=
+package com.xingheyuzhuan.shiguangschedule.ui.campus
+
+import androidx.compose.runtime.Composable
+
+@Composable
+internal actual fun rememberCampusAppLauncher(): (List<String>) -> Boolean = { false }

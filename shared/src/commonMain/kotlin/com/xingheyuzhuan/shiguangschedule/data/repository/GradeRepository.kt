@@ -1,1 +1,132 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEucmVwb3NpdG9yeQ0KDQppbXBvcnQgYW5kcm9pZHguZGF0YXN0b3JlLmNvcmUuRGF0YVN0b3JlDQppbXBvcnQgYW5kcm9pZHguZGF0YXN0b3JlLnByZWZlcmVuY2VzLmNvcmUuUHJlZmVyZW5jZXMNCmltcG9ydCBhbmRyb2lkeC5kYXRhc3RvcmUucHJlZmVyZW5jZXMuY29yZS5lZGl0DQppbXBvcnQgYW5kcm9pZHguZGF0YXN0b3JlLnByZWZlcmVuY2VzLmNvcmUuc3RyaW5nUHJlZmVyZW5jZXNLZXkNCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5kaXN0aW5jdFVudGlsQ2hhbmdlZA0KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93Lm1hcA0KaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5TZXJpYWxpemFibGUNCmltcG9ydCBrb3RsaW54LnNlcmlhbGl6YXRpb24uanNvbi5Kc29uDQppbXBvcnQgb3JnLmtvaW4uY29yZS5hbm5vdGF0aW9uLk5hbWVkDQppbXBvcnQgb3JnLmtvaW4uY29yZS5hbm5vdGF0aW9uLlNpbmdsZQ0KaW1wb3J0IGtvdGxpbi51dWlkLkV4cGVyaW1lbnRhbFV1aWRBcGkNCmltcG9ydCBrb3RsaW4udXVpZC5VdWlkDQoNCi8qKiDkuIDmnaHmiJDnu6norrDlvZXjgIIgKi8NCkBTZXJpYWxpemFibGUNCmRhdGEgY2xhc3MgR3JhZGVSZWNvcmQoDQogICAgdmFsIGlkOiBTdHJpbmcsDQogICAgdmFsIGNvdXJzZTogU3RyaW5nLA0KICAgIHZhbCBjcmVkaXQ6IERvdWJsZSwNCiAgICB2YWwgc2NvcmU6IERvdWJsZSwNCiAgICB2YWwgdGVybTogU3RyaW5nID0gIiIsDQopDQoNCi8qKg0KICog5oiQ57up5pys5Zyw5a2Y5YKo44CCDQogKg0KICog5pWZ5Yqh5a+85YWl6L+Y5rKh5o6l6YCa77yI6ZyA6KaB57uf5LiA6Lqr5Lu96K6k6K+B55qE5Lya6K+d77yJ77yM5omA5Lul5YWI5o+Q5L6b5omL5Yqo5b2V5YWl5LiO56S65L6L5pWw5o2u77yMDQogKiDpobXpnaLjgIHnu5/orqHjgIHmjpLluo/pg73mmK/nnJ/nmoTjgIINCiAqLw0KQFNpbmdsZQ0KY2xhc3MgR3JhZGVSZXBvc2l0b3J5KEBOYW1lZCgiQXBwU2V0dGluZ3MiKSBwcml2YXRlIHZhbCBzdG9yZTogRGF0YVN0b3JlPFByZWZlcmVuY2VzPikgew0KICAgIHByaXZhdGUgdmFsIGdyYWRlc0tleSA9IHN0cmluZ1ByZWZlcmVuY2VzS2V5KCJicmF2ZV9ncmFkZV9yZWNvcmRzIikNCg0KICAgIHZhbCBncmFkZXMgPSBzdG9yZS5kYXRhDQogICAgICAgIC5tYXAgeyByZWFkKGl0KSB9DQogICAgICAgIC5kaXN0aW5jdFVudGlsQ2hhbmdlZCgpDQoNCiAgICBzdXNwZW5kIGZ1biBzYXZlKGdyYWRlOiBHcmFkZVJlY29yZCkgew0KICAgICAgICBzdG9yZS5lZGl0IHsgcHJlZmVyZW5jZXMgLT4NCiAgICAgICAgICAgIHZhbCBsaXN0ID0gcmVhZChwcmVmZXJlbmNlcykuZmlsdGVyTm90IHsgaXQuaWQgPT0gZ3JhZGUuaWQgfSArIGdyYWRlDQogICAgICAgICAgICBwcmVmZXJlbmNlc1tncmFkZXNLZXldID0gSnNvbi5lbmNvZGVUb1N0cmluZyhsaXN0KQ0KICAgICAgICB9DQogICAgfQ0KDQogICAgLyoqIOWQiOW5tuWQjOatpee7k+aenO+8muWQjCBpZCDopobnm5bvvIzmlrAgaWQg6L+95Yqg77yb6L+U5Zue55yf5q2j5Y+Y5YyW55qE5p2h5pWw44CCICovDQogICAgc3VzcGVuZCBmdW4gbWVyZ2UoaW5jb21pbmc6IExpc3Q8R3JhZGVSZWNvcmQ+KTogSW50IHsNCiAgICAgICAgaWYgKGluY29taW5nLmlzRW1wdHkoKSkgcmV0dXJuIDANCiAgICAgICAgdmFyIGNoYW5nZWQgPSAwDQogICAgICAgIHN0b3JlLmVkaXQgeyBwcmVmZXJlbmNlcyAtPg0KICAgICAgICAgICAgdmFsIGV4aXN0aW5nID0gcmVhZChwcmVmZXJlbmNlcykuYXNzb2NpYXRlQnkgeyBpdC5pZCB9DQogICAgICAgICAgICB2YWwgbWVyZ2VkID0gZXhpc3RpbmcudG9NdXRhYmxlTWFwKCkNCiAgICAgICAgICAgIGluY29taW5nLmZvckVhY2ggeyBpdGVtIC0+DQogICAgICAgICAgICAgICAgdmFsIG9sZCA9IG1lcmdlZFtpdGVtLmlkXQ0KICAgICAgICAgICAgICAgIGlmIChvbGQgPT0gbnVsbCB8fCBvbGQuc2NvcmUgIT0gaXRlbS5zY29yZSB8fCBvbGQuY3JlZGl0ICE9IGl0ZW0uY3JlZGl0KSBjaGFuZ2VkKysNCiAgICAgICAgICAgICAgICBtZXJnZWRbaXRlbS5pZF0gPSBpdGVtDQogICAgICAgICAgICB9DQogICAgICAgICAgICBwcmVmZXJlbmNlc1tncmFkZXNLZXldID0gSnNvbi5lbmNvZGVUb1N0cmluZyhtZXJnZWQudmFsdWVzLnRvTGlzdCgpKQ0KICAgICAgICB9DQogICAgICAgIHJldHVybiBjaGFuZ2VkDQogICAgfQ0KDQogICAgc3VzcGVuZCBmdW4gZGVsZXRlKGlkOiBTdHJpbmcpIHsNCiAgICAgICAgc3RvcmUuZWRpdCB7IHByZWZlcmVuY2VzIC0+DQogICAgICAgICAgICBwcmVmZXJlbmNlc1tncmFkZXNLZXldID0gSnNvbi5lbmNvZGVUb1N0cmluZyhyZWFkKHByZWZlcmVuY2VzKS5maWx0ZXJOb3QgeyBpdC5pZCA9PSBpZCB9KQ0KICAgICAgICB9DQogICAgfQ0KDQogICAgc3VzcGVuZCBmdW4gY2xlYXIoKSB7DQogICAgICAgIHN0b3JlLmVkaXQgeyBpdFtncmFkZXNLZXldID0gSnNvbi5lbmNvZGVUb1N0cmluZyhlbXB0eUxpc3Q8R3JhZGVSZWNvcmQ+KCkpIH0NCiAgICB9DQoNCiAgICAvKiog5aGr5YWl5Y2g5L2N5oiQ57up77yM5pa55L6/56m66aG16Z2i6aKE6KeI77yM55yf5a6e5a+85YWl5ZCO5Lya5pW05L2T6KaG55uW44CCICovDQogICAgQE9wdEluKEV4cGVyaW1lbnRhbFV1aWRBcGk6OmNsYXNzKQ0KICAgIHN1c3BlbmQgZnVuIHNlZWRTYW1wbGVzKGNvdXJzZU5hbWVzOiBMaXN0PFN0cmluZz4gPSBlbXB0eUxpc3QoKSkgew0KICAgICAgICAvLyDkvJjlhYjnlKjor77ooajph4znnJ/lrp7lrZjlnKjnmoTor77nqIvlkI3vvIzor77ooajkuLrnqbrml7bmiY3pgIDliLDkuK3mgKfljaDkvY0NCiAgICAgICAgdmFsIG5hbWVzID0gY291cnNlTmFtZXMubWFwIHsgaXQudHJpbSgpIH0uZmlsdGVyIHsgaXQuaXNOb3RFbXB0eSgpIH0uZGlzdGluY3QoKQ0KICAgICAgICB2YWwgc291cmNlID0gd2hlbiB7DQogICAgICAgICAgICBuYW1lcy5zaXplID49IDMgLT4gbmFtZXMudGFrZSg2KS5tYXBJbmRleGVkIHsgaW5kZXgsIG5hbWUgLT4NCiAgICAgICAgICAgICAgICBUcmlwbGUobmFtZSwgaWYgKGluZGV4ID09IDApIDQuMCBlbHNlIDMuMCwgKDkyLjAgLSBpbmRleCAqIDIpLmNvZXJjZUF0TGVhc3QoNjAuMCkpDQogICAgICAgICAgICB9DQogICAgICAgICAgICBlbHNlIC0+IGxpc3RPZigNCiAgICAgICAgICAgICAgICBUcmlwbGUoIuekuuS+i+ivvueoi+S4gCIsIDQuMCwgOTIuMCksDQogICAgICAgICAgICAgICAgVHJpcGxlKCLnpLrkvovor77nqIvkuowiLCAzLjAsIDg4LjApLA0KICAgICAgICAgICAgICAgIFRyaXBsZSgi56S65L6L6K++56iL5LiJIiwgMy41LCA5NS4wKSwNCiAgICAgICAgICAgICkNCiAgICAgICAgfQ0KICAgICAgICB2YWwgcGxhY2Vob2xkZXIgPSBzb3VyY2UubWFwIHsgKGNvdXJzZSwgY3JlZGl0LCBzY29yZSkgLT4NCiAgICAgICAgICAgIEdyYWRlUmVjb3JkKA0KICAgICAgICAgICAgICAgIGlkID0gVXVpZC5yYW5kb20oKS50b1N0cmluZygpLA0KICAgICAgICAgICAgICAgIGNvdXJzZSA9IGNvdXJzZSwNCiAgICAgICAgICAgICAgICBjcmVkaXQgPSBjcmVkaXQsDQogICAgICAgICAgICAgICAgc2NvcmUgPSBzY29yZSwNCiAgICAgICAgICAgICAgICB0ZXJtID0gIuekuuS+i+WtpuacnyIsDQogICAgICAgICAgICApDQogICAgICAgIH0NCiAgICAgICAgc3RvcmUuZWRpdCB7IHByZWZlcmVuY2VzIC0+DQogICAgICAgICAgICB2YWwgbWVyZ2VkID0gcmVhZChwcmVmZXJlbmNlcykuYXNzb2NpYXRlQnkgeyBpdC5jb3Vyc2UgfSArIHBsYWNlaG9sZGVyLmFzc29jaWF0ZUJ5IHsgaXQuY291cnNlIH0NCiAgICAgICAgICAgIHByZWZlcmVuY2VzW2dyYWRlc0tleV0gPSBKc29uLmVuY29kZVRvU3RyaW5nKG1lcmdlZC52YWx1ZXMudG9MaXN0KCkpDQogICAgICAgIH0NCiAgICB9DQoNCiAgICBwcml2YXRlIGZ1biByZWFkKHByZWZlcmVuY2VzOiBQcmVmZXJlbmNlcyk6IExpc3Q8R3JhZGVSZWNvcmQ+ID0NCiAgICAgICAgcHJlZmVyZW5jZXNbZ3JhZGVzS2V5XT8ubGV0IHsgcnVuQ2F0Y2hpbmcgeyBKc29uLmRlY29kZUZyb21TdHJpbmc8TGlzdDxHcmFkZVJlY29yZD4+KGl0KSB9LmdldE9yTnVsbCgpIH0ub3JFbXB0eSgpDQp9DQoNCi8qKiDliqDmnYPlubPlnYfliIbkuI4gR1BB77yINC4wIOWItu+8jOeugOWMluS4uuWIhuaVsOauteaYoOWwhO+8ieOAgiAqLw0KaW50ZXJuYWwgZnVuIExpc3Q8R3JhZGVSZWNvcmQ+LndlaWdodGVkQXZlcmFnZSgpOiBEb3VibGUgew0KICAgIHZhbCBjcmVkaXRzID0gc3VtT2YgeyBpdC5jcmVkaXQgfQ0KICAgIGlmIChjcmVkaXRzIDw9IDAuMCkgcmV0dXJuIDAuMA0KICAgIHJldHVybiBzdW1PZiB7IGl0LmNyZWRpdCAqIGl0LnNjb3JlIH0gLyBjcmVkaXRzDQp9DQoNCmludGVybmFsIGZ1biBMaXN0PEdyYWRlUmVjb3JkPi5ncGEoKTogRG91YmxlIHsNCiAgICBpZiAoaXNFbXB0eSgpKSByZXR1cm4gMC4wDQogICAgcmV0dXJuIG1hcCB7IHJlY29yZCAtPg0KICAgICAgICB2YWwgcG9pbnQgPSB3aGVuIHsNCiAgICAgICAgICAgIHJlY29yZC5zY29yZSA+PSA5MCAtPiA0LjANCiAgICAgICAgICAgIHJlY29yZC5zY29yZSA+PSA4NSAtPiAzLjcNCiAgICAgICAgICAgIHJlY29yZC5zY29yZSA+PSA4MiAtPiAzLjMNCiAgICAgICAgICAgIHJlY29yZC5zY29yZSA+PSA3OCAtPiAzLjANCiAgICAgICAgICAgIHJlY29yZC5zY29yZSA+PSA3NSAtPiAyLjcNCiAgICAgICAgICAgIHJlY29yZC5zY29yZSA+PSA3MiAtPiAyLjMNCiAgICAgICAgICAgIHJlY29yZC5zY29yZSA+PSA2OCAtPiAyLjANCiAgICAgICAgICAgIHJlY29yZC5zY29yZSA+PSA2NCAtPiAxLjUNCiAgICAgICAgICAgIHJlY29yZC5zY29yZSA+PSA2MCAtPiAxLjANCiAgICAgICAgICAgIGVsc2UgLT4gMC4wDQogICAgICAgIH0NCiAgICAgICAgcG9pbnQgKiByZWNvcmQuY3JlZGl0DQogICAgfS5zdW0oKSAvIG1heE9mKHN1bU9mIHsgaXQuY3JlZGl0IH0sIDAuMDAxKQ0KfQ0K
+package com.xingheyuzhuan.shiguangschedule.data.repository
+
+import androidx.datastore.core.DataStore
+import androidx.datastore.preferences.core.Preferences
+import androidx.datastore.preferences.core.edit
+import androidx.datastore.preferences.core.stringPreferencesKey
+import kotlinx.coroutines.flow.distinctUntilChanged
+import kotlinx.coroutines.flow.map
+import kotlinx.serialization.Serializable
+import kotlinx.serialization.json.Json
+import org.koin.core.annotation.Named
+import org.koin.core.annotation.Single
+import kotlin.uuid.ExperimentalUuidApi
+import kotlin.uuid.Uuid
+
+/** 一条成绩记录。 */
+@Serializable
+data class GradeRecord(
+    val id: String,
+    val course: String,
+    val credit: Double,
+    val score: Double,
+    val term: String = "",
+)
+
+/**
+ * 成绩本地存储。
+ *
+ * 教务导入还没接通（需要统一身份认证的会话），所以先提供手动录入与示例数据，
+ * 页面、统计、排序都是真的。
+ */
+@Single
+class GradeRepository(@Named("AppSettings") private val store: DataStore<Preferences>) {
+    private val gradesKey = stringPreferencesKey("brave_grade_records")
+
+    val grades = store.data
+        .map { read(it) }
+        .distinctUntilChanged()
+
+    suspend fun save(grade: GradeRecord) {
+        store.edit { preferences ->
+            val list = read(preferences).filterNot { it.id == grade.id } + grade
+            preferences[gradesKey] = Json.encodeToString(list)
+        }
+    }
+
+    /** 合并同步结果：同 id 覆盖，新 id 追加；返回真正变化的条数。 */
+    suspend fun merge(incoming: List<GradeRecord>): Int {
+        if (incoming.isEmpty()) return 0
+        var changed = 0
+        store.edit { preferences ->
+            val existing = read(preferences).associateBy { it.id }
+            val merged = existing.toMutableMap()
+            incoming.forEach { item ->
+                val old = merged[item.id]
+                if (old == null || old.score != item.score || old.credit != item.credit) changed++
+                merged[item.id] = item
+            }
+            preferences[gradesKey] = Json.encodeToString(merged.values.toList())
+        }
+        return changed
+    }
+
+    suspend fun delete(id: String) {
+        store.edit { preferences ->
+            preferences[gradesKey] = Json.encodeToString(read(preferences).filterNot { it.id == id })
+        }
+    }
+
+    suspend fun clear() {
+        store.edit { it[gradesKey] = Json.encodeToString(emptyList<GradeRecord>()) }
+    }
+
+    /** 填入占位成绩，方便空页面预览，真实导入后会整体覆盖。 */
+    @OptIn(ExperimentalUuidApi::class)
+    suspend fun seedSamples(courseNames: List<String> = emptyList()) {
+        // 优先用课表里真实存在的课程名，课表为空时才退到中性占位
+        val names = courseNames.map { it.trim() }.filter { it.isNotEmpty() }.distinct()
+        val source = when {
+            names.size >= 3 -> names.take(6).mapIndexed { index, name ->
+                Triple(name, if (index == 0) 4.0 else 3.0, (92.0 - index * 2).coerceAtLeast(60.0))
+            }
+            else -> listOf(
+                Triple("示例课程一", 4.0, 92.0),
+                Triple("示例课程二", 3.0, 88.0),
+                Triple("示例课程三", 3.5, 95.0),
+            )
+        }
+        val placeholder = source.map { (course, credit, score) ->
+            GradeRecord(
+                id = Uuid.random().toString(),
+                course = course,
+                credit = credit,
+                score = score,
+                term = "示例学期",
+            )
+        }
+        store.edit { preferences ->
+            val merged = read(preferences).associateBy { it.course } + placeholder.associateBy { it.course }
+            preferences[gradesKey] = Json.encodeToString(merged.values.toList())
+        }
+    }
+
+    private fun read(preferences: Preferences): List<GradeRecord> =
+        preferences[gradesKey]?.let { runCatching { Json.decodeFromString<List<GradeRecord>>(it) }.getOrNull() }.orEmpty()
+}
+
+/** 加权平均分与 GPA（4.0 制，简化为分数段映射）。 */
+internal fun List<GradeRecord>.weightedAverage(): Double {
+    val credits = sumOf { it.credit }
+    if (credits <= 0.0) return 0.0
+    return sumOf { it.credit * it.score } / credits
+}
+
+internal fun List<GradeRecord>.gpa(): Double {
+    if (isEmpty()) return 0.0
+    return map { record ->
+        val point = when {
+            record.score >= 90 -> 4.0
+            record.score >= 85 -> 3.7
+            record.score >= 82 -> 3.3
+            record.score >= 78 -> 3.0
+            record.score >= 75 -> 2.7
+            record.score >= 72 -> 2.3
+            record.score >= 68 -> 2.0
+            record.score >= 64 -> 1.5
+            record.score >= 60 -> 1.0
+            else -> 0.0
+        }
+        point * record.credit
+    }.sum() / maxOf(sumOf { it.credit }, 0.001)
+}

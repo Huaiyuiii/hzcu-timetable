@@ -1,1 +1,13 @@
-Ly8gc2hhcmVkL3NyYy9pb3NNYWluL2tvdGxpbi9jb20veGluZ2hleXV6aHVhbi9zaGlndWFuZ3NjaGVkdWxlL3Rvb2wvWmlwVXRpbHMuaW9zLmt0DQpwYWNrYWdlIGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUudG9vbA0KDQovKioNCiAqIGlPUyDnq6/nmoQgWmlwIOW3peWFt+exu+WunueOsA0KICog5b2T5YmN5Li65Y2g5L2N56ym77yM5bCa5pyq5a6e546w5YW35L2T6YC76L6R44CCDQogKiDlpoLmnpzlnKggaU9TIOi/kOihjOatpOS7o+eggeWwhuS8muinpuWPkSBOb3RJbXBsZW1lbnRlZEVycm9y44CCDQogKi8NCmFjdHVhbCBvYmplY3QgWmlwVXRpbHMgew0KICAgIGFjdHVhbCBmdW4gY3JlYXRlWmlwKGVudHJpZXM6IE1hcDxTdHJpbmcsIEJ5dGVBcnJheT4pOiBCeXRlQXJyYXkgew0KICAgICAgICB0aHJvdyBOb3RJbXBsZW1lbnRlZEVycm9yKCJaaXBVdGlscy5jcmVhdGVaaXAgaXMgbm90IHlldCBpbXBsZW1lbnRlZCBmb3IgaU9TIHBsYXRmb3JtLiIpDQogICAgfQ0KfQ==
+// shared/src/iosMain/kotlin/com/xingheyuzhuan/shiguangschedule/tool/ZipUtils.ios.kt
+package com.xingheyuzhuan.shiguangschedule.tool
+
+/**
+ * iOS 端的 Zip 工具类实现
+ * 当前为占位符，尚未实现具体逻辑。
+ * 如果在 iOS 运行此代码将会触发 NotImplementedError。
+ */
+actual object ZipUtils {
+    actual fun createZip(entries: Map<String, ByteArray>): ByteArray {
+        throw NotImplementedError("ZipUtils.createZip is not yet implemented for iOS platform.")
+    }
+}

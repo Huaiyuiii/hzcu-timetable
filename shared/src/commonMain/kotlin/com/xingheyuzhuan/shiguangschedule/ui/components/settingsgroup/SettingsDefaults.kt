@@ -1,1 +1,33 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLmNvbXBvbmVudHMuc2V0dGluZ3Nncm91cA0KDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS51bml0LmRwDQoNCi8qKg0KICog6K6+572u6aG16YCa55So5bC65a+45LiO6KeG6KeJ6KeE6IyD5bi46YeP44CCDQogKi8NCm9iamVjdCBTZXR0aW5nc0RlZmF1bHRzIHsNCg0KICAgIC8qKiDljaHniYfkuI7ljaHniYfkuYvpl7TnmoTmnoHlsI/lnoLnm7Tpl7Tot50gKi8NCiAgICB2YWwgQ2FyZFNwYWNpbmcgPSAyLmRwDQoNCiAgICAvKiog5aSW5L6n5aSn5ZyG6KeS77yI6aaW5bC+5Lik56uv55qE5ZyG6KeS5aSn5bCP77yaMTYuZHDvvIkgKi8NCiAgICB2YWwgT3V0ZXJDb3JuZXJSYWRpdXMgPSAxNi5kcA0KDQogICAgLyoqIOWGheS+p+Wwj+WchuinkiAqLw0KICAgIHZhbCBJbm5lckNvcm5lclJhZGl1cyA9IDQuZHANCg0KICAgIC8qKiDorr7nva7ljaHniYflhoXlrrnlt6blj7PlhoXovrnot50gKi8NCiAgICB2YWwgSXRlbUhvcml6b250YWxQYWRkaW5nID0gMTYuZHANCg0KICAgIC8qKiDorr7nva7ljaHniYflhoXlrrnkuIrkuIvlhoXovrnot50gKi8NCiAgICB2YWwgSXRlbVZlcnRpY2FsUGFkZGluZyA9IDEyLmRwDQoNCiAgICAvKiog6K6+572u5Y2h54mH5pyA5bCP6auY5bqm77yM5L+d6K+B5omL5oyH54K55Ye75Yy65Z+f5Y+L5aW9ICovDQogICAgdmFsIEl0ZW1NaW5IZWlnaHQgPSA2NC5kcA0KDQogICAgLyoqIOagh+mimOS4jiBsZWFkaW5nIC8gdHJhaWxpbmcg5o+S5qe95LmL6Ze055qE6Ze06LedICovDQogICAgdmFsIFNsb3RTcGFjaW5nID0gMTYuZHANCg0KICAgIC8qKiDlm77moIfnu5/kuIDlsLrlr7ggKi8NCiAgICB2YWwgSWNvblNpemUgPSAyNC5kcA0KfQ==
+package com.xingheyuzhuan.shiguangschedule.ui.components.settingsgroup
+
+import androidx.compose.ui.unit.dp
+
+/**
+ * 设置页通用尺寸与视觉规范常量。
+ */
+object SettingsDefaults {
+
+    /** 卡片与卡片之间的极小垂直间距 */
+    val CardSpacing = 2.dp
+
+    /** 外侧大圆角（首尾两端的圆角大小：16.dp） */
+    val OuterCornerRadius = 16.dp
+
+    /** 内侧小圆角 */
+    val InnerCornerRadius = 4.dp
+
+    /** 设置卡片内容左右内边距 */
+    val ItemHorizontalPadding = 16.dp
+
+    /** 设置卡片内容上下内边距 */
+    val ItemVerticalPadding = 12.dp
+
+    /** 设置卡片最小高度，保证手指点击区域友好 */
+    val ItemMinHeight = 64.dp
+
+    /** 标题与 leading / trailing 插槽之间的间距 */
+    val SlotSpacing = 16.dp
+
+    /** 图标统一尺寸 */
+    val IconSize = 24.dp
+}

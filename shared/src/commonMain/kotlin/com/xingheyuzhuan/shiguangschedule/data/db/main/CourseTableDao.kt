@@ -1,1 +1,74 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEuZGIubWFpbg0KDQppbXBvcnQgYW5kcm9pZHgucm9vbTMuRGFvDQppbXBvcnQgYW5kcm9pZHgucm9vbTMuSW5zZXJ0DQppbXBvcnQgYW5kcm9pZHgucm9vbTMuT25Db25mbGljdFN0cmF0ZWd5DQppbXBvcnQgYW5kcm9pZHgucm9vbTMuUXVlcnkNCmltcG9ydCBhbmRyb2lkeC5yb29tMy5VcGRhdGUNCmltcG9ydCBhbmRyb2lkeC5yb29tMy5EZWxldGUNCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5GbG93DQoNCi8qKg0KICogUm9vbSDmlbDmja7orr/pl67lr7nosaEgKERBTynvvIznlKjkuo7mk43kvZzor77ooaggKENvdXJzZVRhYmxlKSDmlbDmja7ooajjgIINCiAqLw0KQERhbw0KaW50ZXJmYWNlIENvdXJzZVRhYmxlRGFvIHsNCg0KICAgIC8qKg0KICAgICAqIOiOt+WPluaJgOacieivvuihqO+8iOeUqOS6juWFqOmHj+Wkh+S7ve+8iQ0KICAgICAqLw0KICAgIEBRdWVyeSgiU0VMRUNUICogRlJPTSBjb3Vyc2VfdGFibGVzIikNCiAgICBzdXNwZW5kIGZ1biBnZXRBbGwoKTogTGlzdDxDb3Vyc2VUYWJsZT4NCg0KICAgIC8qKg0KICAgICAqIOa4heepuuaJgOacieivvuihqOaVsOaNru+8iOeUqOS6juWFqOmHj+aBouWkje+8iQ0KICAgICAqLw0KICAgIEBRdWVyeSgiREVMRVRFIEZST00gY291cnNlX3RhYmxlcyIpDQogICAgc3VzcGVuZCBmdW4gY2xlYXJBbGwoKQ0KDQogICAgLyoqDQogICAgICog6I635Y+W5omA5pyJ6K++6KGo77yM5bm25oyJ5Yib5bu65pe26Ze05YCS5bqP5o6S5YiX44CCDQogICAgICovDQogICAgQFF1ZXJ5KCJTRUxFQ1QgKiBGUk9NIGNvdXJzZV90YWJsZXMgT1JERVIgQlkgY3JlYXRlZEF0IERFU0MiKQ0KICAgIGZ1biBnZXRBbGxDb3Vyc2VUYWJsZXMoKTogRmxvdzxMaXN0PENvdXJzZVRhYmxlPj4NCg0KICAgIC8qKg0KICAgICAqIOagueaNriBJRCDojrflj5bljZXkuKror77ooajjgIINCiAgICAgKi8NCiAgICBAUXVlcnkoIlNFTEVDVCAqIEZST00gY291cnNlX3RhYmxlcyBXSEVSRSBpZCA9IDp0YWJsZUlkIExJTUlUIDEiKQ0KICAgIHN1c3BlbmQgZnVuIGdldENvdXJzZVRhYmxlQnlJZCh0YWJsZUlkOiBTdHJpbmcpOiBDb3Vyc2VUYWJsZT8NCg0KICAgIC8qKg0KICAgICAqIOaPkuWFpeS4gOS4quaWsOeahOivvuihqOOAguWmguaenOWPkeeUn+S4u+mUruWGsueqge+8jOWImeabv+aNouaXp+aVsOaNruOAgg0KICAgICAqLw0KICAgIEBJbnNlcnQob25Db25mbGljdCA9IE9uQ29uZmxpY3RTdHJhdGVneS5SRVBMQUNFKQ0KICAgIHN1c3BlbmQgZnVuIGluc2VydChjb3Vyc2VUYWJsZTogQ291cnNlVGFibGUpDQoNCiAgICAvKioNCiAgICAgKiDmm7TmlrDkuIDkuKrnjrDmnInor77ooajjgIINCiAgICAgKi8NCiAgICBAVXBkYXRlDQogICAgc3VzcGVuZCBmdW4gdXBkYXRlKGNvdXJzZVRhYmxlOiBDb3Vyc2VUYWJsZSkNCg0KICAgIC8qKg0KICAgICAqIOWIoOmZpOS4gOS4quaIluWkmuS4quivvuihqOOAgg0KICAgICAqIOeUseS6juWklumUruiuvue9ruS4uiBgb25EZWxldGUgPSBGb3JlaWduS2V5LkNBU0NBREVg77yMDQogICAgICog5Yig6Zmk6K++6KGo5pe277yM5YW25LiL55qE5omA5pyJ6K++56iL5Lmf5Lya6KKr6Ieq5Yqo5Yig6Zmk44CCDQogICAgICovDQogICAgQERlbGV0ZQ0KICAgIHN1c3BlbmQgZnVuIGRlbGV0ZShjb3Vyc2VUYWJsZTogQ291cnNlVGFibGUpDQoNCiAgICAvKioNCiAgICAgKiDmoLnmja7or77ooahJROWIoOmZpOWNleS4quivvuihqOOAgg0KICAgICAqLw0KICAgIEBRdWVyeSgiREVMRVRFIEZST00gY291cnNlX3RhYmxlcyBXSEVSRSBpZCA9IDp0YWJsZUlkIikNCiAgICBzdXNwZW5kIGZ1biBkZWxldGVCeUlkKHRhYmxlSWQ6IFN0cmluZykNCg0KDQogICAgLyoqDQogICAgICog6I635Y+W5pyA5pep5Yib5bu655qE5LiA5byg6K++6KGo44CCDQogICAgICog55So5LqO5ZyoIERhdGFTdG9yZSDov4Hnp7vmiJbliJ3lp4vljJbml7bvvIznoa7lrprpu5jorqTmmL7npLrnmoTor77ooaggSUTjgIINCiAgICAgKi8NCiAgICBAUXVlcnkoIlNFTEVDVCAqIEZST00gY291cnNlX3RhYmxlcyBPUkRFUiBCWSBjcmVhdGVkQXQgQVNDIExJTUlUIDEiKQ0KICAgIHN1c3BlbmQgZnVuIGdldEZpcnN0VGFibGVPbmNlKCk6IENvdXJzZVRhYmxlPw0KfQ==
+package com.xingheyuzhuan.shiguangschedule.data.db.main
+
+import androidx.room3.Dao
+import androidx.room3.Insert
+import androidx.room3.OnConflictStrategy
+import androidx.room3.Query
+import androidx.room3.Update
+import androidx.room3.Delete
+import kotlinx.coroutines.flow.Flow
+
+/**
+ * Room 数据访问对象 (DAO)，用于操作课表 (CourseTable) 数据表。
+ */
+@Dao
+interface CourseTableDao {
+
+    /**
+     * 获取所有课表（用于全量备份）
+     */
+    @Query("SELECT * FROM course_tables")
+    suspend fun getAll(): List<CourseTable>
+
+    /**
+     * 清空所有课表数据（用于全量恢复）
+     */
+    @Query("DELETE FROM course_tables")
+    suspend fun clearAll()
+
+    /**
+     * 获取所有课表，并按创建时间倒序排列。
+     */
+    @Query("SELECT * FROM course_tables ORDER BY createdAt DESC")
+    fun getAllCourseTables(): Flow<List<CourseTable>>
+
+    /**
+     * 根据 ID 获取单个课表。
+     */
+    @Query("SELECT * FROM course_tables WHERE id = :tableId LIMIT 1")
+    suspend fun getCourseTableById(tableId: String): CourseTable?
+
+    /**
+     * 插入一个新的课表。如果发生主键冲突，则替换旧数据。
+     */
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    suspend fun insert(courseTable: CourseTable)
+
+    /**
+     * 更新一个现有课表。
+     */
+    @Update
+    suspend fun update(courseTable: CourseTable)
+
+    /**
+     * 删除一个或多个课表。
+     * 由于外键设置为 `onDelete = ForeignKey.CASCADE`，
+     * 删除课表时，其下的所有课程也会被自动删除。
+     */
+    @Delete
+    suspend fun delete(courseTable: CourseTable)
+
+    /**
+     * 根据课表ID删除单个课表。
+     */
+    @Query("DELETE FROM course_tables WHERE id = :tableId")
+    suspend fun deleteById(tableId: String)
+
+
+    /**
+     * 获取最早创建的一张课表。
+     * 用于在 DataStore 迁移或初始化时，确定默认显示的课表 ID。
+     */
+    @Query("SELECT * FROM course_tables ORDER BY createdAt ASC LIMIT 1")
+    suspend fun getFirstTableOnce(): CourseTable?
+}

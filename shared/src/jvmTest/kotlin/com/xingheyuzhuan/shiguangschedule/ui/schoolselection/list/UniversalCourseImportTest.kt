@@ -1,1 +1,217 @@
-Ly8g5LqM5qyh5byA5Y+R5L+u5pS577ya5rWZ5aSn5Z+O5biC5a2m6Zmi44CM5Z+O6Zmi6K++6KGo44CN5a6a5Yi277yM6K+m6KeB6aG555uu5qC555uu5b2VIE5PVElDRS5tZOOAgg0KLy8g5Z+65LqOIGNyaDIwMDc1MzAvYnJhdmUtdGltZXRhYmxlLXVuaXZlcnNhbO+8iEFwYWNoZS0yLjDvvIxDb3B5cmlnaHQgMjAyNSBYaW5nSGVZdVpodWFu77yJ44CCDQpwYWNrYWdlIGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUudWkuc2Nob29sc2VsZWN0aW9uLmxpc3QNCg0KaW1wb3J0IGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUudWkuY2FtcHVzLmZyZWVyb29tLlByZXNldFNjaG9vbHMNCmltcG9ydCBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLmNhbXB1cy5mcmVlcm9vbS5leHRyYWN0T3JpZ2luDQppbXBvcnQga290bGluLnRlc3QuVGVzdA0KaW1wb3J0IGtvdGxpbi50ZXN0LmFzc2VydEVxdWFscw0KaW1wb3J0IGtvdGxpbi50ZXN0LmFzc2VydE5vdE51bGwNCmltcG9ydCBrb3RsaW4udGVzdC5hc3NlcnROdWxsDQppbXBvcnQga290bGluLnRlc3QuYXNzZXJ0VHJ1ZQ0KDQpjbGFzcyBVbml2ZXJzYWxDb3Vyc2VJbXBvcnRUZXN0IHsNCiAgICBAVGVzdA0KICAgIGZ1biBwcmVzZXJ2ZXNDdXN0b21TY2hvb2xVcmxBbmRLbm93blByZXNldCgpIHsNCiAgICAgICAgdmFsIHVybCA9IGFzc2VydE5vdE51bGwoU2Nob29sSW1wb3J0VXJsLnBhcnNlKCIgSFRUUFM6Ly9wb3J0YWwuZXhhbXBsZS5lZHUuY246OTQ0My9BY2FkZW1pYz9tb2RlPWN1cnIjbGlzdCAiKSkNCiAgICAgICAgdmFsIHByb2ZpbGUgPSB1cmwuYXNDYW1wdXNQcm9maWxlKFByZXNldFNjaG9vbHMuQ1RHVSkNCiAgICAgICAgYXNzZXJ0RXF1YWxzKCJwb3J0YWwuZXhhbXBsZS5lZHUuY24iLCBwcm9maWxlLm5hbWUpDQogICAgICAgIGFzc2VydEVxdWFscygiaHR0cHM6Ly9wb3J0YWwuZXhhbXBsZS5lZHUuY246OTQ0My9BY2FkZW1pYz9tb2RlPWN1cnIjbGlzdCIsIHByb2ZpbGUuand4dFVybCkNCiAgICAgICAgYXNzZXJ0VHJ1ZShwcm9maWxlLmxpYnJhcnlVcmwuaXNFbXB0eSgpKQ0KICAgICAgICBhc3NlcnRFcXVhbHMoImh0dHBzOi8vcG9ydGFsLmV4YW1wbGUuZWR1LmNuOjk0NDMiLCBleHRyYWN0T3JpZ2luKCJodHRwczovL3BvcnRhbC5leGFtcGxlLmVkdS5jbjo5NDQzP21vZGU9Y3VyciIpKQ0KICAgICAgICBhc3NlcnRFcXVhbHMoDQogICAgICAgICAgICBQcmVzZXRTY2hvb2xzLkNUR1UsDQogICAgICAgICAgICBhc3NlcnROb3ROdWxsKFNjaG9vbEltcG9ydFVybC5wYXJzZShQcmVzZXRTY2hvb2xzLkNUR1Uuand4dFVybCkpLmFzQ2FtcHVzUHJvZmlsZShQcmVzZXRTY2hvb2xzLkpYVVRDTSksDQogICAgICAgICkNCiAgICAgICAgYXNzZXJ0TnVsbChTY2hvb2xJbXBvcnRVcmwucGFyc2UoImh0dHBzOi8vdXNlcjpwYXNzd29yZEBwb3J0YWwuZXhhbXBsZS5lZHUuY24iKSkNCiAgICAgICAgYXNzZXJ0TnVsbChTY2hvb2xJbXBvcnRVcmwucGFyc2UoImZpbGU6Ly8vc3RvcmFnZS9lbXVsYXRlZC8wL2NvdXJzZS5odG1sIikpDQogICAgfQ0KDQogICAgQFRlc3QNCiAgICBmdW4gcmVhZHNNdWx0aXBsZVdlZWtzQW5kU2tpcHNSb3dzV2l0aG91dFRpbWluZygpIHsNCiAgICAgICAgdmFsIHRleHQgPSBsaXN0T2YoDQogICAgICAgICAgICAi6K++6KGo5piO57uGIiwNCiAgICAgICAgICAgICLor77nqIvlkI3np7BcdOaYn+acn1x06IqC5qyhXHTlkajmrKFcdOaVmeW4iFx05pWZ5a6kIiwNCiAgICAgICAgICAgICLnlLXlrZDmioDmnK9cdOaYn+acn+WFrVx056ysM+KAkzToioJcdOesrDEtOeWRqCjljZUp44CBMTLlkahcdOW8oOiAgeW4iFx0QTIwNCIsDQogICAgICAgICAgICAi5a6e6aqMXHTlkajkuoxcdOesrDHoioJcdFx05p2O6ICB5biIXHTlrp7pqozlrqQiLA0KICAgICAgICAgICAgIueUteWtkOaKgOacr1x05pif5pyf5YWtXHTnrKwz4oCTNOiKglx056ysMS055ZGoKOWNlSnjgIExMuWRqFx05byg6ICB5biIXHRBMjA0IiwNCiAgICAgICAgKS5qb2luVG9TdHJpbmcoIlxyXG4iKQ0KICAgICAgICB2YWwgcHJldmlldyA9IFVuaXZlcnNhbENvdXJzZUltcG9ydC5mcm9tUGFzdGVkVGFibGUodGV4dCkNCiAgICAgICAgdmFsIGNvdXJzZSA9IHByZXZpZXcuY291cnNlcy5zaW5nbGUoKQ0KICAgICAgICBhc3NlcnRFcXVhbHMoMSwgcHJldmlldy5za2lwcGVkUm93cykNCiAgICAgICAgYXNzZXJ0RXF1YWxzKDYsIGNvdXJzZS5kYXkpDQogICAgICAgIGFzc2VydEVxdWFscygzLCBjb3Vyc2Uuc3RhcnRTZWN0aW9uKQ0KICAgICAgICBhc3NlcnRFcXVhbHMoNCwgY291cnNlLmVuZFNlY3Rpb24pDQogICAgICAgIGFzc2VydEVxdWFscyhsaXN0T2YoMSwgMywgNSwgNywgOSwgMTIpLCBjb3Vyc2Uud2Vla3MpDQogICAgICAgIGFzc2VydEVxdWFscygiQTIwNCIsIGNvdXJzZS5wb3NpdGlvbikNCiAgICB9DQoNCiAgICBAVGVzdA0KICAgIGZ1biBjb2xsZWN0c0FsbFdlZWtTZWdtZW50c0luT25lQ2VsbCgpIHsNCiAgICAgICAgLy8g5q2j5pa5572R5qC86K++6KGo5Y2V5YWD5qC85bi46KeB5YaZ5rOV77ya5aSa5q615ZGo5qyh5YWx5Lqr5LiA5Liq44CM5ZGo44CN5a2X5oiW5ZCE5bim44CM5ZGo44CN5a2XDQogICAgICAgIHZhbCBwcmV2aWV3ID0gVW5pdmVyc2FsQ291cnNlSW1wb3J0LmZyb21QYXN0ZWRUYWJsZSgNCiAgICAgICAgICAgIGxpc3RPZigNCiAgICAgICAgICAgICAgICAi6K++56iL5ZCN56ewXHTmmJ/mnJ9cdOiKguasoVx05ZGo5qyhXHTmlZnluIhcdOaVmeWupCIsDQogICAgICAgICAgICAgICAgIuS9k+iCslx05ZGo5LiAXHTnrKwxLTLoioJcdDEtM+WRqCw1LTnlkagsMTEtMTflkahcdOmyjeiAgeW4iFx06aOO6Zuo5pON5Zy6IiwNCiAgICAgICAgICAgICkuam9pblRvU3RyaW5nKCJcclxuIikNCiAgICAgICAgKQ0KICAgICAgICB2YWwgY291cnNlID0gcHJldmlldy5jb3Vyc2VzLnNpbmdsZSgpDQogICAgICAgIGFzc2VydEVxdWFscygNCiAgICAgICAgICAgIGxpc3RPZigxLCAyLCAzLCA1LCA2LCA3LCA4LCA5LCAxMSwgMTIsIDEzLCAxNCwgMTUsIDE2LCAxNyksDQogICAgICAgICAgICBjb3Vyc2Uud2Vla3MsDQogICAgICAgICkNCiAgICB9DQoNCiAgICBAVGVzdA0KICAgIGZ1biBzcGxpdHNTdGlja3laZlNvZnRDZWxsSW50b05hbWVUZWFjaGVyUm9vbSgpIHsNCiAgICAgICAgLy8g6LWwIGZyb21XZWLvvIjnnJ/lrp7mipPlj5bot6/lvoTvvInvvIzpqozor4Hnu5/kuIDlh7rlj6PmuIXmtJcNCiAgICAgICAgdmFsIHByZXZpZXcgPSBVbml2ZXJzYWxDb3Vyc2VJbXBvcnQuZnJvbVdlYigNCiAgICAgICAgICAgICIiIltbWyLor77nqIvlkI3np7AiLCLmmJ/mnJ8iLCLoioLmrKEiLCLlkajmrKEiLCLmlZnluIgiLCLmlZnlrqQiXSwNCiAgICAgICAgICAgICAgICBbIuS9k+iCsiws5rWZ5aSn5Z+O5biC5a2m6Zmi6aOO6Zuo5pON5Zy657uD5Yqf5oi/6bKN54SV56WlICgyMDI2LTIwMjctMSktMTIxMDA5LUMyMjE2Mi0x55S15L+hMjYwM+iAg+afpSIsIuWRqOS4gCIsIuesrDEtMuiKgiIsIjEtMTblkagiLCIiLCIiXV1dIiIiDQogICAgICAgICkNCiAgICAgICAgdmFsIGNvdXJzZSA9IHByZXZpZXcuY291cnNlcy5zaW5nbGUoKQ0KICAgICAgICBhc3NlcnRFcXVhbHMoIuS9k+iCsiIsIGNvdXJzZS5uYW1lKQ0KICAgICAgICBhc3NlcnRFcXVhbHMoIumyjeeEleelpSIsIGNvdXJzZS50ZWFjaGVyKQ0KICAgICAgICBhc3NlcnRUcnVlKGNvdXJzZS5wb3NpdGlvbi5jb250YWlucygi6aOO6Zuo5pON5Zy6IikpDQogICAgfQ0KDQogICAgQFRlc3QNCiAgICBmdW4ga2VlcHNGdWxsVGVhY2hlck5hbWVTdGFydGluZ1dpdGhaaG91KCkgew0KICAgICAgICB2YWwgcHJldmlldyA9IFVuaXZlcnNhbENvdXJzZUltcG9ydC5mcm9tV2ViKA0KICAgICAgICAgICAgIiIiW1tbIuivvueoi+WQjeensCIsIuaYn+acnyIsIuiKguasoSIsIuWRqOasoSIsIuaVmeW4iCIsIuaVmeWupCJdLA0KICAgICAgICAgICAgICAgIFsi6K665paH5YaZ5L2cLCzmtZnlpKfln47luILlrabpmaLmlofkuIkzMDHlkajnpLzljZcgKDIwMjYtMjAyNy0xKS0wMDAxLUMxIiwi5ZGo5LiAIiwi56ysMS0y6IqCIiwiMS0xNuWRqCIsIiIsIiJdXV0iIiINCiAgICAgICAgKQ0KICAgICAgICB2YWwgY291cnNlID0gcHJldmlldy5jb3Vyc2VzLnNpbmdsZSgpDQogICAgICAgIGFzc2VydEVxdWFscygi5ZGo56S85Y2XIiwgY291cnNlLnRlYWNoZXIpDQogICAgfQ0KDQogICAgQFRlc3QNCiAgICBmdW4gaW1wb3J0c09ubHlDb3Vyc2VEZXRhaWxzRnJvbVdlYlRhYmxlcygpIHsNCiAgICAgICAgdmFsIHByZXZpZXcgPSBVbml2ZXJzYWxDb3Vyc2VJbXBvcnQuZnJvbVdlYigNCiAgICAgICAgICAgICIiIltbWyLor77nqIvlkI3np7AiLCLmiJDnu6kiXSxbIuaVsOWtpiIsIjkxIl1dLA0KICAgICAgICAgICAgICAgIFtbIuaVmeWupCIsIuS4iuivvuWRqOasoSIsIuivvueoiyIsIuS4iuivvuiKguasoSIsIuWRqOWHoCJdLA0KICAgICAgICAgICAgICAgIFsiQjMwMiIsIjItOOWPjCIsIuWkp+WtpueJqeeQhiIsIjUtNiIsIuS6jCJdLA0KICAgICAgICAgICAgICAgIFsiQjMwMiIsIjItOCIsIuivvueoi+acquaOkiIsIjgtMiIsIuS6jCJdXV0iIiINCiAgICAgICAgKQ0KICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKDIsIDQsIDYsIDgpLCBwcmV2aWV3LmNvdXJzZXMuc2luZ2xlKCkud2Vla3MpDQogICAgICAgIGFzc2VydEVxdWFscygxLCBwcmV2aWV3LnNraXBwZWRSb3dzKQ0KICAgICAgICBhc3NlcnRUcnVlKFVuaXZlcnNhbENvdXJzZUltcG9ydC5mcm9tV2ViKCJudWxsIikuY291cnNlcy5pc0VtcHR5KCkpDQogICAgICAgIGFzc2VydFRydWUoVW5pdmVyc2FsQ291cnNlSW1wb3J0LmZyb21XZWIoIiIiW1tbIueUqOaIt+WQjSIsIuWvhueggSJdXV0iIiIpLmNvdXJzZXMuaXNFbXB0eSgpKQ0KICAgIH0NCg0KICAgIEBUZXN0DQogICAgZnVuIGltcG9ydHNTdGFuZGFyZFdlZWtseUdyaWRUaW1ldGFibGVGcm9tV2ViKCkgew0KICAgICAgICB2YWwgZ3JpZEpzb24gPSAiIiJbWw0KICAgICAgICAgICAgWyLoioLmrKEiLCLmmJ/mnJ/kuIAiLCLmmJ/mnJ/kuowiLCLmmJ/mnJ/kuIkiLCLmmJ/mnJ/lm5siLCLmmJ/mnJ/kupQiLCLmmJ/mnJ/lha0iLCLmmJ/mnJ/ml6UiXSwNCiAgICAgICAgICAgIFsi56ysMS0y6IqCIiwi5Lit5Yy75Z+656GA55CG6K66XG4xLTE25ZGoKOWNlSlcbueOi+aVmeaOiFxu5piO5b635qW8MzAxIiwiIiwi6auY562J5pWw5a2mXG4oMS0y6IqCKSAyLTEy5ZGo5Y+MXG7mnY7ogIHluIhcbuaVmUIyMDIiLCIiLCIiLCIiLCIiXQ0KICAgICAgICBdXSIiIg0KICAgICAgICB2YWwgcHJldmlldyA9IFVuaXZlcnNhbENvdXJzZUltcG9ydC5mcm9tV2ViKGdyaWRKc29uKQ0KICAgICAgICBhc3NlcnRFcXVhbHMoMiwgcHJldmlldy5jb3Vyc2VzLnNpemUpDQogICAgICAgIHZhbCBmaXJzdCA9IHByZXZpZXcuY291cnNlc1swXQ0KICAgICAgICBhc3NlcnRFcXVhbHMoIuS4reWMu+WfuuehgOeQhuiuuiIsIGZpcnN0Lm5hbWUpDQogICAgICAgIGFzc2VydEVxdWFscygxLCBmaXJzdC5kYXkpDQogICAgICAgIGFzc2VydEVxdWFscygxLCBmaXJzdC5zdGFydFNlY3Rpb24pDQogICAgICAgIGFzc2VydEVxdWFscygyLCBmaXJzdC5lbmRTZWN0aW9uKQ0KICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKDEsIDMsIDUsIDcsIDksIDExLCAxMywgMTUpLCBmaXJzdC53ZWVrcykNCiAgICAgICAgYXNzZXJ0RXF1YWxzKCLmmI7lvrfmpbwzMDEiLCBmaXJzdC5wb3NpdGlvbikNCiAgICAgICAgdmFsIHNlY29uZCA9IHByZXZpZXcuY291cnNlc1sxXQ0KICAgICAgICBhc3NlcnRFcXVhbHMoIumrmOetieaVsOWtpiIsIHNlY29uZC5uYW1lKQ0KICAgICAgICBhc3NlcnRFcXVhbHMoMywgc2Vjb25kLmRheSkNCiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZigyLCA0LCA2LCA4LCAxMCwgMTIpLCBzZWNvbmQud2Vla3MpDQogICAgfQ0KDQogICAgQFRlc3QNCiAgICBmdW4gaW1wb3J0c0RvdWJhb0FpSnNvbldpdGhNYXJrZG93bkZlbmNlc0FuZFByb3NlKCkgew0KICAgICAgICB2YWwgZG91YmFvUmVwbHkgPSAiIiINCiAgICAgICAgICAgIOWlveeahO+8jOW3suS4uuS9oOaVtOeQhuWlveacrOWtpuacn+ivvuihqO+8mg0KICAgICAgICAgICAgYGBganNvbg0KICAgICAgICAgICAgWw0KICAgICAgICAgICAgICB7DQogICAgICAgICAgICAgICAgIm5hbWUiOiAi5Lit6I2v5a2mIiwNCiAgICAgICAgICAgICAgICAiZGF5IjogMiwNCiAgICAgICAgICAgICAgICAic3RhcnRTZWN0aW9uIjogMywNCiAgICAgICAgICAgICAgICAiZW5kU2VjdGlvbiI6IDQsDQogICAgICAgICAgICAgICAgIndlZWtzIjogWzEsIDIsIDMsIDQsIDUsIDZdLA0KICAgICAgICAgICAgICAgICJ0ZWFjaGVyIjogIumZiOiAgeW4iCIsDQogICAgICAgICAgICAgICAgInBvc2l0aW9uIjogIuWykOm7hOalvDIwNSINCiAgICAgICAgICAgICAgfSwNCiAgICAgICAgICAgICAgew0KICAgICAgICAgICAgICAgICJuYW1lIjogIuaWueWJguWtpiIsDQogICAgICAgICAgICAgICAgImRheSI6ICLlkajkupQiLA0KICAgICAgICAgICAgICAgICJzZWN0aW9ucyI6ICI1LTYiLA0KICAgICAgICAgICAgICAgICJ3ZWVrcyI6ICIxLTjlkago5Y+MKSIsDQogICAgICAgICAgICAgICAgInRlYWNoZXIiOiAi5ZGo6ICB5biIIiwNCiAgICAgICAgICAgICAgICAicG9zaXRpb24iOiAi5bKQ6buE5qW8MzAxIg0KICAgICAgICAgICAgICB9DQogICAgICAgICAgICBdDQogICAgICAgICAgICBgYGANCiAgICAgICAgICAgIOebtOaOpeeymOi0tOWbnuivvuihqCBBcHAg5bCx5Y+v5Lul5a+85YWl5ZWm77yBDQogICAgICAgICIiIi50cmltSW5kZW50KCkNCiAgICAgICAgdmFsIHByZXZpZXcgPSBVbml2ZXJzYWxDb3Vyc2VJbXBvcnQuZnJvbVBhc3RlZFRhYmxlKGRvdWJhb1JlcGx5KQ0KICAgICAgICBhc3NlcnRFcXVhbHMoMiwgcHJldmlldy5jb3Vyc2VzLnNpemUpDQogICAgICAgIGFzc2VydEVxdWFscygi5Lit6I2v5a2mIiwgcHJldmlldy5jb3Vyc2VzWzBdLm5hbWUpDQogICAgICAgIGFzc2VydEVxdWFscygyLCBwcmV2aWV3LmNvdXJzZXNbMF0uZGF5KQ0KICAgICAgICBhc3NlcnRFcXVhbHMoIuaWueWJguWtpiIsIHByZXZpZXcuY291cnNlc1sxXS5uYW1lKQ0KICAgICAgICBhc3NlcnRFcXVhbHMoNSwgcHJldmlldy5jb3Vyc2VzWzFdLmRheSkNCiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZigyLCA0LCA2LCA4KSwgcHJldmlldy5jb3Vyc2VzWzFdLndlZWtzKQ0KICAgIH0NCg0KICAgIEBUZXN0DQogICAgZnVuIGltcG9ydHNDb21iaW5lZFRpbWVDb2x1bW5BbmRDb21wYWN0U2VjdGlvbkNvZGVzKCkgew0KICAgICAgICB2YWwgdGFibGVKc29uID0gIiIiW1sNCiAgICAgICAgICAgIFsi6K++56iL5ZCN56ewIiwi5Lu76K++5pWZ5biIIiwi5LiK6K++5pe26Ze0Iiwi5LiK6K++5Zyw54K5Il0sDQogICAgICAgICAgICBbIuaVsOaNrue7k+aehCIsIuadjuaYjiIsIuaYn+acn+S4gCDnrKwxLTLoioIoMS0xNuWRqClcbuWRqOS4iSAwMzA0IDItMTLlkago5Y+MKSIsIuWunumqjOalvDMwMiJdLA0KICAgICAgICAgICAgWyLlpKflraboi7Hor60iLCJXYW5nIiwiRnJpZGF5IOS4iuWNiDEtMuiKgiAxLTjlkago5Y2VKSIsIuWkluivrealvDEwMSJdDQogICAgICAgIF1dIiIiDQogICAgICAgIHZhbCBwcmV2aWV3ID0gVW5pdmVyc2FsQ291cnNlSW1wb3J0LmZyb21XZWIodGFibGVKc29uKQ0KICAgICAgICBhc3NlcnRFcXVhbHMoMywgcHJldmlldy5jb3Vyc2VzLnNpemUpDQogICAgICAgIHZhbCBmaXJzdCA9IHByZXZpZXcuY291cnNlc1swXQ0KICAgICAgICBhc3NlcnRFcXVhbHMoIuaVsOaNrue7k+aehCIsIGZpcnN0Lm5hbWUpDQogICAgICAgIGFzc2VydEVxdWFscygxLCBmaXJzdC5kYXkpDQogICAgICAgIGFzc2VydEVxdWFscygxLCBmaXJzdC5zdGFydFNlY3Rpb24pDQogICAgICAgIGFzc2VydEVxdWFscygyLCBmaXJzdC5lbmRTZWN0aW9uKQ0KICAgICAgICBhc3NlcnRFcXVhbHMoKDEuLjE2KS50b0xpc3QoKSwgZmlyc3Qud2Vla3MpDQogICAgICAgIGFzc2VydEVxdWFscygi5a6e6aqM5qW8MzAyIiwgZmlyc3QucG9zaXRpb24pDQoNCiAgICAgICAgdmFsIHNlY29uZCA9IHByZXZpZXcuY291cnNlc1sxXQ0KICAgICAgICBhc3NlcnRFcXVhbHMoMywgc2Vjb25kLmRheSkNCiAgICAgICAgYXNzZXJ0RXF1YWxzKDMsIHNlY29uZC5zdGFydFNlY3Rpb24pDQogICAgICAgIGFzc2VydEVxdWFscyg0LCBzZWNvbmQuZW5kU2VjdGlvbikNCiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZigyLCA0LCA2LCA4LCAxMCwgMTIpLCBzZWNvbmQud2Vla3MpDQoNCiAgICAgICAgdmFsIHRoaXJkID0gcHJldmlldy5jb3Vyc2VzWzJdDQogICAgICAgIGFzc2VydEVxdWFscygi5aSn5a2m6Iux6K+tIiwgdGhpcmQubmFtZSkNCiAgICAgICAgYXNzZXJ0RXF1YWxzKDUsIHRoaXJkLmRheSkNCiAgICAgICAgYXNzZXJ0RXF1YWxzKDEsIHRoaXJkLnN0YXJ0U2VjdGlvbikNCiAgICAgICAgYXNzZXJ0RXF1YWxzKDIsIHRoaXJkLmVuZFNlY3Rpb24pDQogICAgICAgIGFzc2VydEVxdWFscyhsaXN0T2YoMSwgMywgNSwgNyksIHRoaXJkLndlZWtzKQ0KICAgIH0NCg0KICAgIEBUZXN0DQogICAgZnVuIGltcG9ydHNDb21wYWN0QW5kQ29tbWFTZWN0aW9uRm9ybWF0c0luRGV0YWlsVGFibGUoKSB7DQogICAgICAgIHZhbCB0ZXh0ID0gbGlzdE9mKA0KICAgICAgICAgICAgIuivvueoi+WQjVx05pif5pyfXHToioLmrKFcdOWRqOasoVx05Zyw54K5IiwNCiAgICAgICAgICAgICLnur/mgKfku6PmlbBcdE1vblx0MDUwNjA3XHQxLTjlkahcdOaVmUEtMTAxIiwNCiAgICAgICAgICAgICLkvZPogrJcdOWRqOWbm1x05LiL5Y2INeOAgTboioJcdDItMTDlj4xcdOaTjeWcuiIsDQogICAgICAgICAgICAi5qaC546H6K66XHTnpLzmi5zkuIlcdOesrOS4gOWkp+iKglx0MS0xNuWRqFx05pWZQi0yMDIiLA0KICAgICAgICApLmpvaW5Ub1N0cmluZygiXG4iKQ0KICAgICAgICB2YWwgcHJldmlldyA9IFVuaXZlcnNhbENvdXJzZUltcG9ydC5mcm9tUGFzdGVkVGFibGUodGV4dCkNCiAgICAgICAgYXNzZXJ0RXF1YWxzKDMsIHByZXZpZXcuY291cnNlcy5zaXplKQ0KICAgICAgICBhc3NlcnRFcXVhbHMoMSwgcHJldmlldy5jb3Vyc2VzWzBdLmRheSkNCiAgICAgICAgYXNzZXJ0RXF1YWxzKDUsIHByZXZpZXcuY291cnNlc1swXS5zdGFydFNlY3Rpb24pDQogICAgICAgIGFzc2VydEVxdWFscyg3LCBwcmV2aWV3LmNvdXJzZXNbMF0uZW5kU2VjdGlvbikNCiAgICAgICAgYXNzZXJ0RXF1YWxzKDQsIHByZXZpZXcuY291cnNlc1sxXS5kYXkpDQogICAgICAgIGFzc2VydEVxdWFscyg1LCBwcmV2aWV3LmNvdXJzZXNbMV0uc3RhcnRTZWN0aW9uKQ0KICAgICAgICBhc3NlcnRFcXVhbHMoNiwgcHJldmlldy5jb3Vyc2VzWzFdLmVuZFNlY3Rpb24pDQogICAgICAgIGFzc2VydEVxdWFscygzLCBwcmV2aWV3LmNvdXJzZXNbMl0uZGF5KQ0KICAgICAgICBhc3NlcnRFcXVhbHMoMSwgcHJldmlldy5jb3Vyc2VzWzJdLnN0YXJ0U2VjdGlvbikNCiAgICAgICAgYXNzZXJ0RXF1YWxzKDIsIHByZXZpZXcuY291cnNlc1syXS5lbmRTZWN0aW9uKQ0KICAgIH0NCg0KICAgIEBUZXN0DQogICAgZnVuIHdlYlNjcmlwdEhhbmRsZXNTcGxpdEhlYWRlclRhYmxlc0FuZEFyaWFHcmlkcygpIHsNCiAgICAgICAgdmFsIHNjcmlwdCA9IFVuaXZlcnNhbENvdXJzZUltcG9ydC53ZWJTY3JpcHQNCiAgICAgICAgYXNzZXJ0VHJ1ZSgiY3VyLnJvd3MuY29uY2F0KG5leHQucm93cykiIGluIHNjcmlwdCkNCiAgICAgICAgYXNzZXJ0VHJ1ZSgiIiJbcm9sZT0idGFibGUiXSxbcm9sZT0iZ3JpZCJdIiIiIGluIHNjcmlwdCkNCiAgICB9DQp9DQo=
+// 二次开发修改：浙大城市学院「城院课表」定制，详见项目根目录 NOTICE.md。
+// 基于 crh2007530/brave-timetable-universal（Apache-2.0，Copyright 2025 XingHeYuZhuan）。
+package com.xingheyuzhuan.shiguangschedule.ui.schoolselection.list
+
+import com.xingheyuzhuan.shiguangschedule.ui.campus.freeroom.PresetSchools
+import com.xingheyuzhuan.shiguangschedule.ui.campus.freeroom.extractOrigin
+import kotlin.test.Test
+import kotlin.test.assertEquals
+import kotlin.test.assertNotNull
+import kotlin.test.assertNull
+import kotlin.test.assertTrue
+
+class UniversalCourseImportTest {
+    @Test
+    fun preservesCustomSchoolUrlAndKnownPreset() {
+        val url = assertNotNull(SchoolImportUrl.parse(" HTTPS://portal.example.edu.cn:9443/Academic?mode=curr#list "))
+        val profile = url.asCampusProfile(PresetSchools.CTGU)
+        assertEquals("portal.example.edu.cn", profile.name)
+        assertEquals("https://portal.example.edu.cn:9443/Academic?mode=curr#list", profile.jwxtUrl)
+        assertTrue(profile.libraryUrl.isEmpty())
+        assertEquals("https://portal.example.edu.cn:9443", extractOrigin("https://portal.example.edu.cn:9443?mode=curr"))
+        assertEquals(
+            PresetSchools.CTGU,
+            assertNotNull(SchoolImportUrl.parse(PresetSchools.CTGU.jwxtUrl)).asCampusProfile(PresetSchools.JXUTCM),
+        )
+        assertNull(SchoolImportUrl.parse("https://user:password@portal.example.edu.cn"))
+        assertNull(SchoolImportUrl.parse("file:///storage/emulated/0/course.html"))
+    }
+
+    @Test
+    fun readsMultipleWeeksAndSkipsRowsWithoutTiming() {
+        val text = listOf(
+            "课表明细",
+            "课程名称\t星期\t节次\t周次\t教师\t教室",
+            "电子技术\t星期六\t第3–4节\t第1-9周(单)、12周\t张老师\tA204",
+            "实验\t周二\t第1节\t\t李老师\t实验室",
+            "电子技术\t星期六\t第3–4节\t第1-9周(单)、12周\t张老师\tA204",
+        ).joinToString("\r\n")
+        val preview = UniversalCourseImport.fromPastedTable(text)
+        val course = preview.courses.single()
+        assertEquals(1, preview.skippedRows)
+        assertEquals(6, course.day)
+        assertEquals(3, course.startSection)
+        assertEquals(4, course.endSection)
+        assertEquals(listOf(1, 3, 5, 7, 9, 12), course.weeks)
+        assertEquals("A204", course.position)
+    }
+
+    @Test
+    fun collectsAllWeekSegmentsInOneCell() {
+        // 正方网格课表单元格常见写法：多段周次共享一个「周」字或各带「周」字
+        val preview = UniversalCourseImport.fromPastedTable(
+            listOf(
+                "课程名称\t星期\t节次\t周次\t教师\t教室",
+                "体育\t周一\t第1-2节\t1-3周,5-9周,11-17周\t鲍老师\t风雨操场",
+            ).joinToString("\r\n")
+        )
+        val course = preview.courses.single()
+        assertEquals(
+            listOf(1, 2, 3, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 16, 17),
+            course.weeks,
+        )
+    }
+
+    @Test
+    fun splitsStickyZfSoftCellIntoNameTeacherRoom() {
+        // 走 fromWeb（真实抓取路径），验证统一出口清洗
+        val preview = UniversalCourseImport.fromWeb(
+            """[[["课程名称","星期","节次","周次","教师","教室"],
+                ["体育,,浙大城市学院风雨操场练功房鲍焕祥 (2026-2027-1)-121009-C22162-1电信2603考查","周一","第1-2节","1-16周","",""]]]"""
+        )
+        val course = preview.courses.single()
+        assertEquals("体育", course.name)
+        assertEquals("鲍焕祥", course.teacher)
+        assertTrue(course.position.contains("风雨操场"))
+    }
+
+    @Test
+    fun keepsFullTeacherNameStartingWithZhou() {
+        val preview = UniversalCourseImport.fromWeb(
+            """[[["课程名称","星期","节次","周次","教师","教室"],
+                ["论文写作,,浙大城市学院文三301周礼南 (2026-2027-1)-0001-C1","周一","第1-2节","1-16周","",""]]]"""
+        )
+        val course = preview.courses.single()
+        assertEquals("周礼南", course.teacher)
+    }
+
+    @Test
+    fun importsOnlyCourseDetailsFromWebTables() {
+        val preview = UniversalCourseImport.fromWeb(
+            """[[["课程名称","成绩"],["数学","91"]],
+                [["教室","上课周次","课程","上课节次","周几"],
+                ["B302","2-8双","大学物理","5-6","二"],
+                ["B302","2-8","课程未排","8-2","二"]]]"""
+        )
+        assertEquals(listOf(2, 4, 6, 8), preview.courses.single().weeks)
+        assertEquals(1, preview.skippedRows)
+        assertTrue(UniversalCourseImport.fromWeb("null").courses.isEmpty())
+        assertTrue(UniversalCourseImport.fromWeb("""[[["用户名","密码"]]]""").courses.isEmpty())
+    }
+
+    @Test
+    fun importsStandardWeeklyGridTimetableFromWeb() {
+        val gridJson = """[[
+            ["节次","星期一","星期二","星期三","星期四","星期五","星期六","星期日"],
+            ["第1-2节","中医基础理论\n1-16周(单)\n王教授\n明德楼301","","高等数学\n(1-2节) 2-12周双\n李老师\n教B202","","","",""]
+        ]]"""
+        val preview = UniversalCourseImport.fromWeb(gridJson)
+        assertEquals(2, preview.courses.size)
+        val first = preview.courses[0]
+        assertEquals("中医基础理论", first.name)
+        assertEquals(1, first.day)
+        assertEquals(1, first.startSection)
+        assertEquals(2, first.endSection)
+        assertEquals(listOf(1, 3, 5, 7, 9, 11, 13, 15), first.weeks)
+        assertEquals("明德楼301", first.position)
+        val second = preview.courses[1]
+        assertEquals("高等数学", second.name)
+        assertEquals(3, second.day)
+        assertEquals(listOf(2, 4, 6, 8, 10, 12), second.weeks)
+    }
+
+    @Test
+    fun importsDoubaoAiJsonWithMarkdownFencesAndProse() {
+        val doubaoReply = """
+            好的，已为你整理好本学期课表：
+            ```json
+            [
+              {
+                "name": "中药学",
+                "day": 2,
+                "startSection": 3,
+                "endSection": 4,
+                "weeks": [1, 2, 3, 4, 5, 6],
+                "teacher": "陈老师",
+                "position": "岐黄楼205"
+              },
+              {
+                "name": "方剂学",
+                "day": "周五",
+                "sections": "5-6",
+                "weeks": "1-8周(双)",
+                "teacher": "周老师",
+                "position": "岐黄楼301"
+              }
+            ]
+            ```
+            直接粘贴回课表 App 就可以导入啦！
+        """.trimIndent()
+        val preview = UniversalCourseImport.fromPastedTable(doubaoReply)
+        assertEquals(2, preview.courses.size)
+        assertEquals("中药学", preview.courses[0].name)
+        assertEquals(2, preview.courses[0].day)
+        assertEquals("方剂学", preview.courses[1].name)
+        assertEquals(5, preview.courses[1].day)
+        assertEquals(listOf(2, 4, 6, 8), preview.courses[1].weeks)
+    }
+
+    @Test
+    fun importsCombinedTimeColumnAndCompactSectionCodes() {
+        val tableJson = """[[
+            ["课程名称","任课教师","上课时间","上课地点"],
+            ["数据结构","李明","星期一 第1-2节(1-16周)\n周三 0304 2-12周(双)","实验楼302"],
+            ["大学英语","Wang","Friday 上午1-2节 1-8周(单)","外语楼101"]
+        ]]"""
+        val preview = UniversalCourseImport.fromWeb(tableJson)
+        assertEquals(3, preview.courses.size)
+        val first = preview.courses[0]
+        assertEquals("数据结构", first.name)
+        assertEquals(1, first.day)
+        assertEquals(1, first.startSection)
+        assertEquals(2, first.endSection)
+        assertEquals((1..16).toList(), first.weeks)
+        assertEquals("实验楼302", first.position)
+
+        val second = preview.courses[1]
+        assertEquals(3, second.day)
+        assertEquals(3, second.startSection)
+        assertEquals(4, second.endSection)
+        assertEquals(listOf(2, 4, 6, 8, 10, 12), second.weeks)
+
+        val third = preview.courses[2]
+        assertEquals("大学英语", third.name)
+        assertEquals(5, third.day)
+        assertEquals(1, third.startSection)
+        assertEquals(2, third.endSection)
+        assertEquals(listOf(1, 3, 5, 7), third.weeks)
+    }
+
+    @Test
+    fun importsCompactAndCommaSectionFormatsInDetailTable() {
+        val text = listOf(
+            "课程名\t星期\t节次\t周次\t地点",
+            "线性代数\tMon\t050607\t1-8周\t教A-101",
+            "体育\t周四\t下午5、6节\t2-10双\t操场",
+            "概率论\t礼拜三\t第一大节\t1-16周\t教B-202",
+        ).joinToString("\n")
+        val preview = UniversalCourseImport.fromPastedTable(text)
+        assertEquals(3, preview.courses.size)
+        assertEquals(1, preview.courses[0].day)
+        assertEquals(5, preview.courses[0].startSection)
+        assertEquals(7, preview.courses[0].endSection)
+        assertEquals(4, preview.courses[1].day)
+        assertEquals(5, preview.courses[1].startSection)
+        assertEquals(6, preview.courses[1].endSection)
+        assertEquals(3, preview.courses[2].day)
+        assertEquals(1, preview.courses[2].startSection)
+        assertEquals(2, preview.courses[2].endSection)
+    }
+
+    @Test
+    fun webScriptHandlesSplitHeaderTablesAndAriaGrids() {
+        val script = UniversalCourseImport.webScript
+        assertTrue("cur.rows.concat(next.rows)" in script)
+        assertTrue("""[role="table"],[role="grid"]""" in script)
+    }
+}

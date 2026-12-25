@@ -1,1 +1,73 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlDQoNCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuSW50ZW50DQppbXBvcnQgYW5kcm9pZC5uZXQuVXJpDQppbXBvcnQgYW5kcm9pZC5vcy5CdWlsZA0KaW1wb3J0IGFuZHJvaWQub3MuQnVuZGxlDQppbXBvcnQgYW5kcm9pZC5wcm92aWRlci5PcGVuYWJsZUNvbHVtbnMNCmltcG9ydCBhbmRyb2lkeC5hY3Rpdml0eS5jb21wb3NlLnNldENvbnRlbnQNCmltcG9ydCBhbmRyb2lkeC5hY3Rpdml0eS5lbmFibGVFZGdlVG9FZGdlDQppbXBvcnQgYW5kcm9pZHguYXBwY29tcGF0LmFwcC5BcHBDb21wYXRBY3Rpdml0eQ0KaW1wb3J0IGFuZHJvaWR4LmNvcmUuY29udGVudC5JbnRlbnRDb21wYXQNCmltcG9ydCBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnRvb2wuRXh0ZXJuYWxGaWxlTWFuYWdlcg0KDQpjbGFzcyBNYWluQWN0aXZpdHkgOiBBcHBDb21wYXRBY3Rpdml0eSgpIHsNCg0KICAgIG92ZXJyaWRlIGZ1biBvbkNyZWF0ZShzYXZlZEluc3RhbmNlU3RhdGU6IEJ1bmRsZT8pIHsNCiAgICAgICAgZW5hYmxlRWRnZVRvRWRnZSgpDQogICAgICAgIGlmIChCdWlsZC5WRVJTSU9OLlNES19JTlQgPj0gQnVpbGQuVkVSU0lPTl9DT0RFUy5RKSB7DQogICAgICAgICAgICB3aW5kb3cuaXNOYXZpZ2F0aW9uQmFyQ29udHJhc3RFbmZvcmNlZCA9IGZhbHNlDQogICAgICAgIH0NCiAgICAgICAgc3VwZXIub25DcmVhdGUoc2F2ZWRJbnN0YW5jZVN0YXRlKQ0KDQogICAgICAgIGhhbmRsZUludGVudChpbnRlbnQpDQoNCiAgICAgICAgc2V0Q29udGVudCB7DQogICAgICAgICAgICBBcHAoKQ0KICAgICAgICB9DQogICAgfQ0KDQogICAgb3ZlcnJpZGUgZnVuIG9uTmV3SW50ZW50KGludGVudDogSW50ZW50KSB7DQogICAgICAgIHN1cGVyLm9uTmV3SW50ZW50KGludGVudCkNCiAgICAgICAgc2V0SW50ZW50KGludGVudCkNCiAgICAgICAgaGFuZGxlSW50ZW50KGludGVudCkNCiAgICB9DQoNCiAgICBwcml2YXRlIGZ1biBoYW5kbGVJbnRlbnQoaW50ZW50OiBJbnRlbnQ/KSB7DQogICAgICAgIGlmIChpbnRlbnQgPT0gbnVsbCkgcmV0dXJuDQogICAgICAgIHZhbCBhY3Rpb24gPSBpbnRlbnQuYWN0aW9uDQogICAgICAgIHZhbCB1cmk6IFVyaT8gPSB3aGVuIChhY3Rpb24pIHsNCiAgICAgICAgICAgIEludGVudC5BQ1RJT05fVklFVyAtPiBpbnRlbnQuZGF0YQ0KICAgICAgICAgICAgSW50ZW50LkFDVElPTl9TRU5EIC0+IEludGVudENvbXBhdC5nZXRQYXJjZWxhYmxlRXh0cmEoaW50ZW50LCBJbnRlbnQuRVhUUkFfU1RSRUFNLCBVcmk6OmNsYXNzLmphdmEpDQogICAgICAgICAgICBlbHNlIC0+IG51bGwNCiAgICAgICAgfQ0KDQogICAgICAgIGlmICh1cmkgIT0gbnVsbCkgew0KICAgICAgICAgICAgdHJ5IHsNCiAgICAgICAgICAgICAgICBjb250ZW50UmVzb2x2ZXIub3BlbklucHV0U3RyZWFtKHVyaSk/LnVzZSB7IGlucHV0U3RyZWFtIC0+DQogICAgICAgICAgICAgICAgICAgIHZhbCBieXRlcyA9IGlucHV0U3RyZWFtLnJlYWRCeXRlcygpDQogICAgICAgICAgICAgICAgICAgIHZhbCBmaWxlTmFtZSA9IGdldEZpbGVOYW1lKHVyaSkgPzogImltcG9ydC5qc29uIg0KICAgICAgICAgICAgICAgICAgICBFeHRlcm5hbEZpbGVNYW5hZ2VyLm9uRmlsZVJlY2VpdmVkKGZpbGVOYW1lLCBieXRlcykNCiAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICB9IGNhdGNoIChlOiBFeGNlcHRpb24pIHsNCiAgICAgICAgICAgICAgICBlLnByaW50U3RhY2tUcmFjZSgpDQogICAgICAgICAgICB9DQogICAgICAgIH0NCiAgICB9DQoNCiAgICBwcml2YXRlIGZ1biBnZXRGaWxlTmFtZSh1cmk6IFVyaSk6IFN0cmluZz8gew0KICAgICAgICB2YXIgbmFtZTogU3RyaW5nPyA9IG51bGwNCiAgICAgICAgaWYgKHVyaS5zY2hlbWUgPT0gImNvbnRlbnQiKSB7DQogICAgICAgICAgICBjb250ZW50UmVzb2x2ZXIucXVlcnkodXJpLCBudWxsLCBudWxsLCBudWxsLCBudWxsKT8udXNlIHsgY3Vyc29yIC0+DQogICAgICAgICAgICAgICAgdmFsIG5hbWVJbmRleCA9IGN1cnNvci5nZXRDb2x1bW5JbmRleChPcGVuYWJsZUNvbHVtbnMuRElTUExBWV9OQU1FKQ0KICAgICAgICAgICAgICAgIGlmIChuYW1lSW5kZXggIT0gLTEgJiYgY3Vyc29yLm1vdmVUb0ZpcnN0KCkpIHsNCiAgICAgICAgICAgICAgICAgICAgbmFtZSA9IGN1cnNvci5nZXRTdHJpbmcobmFtZUluZGV4KQ0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KICAgICAgICBpZiAobmFtZSA9PSBudWxsKSB7DQogICAgICAgICAgICBuYW1lID0gdXJpLnBhdGg/LnN1YnN0cmluZ0FmdGVyTGFzdCgnLycpDQogICAgICAgIH0NCiAgICAgICAgcmV0dXJuIG5hbWUNCiAgICB9DQp9
+package com.xingheyuzhuan.shiguangschedule
+
+import android.content.Intent
+import android.net.Uri
+import android.os.Build
+import android.os.Bundle
+import android.provider.OpenableColumns
+import androidx.activity.compose.setContent
+import androidx.activity.enableEdgeToEdge
+import androidx.appcompat.app.AppCompatActivity
+import androidx.core.content.IntentCompat
+import com.xingheyuzhuan.shiguangschedule.tool.ExternalFileManager
+
+class MainActivity : AppCompatActivity() {
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        enableEdgeToEdge()
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
+            window.isNavigationBarContrastEnforced = false
+        }
+        super.onCreate(savedInstanceState)
+
+        handleIntent(intent)
+
+        setContent {
+            App()
+        }
+    }
+
+    override fun onNewIntent(intent: Intent) {
+        super.onNewIntent(intent)
+        setIntent(intent)
+        handleIntent(intent)
+    }
+
+    private fun handleIntent(intent: Intent?) {
+        if (intent == null) return
+        val action = intent.action
+        val uri: Uri? = when (action) {
+            Intent.ACTION_VIEW -> intent.data
+            Intent.ACTION_SEND -> IntentCompat.getParcelableExtra(intent, Intent.EXTRA_STREAM, Uri::class.java)
+            else -> null
+        }
+
+        if (uri != null) {
+            try {
+                contentResolver.openInputStream(uri)?.use { inputStream ->
+                    val bytes = inputStream.readBytes()
+                    val fileName = getFileName(uri) ?: "import.json"
+                    ExternalFileManager.onFileReceived(fileName, bytes)
+                }
+            } catch (e: Exception) {
+                e.printStackTrace()
+            }
+        }
+    }
+
+    private fun getFileName(uri: Uri): String? {
+        var name: String? = null
+        if (uri.scheme == "content") {
+            contentResolver.query(uri, null, null, null, null)?.use { cursor ->
+                val nameIndex = cursor.getColumnIndex(OpenableColumns.DISPLAY_NAME)
+                if (nameIndex != -1 && cursor.moveToFirst()) {
+                    name = cursor.getString(nameIndex)
+                }
+            }
+        }
+        if (name == null) {
+            name = uri.path?.substringAfterLast('/')
+        }
+        return name
+    }
+}

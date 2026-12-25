@@ -1,1 +1,24 @@
-Ly8gVG9wLWxldmVsIGJ1aWxkIGZpbGUgd2hlcmUgeW91IGNhbiBhZGQgY29uZmlndXJhdGlvbiBvcHRpb25zIGNvbW1vbiB0byBhbGwgc3ViLXByb2plY3RzL21vZHVsZXMuDQpwbHVnaW5zIHsNCiAgICBhbGlhcyhsaWJzLnBsdWdpbnMuYW5kcm9pZC5hcHBsaWNhdGlvbikgYXBwbHkgZmFsc2UNCiAgICBhbGlhcyhsaWJzLnBsdWdpbnMuYW5kcm9pZC5tdWx0aXBsYXRmb3JtLmxpYnJhcnkpIGFwcGx5IGZhbHNlDQogICAgYWxpYXMobGlicy5wbHVnaW5zLmtvdGxpbi5tdWx0aXBsYXRmb3JtKSBhcHBseSBmYWxzZQ0KICAgIGFsaWFzKGxpYnMucGx1Z2lucy5rb3RsaW4uanZtKSBhcHBseSBmYWxzZQ0KICAgIGFsaWFzKGxpYnMucGx1Z2lucy5rb3RsaW4uY29tcG9zZSkgYXBwbHkgZmFsc2UNCiAgICBhbGlhcyhsaWJzLnBsdWdpbnMuY29tcG9zZS5tdWx0aXBsYXRmb3JtKSBhcHBseSBmYWxzZQ0KICAgIGFsaWFzKGxpYnMucGx1Z2lucy5rb3RsaW4uc2VyaWFsaXphdGlvbikgYXBwbHkgZmFsc2UNCiAgICBhbGlhcyhsaWJzLnBsdWdpbnMua3NwKSBhcHBseSBmYWxzZQ0KICAgIGFsaWFzKGxpYnMucGx1Z2lucy5rb2luLmNvbXBpbGVyKSBhcHBseSBmYWxzZQ0KICAgIGFsaWFzKGxpYnMucGx1Z2lucy5hbmRyb2lkeC5yb29tMykgYXBwbHkgZmFsc2UNCiAgICBhbGlhcyhsaWJzLnBsdWdpbnMuYWJvdXRMaWJyYXJpZXMpIGFwcGx5IGZhbHNlDQogICAgYWxpYXMobGlicy5wbHVnaW5zLndpcmUpIGFwcGx5IGZhbHNlDQp9DQoNCmFsbHByb2plY3RzIHsNCiAgICBjb25maWd1cmF0aW9ucy5hbGwgew0KICAgICAgICBleGNsdWRlKGdyb3VwID0gImlvLm9wZW5jZW5zdXMiLCBtb2R1bGUgPSAib3BlbmNlbnN1cy1hcGkiKQ0KICAgICAgICBleGNsdWRlKGdyb3VwID0gImlvLm9wZW5jZW5zdXMiLCBtb2R1bGUgPSAib3BlbmNlbnN1cy1wcm90byIpDQogICAgICAgIGV4Y2x1ZGUoZ3JvdXAgPSAiaW8ub3BlbnRlbGVtZXRyeSIsIG1vZHVsZSA9ICJvcGVudGVsZW1ldHJ5LWFwaSIpDQogICAgICAgIGV4Y2x1ZGUoZ3JvdXAgPSAiaW8ub3BlbnRlbGVtZXRyeSIsIG1vZHVsZSA9ICJvcGVudGVsZW1ldHJ5LWNvbnRleHQiKQ0KICAgIH0NCn0=
+// Top-level build file where you can add configuration options common to all sub-projects/modules.
+plugins {
+    alias(libs.plugins.android.application) apply false
+    alias(libs.plugins.android.multiplatform.library) apply false
+    alias(libs.plugins.kotlin.multiplatform) apply false
+    alias(libs.plugins.kotlin.jvm) apply false
+    alias(libs.plugins.kotlin.compose) apply false
+    alias(libs.plugins.compose.multiplatform) apply false
+    alias(libs.plugins.kotlin.serialization) apply false
+    alias(libs.plugins.ksp) apply false
+    alias(libs.plugins.koin.compiler) apply false
+    alias(libs.plugins.androidx.room3) apply false
+    alias(libs.plugins.aboutLibraries) apply false
+    alias(libs.plugins.wire) apply false
+}
+
+allprojects {
+    configurations.all {
+        exclude(group = "io.opencensus", module = "opencensus-api")
+        exclude(group = "io.opencensus", module = "opencensus-proto")
+        exclude(group = "io.opentelemetry", module = "opentelemetry-api")
+        exclude(group = "io.opentelemetry", module = "opentelemetry-context")
+    }
+}

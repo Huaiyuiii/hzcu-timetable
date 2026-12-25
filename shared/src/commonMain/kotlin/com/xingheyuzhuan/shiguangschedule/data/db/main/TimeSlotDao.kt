@@ -1,1 +1,76 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEuZGIubWFpbg0KDQppbXBvcnQgYW5kcm9pZHgucm9vbTMuRGFvDQppbXBvcnQgYW5kcm9pZHgucm9vbTMuRGVsZXRlDQppbXBvcnQgYW5kcm9pZHgucm9vbTMuSW5zZXJ0DQppbXBvcnQgYW5kcm9pZHgucm9vbTMuT25Db25mbGljdFN0cmF0ZWd5DQppbXBvcnQgYW5kcm9pZHgucm9vbTMuUXVlcnkNCmltcG9ydCBhbmRyb2lkeC5yb29tMy5VcGRhdGUNCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5GbG93DQoNCi8qKg0KICogUm9vbSDmlbDmja7orr/pl67lr7nosaEgKERBTynvvIznlKjkuo7mk43kvZzml7bpl7TmrrUgKFRpbWVTbG90KSDmlbDmja7ooajjgIINCiAqLw0KQERhbw0KaW50ZXJmYWNlIFRpbWVTbG90RGFvIHsNCg0KICAgIC8qKg0KICAgICAqIOiOt+WPluaJgOacieaXtumXtOaute+8iOeUqOS6juWFqOmHj+Wkh+S7ve+8iQ0KICAgICAqLw0KICAgIEBRdWVyeSgiU0VMRUNUICogRlJPTSB0aW1lX3Nsb3RzIikNCiAgICBzdXNwZW5kIGZ1biBnZXRBbGwoKTogTGlzdDxUaW1lU2xvdD4NCg0KICAgIC8qKg0KICAgICAqIOa4heepuuaJgOacieaXtumXtOauteaVsOaNru+8iOeUqOS6juWFqOmHj+aBouWkje+8iQ0KICAgICAqLw0KICAgIEBRdWVyeSgiREVMRVRFIEZST00gdGltZV9zbG90cyIpDQogICAgc3VzcGVuZCBmdW4gY2xlYXJBbGwoKQ0KDQogICAgLyoqDQogICAgICog6I635Y+W5oyH5a6a5L2c5oGv6KGoIChUaW1lVGFibGUpIOeahOaJgOacieaXtumXtOaute+8jOW5tuaMieiKguasoee8luWPt+WNh+W6j+aOkuWIl++8iOWTjeW6lOW8jyBGbG9377yJ44CCDQogICAgICovDQogICAgQFF1ZXJ5KCJTRUxFQ1QgKiBGUk9NIHRpbWVfc2xvdHMgV0hFUkUgdGltZVRhYmxlSWQgPSA6dGltZVRhYmxlSWQgT1JERVIgQlkgbnVtYmVyIEFTQyIpDQogICAgZnVuIGdldFRpbWVTbG90c0J5VGltZVRhYmxlSWQodGltZVRhYmxlSWQ6IFN0cmluZyk6IEZsb3c8TGlzdDxUaW1lU2xvdD4+DQoNCiAgICAvKioNCiAgICAgKiDkuIDmrKHmgKfvvIhzdXNwZW5k77yJ5p+l6K+i5oyH5a6a5L2c5oGv6KGo55qE5omA5pyJ5pe26Ze05q6177yM5oyJ6IqC5qyh57yW5Y+35Y2H5bqP5o6S5YiX44CCDQogICAgICovDQogICAgQFF1ZXJ5KCJTRUxFQ1QgKiBGUk9NIHRpbWVfc2xvdHMgV0hFUkUgdGltZVRhYmxlSWQgPSA6dGltZVRhYmxlSWQgT1JERVIgQlkgbnVtYmVyIEFTQyIpDQogICAgc3VzcGVuZCBmdW4gZ2V0VGltZVNsb3RzT25jZUJ5VGltZVRhYmxlSWQodGltZVRhYmxlSWQ6IFN0cmluZyk6IExpc3Q8VGltZVNsb3Q+DQoNCiAgICAvKioNCiAgICAgKiDmoLnmja7oioLmrKHnvJblj7flkozkvZzmga/ooaggSUQg6I635Y+W5Y2V5Liq5pe26Ze05q6144CCDQogICAgICovDQogICAgQFF1ZXJ5KCJTRUxFQ1QgKiBGUk9NIHRpbWVfc2xvdHMgV0hFUkUgbnVtYmVyID0gOm51bWJlciBBTkQgdGltZVRhYmxlSWQgPSA6dGltZVRhYmxlSWQgTElNSVQgMSIpDQogICAgc3VzcGVuZCBmdW4gZ2V0VGltZVNsb3QobnVtYmVyOiBJbnQsIHRpbWVUYWJsZUlkOiBTdHJpbmcpOiBUaW1lU2xvdD8NCg0KICAgIC8qKg0KICAgICAqIOaPkuWFpeS4gOS4quaIluWkmuS4quaXtumXtOauteOAguWmguaenOWPkeeUn+S4u+mUruWGsueqge+8jOWImeabv+aNouaXp+aVsOaNruOAgg0KICAgICAqLw0KICAgIEBJbnNlcnQob25Db25mbGljdCA9IE9uQ29uZmxpY3RTdHJhdGVneS5SRVBMQUNFKQ0KICAgIHN1c3BlbmQgZnVuIGluc2VydEFsbCh0aW1lU2xvdHM6IExpc3Q8VGltZVNsb3Q+KQ0KDQogICAgLyoqDQogICAgICog5pu05paw5LiA5Liq546w5pyJ5pe26Ze05q6144CCDQogICAgICovDQogICAgQFVwZGF0ZQ0KICAgIHN1c3BlbmQgZnVuIHVwZGF0ZSh0aW1lU2xvdDogVGltZVNsb3QpDQoNCiAgICAvKioNCiAgICAgKiDliKDpmaTkuIDkuKrml7bpl7TmrrXjgIINCiAgICAgKi8NCiAgICBARGVsZXRlDQogICAgc3VzcGVuZCBmdW4gZGVsZXRlKHRpbWVTbG90OiBUaW1lU2xvdCkNCg0KICAgIC8qKg0KICAgICAqIOagueaNruS9nOaBr+ihqCBJRCDliKDpmaTmiYDmnInml7bpl7TmrrXjgIINCiAgICAgKi8NCiAgICBAUXVlcnkoIkRFTEVURSBGUk9NIHRpbWVfc2xvdHMgV0hFUkUgdGltZVRhYmxlSWQgPSA6dGltZVRhYmxlSWQiKQ0KICAgIHN1c3BlbmQgZnVuIGRlbGV0ZUFsbFRpbWVTbG90c0J5VGltZVRhYmxlSWQodGltZVRhYmxlSWQ6IFN0cmluZykNCg0KICAgIC8qKg0KICAgICAqIOagueaNruS9nOaBr+ihqCBJRCDliKDpmaToioLmrKHnvJblj7flpKfkuo4gbWF4TnVtYmVyIOeahOaXtumXtOauteOAgg0KICAgICAqLw0KICAgIEBRdWVyeSgiREVMRVRFIEZST00gdGltZV9zbG90cyBXSEVSRSB0aW1lVGFibGVJZCA9IDp0aW1lVGFibGVJZCBBTkQgbnVtYmVyID4gOm1heE51bWJlciIpDQogICAgc3VzcGVuZCBmdW4gZGVsZXRlVGltZVNsb3RzR3JlYXRlclRoYW4odGltZVRhYmxlSWQ6IFN0cmluZywgbWF4TnVtYmVyOiBJbnQpDQp9
+package com.xingheyuzhuan.shiguangschedule.data.db.main
+
+import androidx.room3.Dao
+import androidx.room3.Delete
+import androidx.room3.Insert
+import androidx.room3.OnConflictStrategy
+import androidx.room3.Query
+import androidx.room3.Update
+import kotlinx.coroutines.flow.Flow
+
+/**
+ * Room 数据访问对象 (DAO)，用于操作时间段 (TimeSlot) 数据表。
+ */
+@Dao
+interface TimeSlotDao {
+
+    /**
+     * 获取所有时间段（用于全量备份）
+     */
+    @Query("SELECT * FROM time_slots")
+    suspend fun getAll(): List<TimeSlot>
+
+    /**
+     * 清空所有时间段数据（用于全量恢复）
+     */
+    @Query("DELETE FROM time_slots")
+    suspend fun clearAll()
+
+    /**
+     * 获取指定作息表 (TimeTable) 的所有时间段，并按节次编号升序排列（响应式 Flow）。
+     */
+    @Query("SELECT * FROM time_slots WHERE timeTableId = :timeTableId ORDER BY number ASC")
+    fun getTimeSlotsByTimeTableId(timeTableId: String): Flow<List<TimeSlot>>
+
+    /**
+     * 一次性（suspend）查询指定作息表的所有时间段，按节次编号升序排列。
+     */
+    @Query("SELECT * FROM time_slots WHERE timeTableId = :timeTableId ORDER BY number ASC")
+    suspend fun getTimeSlotsOnceByTimeTableId(timeTableId: String): List<TimeSlot>
+
+    /**
+     * 根据节次编号和作息表 ID 获取单个时间段。
+     */
+    @Query("SELECT * FROM time_slots WHERE number = :number AND timeTableId = :timeTableId LIMIT 1")
+    suspend fun getTimeSlot(number: Int, timeTableId: String): TimeSlot?
+
+    /**
+     * 插入一个或多个时间段。如果发生主键冲突，则替换旧数据。
+     */
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    suspend fun insertAll(timeSlots: List<TimeSlot>)
+
+    /**
+     * 更新一个现有时间段。
+     */
+    @Update
+    suspend fun update(timeSlot: TimeSlot)
+
+    /**
+     * 删除一个时间段。
+     */
+    @Delete
+    suspend fun delete(timeSlot: TimeSlot)
+
+    /**
+     * 根据作息表 ID 删除所有时间段。
+     */
+    @Query("DELETE FROM time_slots WHERE timeTableId = :timeTableId")
+    suspend fun deleteAllTimeSlotsByTimeTableId(timeTableId: String)
+
+    /**
+     * 根据作息表 ID 删除节次编号大于 maxNumber 的时间段。
+     */
+    @Query("DELETE FROM time_slots WHERE timeTableId = :timeTableId AND number > :maxNumber")
+    suspend fun deleteTimeSlotsGreaterThan(timeTableId: String, maxNumber: Int)
+}

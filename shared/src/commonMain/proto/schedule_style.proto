@@ -1,1 +1,104 @@
-Ly8gc3JjL21haW4vcHJvdG8vc2NoZWR1bGVfc3R5bGUucHJvdG8NCg0Kc3ludGF4ID0gInByb3RvMyI7DQoNCnBhY2thZ2UgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS5kYXRhLm1vZGVsOw0KDQpvcHRpb24gamF2YV9wYWNrYWdlID0gImNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUuZGF0YS5tb2RlbC5zY2hlZHVsZV9zdHlsZSI7DQpvcHRpb24gamF2YV9tdWx0aXBsZV9maWxlcyA9IHRydWU7DQoNCi8vIOminOiJsuWvue+8muWMheWQq+a1heiJsuWSjOa3seiJsuaooeW8j+S4i+eahCBBUkdCIOWAvA0KbWVzc2FnZSBEdWFsQ29sb3JQcm90byB7DQogIGludDY0IGxpZ2h0X2NvbG9yID0gMTsNCiAgaW50NjQgZGFya19jb2xvciA9IDI7DQp9DQoNCi8vIOWumuS5iei+ueahhuexu+Wei+eahOaemuS4vg0KZW51bSBCb3JkZXJUeXBlUHJvdG8gew0KICBCT1JERVJfVFlQRV9OT05FID0gMDsgICAvLyDml6DovrnmoYYNCiAgQk9SREVSX1RZUEVfU09MSUQgPSAxOyAgLy8g5a6e57q/DQogIEJPUkRFUl9UWVBFX0RBU0hFRCA9IDI7IC8vIOiZmue6vw0KfQ0KDQovLyDlrprkuYnor77ooajlsZXnpLrmqKHlvI/nmoTmnprkuL4NCmVudW0gU2NoZWR1bGVNb2RlUHJvdG8gew0KICBTRUNUSU9OX01PREUgPSAwOyAgICAvLyDkvKDnu5/oioLmrKHmqKHlvI8NCiAgVElNRV8yNEhfTU9ERSA9IDE7ICAgLy8gMjTlsI/ml7bnu53lr7nml7bpl7TovbTmqKHlvI8NCn0NCg0KLy8g5a6a5LmJ5bCP57uE5Lu25Li76aKY5rex5rWF5qih5byP5p6a5Li+DQplbnVtIFdpZGdldFRoZW1lTW9kZVByb3RvIHsNCiAgV0lER0VUX1RIRU1FX0ZPTExPV19TWVNURU0gPSAwOyAvLyDot5/pmo/ns7vnu58gKOm7mOiupCkNCiAgV0lER0VUX1RIRU1FX0xJR0hUID0gMTsgICAgICAgICAvLyDlvLrliLbmtYXoibLmqKHlvI8NCiAgV0lER0VUX1RIRU1FX0RBUksgPSAyOyAgICAgICAgICAvLyDlvLrliLbmt7HoibLmqKHlvI8NCn0NCg0KLy8g5bCP57uE5Lu254us56uL5aSW6KeC5qC35byP6YWN572uDQptZXNzYWdlIFdpZGdldFN0eWxlUHJvdG8gew0KICAvLyDni6znq4vlpJbop4LlsZ7mgKcNCiAgb3B0aW9uYWwgZmxvYXQgZm9udF9zY2FsZSA9IDE7ICAgICAgICAgLy8g5bCP57uE5Lu25a2X5L2T57yp5pS+5q+U5L6LICjlpoIgMS4wKQ0KICBvcHRpb25hbCBmbG9hdCBiYWNrZ3JvdW5kX2FscGhhID0gMjsgICAvLyDog4zmma/pgI/mmI7luqYgKDAuMCAtIDEuMCkNCg0KICAvLyDmmL7npLrmjqfliLblvIDlhbMNCiAgLy8g5rOo5oSP6K+t5LmJ77ya5pys5p2l5pi+56S655qE5bGe5oCn55SoIGhpZGVf77yI6buY6K6kIGZhbHNlIOS4jemakOiXj++8ie+8m+acrOadpeS4jeaYvuekuueahOeUqCBzaG93Xw0KICBvcHRpb25hbCBib29sIGhpZGVfdGVhY2hlciA9IDM7ICAgICAgICAvLyDmmK/lkKbpmpDol4/ogIHluIggKOm7mOiupCBmYWxzZe+8jOWNs+aYvuekuikNCiAgb3B0aW9uYWwgYm9vbCBoaWRlX2xvY2F0aW9uID0gNDsgICAgICAgLy8g5piv5ZCm6ZqQ6JeP5Zyw54K5ICjpu5jorqQgZmFsc2XvvIzljbPmmL7npLopDQogIG9wdGlvbmFsIGJvb2wgaGlkZV9kYXRlID0gNTsgICAgICAgICAgIC8vIOaYr+WQpumakOiXj+aXpeacnyAo6buY6K6kIGZhbHNl77yM5Y2z5pi+56S6KQ0KDQogIC8vIOa3sea1heiJsuaooeW8j+aOp+WItg0KICBvcHRpb25hbCBXaWRnZXRUaGVtZU1vZGVQcm90byB0aGVtZV9tb2RlID0gNjsgLy8g5bCP57uE5Lu25Li76aKY5qih5byPICjpu5jorqQgRk9MTE9XX1NZU1RFTSkNCg0KICAvLyDkuLvpopjphY3oibINCiAgb3B0aW9uYWwgaW50NjQgc2VlZF9jb2xvciA9IDc7ICAgICAgICAgLy8g5bCP57uE5Lu26Ieq5a6a5LmJ5Li76aKY56eN5a2Q6ImyIChBUkdCIExvbmcpDQp9DQoNCi8vIOivvuihqOe9keagvOagt+W8j+mFjee9rg0KbWVzc2FnZSBTY2hlZHVsZUdyaWRTdHlsZVByb3RvIHsNCg0KICAvLyDln7rnoYDluIPlsYDlsLrlr7ggKOWNleS9jTogRFApDQogIG9wdGlvbmFsIGZsb2F0IHRpbWVfY29sdW1uX3dpZHRoX2RwID0gMTsgICAvLyDml7bpl7TliJflrr3luqYNCiAgb3B0aW9uYWwgZmxvYXQgZGF5X2hlYWRlcl9oZWlnaHRfZHAgPSAyOyAgIC8vIOaYn+acn+ihqOWktOmrmOW6pg0KICBvcHRpb25hbCBmbG9hdCBzZWN0aW9uX2hlaWdodF9kcCA9IDM7ICAgICAgLy8g5q+P6IqC6K++5qC85a2Q55qE6auY5bqmDQoNCiAgLy8g6K++56iL5Z2X5aSW6KeCICjljZXkvY06IERQIC8g5q+U5L6LKQ0KICAvLyDkvb/nlKggb3B0aW9uYWwg5Lul5pSv5oyB5Zyo5Luj56CB5Lit5Yy65YiG4oCcMOWAvOKAneS4juKAnOacqumFjee9rueKtuaAgeKAnQ0KICBvcHRpb25hbCBmbG9hdCBjb3Vyc2VfYmxvY2tfY29ybmVyX3JhZGl1c19kcCA9IDQ7IC8vIOWchuinkuWNiuW+hA0KICBvcHRpb25hbCBmbG9hdCBjb3Vyc2VfYmxvY2tfb3V0ZXJfcGFkZGluZ19kcCA9IDU7IC8vIOWdl+S4jue9keagvOe6v+eahOmXtOi3nQ0KICBvcHRpb25hbCBmbG9hdCBjb3Vyc2VfYmxvY2tfaW5uZXJfcGFkZGluZ19kcCA9IDY7IC8vIOWdl+WGheaWh+Wtl+Whq+WFhQ0KICBvcHRpb25hbCBmbG9hdCBjb3Vyc2VfYmxvY2tfYWxwaGFfZmxvYXQgPSA3OyAgICAgIC8vIOS4jemAj+aYjuW6piAoMC4wIC0gMS4wKQ0KDQogIC8vIOmHjeWPoC/loIblj6DpopzoibLphY3nva4gKEFSR0IgTG9uZykNCiAgLy8g5bey57uP5bqf5byDOuWIoOmZpOaXp+minOiJsuWtl+auteW5tuS/neeVmee8luWPtw0KICByZXNlcnZlZCA5LCAxMDsNCiAgcmVzZXJ2ZWQgIm92ZXJsYXBfY291cnNlX2NvbG9yX2xvbmciLCAib3ZlcmxhcF9jb3Vyc2VfY29sb3JfZGFya19sb25nIjsNCg0KICAvLyDlsIbkuI3lho3pnIDopoHnmoTph43lj6DmoLflvI/liIfmjaLlvIDlhbPlrZfmrrXvvIjnvJblj7cgMjTvvInlo7DmmI7kuLrkv53nlZkNCiAgcmVzZXJ2ZWQgMjQ7DQogIHJlc2VydmVkICJvdmVybGFwX3N0eWxlX3RvZ2dsZSI7DQoNCiAgLy8g6K++56iL6aKc6Imy5rGg77ya55So5LqO5b6q546v5YiG6YWN5oiW6Ieq5a6a5LmJ6aKc6Imy5pa55qGIDQogIHJlcGVhdGVkIER1YWxDb2xvclByb3RvIGNvdXJzZV9jb2xvcl9tYXBzID0gMTE7DQoNCiAgLy8g55WM6Z2i5byA5YWzDQogIG9wdGlvbmFsIGJvb2wgaGlkZV9zZWN0aW9uX3RpbWUgPSAxMjsgICAvLyDpmpDol4/lhbfkvZPml7bpl7TmrrUgKOWmgiAwODowMC0wODo0NSkNCiAgb3B0aW9uYWwgYm9vbCBoaWRlX2RhdGVfdW5kZXJfZGF5ID0gMTM7IC8vIOmakOiXj+aXpeacnyAo5aaCIDA2LTIzKQ0KICBvcHRpb25hbCBib29sIHNob3dfc3RhcnRfdGltZSA9IDE0OyAgICAgLy8g6K++56iL5qC85YaF5piv5ZCm5pi+56S65byA5aeL5pe26Ze0DQogIG9wdGlvbmFsIGJvb2wgaGlkZV9ncmlkX2xpbmVzID0gMjA7ICAgICAvLyDmmK/lkKbpmpDol4/nvZHmoLznur8NCiAgb3B0aW9uYWwgaW50NjQgcGFnZV90ZXh0X2NvbG9yX2xvbmcgPSAyNTsgICAvLyDpobXpnaLmloflrZfpopzoibIgKEFSR0IgTG9uZykNCg0KICAvLyDlrZfkvZPphY3nva4NCiAgb3B0aW9uYWwgZmxvYXQgY291cnNlX2Jsb2NrX2ZvbnRfc2NhbGUgPSAxNTsgLy8g5paH5a2X57yp5pS+5q+U5L6LICjpu5jorqQgMS4wKQ0KICBvcHRpb25hbCBib29sIGhpZGVfbG9jYXRpb24gPSAxNjsgICAgICAgLy8g5piv5ZCm6ZqQ6JeP5LiK6K++5Zyw54K5DQogIG9wdGlvbmFsIGJvb2wgaGlkZV90ZWFjaGVyID0gMTc7ICAgICAgICAvLyDmmK/lkKbpmpDol4/mjojor77ogIHluIgNCiAgb3B0aW9uYWwgYm9vbCByZW1vdmVfbG9jYXRpb25fYXQgPSAxODsgIC8vIOaYr+WQpuenu+mZpOWcsOeCueWJjeeahCBAIOespuWPtw0KICBvcHRpb25hbCBib29sIHRleHRfYWxpZ25fY2VudGVyX2hvcml6b250YWwgPSAyMTsgLy8g5rC05bmz5bGF5Lit5byA5YWzDQogIG9wdGlvbmFsIGJvb2wgdGV4dF9hbGlnbl9jZW50ZXJfdmVydGljYWwgPSAyMjsgICAvLyDlnoLnm7TlsYXkuK3lvIDlhbMNCiAgb3B0aW9uYWwgQm9yZGVyVHlwZVByb3RvIGJvcmRlcl90eXBlID0gMjM7ICAvLyDovrnmoYbnsbvlnosNCiAgb3B0aW9uYWwgaW50NjQgY291cnNlX3RleHRfY29sb3JfbG9uZyA9IDI2OyAvLyDor77nqIvlnZfmloflrZfpopzoibINCiAgb3B0aW9uYWwgU2NoZWR1bGVNb2RlUHJvdG8gc2NoZWR1bGVfbW9kZSA9IDI3OyAvLyDor77ooajml7bpl7TmrrXmqKHlvI8NCg0KICAvLyDlo4Hnurjot6/lvoTlt7Lov4Hnp7voh7MgQXBwU2V0dGluZ3Mg5pWw5o2u5rqQ77yM5q2k5a2X5q615LuF5L2c5pen54mI5pys5pWw5o2u6L+B56e76L+H5rih5L2/55SoDQogIG9wdGlvbmFsIHN0cmluZyBiYWNrZ3JvdW5kX2ltYWdlX3BhdGggPSAxOSBbZGVwcmVjYXRlZCA9IHRydWVdOw0KDQogIG9wdGlvbmFsIFdpZGdldFN0eWxlUHJvdG8gd2lkZ2V0X3N0eWxlID0gMjg7ICAgLy8g5bCP57uE5Lu25qC35byP6YWN572uDQp9
+// src/main/proto/schedule_style.proto
+
+syntax = "proto3";
+
+package com.xingheyuzhuan.shiguangschedule.data.model;
+
+option java_package = "com.xingheyuzhuan.shiguangschedule.data.model.schedule_style";
+option java_multiple_files = true;
+
+// 颜色对：包含浅色和深色模式下的 ARGB 值
+message DualColorProto {
+  int64 light_color = 1;
+  int64 dark_color = 2;
+}
+
+// 定义边框类型的枚举
+enum BorderTypeProto {
+  BORDER_TYPE_NONE = 0;   // 无边框
+  BORDER_TYPE_SOLID = 1;  // 实线
+  BORDER_TYPE_DASHED = 2; // 虚线
+}
+
+// 定义课表展示模式的枚举
+enum ScheduleModeProto {
+  SECTION_MODE = 0;    // 传统节次模式
+  TIME_24H_MODE = 1;   // 24小时绝对时间轴模式
+}
+
+// 定义小组件主题深浅模式枚举
+enum WidgetThemeModeProto {
+  WIDGET_THEME_FOLLOW_SYSTEM = 0; // 跟随系统 (默认)
+  WIDGET_THEME_LIGHT = 1;         // 强制浅色模式
+  WIDGET_THEME_DARK = 2;          // 强制深色模式
+}
+
+// 小组件独立外观样式配置
+message WidgetStyleProto {
+  // 独立外观属性
+  optional float font_scale = 1;         // 小组件字体缩放比例 (如 1.0)
+  optional float background_alpha = 2;   // 背景透明度 (0.0 - 1.0)
+
+  // 显示控制开关
+  // 注意语义：本来显示的属性用 hide_（默认 false 不隐藏）；本来不显示的用 show_
+  optional bool hide_teacher = 3;        // 是否隐藏老师 (默认 false，即显示)
+  optional bool hide_location = 4;       // 是否隐藏地点 (默认 false，即显示)
+  optional bool hide_date = 5;           // 是否隐藏日期 (默认 false，即显示)
+
+  // 深浅色模式控制
+  optional WidgetThemeModeProto theme_mode = 6; // 小组件主题模式 (默认 FOLLOW_SYSTEM)
+
+  // 主题配色
+  optional int64 seed_color = 7;         // 小组件自定义主题种子色 (ARGB Long)
+}
+
+// 课表网格样式配置
+message ScheduleGridStyleProto {
+
+  // 基础布局尺寸 (单位: DP)
+  optional float time_column_width_dp = 1;   // 时间列宽度
+  optional float day_header_height_dp = 2;   // 星期表头高度
+  optional float section_height_dp = 3;      // 每节课格子的高度
+
+  // 课程块外观 (单位: DP / 比例)
+  // 使用 optional 以支持在代码中区分“0值”与“未配置状态”
+  optional float course_block_corner_radius_dp = 4; // 圆角半径
+  optional float course_block_outer_padding_dp = 5; // 块与网格线的间距
+  optional float course_block_inner_padding_dp = 6; // 块内文字填充
+  optional float course_block_alpha_float = 7;      // 不透明度 (0.0 - 1.0)
+
+  // 重叠/堆叠颜色配置 (ARGB Long)
+  // 已经废弃:删除旧颜色字段并保留编号
+  reserved 9, 10;
+  reserved "overlap_course_color_long", "overlap_course_color_dark_long";
+
+  // 将不再需要的重叠样式切换开关字段（编号 24）声明为保留
+  reserved 24;
+  reserved "overlap_style_toggle";
+
+  // 课程颜色池：用于循环分配或自定义颜色方案
+  repeated DualColorProto course_color_maps = 11;
+
+  // 界面开关
+  optional bool hide_section_time = 12;   // 隐藏具体时间段 (如 08:00-08:45)
+  optional bool hide_date_under_day = 13; // 隐藏日期 (如 06-23)
+  optional bool show_start_time = 14;     // 课程格内是否显示开始时间
+  optional bool hide_grid_lines = 20;     // 是否隐藏网格线
+  optional int64 page_text_color_long = 25;   // 页面文字颜色 (ARGB Long)
+
+  // 字体配置
+  optional float course_block_font_scale = 15; // 文字缩放比例 (默认 1.0)
+  optional bool hide_location = 16;       // 是否隐藏上课地点
+  optional bool hide_teacher = 17;        // 是否隐藏授课老师
+  optional bool remove_location_at = 18;  // 是否移除地点前的 @ 符号
+  optional bool text_align_center_horizontal = 21; // 水平居中开关
+  optional bool text_align_center_vertical = 22;   // 垂直居中开关
+  optional BorderTypeProto border_type = 23;  // 边框类型
+  optional int64 course_text_color_long = 26; // 课程块文字颜色
+  optional ScheduleModeProto schedule_mode = 27; // 课表时间段模式
+
+  // 壁纸路径已迁移至 AppSettings 数据源，此字段仅作旧版本数据迁移过渡使用
+  optional string background_image_path = 19 [deprecated = true];
+
+  optional WidgetStyleProto widget_style = 28;   // 小组件样式配置
+}

@@ -1,1 +1,254 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLmNhbXB1cy5zZXJ2aWNlcw0KDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUNCmltcG9ydCBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLmNhbXB1cy5mcmVlcm9vbS5CdWlsZFNjaG9vbENvbmZpZw0KaW1wb3J0IGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUudWkuY2FtcHVzLmZyZWVyb29tLkNhbXB1c1NjaG9vbFByb2ZpbGUNCmltcG9ydCBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLmNhbXB1cy5mcmVlcm9vbS5QcmVzZXRTY2hvb2xzDQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS51aS5jYW1wdXMuZnJlZXJvb20ubm9ybWFsaXplU2Nob29sVXJsDQppbXBvcnQga290bGlueC5zZXJpYWxpemF0aW9uLmpzb24uSnNvbg0KaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5qc29uLkpzb25BcnJheQ0KaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5qc29uLkpzb25PYmplY3QNCmltcG9ydCBrb3RsaW54LnNlcmlhbGl6YXRpb24uanNvbi5Kc29uUHJpbWl0aXZlDQppbXBvcnQga290bGlueC5zZXJpYWxpemF0aW9uLmpzb24uYnVpbGRKc29uQXJyYXkNCmltcG9ydCBrb3RsaW54LnNlcmlhbGl6YXRpb24uanNvbi5idWlsZEpzb25PYmplY3QNCmltcG9ydCBrb3RsaW54LnNlcmlhbGl6YXRpb24uanNvbi5wdXQNCg0KLyoqIOS4gOadoeW4uOeUqOacjeWKoeWFpeWPo+OAgiAqLw0KaW50ZXJuYWwgZGF0YSBjbGFzcyBTZXJ2aWNlU2hvcnRjdXQoDQogICAgdmFsIGlkOiBTdHJpbmcsDQogICAgdmFsIG5hbWU6IFN0cmluZywNCiAgICB2YWwgdXJsOiBTdHJpbmcsDQogICAgdmFsIGVtb2ppOiBTdHJpbmcsDQogICAgLyoqIOWhq+S6huWwseeUqCBJbnRlbnQg55u05o6l5ouJ6LW36L+Z5LiqIEFwcO+8m+aLieS4jei1t+adpeWGjemAgOWbnue9kemhteOAgiAqLw0KICAgIHZhbCBwYWNrYWdlTmFtZTogU3RyaW5nPyA9IG51bGwsDQogICAgLyoqIOaYr+WQpuS4uueUqOaIty/mnKzmoKHphY3nva7mlrDlop7nmoToh6rlrprkuYnmnI3liqHvvIjmlK/mjIHnvJbovpHlkI3np7DjgIHlm77moIflkozliKDpmaTvvInjgIIgKi8NCiAgICB2YWwgaXNDdXN0b206IEJvb2xlYW4gPSBmYWxzZSwNCikNCg0KLyoqIOWGhee9rue7n+S4gOmjjuagvOeahOagoeWbreacjeWKoeWbvuagh+W6k++8iOS+myBzY2hvb2wuanNvbiDlrprliLbmiZPljIXmiJbmiYvliqjngrnpgInvvInjgIIgKi8NCmludGVybmFsIGRhdGEgY2xhc3MgU2VydmljZUljb25PcHRpb24oDQogICAgdmFsIGtleTogU3RyaW5nLA0KICAgIHZhbCBlbW9qaTogU3RyaW5nLA0KICAgIHZhbCBsYWJlbDogU3RyaW5nLA0KKQ0KDQppbnRlcm5hbCBvYmplY3QgQ2FtcHVzU2VydmljZUljb25zIHsNCiAgICB2YWwgQUxMOiBMaXN0PFNlcnZpY2VJY29uT3B0aW9uPiA9IGxpc3RPZigNCiAgICAgICAgU2VydmljZUljb25PcHRpb24oImxlYXZlIiwgIvCfk50iLCAi6K+36ZSA5YGHIiksDQogICAgICAgIFNlcnZpY2VJY29uT3B0aW9uKCJzcG9ydCIsICLwn4+DIiwgIuS9k+a1iyIpLA0KICAgICAgICBTZXJ2aWNlSWNvbk9wdGlvbigiYWN0aXZpdHkiLCAi8J+PhSIsICLkuozor74iKSwNCiAgICAgICAgU2VydmljZUljb25PcHRpb24oInNlbGVjdCIsICLwn46vIiwgIumAieivviIpLA0KICAgICAgICBTZXJ2aWNlSWNvbk9wdGlvbigic2VhdCIsICLwn5K6IiwgIuWNoOW6pyIpLA0KICAgICAgICBTZXJ2aWNlSWNvbk9wdGlvbigiYnVzIiwgIvCfmowiLCAi5qCh6L2mIiksDQogICAgICAgIFNlcnZpY2VJY29uT3B0aW9uKCJyZXBhaXIiLCAi8J+UpyIsICLmiqXkv64iKSwNCiAgICAgICAgU2VydmljZUljb25PcHRpb24oInBvd2VyIiwgIuKaoSIsICLmsLTnlLUiKSwNCiAgICAgICAgU2VydmljZUljb25PcHRpb24oImNhbGVuZGFyIiwgIvCfk4UiLCAi5qCh5Y6GIiksDQogICAgICAgIFNlcnZpY2VJY29uT3B0aW9uKCJsYWIiLCAi8J+nqiIsICLlrp7pqowiKSwNCiAgICAgICAgU2VydmljZUljb25PcHRpb24oInNjaG9sYXJzaGlwIiwgIvCfj4YiLCAi5aWW5YqpIiksDQogICAgICAgIFNlcnZpY2VJY29uT3B0aW9uKCJtYWlsIiwgIuKcie+4jyIsICLpgq7nrrEiKSwNCiAgICAgICAgU2VydmljZUljb25PcHRpb24oImhlYWx0aCIsICLwn4+lIiwgIuagoeWMu+mZoiIpLA0KICAgICAgICBTZXJ2aWNlSWNvbk9wdGlvbigibWFwIiwgIvCfl7rvuI8iLCAi5Zyw5Zu+IiksDQogICAgICAgIFNlcnZpY2VJY29uT3B0aW9uKCJub3RpY2UiLCAi8J+ToiIsICLlhazlkYoiKSwNCiAgICAgICAgU2VydmljZUljb25PcHRpb24oImp3eHQiLCAi8J+OkyIsICLmlZnliqEiKSwNCiAgICAgICAgU2VydmljZUljb25PcHRpb24oImZyZWUiLCAi8J+qkSIsICLnqbrmlZnlrqQiKSwNCiAgICAgICAgU2VydmljZUljb25PcHRpb24oInBvcnRhbCIsICLwn4+rIiwgIumXqOaItyIpLA0KICAgICAgICBTZXJ2aWNlSWNvbk9wdGlvbigibGliIiwgIvCfk5oiLCAi5Zu+5LmmIiksDQogICAgICAgIFNlcnZpY2VJY29uT3B0aW9uKCJzY29yZSIsICLwn5OKIiwgIuaIkOe7qSIpLA0KICAgICAgICBTZXJ2aWNlSWNvbk9wdGlvbigiY2FyZCIsICLwn5KzIiwgIuagoeWbreWNoSIpLA0KICAgICAgICBTZXJ2aWNlSWNvbk9wdGlvbigibmV0IiwgIvCfk7YiLCAi5qCh5Zut572RIiksDQogICAgICAgIFNlcnZpY2VJY29uT3B0aW9uKCJhcHAiLCAi8J+TsSIsICLlupTnlKgiKSwNCiAgICAgICAgU2VydmljZUljb25PcHRpb24oImxpbmsiLCAi8J+UlyIsICLlhbbku5YiKSwNCiAgICApDQoNCiAgICBwcml2YXRlIHZhbCBieUtleTogTWFwPFN0cmluZywgU3RyaW5nPiA9IEFMTC5hc3NvY2lhdGUgeyBpdC5rZXkgdG8gaXQuZW1vamkgfQ0KDQogICAgLyoqIOagueaNruWbvuagh+S7o+WPtyAvIOebtOaOpSBFbW9qaSAvIOS4reaWh+WQjeensOiHquWKqOino+aekOacgOWQiOmAgueahOWbvuagh+OAgiAqLw0KICAgIGZ1biByZXNvbHZlKGljb25PckVtb2ppOiBTdHJpbmc/LCB0aXRsZTogU3RyaW5nKTogU3RyaW5nIHsNCiAgICAgICAgdmFsIHJhdyA9IGljb25PckVtb2ppLm9yRW1wdHkoKS50cmltKCkNCiAgICAgICAgaWYgKHJhdy5pc05vdEVtcHR5KCkpIHsNCiAgICAgICAgICAgIGJ5S2V5W3Jhdy5sb3dlcmNhc2UoKV0/LmxldCB7IHJldHVybiBpdCB9DQogICAgICAgICAgICAvLyDoi6Xnm7TmjqXkvKDkuoYgRW1vamnvvIjlkKvpnZ4gQVNDSUkg5a2X56ym5LiU6L6D55+t77yJ77yM55u05o6l6YeH55SoDQogICAgICAgICAgICBpZiAocmF3Lmxlbmd0aCA8PSA2ICYmIHJhdy5hbnkgeyBpdC5jb2RlID4gMHg3RiB9KSByZXR1cm4gcmF3DQogICAgICAgIH0NCiAgICAgICAgdmFsIHQgPSB0aXRsZS50cmltKCkNCiAgICAgICAgcmV0dXJuIHdoZW4gew0KICAgICAgICAgICAgIuivt+WBhyIgaW4gdCB8fCAi6ZSA5YGHIiBpbiB0IHx8ICLlrqHmibkiIGluIHQgLT4gIvCfk50iDQogICAgICAgICAgICAi5L2T5rWLIiBpbiB0IHx8ICLkvZPogrIiIGluIHQgfHwgIui/kOWKqCIgaW4gdCB8fCAi5Zy66aaGIiBpbiB0IC0+ICLwn4+DIg0KICAgICAgICAgICAgIuS6jOivviIgaW4gdCB8fCAi56ys5LqM6K++5aCCIiBpbiB0IHx8ICLliLDmoqYiIGluIHQgfHwgIuWunui3tSIgaW4gdCAtPiAi8J+PhSINCiAgICAgICAgICAgICLpgInor74iIGluIHQgfHwgIuaKouivviIgaW4gdCB8fCAi6YCA6K++IiBpbiB0IC0+ICLwn46vIg0KICAgICAgICAgICAgIuWNoOW6pyIgaW4gdCB8fCAi6aKE57qmIiBpbiB0IHx8ICLluqfkvY0iIGluIHQgLT4gIvCfkroiDQogICAgICAgICAgICAi5qCh6L2mIiBpbiB0IHx8ICLnj63ovaYiIGluIHQgfHwgIuW3tOWjqyIgaW4gdCAtPiAi8J+ajCINCiAgICAgICAgICAgICLmiqXkv64iIGluIHQgfHwgIue7tOS/riIgaW4gdCB8fCAi5ZCO5YukIiBpbiB0IC0+ICLwn5SnIg0KICAgICAgICAgICAgIueUtei0uSIgaW4gdCB8fCAi5rC055S1IiBpbiB0IHx8ICLlhYXlgLwiIGluIHQgfHwgIue8tOi0uSIgaW4gdCAtPiAi4pqhIg0KICAgICAgICAgICAgIuagoeWOhiIgaW4gdCB8fCAi5pel56iLIiBpbiB0IC0+ICLwn5OFIg0KICAgICAgICAgICAgIuWunumqjCIgaW4gdCB8fCAi5py65oi/IiBpbiB0IC0+ICLwn6eqIg0KICAgICAgICAgICAgIuWlluWtpiIgaW4gdCB8fCAi5Yqp5a2mIiBpbiB0IHx8ICLnu7zmtYsiIGluIHQgfHwgIuivhOS8mCIgaW4gdCAtPiAi8J+PhiINCiAgICAgICAgICAgICLpgq7nrrEiIGluIHQgfHwgIumCruS7tiIgaW4gdCAtPiAi4pyJ77iPIg0KICAgICAgICAgICAgIuWMu+mZoiIgaW4gdCB8fCAi5L2T5qOAIiBpbiB0IHx8ICLljLvkv50iIGluIHQgLT4gIvCfj6UiDQogICAgICAgICAgICAi5Zyw5Zu+IiBpbiB0IHx8ICLlr7zoiKoiIGluIHQgLT4gIvCfl7rvuI8iDQogICAgICAgICAgICAi5YWs5ZGKIiBpbiB0IHx8ICLpgJrnn6UiIGluIHQgfHwgIuaVmeWKoeWkhCIgaW4gdCAtPiAi8J+ToiINCiAgICAgICAgICAgICLlm77kuaYiIGluIHQgfHwgIummhuiXjyIgaW4gdCB8fCAi5YCf6ZiFIiBpbiB0IC0+ICLwn5OaIg0KICAgICAgICAgICAgIuaIkOe7qSIgaW4gdCB8fCAi57up54K5IiBpbiB0IHx8ICLlrabliIYiIGluIHQgLT4gIvCfk4oiDQogICAgICAgICAgICAi5qCh5Zut5Y2hIiBpbiB0IHx8ICLkuIDljaHpgJoiIGluIHQgfHwgIumlreWNoSIgaW4gdCAtPiAi8J+SsyINCiAgICAgICAgICAgICLmoKHlm63nvZEiIGluIHQgfHwgIue9kee7nCIgaW4gdCB8fCAiVlBOIiBpbiB0LnVwcGVyY2FzZSgpIC0+ICLwn5O2Ig0KICAgICAgICAgICAgIuepuuaVmeWupCIgaW4gdCB8fCAi6Ieq5LmgIiBpbiB0IC0+ICLwn6qRIg0KICAgICAgICAgICAgIuaVmeWKoSIgaW4gdCAtPiAi8J+OkyINCiAgICAgICAgICAgICLpl6jmiLciIGluIHQgfHwgIuWKnuS6iyIgaW4gdCB8fCAi6YCa5YqeIiBpbiB0IC0+ICLwn4+rIg0KICAgICAgICAgICAgZWxzZSAtPiAi8J+UlyINCiAgICAgICAgfQ0KICAgIH0NCn0NCg0KcHJpdmF0ZSBjb25zdCB2YWwgTUFYX0NVU1RPTV9TRVJWSUNFUyA9IDE2DQpwcml2YXRlIGNvbnN0IHZhbCBNQVhfSlNPTl9DSEFSUyA9IDUwXzAwMA0KDQovKioNCiAqIOino+aekCBzY2hvb2wuanNvbiDms6jlhaXmiJbnlKjmiLfnspjotLTnmoToh6rlrprkuYnmnI3liqHphY3nva4gSlNPTuOAgg0KICog5pSv5oyB77yaDQogKiAgIC0g57qvIEpTT04g5pWw57uEIGBbLi4uXWANCiAqICAgLSDlr7nosaHljIXoo7kgYHsgInNlcnZpY2VzIjogWy4uLl0gfWANCiAqICAgLSDluKYgYGBganNvbiDku6PnoIHlnZfkuI7liY3lkI7or7TmmI7mloflrZfnmoTmlofmnKwNCiAqLw0KaW50ZXJuYWwgZnVuIHBhcnNlQ3VzdG9tU2VydmljZXNKc29uKHJhdzogU3RyaW5nKTogTGlzdDxTZXJ2aWNlU2hvcnRjdXQ+IHsNCiAgICBpZiAocmF3LmlzQmxhbmsoKSB8fCByYXcubGVuZ3RoID4gTUFYX0pTT05fQ0hBUlMpIHJldHVybiBlbXB0eUxpc3QoKQ0KICAgIHZhbCBwYXlsb2FkID0gZXh0cmFjdEpzb25CbG9jayhyYXcpID86IHJldHVybiBlbXB0eUxpc3QoKQ0KICAgIHZhbCByb290ID0gcnVuQ2F0Y2hpbmcgeyBKc29uLnBhcnNlVG9Kc29uRWxlbWVudChwYXlsb2FkKSB9LmdldE9yTnVsbCgpID86IHJldHVybiBlbXB0eUxpc3QoKQ0KICAgIHZhbCBhcnJheTogSnNvbkFycmF5ID0gd2hlbiAocm9vdCkgew0KICAgICAgICBpcyBKc29uQXJyYXkgLT4gcm9vdA0KICAgICAgICBpcyBKc29uT2JqZWN0IC0+IHsNCiAgICAgICAgICAgIGxpc3RPZigic2VydmljZXMiLCAic2hvcnRjdXRzIiwgIml0ZW1zIiwgImRhdGEiLCAibGlzdCIpDQogICAgICAgICAgICAgICAgLmZpcnN0Tm90TnVsbE9mT3JOdWxsIHsga2V5IC0+IHJvb3Rba2V5XSBhcz8gSnNvbkFycmF5IH0NCiAgICAgICAgICAgICAgICA/OiByZXR1cm4gZW1wdHlMaXN0KCkNCiAgICAgICAgfQ0KICAgICAgICBlbHNlIC0+IHJldHVybiBlbXB0eUxpc3QoKQ0KICAgIH0NCg0KICAgIHZhbCBzZWVuVXJsc0FuZFRpdGxlcyA9IGxpbmtlZFNldE9mPFN0cmluZz4oKQ0KICAgIHZhbCB1c2VkSWRzID0gbXV0YWJsZVNldE9mPFN0cmluZz4oKQ0KICAgIHZhbCByZXN1bHQgPSBtdXRhYmxlTGlzdE9mPFNlcnZpY2VTaG9ydGN1dD4oKQ0KICAgIGZvciAoKGlkeCwgZWxlbSkgaW4gYXJyYXkud2l0aEluZGV4KCkpIHsNCiAgICAgICAgaWYgKHJlc3VsdC5zaXplID49IE1BWF9DVVNUT01fU0VSVklDRVMpIGJyZWFrDQogICAgICAgIHZhbCBvYmogPSBlbGVtIGFzPyBKc29uT2JqZWN0ID86IGNvbnRpbnVlDQogICAgICAgIHZhbCB0aXRsZSA9IG9iai5zdHJPZigidGl0bGUiLCAibmFtZSIsICJsYWJlbCIsICLlkI3np7AiLCAi5qCH6aKYIikudGFrZSgxMikNCiAgICAgICAgaWYgKHRpdGxlLmlzQmxhbmsoKSkgY29udGludWUNCiAgICAgICAgdmFsIHJhd1VybCA9IG9iai5zdHJPZigidXJsIiwgImhyZWYiLCAibGluayIsICLnvZHlnYAiLCAi5Zyw5Z2AIikNCiAgICAgICAgdmFsIGNsZWFuVXJsID0gaWYgKHJhd1VybC5pc05vdEJsYW5rKCkpIG5vcm1hbGl6ZVNjaG9vbFVybChyYXdVcmwpIGVsc2UgIiINCiAgICAgICAgdmFsIHBrZyA9IG9iai5zdHJPZigicGFja2FnZU5hbWUiLCAicGFja2FnZSIsICJwa2ciKS50YWtlSWYgew0KICAgICAgICAgICAgaXQuaXNOb3RCbGFuaygpICYmIFJlZ2V4KCJeW0EtWmEtel1bQS1aYS16MC05Xy5dKiQiKS5tYXRjaGVzKGl0KQ0KICAgICAgICB9DQogICAgICAgIC8vIOaXouayoeacieWQiOazlSBodHRwKHMpIOe9keWdgOS5n+ayoeacieWQiOazleWMheWQjeWImei3s+i/h++8iOaLpuaIqiBqYXZhc2NyaXB0Oi9maWxlOiDnrYnpnZ7ms5XljY/orq7vvIkNCiAgICAgICAgaWYgKGNsZWFuVXJsLmlzQmxhbmsoKSAmJiBwa2cgPT0gbnVsbCkgY29udGludWUNCg0KICAgICAgICB2YWwgZGVkdXBLZXkgPSAiJHt0aXRsZS5sb3dlcmNhc2UoKX18JHtjbGVhblVybC5sb3dlcmNhc2UoKX18JHtwa2cub3JFbXB0eSgpfSINCiAgICAgICAgaWYgKCFzZWVuVXJsc0FuZFRpdGxlcy5hZGQoZGVkdXBLZXkpKSBjb250aW51ZQ0KDQogICAgICAgIHZhbCByYXdJZCA9IG9iai5zdHJPZigiaWQiKS5sb3dlcmNhc2UoKS5yZXBsYWNlKFJlZ2V4KCJbXmEtejAtOV9dIiksICIiKQ0KICAgICAgICB2YXIgc2FmZUlkID0gaWYgKHJhd0lkLmlzTm90QmxhbmsoKSAmJiByYXdJZCAhaW4gc2V0T2YoImp3eHQiLCAiZnJlZSIsICJlaGFsbCIsICJsaWIiLCAic2NvcmUiLCAiY2FyZCIsICJuZXQiLCAiY3BkYWlseSIpKSB7DQogICAgICAgICAgICAiY18kcmF3SWQiLnRha2UoMjgpDQogICAgICAgIH0gZWxzZSB7DQogICAgICAgICAgICAiY18ke2lkeH1fJHt0aXRsZS5oYXNoQ29kZSgpLnRvVUludCgpLnRvU3RyaW5nKDE2KX0iDQogICAgICAgIH0NCiAgICAgICAgdmFyIHN1ZmZpeCA9IDENCiAgICAgICAgd2hpbGUgKCF1c2VkSWRzLmFkZChzYWZlSWQpKSB7DQogICAgICAgICAgICBzYWZlSWQgPSAiJHtzYWZlSWR9XyRzdWZmaXgiDQogICAgICAgICAgICBzdWZmaXgrKw0KICAgICAgICB9DQoNCiAgICAgICAgdmFsIGljb25SYXcgPSBvYmouc3RyT2YoImljb24iLCAiZW1vamkiLCAi5Zu+5qCHIikNCiAgICAgICAgdmFsIGVtb2ppID0gQ2FtcHVzU2VydmljZUljb25zLnJlc29sdmUoaWNvblJhdywgdGl0bGUpDQogICAgICAgIHJlc3VsdCArPSBTZXJ2aWNlU2hvcnRjdXQoDQogICAgICAgICAgICBpZCA9IHNhZmVJZCwNCiAgICAgICAgICAgIG5hbWUgPSB0aXRsZSwNCiAgICAgICAgICAgIHVybCA9IGNsZWFuVXJsLA0KICAgICAgICAgICAgZW1vamkgPSBlbW9qaSwNCiAgICAgICAgICAgIHBhY2thZ2VOYW1lID0gcGtnLA0KICAgICAgICAgICAgaXNDdXN0b20gPSB0cnVlLA0KICAgICAgICApDQogICAgfQ0KICAgIHJldHVybiByZXN1bHQNCn0NCg0KLyoqIOWwhuiHquWumuS5ieacjeWKoeWIl+ihqOW6j+WIl+WMluS4uuWPr+aMgeS5heWMluWSjOWIhuS6q+eahCBKU09OIOaVsOe7hOOAgiAqLw0KaW50ZXJuYWwgZnVuIHNlcmlhbGl6ZUN1c3RvbVNlcnZpY2VzSnNvbihpdGVtczogTGlzdDxTZXJ2aWNlU2hvcnRjdXQ+KTogU3RyaW5nIHsNCiAgICB2YWwgYXJyYXkgPSBidWlsZEpzb25BcnJheSB7DQogICAgICAgIGl0ZW1zLnRha2UoTUFYX0NVU1RPTV9TRVJWSUNFUykuZm9yRWFjaCB7IGl0ZW0gLT4NCiAgICAgICAgICAgIGFkZCgNCiAgICAgICAgICAgICAgICBidWlsZEpzb25PYmplY3Qgew0KICAgICAgICAgICAgICAgICAgICBwdXQoImlkIiwgaXRlbS5pZCkNCiAgICAgICAgICAgICAgICAgICAgcHV0KCJ0aXRsZSIsIGl0ZW0ubmFtZSkNCiAgICAgICAgICAgICAgICAgICAgcHV0KCJpY29uIiwgaXRlbS5lbW9qaSkNCiAgICAgICAgICAgICAgICAgICAgcHV0KCJ1cmwiLCBpdGVtLnVybCkNCiAgICAgICAgICAgICAgICAgICAgaWYgKCFpdGVtLnBhY2thZ2VOYW1lLmlzTnVsbE9yQmxhbmsoKSkgew0KICAgICAgICAgICAgICAgICAgICAgICAgcHV0KCJwYWNrYWdlTmFtZSIsIGl0ZW0ucGFja2FnZU5hbWUpDQogICAgICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICApDQogICAgICAgIH0NCiAgICB9DQogICAgcmV0dXJuIGFycmF5LnRvU3RyaW5nKCkNCn0NCg0KcHJpdmF0ZSBmdW4gZXh0cmFjdEpzb25CbG9jayhyYXc6IFN0cmluZyk6IFN0cmluZz8gew0KICAgIHZhbCBmZW5jZWQgPSBSZWdleCgiIiJgYGAoPzpqc29uKT9ccyooW1xzXFNdKj8pYGBgIiIiLCBSZWdleE9wdGlvbi5JR05PUkVfQ0FTRSkNCiAgICAgICAgLmZpbmQocmF3KT8uZ3JvdXBWYWx1ZXM/LmdldCgxKT8udHJpbSgpDQogICAgdmFsIHNvdXJjZSA9IGZlbmNlZD8udGFrZUlmIHsgaXQuc3RhcnRzV2l0aCgiWyIpIHx8IGl0LnN0YXJ0c1dpdGgoInsiKSB9ID86IHJhdy50cmltKCkNCiAgICBpZiAoc291cmNlLnN0YXJ0c1dpdGgoIlsiKSB8fCBzb3VyY2Uuc3RhcnRzV2l0aCgieyIpKSByZXR1cm4gc291cmNlDQogICAgdmFsIGFyclN0YXJ0ID0gc291cmNlLmluZGV4T2YoJ1snKQ0KICAgIHZhbCBhcnJFbmQgPSBzb3VyY2UubGFzdEluZGV4T2YoJ10nKQ0KICAgIGlmIChhcnJTdGFydCA+PSAwICYmIGFyckVuZCA+IGFyclN0YXJ0KSByZXR1cm4gc291cmNlLnN1YnN0cmluZyhhcnJTdGFydCwgYXJyRW5kICsgMSkNCiAgICB2YWwgb2JqU3RhcnQgPSBzb3VyY2UuaW5kZXhPZigneycpDQogICAgdmFsIG9iakVuZCA9IHNvdXJjZS5sYXN0SW5kZXhPZignfScpDQogICAgaWYgKG9ialN0YXJ0ID49IDAgJiYgb2JqRW5kID4gb2JqU3RhcnQpIHJldHVybiBzb3VyY2Uuc3Vic3RyaW5nKG9ialN0YXJ0LCBvYmpFbmQgKyAxKQ0KICAgIHJldHVybiBudWxsDQp9DQoNCnByaXZhdGUgZnVuIEpzb25PYmplY3Quc3RyT2YodmFyYXJnIGtleXM6IFN0cmluZyk6IFN0cmluZyB7DQogICAgZm9yIChrIGluIGtleXMpIHsNCiAgICAgICAgdmFsIHAgPSB0aGlzW2tdIGFzPyBKc29uUHJpbWl0aXZlID86IGNvbnRpbnVlDQogICAgICAgIHZhbCB2ID0gcC5jb250ZW50LnRyaW0oKQ0KICAgICAgICBpZiAodi5pc05vdEVtcHR5KCkgJiYgdiAhPSAibnVsbCIpIHJldHVybiB2DQogICAgfQ0KICAgIHJldHVybiAiIg0KfQ0KDQovKiog5oyJ5b2T5YmN5a2m5qCh6YWN572u5Yqo5oCB55Sf5oiQ6YCa55So5qCh5Zut5pyN5Yqh5a6r5qC877yI5pSv5oyBIHNjaG9vbC5qc29uIOazqOWFpeacrOagoeS4k+WxnuacjeWKoeW5tumakOiXj+aXoOeUqOm7mOiupOmhue+8ieOAgiAqLw0KaW50ZXJuYWwgZnVuIHNob3J0Y3V0c0ZvclNjaG9vbChzY2hvb2w6IENhbXB1c1NjaG9vbFByb2ZpbGUpOiBMaXN0PFNlcnZpY2VTaG9ydGN1dD4gew0KICAgIHZhbCBidWlsZEhpZGRlbiA9IGlmIChzY2hvb2wuaWQgPT0gQnVpbGRTY2hvb2xDb25maWcuSUQgJiYgQnVpbGRTY2hvb2xDb25maWcuSElEREVOX1NFUlZJQ0VTLmlzTm90QmxhbmsoKSkgew0KICAgICAgICBCdWlsZFNjaG9vbENvbmZpZy5ISURERU5fU0VSVklDRVMNCiAgICAgICAgICAgIC5zcGxpdCgnLCcpDQogICAgICAgICAgICAubWFwIHsgaXQudHJpbSgpLmxvd2VyY2FzZSgpIH0NCiAgICAgICAgICAgIC5maWx0ZXIgeyBpdC5pc05vdEVtcHR5KCkgJiYgaXQgIT0gImp3eHQiIH0NCiAgICAgICAgICAgIC50b1NldCgpDQogICAgfSBlbHNlIHsNCiAgICAgICAgZW1wdHlTZXQoKQ0KICAgIH0NCiAgICB2YWwgYmFzZSA9IGxpc3RPZigNCiAgICAgICAgU2VydmljZVNob3J0Y3V0KCJqd3h0IiwgIuaVmeWKoeezu+e7nyIsIHNjaG9vbC5qd3h0VXJsLCAi8J+OkyIpLA0KICAgICAgICBTZXJ2aWNlU2hvcnRjdXQoImZyZWUiLCAi56m66Zey5pWZ5a6kIiwgc2Nob29sLnJlc29sdmVkRnJlZVJvb21QYWdlVXJsKCksICLwn6qRIiksDQogICAgICAgIFNlcnZpY2VTaG9ydGN1dCgiZWhhbGwiLCAi5L+h5oGv6Zeo5oi3Iiwgc2Nob29sLnBvcnRhbFVybCwgIvCfj6siKSwNCiAgICAgICAgU2VydmljZVNob3J0Y3V0KCJsaWIiLCAi5Zu+5Lmm6aaGIiwgc2Nob29sLmxpYnJhcnlVcmwsICLwn5OaIiksDQogICAgICAgIFNlcnZpY2VTaG9ydGN1dCgic2NvcmUiLCAi5oiQ57up5p+l6K+iIiwgc2Nob29sLmp3eHRVcmwsICLwn5OKIiksDQogICAgICAgIFNlcnZpY2VTaG9ydGN1dCgiY2FyZCIsICLmoKHlm63ljaEiLCBzY2hvb2wucG9ydGFsVXJsLCAi8J+SsyIpLA0KICAgICAgICBTZXJ2aWNlU2hvcnRjdXQoIm5ldCIsICLmoKHlm63nvZEiLCAiIiwgIvCfk7YiKSwNCiAgICAgICAgU2VydmljZVNob3J0Y3V0KCJjcGRhaWx5IiwgIuS7iuaXpeagoeWbrSIsICIiLCAi8J+TsSIsICJjb20ud2lzZWR1LmNwZGFpbHkiKSwNCiAgICApLmZpbHRlck5vdCB7IGl0LmlkIGluIGJ1aWxkSGlkZGVuIH0NCg0KICAgIGlmIChzY2hvb2wuaWQgPT0gQnVpbGRTY2hvb2xDb25maWcuSUQgJiYgQnVpbGRTY2hvb2xDb25maWcuU0VSVklDRVNfSlNPTi5pc05vdEJsYW5rKCkpIHsNCiAgICAgICAgdmFsIGJ1aWxkRXh0cmFzID0gcGFyc2VDdXN0b21TZXJ2aWNlc0pzb24oQnVpbGRTY2hvb2xDb25maWcuU0VSVklDRVNfSlNPTikNCiAgICAgICAgaWYgKGJ1aWxkRXh0cmFzLmlzTm90RW1wdHkoKSkgew0KICAgICAgICAgICAgcmV0dXJuIGJhc2UgKyBidWlsZEV4dHJhcw0KICAgICAgICB9DQogICAgfQ0KICAgIHJldHVybiBiYXNlDQp9DQoNCi8qKiDpu5jorqTpooTnva7lrqvmoLzvvIjnu5nljZXlhYPmtYvor5Xlj4rmnKrliJ3lp4vljJbnirbmgIHlhZzlupXvvInjgIIgKi8NCmludGVybmFsIHZhbCBkZWZhdWx0U2hvcnRjdXRzOiBMaXN0PFNlcnZpY2VTaG9ydGN1dD4gPSBzaG9ydGN1dHNGb3JTY2hvb2woUHJlc2V0U2Nob29scy5KWFVUQ00pDQoNCi8qKiDmiZPlvIDkuIDkuKrnvZHpobXmnI3liqHvvIjlhoXnva7mtY/op4jlmajvvIzluKbov5Tlm57kuI7liLfmlrDvvInjgIIgKi8NCkBDb21wb3NhYmxlDQppbnRlcm5hbCBleHBlY3QgZnVuIFNlcnZpY2VXZWJWaWV3RGlhbG9nKA0KICAgIHRpdGxlOiBTdHJpbmcsDQogICAgdXJsOiBTdHJpbmcsDQogICAgb25EaXNtaXNzOiAoKSAtPiBVbml0LA0KKQ0K
+package com.xingheyuzhuan.shiguangschedule.ui.campus.services
+
+import androidx.compose.runtime.Composable
+import com.xingheyuzhuan.shiguangschedule.ui.campus.freeroom.BuildSchoolConfig
+import com.xingheyuzhuan.shiguangschedule.ui.campus.freeroom.CampusSchoolProfile
+import com.xingheyuzhuan.shiguangschedule.ui.campus.freeroom.PresetSchools
+import com.xingheyuzhuan.shiguangschedule.ui.campus.freeroom.normalizeSchoolUrl
+import kotlinx.serialization.json.Json
+import kotlinx.serialization.json.JsonArray
+import kotlinx.serialization.json.JsonObject
+import kotlinx.serialization.json.JsonPrimitive
+import kotlinx.serialization.json.buildJsonArray
+import kotlinx.serialization.json.buildJsonObject
+import kotlinx.serialization.json.put
+
+/** 一条常用服务入口。 */
+internal data class ServiceShortcut(
+    val id: String,
+    val name: String,
+    val url: String,
+    val emoji: String,
+    /** 填了就用 Intent 直接拉起这个 App；拉不起来再退回网页。 */
+    val packageName: String? = null,
+    /** 是否为用户/本校配置新增的自定义服务（支持编辑名称、图标和删除）。 */
+    val isCustom: Boolean = false,
+)
+
+/** 内置统一风格的校园服务图标库（供 school.json 定制打包或手动点选）。 */
+internal data class ServiceIconOption(
+    val key: String,
+    val emoji: String,
+    val label: String,
+)
+
+internal object CampusServiceIcons {
+    val ALL: List<ServiceIconOption> = listOf(
+        ServiceIconOption("leave", "📝", "请销假"),
+        ServiceIconOption("sport", "🏃", "体测"),
+        ServiceIconOption("activity", "🏅", "二课"),
+        ServiceIconOption("select", "🎯", "选课"),
+        ServiceIconOption("seat", "💺", "占座"),
+        ServiceIconOption("bus", "🚌", "校车"),
+        ServiceIconOption("repair", "🔧", "报修"),
+        ServiceIconOption("power", "⚡", "水电"),
+        ServiceIconOption("calendar", "📅", "校历"),
+        ServiceIconOption("lab", "🧪", "实验"),
+        ServiceIconOption("scholarship", "🏆", "奖助"),
+        ServiceIconOption("mail", "✉️", "邮箱"),
+        ServiceIconOption("health", "🏥", "校医院"),
+        ServiceIconOption("map", "🗺️", "地图"),
+        ServiceIconOption("notice", "📢", "公告"),
+        ServiceIconOption("jwxt", "🎓", "教务"),
+        ServiceIconOption("free", "🪑", "空教室"),
+        ServiceIconOption("portal", "🏫", "门户"),
+        ServiceIconOption("lib", "📚", "图书"),
+        ServiceIconOption("score", "📊", "成绩"),
+        ServiceIconOption("card", "💳", "校园卡"),
+        ServiceIconOption("net", "📶", "校园网"),
+        ServiceIconOption("app", "📱", "应用"),
+        ServiceIconOption("link", "🔗", "其他"),
+    )
+
+    private val byKey: Map<String, String> = ALL.associate { it.key to it.emoji }
+
+    /** 根据图标代号 / 直接 Emoji / 中文名称自动解析最合适的图标。 */
+    fun resolve(iconOrEmoji: String?, title: String): String {
+        val raw = iconOrEmoji.orEmpty().trim()
+        if (raw.isNotEmpty()) {
+            byKey[raw.lowercase()]?.let { return it }
+            // 若直接传了 Emoji（含非 ASCII 字符且较短），直接采用
+            if (raw.length <= 6 && raw.any { it.code > 0x7F }) return raw
+        }
+        val t = title.trim()
+        return when {
+            "请假" in t || "销假" in t || "审批" in t -> "📝"
+            "体测" in t || "体育" in t || "运动" in t || "场馆" in t -> "🏃"
+            "二课" in t || "第二课堂" in t || "到梦" in t || "实践" in t -> "🏅"
+            "选课" in t || "抢课" in t || "退课" in t -> "🎯"
+            "占座" in t || "预约" in t || "座位" in t -> "💺"
+            "校车" in t || "班车" in t || "巴士" in t -> "🚌"
+            "报修" in t || "维修" in t || "后勤" in t -> "🔧"
+            "电费" in t || "水电" in t || "充值" in t || "缴费" in t -> "⚡"
+            "校历" in t || "日程" in t -> "📅"
+            "实验" in t || "机房" in t -> "🧪"
+            "奖学" in t || "助学" in t || "综测" in t || "评优" in t -> "🏆"
+            "邮箱" in t || "邮件" in t -> "✉️"
+            "医院" in t || "体检" in t || "医保" in t -> "🏥"
+            "地图" in t || "导航" in t -> "🗺️"
+            "公告" in t || "通知" in t || "教务处" in t -> "📢"
+            "图书" in t || "馆藏" in t || "借阅" in t -> "📚"
+            "成绩" in t || "绩点" in t || "学分" in t -> "📊"
+            "校园卡" in t || "一卡通" in t || "饭卡" in t -> "💳"
+            "校园网" in t || "网络" in t || "VPN" in t.uppercase() -> "📶"
+            "空教室" in t || "自习" in t -> "🪑"
+            "教务" in t -> "🎓"
+            "门户" in t || "办事" in t || "通办" in t -> "🏫"
+            else -> "🔗"
+        }
+    }
+}
+
+private const val MAX_CUSTOM_SERVICES = 16
+private const val MAX_JSON_CHARS = 50_000
+
+/**
+ * 解析 school.json 注入或用户粘贴的自定义服务配置 JSON。
+ * 支持：
+ *   - 纯 JSON 数组 `[...]`
+ *   - 对象包裹 `{ "services": [...] }`
+ *   - 带 ```json 代码块与前后说明文字的文本
+ */
+internal fun parseCustomServicesJson(raw: String): List<ServiceShortcut> {
+    if (raw.isBlank() || raw.length > MAX_JSON_CHARS) return emptyList()
+    val payload = extractJsonBlock(raw) ?: return emptyList()
+    val root = runCatching { Json.parseToJsonElement(payload) }.getOrNull() ?: return emptyList()
+    val array: JsonArray = when (root) {
+        is JsonArray -> root
+        is JsonObject -> {
+            listOf("services", "shortcuts", "items", "data", "list")
+                .firstNotNullOfOrNull { key -> root[key] as? JsonArray }
+                ?: return emptyList()
+        }
+        else -> return emptyList()
+    }
+
+    val seenUrlsAndTitles = linkedSetOf<String>()
+    val usedIds = mutableSetOf<String>()
+    val result = mutableListOf<ServiceShortcut>()
+    for ((idx, elem) in array.withIndex()) {
+        if (result.size >= MAX_CUSTOM_SERVICES) break
+        val obj = elem as? JsonObject ?: continue
+        val title = obj.strOf("title", "name", "label", "名称", "标题").take(12)
+        if (title.isBlank()) continue
+        val rawUrl = obj.strOf("url", "href", "link", "网址", "地址")
+        val cleanUrl = if (rawUrl.isNotBlank()) normalizeSchoolUrl(rawUrl) else ""
+        val pkg = obj.strOf("packageName", "package", "pkg").takeIf {
+            it.isNotBlank() && Regex("^[A-Za-z][A-Za-z0-9_.]*$").matches(it)
+        }
+        // 既没有合法 http(s) 网址也没有合法包名则跳过（拦截 javascript:/file: 等非法协议）
+        if (cleanUrl.isBlank() && pkg == null) continue
+
+        val dedupKey = "${title.lowercase()}|${cleanUrl.lowercase()}|${pkg.orEmpty()}"
+        if (!seenUrlsAndTitles.add(dedupKey)) continue
+
+        val rawId = obj.strOf("id").lowercase().replace(Regex("[^a-z0-9_]"), "")
+        var safeId = if (rawId.isNotBlank() && rawId !in setOf("jwxt", "free", "ehall", "lib", "score", "card", "net", "cpdaily")) {
+            "c_$rawId".take(28)
+        } else {
+            "c_${idx}_${title.hashCode().toUInt().toString(16)}"
+        }
+        var suffix = 1
+        while (!usedIds.add(safeId)) {
+            safeId = "${safeId}_$suffix"
+            suffix++
+        }
+
+        val iconRaw = obj.strOf("icon", "emoji", "图标")
+        val emoji = CampusServiceIcons.resolve(iconRaw, title)
+        result += ServiceShortcut(
+            id = safeId,
+            name = title,
+            url = cleanUrl,
+            emoji = emoji,
+            packageName = pkg,
+            isCustom = true,
+        )
+    }
+    return result
+}
+
+/** 将自定义服务列表序列化为可持久化和分享的 JSON 数组。 */
+internal fun serializeCustomServicesJson(items: List<ServiceShortcut>): String {
+    val array = buildJsonArray {
+        items.take(MAX_CUSTOM_SERVICES).forEach { item ->
+            add(
+                buildJsonObject {
+                    put("id", item.id)
+                    put("title", item.name)
+                    put("icon", item.emoji)
+                    put("url", item.url)
+                    if (!item.packageName.isNullOrBlank()) {
+                        put("packageName", item.packageName)
+                    }
+                }
+            )
+        }
+    }
+    return array.toString()
+}
+
+private fun extractJsonBlock(raw: String): String? {
+    val fenced = Regex("""```(?:json)?\s*([\s\S]*?)```""", RegexOption.IGNORE_CASE)
+        .find(raw)?.groupValues?.get(1)?.trim()
+    val source = fenced?.takeIf { it.startsWith("[") || it.startsWith("{") } ?: raw.trim()
+    if (source.startsWith("[") || source.startsWith("{")) return source
+    val arrStart = source.indexOf('[')
+    val arrEnd = source.lastIndexOf(']')
+    if (arrStart >= 0 && arrEnd > arrStart) return source.substring(arrStart, arrEnd + 1)
+    val objStart = source.indexOf('{')
+    val objEnd = source.lastIndexOf('}')
+    if (objStart >= 0 && objEnd > objStart) return source.substring(objStart, objEnd + 1)
+    return null
+}
+
+private fun JsonObject.strOf(vararg keys: String): String {
+    for (k in keys) {
+        val p = this[k] as? JsonPrimitive ?: continue
+        val v = p.content.trim()
+        if (v.isNotEmpty() && v != "null") return v
+    }
+    return ""
+}
+
+/** 按当前学校配置动态生成通用校园服务宫格（支持 school.json 注入本校专属服务并隐藏无用默认项）。 */
+internal fun shortcutsForSchool(school: CampusSchoolProfile): List<ServiceShortcut> {
+    val buildHidden = if (school.id == BuildSchoolConfig.ID && BuildSchoolConfig.HIDDEN_SERVICES.isNotBlank()) {
+        BuildSchoolConfig.HIDDEN_SERVICES
+            .split(',')
+            .map { it.trim().lowercase() }
+            .filter { it.isNotEmpty() && it != "jwxt" }
+            .toSet()
+    } else {
+        emptySet()
+    }
+    val base = listOf(
+        ServiceShortcut("jwxt", "教务系统", school.jwxtUrl, "🎓"),
+        ServiceShortcut("free", "空闲教室", school.resolvedFreeRoomPageUrl(), "🪑"),
+        ServiceShortcut("ehall", "信息门户", school.portalUrl, "🏫"),
+        ServiceShortcut("lib", "图书馆", school.libraryUrl, "📚"),
+        ServiceShortcut("score", "成绩查询", school.jwxtUrl, "📊"),
+        ServiceShortcut("card", "校园卡", school.portalUrl, "💳"),
+        ServiceShortcut("net", "校园网", "", "📶"),
+        ServiceShortcut("cpdaily", "今日校园", "", "📱", "com.wisedu.cpdaily"),
+    ).filterNot { it.id in buildHidden }
+
+    if (school.id == BuildSchoolConfig.ID && BuildSchoolConfig.SERVICES_JSON.isNotBlank()) {
+        val buildExtras = parseCustomServicesJson(BuildSchoolConfig.SERVICES_JSON)
+        if (buildExtras.isNotEmpty()) {
+            return base + buildExtras
+        }
+    }
+    return base
+}
+
+/** 默认预置宫格（给单元测试及未初始化状态兜底）。 */
+internal val defaultShortcuts: List<ServiceShortcut> = shortcutsForSchool(PresetSchools.JXUTCM)
+
+/** 打开一个网页服务（内置浏览器，带返回与刷新）。 */
+@Composable
+internal expect fun ServiceWebViewDialog(
+    title: String,
+    url: String,
+    onDismiss: () -> Unit,
+)

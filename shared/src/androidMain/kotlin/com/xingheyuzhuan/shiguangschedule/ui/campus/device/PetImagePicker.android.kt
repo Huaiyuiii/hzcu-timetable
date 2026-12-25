@@ -1,1 +1,53 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLmNhbXB1cy5kZXZpY2UNCg0KaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuQml0bWFwDQppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5CaXRtYXBGYWN0b3J5DQppbXBvcnQgYW5kcm9pZHguYWN0aXZpdHkuY29tcG9zZS5yZW1lbWJlckxhdW5jaGVyRm9yQWN0aXZpdHlSZXN1bHQNCmltcG9ydCBhbmRyb2lkeC5hY3Rpdml0eS5yZXN1bHQuUGlja1Zpc3VhbE1lZGlhUmVxdWVzdA0KaW1wb3J0IGFuZHJvaWR4LmFjdGl2aXR5LnJlc3VsdC5jb250cmFjdC5BY3Rpdml0eVJlc3VsdENvbnRyYWN0cw0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5Db21wb3NhYmxlDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnJlbWVtYmVyDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5wbGF0Zm9ybS5Mb2NhbENvbnRleHQNCmltcG9ydCBqYXZhLmlvLkZpbGUNCg0KQENvbXBvc2FibGUNCmludGVybmFsIGFjdHVhbCBmdW4gcmVtZW1iZXJQZXRJbWFnZVBpY2tlcihvblBpY2tlZDogKEJvb2xlYW4pIC0+IFVuaXQpOiAoKCkgLT4gVW5pdCk/IHsNCiAgICB2YWwgY29udGV4dCA9IExvY2FsQ29udGV4dC5jdXJyZW50DQoNCiAgICB2YWwgbGF1bmNoZXIgPSByZW1lbWJlckxhdW5jaGVyRm9yQWN0aXZpdHlSZXN1bHQoDQogICAgICAgIEFjdGl2aXR5UmVzdWx0Q29udHJhY3RzLlBpY2tWaXN1YWxNZWRpYSgpDQogICAgKSB7IHVyaSAtPg0KICAgICAgICBpZiAodXJpID09IG51bGwpIHsNCiAgICAgICAgICAgIG9uUGlja2VkKGZhbHNlKQ0KICAgICAgICAgICAgcmV0dXJuQHJlbWVtYmVyTGF1bmNoZXJGb3JBY3Rpdml0eVJlc3VsdA0KICAgICAgICB9DQogICAgICAgIHZhbCBvayA9IHJ1bkNhdGNoaW5nIHsNCiAgICAgICAgICAgIHZhbCBiaXRtYXA6IEJpdG1hcD8gPSBjb250ZXh0LmNvbnRlbnRSZXNvbHZlci5vcGVuSW5wdXRTdHJlYW0odXJpKT8udXNlIHsgaW5wdXQgLT4NCiAgICAgICAgICAgICAgICBCaXRtYXBGYWN0b3J5LmRlY29kZVN0cmVhbShpbnB1dCkNCiAgICAgICAgICAgIH0NCiAgICAgICAgICAgIGlmIChiaXRtYXAgPT0gbnVsbCkgcmV0dXJuQHJ1bkNhdGNoaW5nIGZhbHNlDQogICAgICAgICAgICB2YWwgdGFyZ2V0ID0gRmlsZShjb250ZXh0LmZpbGVzRGlyLCAicGV0LnBuZyIpDQogICAgICAgICAgICB0YXJnZXQub3V0cHV0U3RyZWFtKCkudXNlIHsgb3V0cHV0IC0+DQogICAgICAgICAgICAgICAgLy8g5a2Y5oiQIFBOR++8jOWuvemrmOmZkOWItuWcqCA1MTIg5Lul5YaF77yM6YG/5YWN5Y2g56m66Ze0DQogICAgICAgICAgICAgICAgdmFsIHNjYWxlZCA9IGlmIChiaXRtYXAud2lkdGggPiA1MTIgfHwgYml0bWFwLmhlaWdodCA+IDUxMikgew0KICAgICAgICAgICAgICAgICAgICB2YWwgcmF0aW8gPSA1MTJmIC8gbWF4T2YoYml0bWFwLndpZHRoLCBiaXRtYXAuaGVpZ2h0KQ0KICAgICAgICAgICAgICAgICAgICBCaXRtYXAuY3JlYXRlU2NhbGVkQml0bWFwKA0KICAgICAgICAgICAgICAgICAgICAgICAgYml0bWFwLA0KICAgICAgICAgICAgICAgICAgICAgICAgKGJpdG1hcC53aWR0aCAqIHJhdGlvKS50b0ludCgpLA0KICAgICAgICAgICAgICAgICAgICAgICAgKGJpdG1hcC5oZWlnaHQgKiByYXRpbykudG9JbnQoKSwNCiAgICAgICAgICAgICAgICAgICAgICAgIHRydWUNCiAgICAgICAgICAgICAgICAgICAgKQ0KICAgICAgICAgICAgICAgIH0gZWxzZSB7DQogICAgICAgICAgICAgICAgICAgIGJpdG1hcA0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICBzY2FsZWQuY29tcHJlc3MoQml0bWFwLkNvbXByZXNzRm9ybWF0LlBORywgMTAwLCBvdXRwdXQpDQogICAgICAgICAgICB9DQogICAgICAgICAgICB0cnVlDQogICAgICAgIH0uZ2V0T3JEZWZhdWx0KGZhbHNlKQ0KICAgICAgICBvblBpY2tlZChvaykNCiAgICB9DQoNCiAgICByZXR1cm4gcmVtZW1iZXIobGF1bmNoZXIpIHsNCiAgICAgICAgeyBsYXVuY2hlci5sYXVuY2goUGlja1Zpc3VhbE1lZGlhUmVxdWVzdChBY3Rpdml0eVJlc3VsdENvbnRyYWN0cy5QaWNrVmlzdWFsTWVkaWEuSW1hZ2VPbmx5KSkgfQ0KICAgIH0NCn0NCg==
+package com.xingheyuzhuan.shiguangschedule.ui.campus.device
+
+import android.graphics.Bitmap
+import android.graphics.BitmapFactory
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.PickVisualMediaRequest
+import androidx.activity.result.contract.ActivityResultContracts
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.remember
+import androidx.compose.ui.platform.LocalContext
+import java.io.File
+
+@Composable
+internal actual fun rememberPetImagePicker(onPicked: (Boolean) -> Unit): (() -> Unit)? {
+    val context = LocalContext.current
+
+    val launcher = rememberLauncherForActivityResult(
+        ActivityResultContracts.PickVisualMedia()
+    ) { uri ->
+        if (uri == null) {
+            onPicked(false)
+            return@rememberLauncherForActivityResult
+        }
+        val ok = runCatching {
+            val bitmap: Bitmap? = context.contentResolver.openInputStream(uri)?.use { input ->
+                BitmapFactory.decodeStream(input)
+            }
+            if (bitmap == null) return@runCatching false
+            val target = File(context.filesDir, "pet.png")
+            target.outputStream().use { output ->
+                // 存成 PNG，宽高限制在 512 以内，避免占空间
+                val scaled = if (bitmap.width > 512 || bitmap.height > 512) {
+                    val ratio = 512f / maxOf(bitmap.width, bitmap.height)
+                    Bitmap.createScaledBitmap(
+                        bitmap,
+                        (bitmap.width * ratio).toInt(),
+                        (bitmap.height * ratio).toInt(),
+                        true
+                    )
+                } else {
+                    bitmap
+                }
+                scaled.compress(Bitmap.CompressFormat.PNG, 100, output)
+            }
+            true
+        }.getOrDefault(false)
+        onPicked(ok)
+    }
+
+    return remember(launcher) {
+        { launcher.launch(PickVisualMediaRequest(ActivityResultContracts.PickVisualMedia.ImageOnly)) }
+    }
+}

@@ -1,1 +1,14 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLmNhbXB1cy5kZWFkbGluZQ0KDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUNCg0KLyoqIOahjOmdoiAvIGlPUyDmsqHmnInlhoXnva7mtY/op4jlmajmipPlj5bvvIzku4DkuYjpg73kuI3muLLmn5PjgIIgKi8NCkBDb21wb3NhYmxlDQppbnRlcm5hbCBhY3R1YWwgZnVuIERlYWRsaW5lV2ViU2NyYXBlRGlhbG9nKA0KICAgIHVybDogU3RyaW5nLA0KICAgIG9uRGlzbWlzczogKCkgLT4gVW5pdCwNCiAgICBvblNjcmFwZWQ6IChTdHJpbmcpIC0+IFVuaXQsDQogICAgZXh0cmFjdGlvblNjcmlwdDogU3RyaW5nPywNCiAgICBpbnN0cnVjdGlvbjogU3RyaW5nLA0KICAgIG9uU2NyYXBlQ29udGV4dDogKChwYWdlVXJsOiBTdHJpbmcsIGVycm9yQ29kZTogSW50PywgZGVza3RvcE1vZGU6IEJvb2xlYW4pIC0+IFVuaXQpPywNCikgPSBVbml0DQo=
+package com.xingheyuzhuan.shiguangschedule.ui.campus.deadline
+
+import androidx.compose.runtime.Composable
+
+/** 桌面 / iOS 没有内置浏览器抓取，什么都不渲染。 */
+@Composable
+internal actual fun DeadlineWebScrapeDialog(
+    url: String,
+    onDismiss: () -> Unit,
+    onScraped: (String) -> Unit,
+    extractionScript: String?,
+    instruction: String,
+    onScrapeContext: ((pageUrl: String, errorCode: Int?, desktopMode: Boolean) -> Unit)?,
+) = Unit

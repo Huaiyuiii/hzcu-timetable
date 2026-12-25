@@ -1,1 +1,98 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnRvb2wNCg0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5Db21wb3NhYmxlDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnJlbWVtYmVyDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnJlbWVtYmVyQ29yb3V0aW5lU2NvcGUNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdyYXBoaWNzLnRvQ29tcG9zZUltYWdlQml0bWFwDQppbXBvcnQgaW8uZ2l0aHViLnZpbmNlZ2xiLmZpbGVraXQuRmlsZUtpdA0KaW1wb3J0IGlvLmdpdGh1Yi52aW5jZWdsYi5maWxla2l0LmRpYWxvZ3MuRmlsZUtpdFR5cGUNCmltcG9ydCBpby5naXRodWIudmluY2VnbGIuZmlsZWtpdC5kaWFsb2dzLm9wZW5GaWxlUGlja2VyDQppbXBvcnQgaW8uZ2l0aHViLnZpbmNlZ2xiLmZpbGVraXQuZGlhbG9ncy5vcGVuRmlsZVNhdmVyDQppbXBvcnQgaW8uZ2l0aHViLnZpbmNlZ2xiLmZpbGVraXQubmFtZQ0KaW1wb3J0IGlvLmdpdGh1Yi52aW5jZWdsYi5maWxla2l0LnJlYWRCeXRlcw0KaW1wb3J0IGlvLmdpdGh1Yi52aW5jZWdsYi5maWxla2l0LndyaXRlDQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkRpc3BhdGNoZXJzDQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmxhdW5jaA0KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy53aXRoQ29udGV4dA0KaW1wb3J0IG9yZy5qZXRicmFpbnMuc2tpYS5JbWFnZQ0KDQpjbGFzcyBGaWxlS2l0TWFuYWdlcigNCiAgICBwcml2YXRlIHZhbCBwaWNrSW1hZ2VMYXVuY2hlcjogKCkgLT4gVW5pdCwNCiAgICBwcml2YXRlIHZhbCBpbXBvcnRGaWxlTGF1bmNoZXI6IChMaXN0PFN0cmluZz4pIC0+IFVuaXQsDQogICAgcHJpdmF0ZSB2YWwgZXhwb3J0RmlsZUxhdW5jaGVyOiAoU3RyaW5nLCBCeXRlQXJyYXkpIC0+IFVuaXQNCikgOiBGaWxlTWFuYWdlciB7DQogICAgb3ZlcnJpZGUgZnVuIHBpY2tJbWFnZSgpID0gcGlja0ltYWdlTGF1bmNoZXIoKQ0KICAgIG92ZXJyaWRlIGZ1biBpbXBvcnRGaWxlKGFsbG93ZWRFeHRlbnNpb25zOiBMaXN0PFN0cmluZz4pID0gaW1wb3J0RmlsZUxhdW5jaGVyKGFsbG93ZWRFeHRlbnNpb25zKQ0KICAgIG92ZXJyaWRlIGZ1biBleHBvcnRGaWxlKGRlZmF1bHRGaWxlTmFtZTogU3RyaW5nLCBieXRlczogQnl0ZUFycmF5KSA9IGV4cG9ydEZpbGVMYXVuY2hlcihkZWZhdWx0RmlsZU5hbWUsIGJ5dGVzKQ0KfQ0KDQpAQ29tcG9zYWJsZQ0KYWN0dWFsIGZ1biByZW1lbWJlckZpbGVNYW5hZ2VyKGNhbGxiYWNrczogRmlsZU1hbmFnZXJDYWxsYmFja3MpOiBGaWxlTWFuYWdlciB7DQogICAgdmFsIGNvcm91dGluZVNjb3BlID0gcmVtZW1iZXJDb3JvdXRpbmVTY29wZSgpDQoNCiAgICByZXR1cm4gcmVtZW1iZXIgew0KICAgICAgICBGaWxlS2l0TWFuYWdlcigNCiAgICAgICAgICAgIHBpY2tJbWFnZUxhdW5jaGVyID0gew0KICAgICAgICAgICAgICAgIGNvcm91dGluZVNjb3BlLmxhdW5jaChEaXNwYXRjaGVycy5JTykgew0KICAgICAgICAgICAgICAgICAgICB2YWwgZmlsZSA9IEZpbGVLaXQub3BlbkZpbGVQaWNrZXIodHlwZSA9IEZpbGVLaXRUeXBlLkltYWdlKQ0KICAgICAgICAgICAgICAgICAgICB2YWwgaW1hZ2VCaXRtYXAgPSBmaWxlPy5yZWFkQnl0ZXMoKT8ubGV0IHsgYnl0ZXMgLT4NCiAgICAgICAgICAgICAgICAgICAgICAgIHRyeSB7DQogICAgICAgICAgICAgICAgICAgICAgICAgICAgSW1hZ2UubWFrZUZyb21FbmNvZGVkKGJ5dGVzKS50b0NvbXBvc2VJbWFnZUJpdG1hcCgpDQogICAgICAgICAgICAgICAgICAgICAgICB9IGNhdGNoIChlOiBFeGNlcHRpb24pIHsNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBlLnByaW50U3RhY2tUcmFjZSgpDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgbnVsbA0KICAgICAgICAgICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgICAgIHdpdGhDb250ZXh0KERpc3BhdGNoZXJzLk1haW4pIHsNCiAgICAgICAgICAgICAgICAgICAgICAgIGNhbGxiYWNrcy5vbkltYWdlUGlja2VkPy5pbnZva2UoaW1hZ2VCaXRtYXApDQogICAgICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICB9LA0KDQogICAgICAgICAgICBpbXBvcnRGaWxlTGF1bmNoZXIgPSB7IGFsbG93ZWRFeHRlbnNpb25zIC0+DQogICAgICAgICAgICAgICAgY29yb3V0aW5lU2NvcGUubGF1bmNoKERpc3BhdGNoZXJzLklPKSB7DQogICAgICAgICAgICAgICAgICAgIHZhbCBmaWxlID0gaWYgKGFsbG93ZWRFeHRlbnNpb25zLmlzTm90RW1wdHkoKSkgew0KICAgICAgICAgICAgICAgICAgICAgICAgRmlsZUtpdC5vcGVuRmlsZVBpY2tlcigNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB0eXBlID0gRmlsZUtpdFR5cGUuRmlsZShleHRlbnNpb25zID0gYWxsb3dlZEV4dGVuc2lvbnMudG9TZXQoKSkNCiAgICAgICAgICAgICAgICAgICAgICAgICkNCiAgICAgICAgICAgICAgICAgICAgfSBlbHNlIHsNCiAgICAgICAgICAgICAgICAgICAgICAgIEZpbGVLaXQub3BlbkZpbGVQaWNrZXIoKQ0KICAgICAgICAgICAgICAgICAgICB9DQoNCiAgICAgICAgICAgICAgICAgICAgdmFsIGJ5dGVzID0gZmlsZT8ucmVhZEJ5dGVzKCkNCiAgICAgICAgICAgICAgICAgICAgdmFsIGZpbGVOYW1lID0gZmlsZT8ubmFtZQ0KDQogICAgICAgICAgICAgICAgICAgIHdpdGhDb250ZXh0KERpc3BhdGNoZXJzLk1haW4pIHsNCiAgICAgICAgICAgICAgICAgICAgICAgIGNhbGxiYWNrcy5vbkZpbGVJbXBvcnRlZD8uaW52b2tlKGJ5dGVzLCBmaWxlTmFtZSkNCiAgICAgICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgIH0sDQoNCiAgICAgICAgICAgIGV4cG9ydEZpbGVMYXVuY2hlciA9IHsgZGVmYXVsdEZpbGVOYW1lLCBieXRlcyAtPg0KICAgICAgICAgICAgICAgIGNvcm91dGluZVNjb3BlLmxhdW5jaChEaXNwYXRjaGVycy5JTykgew0KICAgICAgICAgICAgICAgICAgICB2YWwgYmFzZU5hbWUgPSBkZWZhdWx0RmlsZU5hbWUuc3Vic3RyaW5nQmVmb3JlTGFzdCgiLiIpDQogICAgICAgICAgICAgICAgICAgIHZhbCBleHRlbnNpb24gPSBkZWZhdWx0RmlsZU5hbWUuc3Vic3RyaW5nQWZ0ZXJMYXN0KCIuIiwgIiIpDQoNCiAgICAgICAgICAgICAgICAgICAgdmFsIGZpbGUgPSBGaWxlS2l0Lm9wZW5GaWxlU2F2ZXIoDQogICAgICAgICAgICAgICAgICAgICAgICBzdWdnZXN0ZWROYW1lID0gYmFzZU5hbWUsDQogICAgICAgICAgICAgICAgICAgICAgICBkZWZhdWx0RXh0ZW5zaW9uID0gZXh0ZW5zaW9uLmlmRW1wdHkgeyBudWxsIH0NCiAgICAgICAgICAgICAgICAgICAgKQ0KDQogICAgICAgICAgICAgICAgICAgIHZhciBzdWNjZXNzID0gZmFsc2UNCiAgICAgICAgICAgICAgICAgICAgaWYgKGZpbGUgIT0gbnVsbCkgew0KICAgICAgICAgICAgICAgICAgICAgICAgdHJ5IHsNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBmaWxlLndyaXRlKGJ5dGVzKQ0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIHN1Y2Nlc3MgPSB0cnVlDQogICAgICAgICAgICAgICAgICAgICAgICB9IGNhdGNoIChlOiBFeGNlcHRpb24pIHsNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBlLnByaW50U3RhY2tUcmFjZSgpDQogICAgICAgICAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgICAgIH0NCg0KICAgICAgICAgICAgICAgICAgICB3aXRoQ29udGV4dChEaXNwYXRjaGVycy5NYWluKSB7DQogICAgICAgICAgICAgICAgICAgICAgICBjYWxsYmFja3Mub25GaWxlRXhwb3J0ZWQ/Lmludm9rZShzdWNjZXNzKQ0KICAgICAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgfQ0KICAgICAgICApDQogICAgfQ0KfQ==
+package com.xingheyuzhuan.shiguangschedule.tool
+
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.ui.graphics.toComposeImageBitmap
+import io.github.vinceglb.filekit.FileKit
+import io.github.vinceglb.filekit.dialogs.FileKitType
+import io.github.vinceglb.filekit.dialogs.openFilePicker
+import io.github.vinceglb.filekit.dialogs.openFileSaver
+import io.github.vinceglb.filekit.name
+import io.github.vinceglb.filekit.readBytes
+import io.github.vinceglb.filekit.write
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
+import org.jetbrains.skia.Image
+
+class FileKitManager(
+    private val pickImageLauncher: () -> Unit,
+    private val importFileLauncher: (List<String>) -> Unit,
+    private val exportFileLauncher: (String, ByteArray) -> Unit
+) : FileManager {
+    override fun pickImage() = pickImageLauncher()
+    override fun importFile(allowedExtensions: List<String>) = importFileLauncher(allowedExtensions)
+    override fun exportFile(defaultFileName: String, bytes: ByteArray) = exportFileLauncher(defaultFileName, bytes)
+}
+
+@Composable
+actual fun rememberFileManager(callbacks: FileManagerCallbacks): FileManager {
+    val coroutineScope = rememberCoroutineScope()
+
+    return remember {
+        FileKitManager(
+            pickImageLauncher = {
+                coroutineScope.launch(Dispatchers.IO) {
+                    val file = FileKit.openFilePicker(type = FileKitType.Image)
+                    val imageBitmap = file?.readBytes()?.let { bytes ->
+                        try {
+                            Image.makeFromEncoded(bytes).toComposeImageBitmap()
+                        } catch (e: Exception) {
+                            e.printStackTrace()
+                            null
+                        }
+                    }
+                    withContext(Dispatchers.Main) {
+                        callbacks.onImagePicked?.invoke(imageBitmap)
+                    }
+                }
+            },
+
+            importFileLauncher = { allowedExtensions ->
+                coroutineScope.launch(Dispatchers.IO) {
+                    val file = if (allowedExtensions.isNotEmpty()) {
+                        FileKit.openFilePicker(
+                            type = FileKitType.File(extensions = allowedExtensions.toSet())
+                        )
+                    } else {
+                        FileKit.openFilePicker()
+                    }
+
+                    val bytes = file?.readBytes()
+                    val fileName = file?.name
+
+                    withContext(Dispatchers.Main) {
+                        callbacks.onFileImported?.invoke(bytes, fileName)
+                    }
+                }
+            },
+
+            exportFileLauncher = { defaultFileName, bytes ->
+                coroutineScope.launch(Dispatchers.IO) {
+                    val baseName = defaultFileName.substringBeforeLast(".")
+                    val extension = defaultFileName.substringAfterLast(".", "")
+
+                    val file = FileKit.openFileSaver(
+                        suggestedName = baseName,
+                        defaultExtension = extension.ifEmpty { null }
+                    )
+
+                    var success = false
+                    if (file != null) {
+                        try {
+                            file.write(bytes)
+                            success = true
+                        } catch (e: Exception) {
+                            e.printStackTrace()
+                        }
+                    }
+
+                    withContext(Dispatchers.Main) {
+                        callbacks.onFileExported?.invoke(success)
+                    }
+                }
+            }
+        )
+    }
+}

@@ -1,1 +1,39 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLmNhbXB1cy5kZXZpY2UNCg0KaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0DQppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5CaXRtYXBGYWN0b3J5DQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5ncmFwaGljcy5JbWFnZUJpdG1hcA0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ3JhcGhpY3MuYXNJbWFnZUJpdG1hcA0KaW1wb3J0IGphdmEuaW8uRmlsZQ0KDQpwcml2YXRlIGNvbnN0IHZhbCBGSUxFX05BTUUgPSAicGV0LnBuZyINCg0KLyoqIOS+neasoeWwneivle+8muW6lOeUqOengeacieebruW9lSAtPiDlpJbpg6jnp4HmnInnm67lvZUgL2ZpbGVzL3BldC5wbmfjgIIgKi8NCnByaXZhdGUgZnVuIGNhbmRpZGF0ZUZpbGVzKCk6IExpc3Q8RmlsZT4gew0KICAgIHZhbCBjb250ZXh0ID0gQXBwQ29udGV4dEhvbGRlci5jb250ZXh0ID86IHJldHVybiBlbXB0eUxpc3QoKQ0KICAgIHJldHVybiBsaXN0T2YoDQogICAgICAgIEZpbGUoY29udGV4dC5maWxlc0RpciwgRklMRV9OQU1FKSwNCiAgICAgICAgRmlsZShjb250ZXh0LmdldEV4dGVybmFsRmlsZXNEaXIobnVsbCkgPzogY29udGV4dC5maWxlc0RpciwgRklMRV9OQU1FKSwNCiAgICApDQp9DQoNCmludGVybmFsIGFjdHVhbCBmdW4gbG9hZFBldEltYWdlKCk6IEltYWdlQml0bWFwPyB7DQogICAgY2FuZGlkYXRlRmlsZXMoKS5mb3JFYWNoIHsgZmlsZSAtPg0KICAgICAgICBpZiAoZmlsZS5leGlzdHMoKSAmJiBmaWxlLmxlbmd0aCgpID4gMCkgew0KICAgICAgICAgICAgcnVuQ2F0Y2hpbmcgew0KICAgICAgICAgICAgICAgIEJpdG1hcEZhY3RvcnkuZGVjb2RlRmlsZShmaWxlLmFic29sdXRlUGF0aCk/LmFzSW1hZ2VCaXRtYXAoKQ0KICAgICAgICAgICAgfS5nZXRPck51bGwoKT8ubGV0IHsgcmV0dXJuIGl0IH0NCiAgICAgICAgfQ0KICAgIH0NCiAgICByZXR1cm4gbnVsbA0KfQ0KDQppbnRlcm5hbCBhY3R1YWwgZnVuIHBldEltYWdlUGF0aCgpOiBTdHJpbmcgew0KICAgIHZhbCBkaXIgPSBjYW5kaWRhdGVGaWxlcygpLmZpcnN0T3JOdWxsKCk/LnBhcmVudEZpbGU/LmFic29sdXRlUGF0aCA/OiAiKOS4jeWPr+eUqCkiDQogICAgcmV0dXJuICIkZGlyLyRGSUxFX05BTUUiDQp9DQoNCi8qKiDorqnpnZ4gQ29tcG9zYWJsZSDnmoTliqDovb3lh73mlbDmi7/liLAgQ29udGV4dOOAgiAqLw0KaW50ZXJuYWwgb2JqZWN0IEFwcENvbnRleHRIb2xkZXIgew0KICAgIHZhciBjb250ZXh0OiBDb250ZXh0PyA9IG51bGwNCn0NCg==
+package com.xingheyuzhuan.shiguangschedule.ui.campus.device
+
+import android.content.Context
+import android.graphics.BitmapFactory
+import androidx.compose.ui.graphics.ImageBitmap
+import androidx.compose.ui.graphics.asImageBitmap
+import java.io.File
+
+private const val FILE_NAME = "pet.png"
+
+/** 依次尝试：应用私有目录 -> 外部私有目录 /files/pet.png。 */
+private fun candidateFiles(): List<File> {
+    val context = AppContextHolder.context ?: return emptyList()
+    return listOf(
+        File(context.filesDir, FILE_NAME),
+        File(context.getExternalFilesDir(null) ?: context.filesDir, FILE_NAME),
+    )
+}
+
+internal actual fun loadPetImage(): ImageBitmap? {
+    candidateFiles().forEach { file ->
+        if (file.exists() && file.length() > 0) {
+            runCatching {
+                BitmapFactory.decodeFile(file.absolutePath)?.asImageBitmap()
+            }.getOrNull()?.let { return it }
+        }
+    }
+    return null
+}
+
+internal actual fun petImagePath(): String {
+    val dir = candidateFiles().firstOrNull()?.parentFile?.absolutePath ?: "(不可用)"
+    return "$dir/$FILE_NAME"
+}
+
+/** 让非 Composable 的加载函数拿到 Context。 */
+internal object AppContextHolder {
+    var context: Context? = null
+}

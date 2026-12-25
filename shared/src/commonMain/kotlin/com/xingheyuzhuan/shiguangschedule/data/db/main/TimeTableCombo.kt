@@ -1,1 +1,62 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEuZGIubWFpbg0KDQppbXBvcnQgYW5kcm9pZHgucm9vbTMuRW50aXR5DQppbXBvcnQgYW5kcm9pZHgucm9vbTMuRm9yZWlnbktleQ0KaW1wb3J0IGFuZHJvaWR4LnJvb20zLkluZGV4DQppbXBvcnQgYW5kcm9pZHgucm9vbTMuUHJpbWFyeUtleQ0KaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5TZXJpYWxpemFibGUNCg0KLyoqDQogKiDnu4TlkIjkvZzmga/mlrnmoYjlhYPmlbDmja4NCiAqLw0KQFNlcmlhbGl6YWJsZQ0KQEVudGl0eSgNCiAgICB0YWJsZU5hbWUgPSAidGltZV90YWJsZV9jb21ib3MiLA0KICAgIGZvcmVpZ25LZXlzID0gWw0KICAgICAgICBGb3JlaWduS2V5KA0KICAgICAgICAgICAgZW50aXR5ID0gVGltZVRhYmxlOjpjbGFzcywNCiAgICAgICAgICAgIHBhcmVudENvbHVtbnMgPSBbImlkIl0sDQogICAgICAgICAgICBjaGlsZENvbHVtbnMgPSBbImJhc2VUaW1lVGFibGVJZCJdLA0KICAgICAgICAgICAgb25EZWxldGUgPSBGb3JlaWduS2V5LlNFVF9OVUxMDQogICAgICAgICkNCiAgICBdLA0KICAgIGluZGljZXMgPSBbSW5kZXgodmFsdWUgPSBbImJhc2VUaW1lVGFibGVJZCJdKV0NCikNCmRhdGEgY2xhc3MgVGltZVRhYmxlQ29tYm8oDQogICAgQFByaW1hcnlLZXkNCiAgICB2YWwgaWQ6IFN0cmluZywgICAgICAgICAgICAgICAgICAgICAgLy8g57uE5ZCI5pa55qGIIFVVSUQNCiAgICB2YWwgbmFtZTogU3RyaW5nLCAgICAgICAgICAgICAgICAgICAgLy8g5aaCICLlpI/lhqzku6Tml7boh6rliqjliIfmjaLmlrnmoYgiDQogICAgdmFsIGJhc2VUaW1lVGFibGVJZDogU3RyaW5nPyA9IG51bGwsIC8vIOWfuuWHhuS9nOaBryBJRO+8mm51bGwg5Luj6KGo5Yqo5oCB5LiT5bGe5L2c5oGv77yM6Z2e56m65Luj6KGo6Z2Z5oCB5YWs5YWx5L2c5oGvIElEDQogICAgdmFsIGNyZWF0ZWRBdDogTG9uZyAgICAgICAgICAgICAgICAgIC8vIOWIm+W7uuaXtumXtOaIsw0KKQ0KDQovKioNCiAqIOe7hOWQiOaWueahiOWGhemDqOeahOWFt+S9k+iwg+W6puinhOWIme+8iOS7heWfuuS6juaXpeacn+iMg+WbtO+8iQ0KICovDQpAU2VyaWFsaXphYmxlDQpARW50aXR5KA0KICAgIHRhYmxlTmFtZSA9ICJ0aW1lX3RhYmxlX2NvbWJvX3J1bGVzIiwNCiAgICBmb3JlaWduS2V5cyA9IFsNCiAgICAgICAgRm9yZWlnbktleSgNCiAgICAgICAgICAgIGVudGl0eSA9IFRpbWVUYWJsZUNvbWJvOjpjbGFzcywNCiAgICAgICAgICAgIHBhcmVudENvbHVtbnMgPSBbImlkIl0sDQogICAgICAgICAgICBjaGlsZENvbHVtbnMgPSBbImNvbWJvSWQiXSwNCiAgICAgICAgICAgIG9uRGVsZXRlID0gRm9yZWlnbktleS5DQVNDQURFDQogICAgICAgICksDQogICAgICAgIEZvcmVpZ25LZXkoDQogICAgICAgICAgICBlbnRpdHkgPSBUaW1lVGFibGU6OmNsYXNzLA0KICAgICAgICAgICAgcGFyZW50Q29sdW1ucyA9IFsiaWQiXSwNCiAgICAgICAgICAgIGNoaWxkQ29sdW1ucyA9IFsidGFyZ2V0VGltZVRhYmxlSWQiXSwNCiAgICAgICAgICAgIG9uRGVsZXRlID0gRm9yZWlnbktleS5SRVNUUklDVA0KICAgICAgICApDQogICAgXSwNCiAgICBpbmRpY2VzID0gW0luZGV4KHZhbHVlID0gWyJjb21ib0lkIl0pLCBJbmRleCh2YWx1ZSA9IFsidGFyZ2V0VGltZVRhYmxlSWQiXSldDQopDQpkYXRhIGNsYXNzIFRpbWVUYWJsZUNvbWJvUnVsZSgNCiAgICBAUHJpbWFyeUtleQ0KICAgIHZhbCBpZDogU3RyaW5nLA0KICAgIHZhbCBjb21ib0lkOiBTdHJpbmcsICAgICAgICAgICAvLyDmiYDlsZ7nu4TlkIjmlrnmoYggSUQNCiAgICB2YWwgdGFyZ2V0VGltZVRhYmxlSWQ6IFN0cmluZywgLy8g5ruh6Laz5p2h5Lu25pe25bqU55So55qEIFRpbWVUYWJsZSBJRA0KICAgIHZhbCBzdGFydERhdGU6IFN0cmluZywgICAgICAgICAvLyDotbflp4vml6XmnJ8gIjIwMjYtMDUtMDEiDQogICAgdmFsIGVuZERhdGU6IFN0cmluZyAgICAgICAgICAgIC8vIOe7k+adn+aXpeacnyAiMjAyNi0wOS0zMCINCik=
+package com.xingheyuzhuan.shiguangschedule.data.db.main
+
+import androidx.room3.Entity
+import androidx.room3.ForeignKey
+import androidx.room3.Index
+import androidx.room3.PrimaryKey
+import kotlinx.serialization.Serializable
+
+/**
+ * 组合作息方案元数据
+ */
+@Serializable
+@Entity(
+    tableName = "time_table_combos",
+    foreignKeys = [
+        ForeignKey(
+            entity = TimeTable::class,
+            parentColumns = ["id"],
+            childColumns = ["baseTimeTableId"],
+            onDelete = ForeignKey.SET_NULL
+        )
+    ],
+    indices = [Index(value = ["baseTimeTableId"])]
+)
+data class TimeTableCombo(
+    @PrimaryKey
+    val id: String,                      // 组合方案 UUID
+    val name: String,                    // 如 "夏冬令时自动切换方案"
+    val baseTimeTableId: String? = null, // 基准作息 ID：null 代表动态专属作息，非空代表静态公共作息 ID
+    val createdAt: Long                  // 创建时间戳
+)
+
+/**
+ * 组合方案内部的具体调度规则（仅基于日期范围）
+ */
+@Serializable
+@Entity(
+    tableName = "time_table_combo_rules",
+    foreignKeys = [
+        ForeignKey(
+            entity = TimeTableCombo::class,
+            parentColumns = ["id"],
+            childColumns = ["comboId"],
+            onDelete = ForeignKey.CASCADE
+        ),
+        ForeignKey(
+            entity = TimeTable::class,
+            parentColumns = ["id"],
+            childColumns = ["targetTimeTableId"],
+            onDelete = ForeignKey.RESTRICT
+        )
+    ],
+    indices = [Index(value = ["comboId"]), Index(value = ["targetTimeTableId"])]
+)
+data class TimeTableComboRule(
+    @PrimaryKey
+    val id: String,
+    val comboId: String,           // 所属组合方案 ID
+    val targetTimeTableId: String, // 满足条件时应用的 TimeTable ID
+    val startDate: String,         // 起始日期 "2026-05-01"
+    val endDate: String            // 结束日期 "2026-09-30"
+)

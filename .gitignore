@@ -1,1 +1,20 @@
-IyDmnoTlu7rkuqfniankuI7mnKzlnLDkuqTku5ggQVBL77yI5LiN5LiK5LygIEdpdEh1Yu+8jOmBv+WFjeS7k+W6k+i/h+Wkp++8iQ0KZGVsaXZlcmFibGVzLw0KYnVpbGQvDQouZ3JhZGxlLw0KLmtvdGxpbi8NCi5pZGVhLw0KLnRvb2xjaGFpbi8NCiouYXBrDQoqLmFhYg0KKi5sb2cNCmxvY2FsLnByb3BlcnRpZXMNCiMg5a+G6ZKl5LiO5pys5Zyw5omT5YyF5Lqn54mp77yI5rC45LiN5o+Q5Lqk77yJDQp0b29scy8NCl9xdWFyYW50aW5lKi8NCmRpc3QvDQoqLnRva2VuDQoqX3Rva2VuLnR4dA0Ka2V5c3RvcmUucHJvcGVydGllcw0KKi5rZXlzdG9yZQ0KKi5qa3MNCg==
+# 构建产物与本地交付 APK（不上传 GitHub，避免仓库过大）
+deliverables/
+build/
+.gradle/
+.kotlin/
+.idea/
+.toolchain/
+*.apk
+*.aab
+*.log
+local.properties
+# 密钥与本地打包产物（永不提交）
+tools/
+_quarantine*/
+dist/
+*.token
+*_token.txt
+keystore.properties
+*.keystore
+*.jks

@@ -1,1 +1,83 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLmNvbXBvbmVudHMuc2V0dGluZ3Nncm91cA0KDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5BcnJhbmdlbWVudA0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuQ29sdW1uDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5maWxsTWF4V2lkdGgNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LnBhZGRpbmcNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24uc2hhcGUuUm91bmRlZENvcm5lclNoYXBlDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuTWF0ZXJpYWxUaGVtZQ0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlRleHQNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuQ29tcG9zYWJsZQ0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5Db21wb3NpdGlvbkxvY2FsUHJvdmlkZXINCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUucmVtZW1iZXINCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLk1vZGlmaWVyDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS50ZXh0LmZvbnQuRm9udFdlaWdodA0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5kcA0KDQpjbGFzcyBTZXR0aW5nc0dyb3VwU2NvcGUgew0KICAgIGludGVybmFsIHZhbCBpdGVtcyA9IG11dGFibGVMaXN0T2Y8QENvbXBvc2FibGUgKCkgLT4gVW5pdD4oKQ0KDQogICAgLyoqIOWFgeiuuOWcqOWIhue7hOWGheiHqueUsea3t+WFpeS7u+aEj+e7hOS7tu+8iFJvd+OAgVN3aXRjaOOAgeiHquWumuS5ieWNoeeJh+etie+8iSAqLw0KICAgIGZ1biBpdGVtKGNvbnRlbnQ6IEBDb21wb3NhYmxlICgpIC0+IFVuaXQpIHsNCiAgICAgICAgaXRlbXMuYWRkKGNvbnRlbnQpDQogICAgfQ0KfQ0KDQovKioNCiAqIOefreWIhue7hOWNoeeJh+WuueWZqO+8iOmAgueUqOS6juW4uOinhOiuvue9rumhte+8jOadoeebrui+g+WwkeaXtuS9v+eUqO+8ieOAgg0KICog6Ieq5Yqo6K6h566X6aaW5bC+5aSn5ZyG6KeS44CB5Lit6Ze05bCP5ZyG6KeS77yM5bm26YCa6L+H6ZqQ5byP5LiK5LiL5paH5LiL5Y+R44CCDQogKg0KICogQHBhcmFtIHRpdGxlIOWIhue7hOagh+mimO+8iOWPr+epuu+8jOiLpeS4uiBudWxsIOaIluepuueZveWImeS4jeaYvuekuuagh+mimOagj++8iQ0KICovDQpAQ29tcG9zYWJsZQ0KZnVuIFNldHRpbmdzR3JvdXBDYXJkKA0KICAgIG1vZGlmaWVyOiBNb2RpZmllciA9IE1vZGlmaWVyLA0KICAgIHRpdGxlOiBTdHJpbmc/ID0gbnVsbCwNCiAgICBjb250ZW50OiBTZXR0aW5nc0dyb3VwU2NvcGUuKCkgLT4gVW5pdA0KKSB7DQogICAgdmFsIHNjb3BlID0gcmVtZW1iZXIoY29udGVudCkgew0KICAgICAgICBTZXR0aW5nc0dyb3VwU2NvcGUoKS5hcHBseShjb250ZW50KQ0KICAgIH0NCiAgICB2YWwgaXRlbUNvdW50ID0gc2NvcGUuaXRlbXMuc2l6ZQ0KDQogICAgQ29sdW1uKG1vZGlmaWVyID0gbW9kaWZpZXIuZmlsbE1heFdpZHRoKCkpIHsNCiAgICAgICAgLy8g5LuF5Zyo5qCH6aKY5LiN5Li656m65pe25riy5p+T5qCH6aKYDQogICAgICAgIGlmICghdGl0bGUuaXNOdWxsT3JCbGFuaygpKSB7DQogICAgICAgICAgICBUZXh0KA0KICAgICAgICAgICAgICAgIHRleHQgPSB0aXRsZSwNCiAgICAgICAgICAgICAgICBzdHlsZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS50aXRsZVNtYWxsLA0KICAgICAgICAgICAgICAgIGZvbnRXZWlnaHQgPSBGb250V2VpZ2h0LlNlbWlCb2xkLA0KICAgICAgICAgICAgICAgIGNvbG9yID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5wcmltYXJ5LA0KICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIucGFkZGluZyhzdGFydCA9IDQuZHAsIGJvdHRvbSA9IDguZHApDQogICAgICAgICAgICApDQogICAgICAgIH0NCg0KICAgICAgICBDb2x1bW4oDQogICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpLA0KICAgICAgICAgICAgdmVydGljYWxBcnJhbmdlbWVudCA9IEFycmFuZ2VtZW50LnNwYWNlZEJ5KFNldHRpbmdzRGVmYXVsdHMuQ2FyZFNwYWNpbmcpDQogICAgICAgICkgew0KICAgICAgICAgICAgc2NvcGUuaXRlbXMuZm9yRWFjaEluZGV4ZWQgeyBpbmRleCwgaXRlbUNvbXBvc2FibGUgLT4NCiAgICAgICAgICAgICAgICB2YWwgc2hhcGUgPSB3aGVuIHsNCiAgICAgICAgICAgICAgICAgICAgaXRlbUNvdW50ID09IDEgLT4gUm91bmRlZENvcm5lclNoYXBlKFNldHRpbmdzRGVmYXVsdHMuT3V0ZXJDb3JuZXJSYWRpdXMpDQogICAgICAgICAgICAgICAgICAgIGluZGV4ID09IDAgLT4gUm91bmRlZENvcm5lclNoYXBlKA0KICAgICAgICAgICAgICAgICAgICAgICAgdG9wU3RhcnQgPSBTZXR0aW5nc0RlZmF1bHRzLk91dGVyQ29ybmVyUmFkaXVzLA0KICAgICAgICAgICAgICAgICAgICAgICAgdG9wRW5kID0gU2V0dGluZ3NEZWZhdWx0cy5PdXRlckNvcm5lclJhZGl1cywNCiAgICAgICAgICAgICAgICAgICAgICAgIGJvdHRvbVN0YXJ0ID0gU2V0dGluZ3NEZWZhdWx0cy5Jbm5lckNvcm5lclJhZGl1cywNCiAgICAgICAgICAgICAgICAgICAgICAgIGJvdHRvbUVuZCA9IFNldHRpbmdzRGVmYXVsdHMuSW5uZXJDb3JuZXJSYWRpdXMNCiAgICAgICAgICAgICAgICAgICAgKQ0KICAgICAgICAgICAgICAgICAgICBpbmRleCA9PSBpdGVtQ291bnQgLSAxIC0+IFJvdW5kZWRDb3JuZXJTaGFwZSgNCiAgICAgICAgICAgICAgICAgICAgICAgIHRvcFN0YXJ0ID0gU2V0dGluZ3NEZWZhdWx0cy5Jbm5lckNvcm5lclJhZGl1cywNCiAgICAgICAgICAgICAgICAgICAgICAgIHRvcEVuZCA9IFNldHRpbmdzRGVmYXVsdHMuSW5uZXJDb3JuZXJSYWRpdXMsDQogICAgICAgICAgICAgICAgICAgICAgICBib3R0b21TdGFydCA9IFNldHRpbmdzRGVmYXVsdHMuT3V0ZXJDb3JuZXJSYWRpdXMsDQogICAgICAgICAgICAgICAgICAgICAgICBib3R0b21FbmQgPSBTZXR0aW5nc0RlZmF1bHRzLk91dGVyQ29ybmVyUmFkaXVzDQogICAgICAgICAgICAgICAgICAgICkNCiAgICAgICAgICAgICAgICAgICAgZWxzZSAtPiBSb3VuZGVkQ29ybmVyU2hhcGUoU2V0dGluZ3NEZWZhdWx0cy5Jbm5lckNvcm5lclJhZGl1cykNCiAgICAgICAgICAgICAgICB9DQoNCiAgICAgICAgICAgICAgICBDb21wb3NpdGlvbkxvY2FsUHJvdmlkZXIoTG9jYWxDYXJkU2hhcGUgcHJvdmlkZXMgc2hhcGUpIHsNCiAgICAgICAgICAgICAgICAgICAgaXRlbUNvbXBvc2FibGUoKQ0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KICAgIH0NCn0=
+package com.xingheyuzhuan.shiguangschedule.ui.components.settingsgroup
+
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.runtime.remember
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.dp
+
+class SettingsGroupScope {
+    internal val items = mutableListOf<@Composable () -> Unit>()
+
+    /** 允许在分组内自由混入任意组件（Row、Switch、自定义卡片等） */
+    fun item(content: @Composable () -> Unit) {
+        items.add(content)
+    }
+}
+
+/**
+ * 短分组卡片容器（适用于常规设置页，条目较少时使用）。
+ * 自动计算首尾大圆角、中间小圆角，并通过隐式上下文下发。
+ *
+ * @param title 分组标题（可空，若为 null 或空白则不显示标题栏）
+ */
+@Composable
+fun SettingsGroupCard(
+    modifier: Modifier = Modifier,
+    title: String? = null,
+    content: SettingsGroupScope.() -> Unit
+) {
+    val scope = remember(content) {
+        SettingsGroupScope().apply(content)
+    }
+    val itemCount = scope.items.size
+
+    Column(modifier = modifier.fillMaxWidth()) {
+        // 仅在标题不为空时渲染标题
+        if (!title.isNullOrBlank()) {
+            Text(
+                text = title,
+                style = MaterialTheme.typography.titleSmall,
+                fontWeight = FontWeight.SemiBold,
+                color = MaterialTheme.colorScheme.primary,
+                modifier = Modifier.padding(start = 4.dp, bottom = 8.dp)
+            )
+        }
+
+        Column(
+            modifier = Modifier.fillMaxWidth(),
+            verticalArrangement = Arrangement.spacedBy(SettingsDefaults.CardSpacing)
+        ) {
+            scope.items.forEachIndexed { index, itemComposable ->
+                val shape = when {
+                    itemCount == 1 -> RoundedCornerShape(SettingsDefaults.OuterCornerRadius)
+                    index == 0 -> RoundedCornerShape(
+                        topStart = SettingsDefaults.OuterCornerRadius,
+                        topEnd = SettingsDefaults.OuterCornerRadius,
+                        bottomStart = SettingsDefaults.InnerCornerRadius,
+                        bottomEnd = SettingsDefaults.InnerCornerRadius
+                    )
+                    index == itemCount - 1 -> RoundedCornerShape(
+                        topStart = SettingsDefaults.InnerCornerRadius,
+                        topEnd = SettingsDefaults.InnerCornerRadius,
+                        bottomStart = SettingsDefaults.OuterCornerRadius,
+                        bottomEnd = SettingsDefaults.OuterCornerRadius
+                    )
+                    else -> RoundedCornerShape(SettingsDefaults.InnerCornerRadius)
+                }
+
+                CompositionLocalProvider(LocalCardShape provides shape) {
+                    itemComposable()
+                }
+            }
+        }
+    }
+}

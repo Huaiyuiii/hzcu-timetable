@@ -1,1 +1,243 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnNlcnZpY2UNCg0KaW1wb3J0IGFuZHJvaWQuYXBwLk5vdGlmaWNhdGlvbg0KaW1wb3J0IGFuZHJvaWQuYXBwLk5vdGlmaWNhdGlvbkNoYW5uZWwNCmltcG9ydCBhbmRyb2lkLmFwcC5Ob3RpZmljYXRpb25NYW5hZ2VyDQppbXBvcnQgYW5kcm9pZC5hcHAuUGVuZGluZ0ludGVudA0KaW1wb3J0IGFuZHJvaWQuY29udGVudC5Ccm9hZGNhc3RSZWNlaXZlcg0KaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0DQppbXBvcnQgYW5kcm9pZC5jb250ZW50LkludGVudA0KaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuQml0bWFwRmFjdG9yeQ0KaW1wb3J0IGFuZHJvaWQubWVkaWEuQXVkaW9NYW5hZ2VyDQppbXBvcnQgYW5kcm9pZC5uZXQuVXJpDQppbXBvcnQgYW5kcm9pZC51dGlsLkxvZw0KaW1wb3J0IGFuZHJvaWR4LmNvcmUuYXBwLk5vdGlmaWNhdGlvbkNvbXBhdA0KaW1wb3J0IGFuZHJvaWR4LmNvcmUuY29udGVudC5lZGl0DQppbXBvcnQgYW5kcm9pZHguY29yZS5jb250ZW50LmdldFN5c3RlbVNlcnZpY2UNCmltcG9ydCBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLk1haW5BY3Rpdml0eQ0KaW1wb3J0IGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUuUg0KaW1wb3J0IGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUuZGF0YS5tb2RlbC5BdXRvQ29udHJvbE1vZGUNCmltcG9ydCBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEucmVwb3NpdG9yeS5BbmRyb2lkQXBwU2V0dGluZ3NSZXBvc2l0b3J5DQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS5kYXRhLnJlcG9zaXRvcnkuQXBwU2V0dGluZ3NSZXBvc2l0b3J5DQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS53aWRnZXQudXBkYXRlQWxsV2lkZ2V0cw0KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5Db3JvdXRpbmVTY29wZQ0KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5EaXNwYXRjaGVycw0KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LmZpcnN0DQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmxhdW5jaA0KaW1wb3J0IG9yZy5rb2luLmNvcmUuY29tcG9uZW50LktvaW5Db21wb25lbnQNCmltcG9ydCBvcmcua29pbi5jb3JlLmNvbXBvbmVudC5pbmplY3QNCg0KLyoqDQogKiDor77nqIvpl7npkp/kuI7mqKHlvI/liIfmjaLlub/mkq3mjqXmlLblmajjgIINCiAqLw0KY2xhc3MgQ291cnNlQWxhcm1SZWNlaXZlciA6IEJyb2FkY2FzdFJlY2VpdmVyKCksIEtvaW5Db21wb25lbnQgew0KDQogICAgcHJpdmF0ZSB2YWwgYW5kcm9pZEFwcFNldHRpbmdzUmVwb3NpdG9yeTogQW5kcm9pZEFwcFNldHRpbmdzUmVwb3NpdG9yeSBieSBpbmplY3QoKQ0KICAgIHByaXZhdGUgdmFsIGFwcFNldHRpbmdzUmVwb3NpdG9yeTogQXBwU2V0dGluZ3NSZXBvc2l0b3J5IGJ5IGluamVjdCgpDQoNCiAgICBjb21wYW5pb24gb2JqZWN0IHsNCiAgICAgICAgY29uc3QgdmFsIE5PVElGSUNBVElPTl9DSEFOTkVMX0lEID0gImNvdXJzZV9yZW1pbmRlcl9zdGF0dXMiDQogICAgICAgIGNvbnN0IHZhbCBFWFRSQV9DT1VSU0VfTkFNRSA9ICJjb3Vyc2VfbmFtZSINCiAgICAgICAgY29uc3QgdmFsIEVYVFJBX0NPVVJTRV9QT1NJVElPTiA9ICJjb3Vyc2VfcG9zaXRpb24iDQogICAgICAgIGNvbnN0IHZhbCBFWFRSQV9DT1VSU0VfVEVBQ0hFUiA9ICJleHRyYV9jb3Vyc2VfdGVhY2hlciINCiAgICAgICAgY29uc3QgdmFsIEVYVFJBX0NPVVJTRV9TVEFSVF9USU1FID0gImNvdXJzZV9zdGFydF90aW1lIg0KICAgICAgICBjb25zdCB2YWwgRVhUUkFfQ09VUlNFX0lEID0gImNvdXJzZV9pZCINCg0KICAgICAgICBjb25zdCB2YWwgRVhUUkFfRE5EX0FDVElPTiA9ICJleHRyYV9kbmRfYWN0aW9uIg0KICAgICAgICBjb25zdCB2YWwgRE5EX0FDVElPTl9TVEFSVCA9ICJkbmRfYWN0aW9uX3N0YXJ0Ig0KICAgICAgICBjb25zdCB2YWwgRE5EX0FDVElPTl9FTkQgPSAiZG5kX2FjdGlvbl9lbmQiDQoNCiAgICAgICAgY29uc3QgdmFsIEVYVFJBX0FMQVJNX1NMT1RfSUQgPSAiRVhUUkFfQUxBUk1fU0xPVF9JRCINCiAgICAgICAgLy8g6KaG55uWIDUwMDAxIChETkQpIOWIsCA1MDExMCAoQ291cnNlIFJlbWluZGVycykNCiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgU0xPVF9TVEFSVCA9IDUwMDAxDQogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIFNMT1RfRU5EID0gNTAxMTANCg0KICAgICAgICBjb25zdCB2YWwgQUNUSU9OX0RJU01JU1NfTk9USUZJQ0FUSU9OID0gImNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUuQUNUSU9OX0RJU01JU1NfTk9USUZJQ0FUSU9OIg0KICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBSRU1JTkRFUl9OT1RJRklDQVRJT05fSUQgPSA1MDExMQ0KDQogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIEFMQVJNX0lEU19QUkVGUyA9ICJhbGFybV9pZHNfcHJlZnMiDQogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIEtFWV9BQ1RJVkVfQUxBUk1fSURTID0gImFjdGl2ZV9hbGFybV9pZHMiDQogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIFRBRyA9ICJDb3Vyc2VBbGFybVJlY2VpdmVyIg0KDQogICAgICAgIGZ1biB0b2dnbGVNb2RlKGNvbnRleHQ6IENvbnRleHQsIGVuYWJsZU1vZGU6IEJvb2xlYW4sIG1vZGVUeXBlOiBBdXRvQ29udHJvbE1vZGUpIHsNCiAgICAgICAgICAgIHZhbCBhdWRpb01hbmFnZXIgPSBjb250ZXh0LmdldFN5c3RlbVNlcnZpY2U8QXVkaW9NYW5hZ2VyPigpDQogICAgICAgICAgICB2YWwgbm90aWZpY2F0aW9uTWFuYWdlciA9IGNvbnRleHQuZ2V0U3lzdGVtU2VydmljZTxOb3RpZmljYXRpb25NYW5hZ2VyPigpDQogICAgICAgICAgICBpZiAoYXVkaW9NYW5hZ2VyID09IG51bGwgfHwgbm90aWZpY2F0aW9uTWFuYWdlciA9PSBudWxsKSByZXR1cm4NCiAgICAgICAgICAgIGlmICghbm90aWZpY2F0aW9uTWFuYWdlci5pc05vdGlmaWNhdGlvblBvbGljeUFjY2Vzc0dyYW50ZWQpIHJldHVybg0KICAgICAgICAgICAgd2hlbiAobW9kZVR5cGUpIHsNCiAgICAgICAgICAgICAgICBBdXRvQ29udHJvbE1vZGUuT0ZGIC0+IFVuaXQNCiAgICAgICAgICAgICAgICBBdXRvQ29udHJvbE1vZGUuRE5EIC0+IHsNCiAgICAgICAgICAgICAgICAgICAgbm90aWZpY2F0aW9uTWFuYWdlci5zZXRJbnRlcnJ1cHRpb25GaWx0ZXIoDQogICAgICAgICAgICAgICAgICAgICAgICBpZiAoZW5hYmxlTW9kZSkgTm90aWZpY2F0aW9uTWFuYWdlci5JTlRFUlJVUFRJT05fRklMVEVSX1BSSU9SSVRZDQogICAgICAgICAgICAgICAgICAgICAgICBlbHNlIE5vdGlmaWNhdGlvbk1hbmFnZXIuSU5URVJSVVBUSU9OX0ZJTFRFUl9BTEwNCiAgICAgICAgICAgICAgICAgICAgKQ0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICBBdXRvQ29udHJvbE1vZGUuU0lMRU5UIC0+IHsNCiAgICAgICAgICAgICAgICAgICAgYXVkaW9NYW5hZ2VyLnJpbmdlck1vZGUgPSBpZiAoZW5hYmxlTW9kZSkgQXVkaW9NYW5hZ2VyLlJJTkdFUl9NT0RFX1NJTEVOVA0KICAgICAgICAgICAgICAgICAgICBlbHNlIEF1ZGlvTWFuYWdlci5SSU5HRVJfTU9ERV9OT1JNQUwNCiAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICB9DQogICAgICAgIH0NCiAgICB9DQoNCiAgICBvdmVycmlkZSBmdW4gb25SZWNlaXZlKGNvbnRleHQ6IENvbnRleHQ/LCBpbnRlbnQ6IEludGVudD8pIHsNCiAgICAgICAgY29udGV4dD8ubGV0IHsgY3R4IC0+DQogICAgICAgICAgICBpZiAoaW50ZW50Py5hY3Rpb24gPT0gQUNUSU9OX0RJU01JU1NfTk9USUZJQ0FUSU9OKSB7DQogICAgICAgICAgICAgICAgdmFsIG5tID0gY3R4LmdldFN5c3RlbVNlcnZpY2U8Tm90aWZpY2F0aW9uTWFuYWdlcj4oKQ0KICAgICAgICAgICAgICAgIHZhbCBvY2N1cnJlbmNlSWQgPSBpbnRlbnQuZGF0YT8ubGFzdFBhdGhTZWdtZW50DQogICAgICAgICAgICAgICAgaWYgKCFvY2N1cnJlbmNlSWQuaXNOdWxsT3JCbGFuaygpKSB7DQogICAgICAgICAgICAgICAgICAgIG5tPy5jYW5jZWwoImNvdXJzZS1yZW1pbmRlcjokb2NjdXJyZW5jZUlkIiwgUkVNSU5ERVJfTk9USUZJQ0FUSU9OX0lEKQ0KICAgICAgICAgICAgICAgIH0gZWxzZSB7DQogICAgICAgICAgICAgICAgICAgIHZhbCBsZWdhY3lJZCA9IGludGVudC5nZXRJbnRFeHRyYSgidGFyZ2V0X25vdGlmaWNhdGlvbl9pZCIsIC0xKQ0KICAgICAgICAgICAgICAgICAgICBpZiAobGVnYWN5SWQgaW4gU0xPVF9TVEFSVC4uU0xPVF9FTkQpIG5tPy5jYW5jZWwobGVnYWN5SWQpDQogICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgICAgIHJldHVybg0KICAgICAgICAgICAgfQ0KDQogICAgICAgICAgICB2YWwgc2xvdElkID0gaW50ZW50Py5nZXRJbnRFeHRyYShFWFRSQV9BTEFSTV9TTE9UX0lELCAtMSkgPzogLTENCiAgICAgICAgICAgIHZhbCBkbmRBY3Rpb24gPSBpbnRlbnQ/LmdldFN0cmluZ0V4dHJhKEVYVFJBX0RORF9BQ1RJT04pDQoNCiAgICAgICAgICAgIGlmIChpbnRlbnQ/LmRhdGEgIT0gbnVsbCB8fCAoc2xvdElkICFpbiBTTE9UX1NUQVJULi5TTE9UX0VORCAmJiBkbmRBY3Rpb24uaXNOdWxsT3JFbXB0eSgpKSkgew0KICAgICAgICAgICAgICAgIExvZy5kKFRBRywgIuW3suaLpuaIqumdnuazleaIluaXp+eJiOmXuemSn+OAgiIpDQogICAgICAgICAgICAgICAgcmV0dXJuDQogICAgICAgICAgICB9DQoNCiAgICAgICAgICAgIHZhbCBwZW5kaW5nUmVzdWx0ID0gZ29Bc3luYygpDQogICAgICAgICAgICBDb3JvdXRpbmVTY29wZShEaXNwYXRjaGVycy5JTykubGF1bmNoIHsNCiAgICAgICAgICAgICAgICB0cnkgew0KICAgICAgICAgICAgICAgICAgICB2YWwgYW5kcm9pZFNldHRpbmdzID0gYW5kcm9pZEFwcFNldHRpbmdzUmVwb3NpdG9yeS5nZXRTZXR0aW5ncygpLmZpcnN0KCkNCiAgICAgICAgICAgICAgICAgICAgdmFsIG1vZGVUb1VzZSA9IGFuZHJvaWRTZXR0aW5ncy5hdXRvQ29udHJvbE1vZGUNCg0KICAgICAgICAgICAgICAgICAgICBpZiAoIWRuZEFjdGlvbi5pc051bGxPckVtcHR5KCkpIHsNCiAgICAgICAgICAgICAgICAgICAgICAgIHdoZW4gKGRuZEFjdGlvbikgew0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIERORF9BQ1RJT05fU1RBUlQgLT4gdG9nZ2xlTW9kZShjdHgsIHRydWUsIG1vZGVUb1VzZSkNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBETkRfQUNUSU9OX0VORCAtPiB7DQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHRvZ2dsZU1vZGUoY3R4LCBmYWxzZSwgbW9kZVRvVXNlKQ0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBEbmRTY2hlZHVsZXJXb3JrZXIuZW5xdWV1ZVdvcmsoY3R4KQ0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICAgICAgfSBlbHNlIHsNCiAgICAgICAgICAgICAgICAgICAgICAgIHZhbCBjb3Vyc2VOYW1lID0gaW50ZW50Py5nZXRTdHJpbmdFeHRyYShFWFRSQV9DT1VSU0VfTkFNRSkudGFrZVVubGVzcyB7IGl0LmlzTnVsbE9yRW1wdHkoKSB9DQogICAgICAgICAgICAgICAgICAgICAgICAgICAgPzogY3R4LmdldFN0cmluZyhSLnN0cmluZy5ub3RpZmljYXRpb25fdW5rbm93bl9jb3Vyc2UpDQoNCiAgICAgICAgICAgICAgICAgICAgICAgIHZhbCBwb3NpdGlvbiA9IGludGVudD8uZ2V0U3RyaW5nRXh0cmEoRVhUUkFfQ09VUlNFX1BPU0lUSU9OKS50YWtlVW5sZXNzIHsgaXQuaXNOdWxsT3JFbXB0eSgpIH0NCiAgICAgICAgICAgICAgICAgICAgICAgICAgICA/OiBjdHguZ2V0U3RyaW5nKFIuc3RyaW5nLm5vdGlmaWNhdGlvbl91bmtub3duX3Bvc2l0aW9uKQ0KICAgICAgICAgICAgICAgICAgICAgICAgdmFsIHRlYWNoZXIgPSBpbnRlbnQ/LmdldFN0cmluZ0V4dHJhKEVYVFJBX0NPVVJTRV9URUFDSEVSKSA/OiAiIg0KICAgICAgICAgICAgICAgICAgICAgICAgdmFsIHN0YXJ0VGltZSA9IGludGVudD8uZ2V0U3RyaW5nRXh0cmEoRVhUUkFfQ09VUlNFX1NUQVJUX1RJTUUpLm9yRW1wdHkoKQ0KICAgICAgICAgICAgICAgICAgICAgICAgdmFsIGNvdXJzZUlkU3RyaW5nID0gaW50ZW50Py5nZXRTdHJpbmdFeHRyYShFWFRSQV9DT1VSU0VfSUQpDQoNCiAgICAgICAgICAgICAgICAgICAgICAgIGlmICghY291cnNlSWRTdHJpbmcuaXNOdWxsT3JFbXB0eSgpICYmDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgYW5kcm9pZFNldHRpbmdzLmluY2x1ZGVzUmVtaW5kZXJGb3IoY291cnNlTmFtZSkgJiYNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBhcHBTZXR0aW5nc1JlcG9zaXRvcnkuZ2V0QXBwU2V0dGluZ3MoKS5maXJzdCgpLnJlbWluZGVyRW5hYmxlZA0KICAgICAgICAgICAgICAgICAgICAgICAgKSB7DQogICAgICAgICAgICAgICAgICAgICAgICAgICAgc2hvd05vdGlmaWNhdGlvbihjdHgsIGNvdXJzZUlkU3RyaW5nLCBjb3Vyc2VOYW1lLCBwb3NpdGlvbiwgdGVhY2hlciwgc3RhcnRUaW1lKQ0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIC8vIOmhtumDqOeBteWKqOWym++8muacieaCrOa1rueql+adg+mZkOaJjeW8ue+8jOayoeaOiOadg+WwseWPqueVmeaZrumAmumAmuefpQ0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIHJ1bkNhdGNoaW5nIHsNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgQ2xhc3NJc2xhbmRTZXJ2aWNlLnN0YXJ0KA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgY3R4LA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdGl0bGUgPSBjb3Vyc2VOYW1lLA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgc3VidGl0bGUgPSBsaXN0T2Yoc3RhcnRUaW1lLCBwb3NpdGlvbikNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAuZmlsdGVyIHsgaXQuaXNOb3RCbGFuaygpIH0NCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAuam9pblRvU3RyaW5nKCIgwrcgIikgKyAiIMK3IOWNs+WwhuS4iuivviIsDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICkNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgICAgICAgICAgICAgcmVtb3ZlQWxhcm1JZEZyb21QcmVmcyhjdHgsIGNvdXJzZUlkU3RyaW5nKQ0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIHVwZGF0ZUFsbFdpZGdldHMoY3R4KQ0KICAgICAgICAgICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgfSBjYXRjaCAoZTogRXhjZXB0aW9uKSB7DQogICAgICAgICAgICAgICAgICAgIExvZy5lKFRBRywgIm9uUmVjZWl2ZSDlvILluLgiLCBlKQ0KICAgICAgICAgICAgICAgIH0gZmluYWxseSB7DQogICAgICAgICAgICAgICAgICAgIHBlbmRpbmdSZXN1bHQuZmluaXNoKCkNCiAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICB9DQogICAgICAgIH0NCiAgICB9DQoNCiAgICBwcml2YXRlIGZ1biBzaG93Tm90aWZpY2F0aW9uKA0KICAgICAgICBjb250ZXh0OiBDb250ZXh0LA0KICAgICAgICBvY2N1cnJlbmNlSWQ6IFN0cmluZywNCiAgICAgICAgbmFtZTogU3RyaW5nLA0KICAgICAgICBwb3NpdGlvbjogU3RyaW5nLA0KICAgICAgICB0ZWFjaGVyOiBTdHJpbmcsDQogICAgICAgIHN0YXJ0VGltZTogU3RyaW5nDQogICAgKSB7DQogICAgICAgIHZhbCBubSA9IGNvbnRleHQuZ2V0U3lzdGVtU2VydmljZTxOb3RpZmljYXRpb25NYW5hZ2VyPigpID86IHJldHVybg0KDQogICAgICAgIHZhbCBhbGVydFRpdGxlID0gY29udGV4dC5nZXRTdHJpbmcoUi5zdHJpbmcubm90aWZpY2F0aW9uX3RpdGxlX2NvdXJzZV9hbGVydCkNCiAgICAgICAgdmFsIGNvbmZpcm1hdGlvblRleHQgPSBjb250ZXh0LmdldFN0cmluZyhSLnN0cmluZy5hY3Rpb25fYWNrbm93bGVkZ2VfY291cnNlX3JlbWluZGVyKQ0KICAgICAgICB2YWwgZm9ybWF0dGVkUG9zaXRpb24gPSBjb250ZXh0LmdldFN0cmluZyhSLnN0cmluZy5jb3Vyc2VfcG9zaXRpb25fcHJlZml4LCBwb3NpdGlvbikNCiAgICAgICAgdmFsIHN1bW1hcnkgPSBsaXN0T2Yoc3RhcnRUaW1lLCBmb3JtYXR0ZWRQb3NpdGlvbikuZmlsdGVyKFN0cmluZzo6aXNOb3RCbGFuaykuam9pblRvU3RyaW5nKCIgwrcgIikNCiAgICAgICAgdmFsIGZvcm1hdHRlZFRlYWNoZXIgPSBpZiAodGVhY2hlci5pc05vdEJsYW5rKCkpIHsNCiAgICAgICAgICAgIGNvbnRleHQuZ2V0U3RyaW5nKFIuc3RyaW5nLmNvdXJzZV90ZWFjaGVyX3ByZWZpeCwgdGVhY2hlcikNCiAgICAgICAgfSBlbHNlIG51bGwNCg0KICAgICAgICB2YWwgYmlnVGV4dENvbnRlbnQgPSBpZiAoZm9ybWF0dGVkVGVhY2hlciAhPSBudWxsKSB7DQogICAgICAgICAgICAiJHN1bW1hcnlcbiRmb3JtYXR0ZWRUZWFjaGVyIg0KICAgICAgICB9IGVsc2Ugew0KICAgICAgICAgICAgc3VtbWFyeQ0KICAgICAgICB9DQoNCiAgICAgICAgaWYgKG5tLmdldE5vdGlmaWNhdGlvbkNoYW5uZWwoTk9USUZJQ0FUSU9OX0NIQU5ORUxfSUQpID09IG51bGwpIHsNCiAgICAgICAgICAgIHZhbCBjaGFubmVsID0gTm90aWZpY2F0aW9uQ2hhbm5lbCgNCiAgICAgICAgICAgICAgICBOT1RJRklDQVRJT05fQ0hBTk5FTF9JRCwNCiAgICAgICAgICAgICAgICBjb250ZXh0LmdldFN0cmluZyhSLnN0cmluZy5pdGVtX2NvdXJzZV9yZW1pbmRlciksDQogICAgICAgICAgICAgICAgTm90aWZpY2F0aW9uTWFuYWdlci5JTVBPUlRBTkNFX0xPVw0KICAgICAgICAgICAgKS5hcHBseSB7DQogICAgICAgICAgICAgICAgbG9ja3NjcmVlblZpc2liaWxpdHkgPSBOb3RpZmljYXRpb24uVklTSUJJTElUWV9QVUJMSUMNCiAgICAgICAgICAgICAgICBzZXRTb3VuZChudWxsLCBudWxsKQ0KICAgICAgICAgICAgICAgIGVuYWJsZVZpYnJhdGlvbihmYWxzZSkNCiAgICAgICAgICAgIH0NCiAgICAgICAgICAgIG5tLmNyZWF0ZU5vdGlmaWNhdGlvbkNoYW5uZWwoY2hhbm5lbCkNCiAgICAgICAgfQ0KDQogICAgICAgIHZhbCBkaXNtaXNzSW50ZW50ID0gSW50ZW50KGNvbnRleHQsIENvdXJzZUFsYXJtUmVjZWl2ZXI6OmNsYXNzLmphdmEpLmFwcGx5IHsNCiAgICAgICAgICAgIGFjdGlvbiA9IEFDVElPTl9ESVNNSVNTX05PVElGSUNBVElPTg0KICAgICAgICAgICAgZGF0YSA9IFVyaS5CdWlsZGVyKCkuc2NoZW1lKCJicmF2ZSIpLmF1dGhvcml0eSgiY291cnNlLXJlbWluZGVyIikuYXBwZW5kUGF0aChvY2N1cnJlbmNlSWQpLmJ1aWxkKCkNCiAgICAgICAgfQ0KICAgICAgICB2YWwgZGlzbWlzc1BJID0gUGVuZGluZ0ludGVudC5nZXRCcm9hZGNhc3QoDQogICAgICAgICAgICBjb250ZXh0LCAwLCBkaXNtaXNzSW50ZW50LA0KICAgICAgICAgICAgUGVuZGluZ0ludGVudC5GTEFHX1VQREFURV9DVVJSRU5UIG9yIFBlbmRpbmdJbnRlbnQuRkxBR19JTU1VVEFCTEUNCiAgICAgICAgKQ0KDQogICAgICAgIHZhbCBiaWdUZXh0U3R5bGUgPSBOb3RpZmljYXRpb25Db21wYXQuQmlnVGV4dFN0eWxlKCkNCiAgICAgICAgICAgIC5zZXRCaWdDb250ZW50VGl0bGUobmFtZSkNCiAgICAgICAgICAgIC5iaWdUZXh0KGJpZ1RleHRDb250ZW50KQ0KDQogICAgICAgIHZhbCBidWlsZGVyID0gTm90aWZpY2F0aW9uQ29tcGF0LkJ1aWxkZXIoY29udGV4dCwgTk9USUZJQ0FUSU9OX0NIQU5ORUxfSUQpDQogICAgICAgICAgICAuc2V0U21hbGxJY29uKFIuZHJhd2FibGUuaWNfbm90aWZpY2F0aW9uKQ0KICAgICAgICAgICAgLnNldExhcmdlSWNvbihCaXRtYXBGYWN0b3J5LmRlY29kZVJlc291cmNlKGNvbnRleHQucmVzb3VyY2VzLCBSLm1pcG1hcC5pY19sYXVuY2hlcikpDQogICAgICAgICAgICAuc2V0Q29udGVudFRpdGxlKG5hbWUpDQogICAgICAgICAgICAuc2V0Q29udGVudFRleHQoc3VtbWFyeSkNCiAgICAgICAgICAgIC5zZXRTdWJUZXh0KGFsZXJ0VGl0bGUpDQogICAgICAgICAgICAuc2V0U3R5bGUoYmlnVGV4dFN0eWxlKQ0KDQogICAgICAgICAgICAuc2V0T25nb2luZyh0cnVlKQ0KICAgICAgICAgICAgLnNldEF1dG9DYW5jZWwoZmFsc2UpDQogICAgICAgICAgICAuc2V0VmlzaWJpbGl0eShOb3RpZmljYXRpb25Db21wYXQuVklTSUJJTElUWV9QVUJMSUMpDQogICAgICAgICAgICAuc2V0T25seUFsZXJ0T25jZSh0cnVlKQ0KICAgICAgICAgICAgLnNldFNpbGVudCh0cnVlKQ0KDQogICAgICAgICAgICAuc2V0Q2F0ZWdvcnkoTm90aWZpY2F0aW9uQ29tcGF0LkNBVEVHT1JZX0VWRU5UKQ0KICAgICAgICAgICAgLnNldFByaW9yaXR5KE5vdGlmaWNhdGlvbkNvbXBhdC5QUklPUklUWV9MT1cpDQogICAgICAgICAgICAuc2V0U2hvd1doZW4odHJ1ZSkNCiAgICAgICAgICAgIC5hZGRBY3Rpb24oMCwgY29uZmlybWF0aW9uVGV4dCwgZGlzbWlzc1BJKQ0KICAgICAgICAgICAgLnNldENvbnRlbnRJbnRlbnQoDQogICAgICAgICAgICAgICAgUGVuZGluZ0ludGVudC5nZXRBY3Rpdml0eSgNCiAgICAgICAgICAgICAgICAgICAgY29udGV4dCwgMCwgSW50ZW50KGNvbnRleHQsIE1haW5BY3Rpdml0eTo6Y2xhc3MuamF2YSksDQogICAgICAgICAgICAgICAgICAgIFBlbmRpbmdJbnRlbnQuRkxBR19VUERBVEVfQ1VSUkVOVCBvciBQZW5kaW5nSW50ZW50LkZMQUdfSU1NVVRBQkxFDQogICAgICAgICAgICAgICAgKQ0KICAgICAgICAgICAgKQ0KDQogICAgICAgIG5tLm5vdGlmeSgiY291cnNlLXJlbWluZGVyOiRvY2N1cnJlbmNlSWQiLCBSRU1JTkRFUl9OT1RJRklDQVRJT05fSUQsIGJ1aWxkZXIuYnVpbGQoKSkNCiAgICB9DQoNCiAgICBwcml2YXRlIGZ1biByZW1vdmVBbGFybUlkRnJvbVByZWZzKGNvbnRleHQ6IENvbnRleHQsIGNvdXJzZUlkOiBTdHJpbmcpIHsNCiAgICAgICAgdmFsIHNwID0gY29udGV4dC5nZXRTaGFyZWRQcmVmZXJlbmNlcyhBTEFSTV9JRFNfUFJFRlMsIENvbnRleHQuTU9ERV9QUklWQVRFKQ0KICAgICAgICB2YWwgY3VycmVudElkcyA9IHNwLmdldFN0cmluZ1NldChLRVlfQUNUSVZFX0FMQVJNX0lEUywgbnVsbCk/LnRvTXV0YWJsZVNldCgpDQogICAgICAgIGlmIChjdXJyZW50SWRzICE9IG51bGwpIHsNCiAgICAgICAgICAgIGN1cnJlbnRJZHMucmVtb3ZlKGNvdXJzZUlkKQ0KICAgICAgICAgICAgc3AuZWRpdCB7IHB1dFN0cmluZ1NldChLRVlfQUNUSVZFX0FMQVJNX0lEUywgY3VycmVudElkcykgfQ0KICAgICAgICB9DQogICAgfQ0KfQ0K
+package com.xingheyuzhuan.shiguangschedule.service
+
+import android.app.Notification
+import android.app.NotificationChannel
+import android.app.NotificationManager
+import android.app.PendingIntent
+import android.content.BroadcastReceiver
+import android.content.Context
+import android.content.Intent
+import android.graphics.BitmapFactory
+import android.media.AudioManager
+import android.net.Uri
+import android.util.Log
+import androidx.core.app.NotificationCompat
+import androidx.core.content.edit
+import androidx.core.content.getSystemService
+import com.xingheyuzhuan.shiguangschedule.MainActivity
+import com.xingheyuzhuan.shiguangschedule.R
+import com.xingheyuzhuan.shiguangschedule.data.model.AutoControlMode
+import com.xingheyuzhuan.shiguangschedule.data.repository.AndroidAppSettingsRepository
+import com.xingheyuzhuan.shiguangschedule.data.repository.AppSettingsRepository
+import com.xingheyuzhuan.shiguangschedule.widget.updateAllWidgets
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.launch
+import org.koin.core.component.KoinComponent
+import org.koin.core.component.inject
+
+/**
+ * 课程闹钟与模式切换广播接收器。
+ */
+class CourseAlarmReceiver : BroadcastReceiver(), KoinComponent {
+
+    private val androidAppSettingsRepository: AndroidAppSettingsRepository by inject()
+    private val appSettingsRepository: AppSettingsRepository by inject()
+
+    companion object {
+        const val NOTIFICATION_CHANNEL_ID = "course_reminder_status"
+        const val EXTRA_COURSE_NAME = "course_name"
+        const val EXTRA_COURSE_POSITION = "course_position"
+        const val EXTRA_COURSE_TEACHER = "extra_course_teacher"
+        const val EXTRA_COURSE_START_TIME = "course_start_time"
+        const val EXTRA_COURSE_ID = "course_id"
+
+        const val EXTRA_DND_ACTION = "extra_dnd_action"
+        const val DND_ACTION_START = "dnd_action_start"
+        const val DND_ACTION_END = "dnd_action_end"
+
+        const val EXTRA_ALARM_SLOT_ID = "EXTRA_ALARM_SLOT_ID"
+        // 覆盖 50001 (DND) 到 50110 (Course Reminders)
+        private const val SLOT_START = 50001
+        private const val SLOT_END = 50110
+
+        const val ACTION_DISMISS_NOTIFICATION = "com.xingheyuzhuan.shiguangschedule.ACTION_DISMISS_NOTIFICATION"
+        private const val REMINDER_NOTIFICATION_ID = 50111
+
+        private const val ALARM_IDS_PREFS = "alarm_ids_prefs"
+        private const val KEY_ACTIVE_ALARM_IDS = "active_alarm_ids"
+        private const val TAG = "CourseAlarmReceiver"
+
+        fun toggleMode(context: Context, enableMode: Boolean, modeType: AutoControlMode) {
+            val audioManager = context.getSystemService<AudioManager>()
+            val notificationManager = context.getSystemService<NotificationManager>()
+            if (audioManager == null || notificationManager == null) return
+            if (!notificationManager.isNotificationPolicyAccessGranted) return
+            when (modeType) {
+                AutoControlMode.OFF -> Unit
+                AutoControlMode.DND -> {
+                    notificationManager.setInterruptionFilter(
+                        if (enableMode) NotificationManager.INTERRUPTION_FILTER_PRIORITY
+                        else NotificationManager.INTERRUPTION_FILTER_ALL
+                    )
+                }
+                AutoControlMode.SILENT -> {
+                    audioManager.ringerMode = if (enableMode) AudioManager.RINGER_MODE_SILENT
+                    else AudioManager.RINGER_MODE_NORMAL
+                }
+            }
+        }
+    }
+
+    override fun onReceive(context: Context?, intent: Intent?) {
+        context?.let { ctx ->
+            if (intent?.action == ACTION_DISMISS_NOTIFICATION) {
+                val nm = ctx.getSystemService<NotificationManager>()
+                val occurrenceId = intent.data?.lastPathSegment
+                if (!occurrenceId.isNullOrBlank()) {
+                    nm?.cancel("course-reminder:$occurrenceId", REMINDER_NOTIFICATION_ID)
+                } else {
+                    val legacyId = intent.getIntExtra("target_notification_id", -1)
+                    if (legacyId in SLOT_START..SLOT_END) nm?.cancel(legacyId)
+                }
+                return
+            }
+
+            val slotId = intent?.getIntExtra(EXTRA_ALARM_SLOT_ID, -1) ?: -1
+            val dndAction = intent?.getStringExtra(EXTRA_DND_ACTION)
+
+            if (intent?.data != null || (slotId !in SLOT_START..SLOT_END && dndAction.isNullOrEmpty())) {
+                Log.d(TAG, "已拦截非法或旧版闹钟。")
+                return
+            }
+
+            val pendingResult = goAsync()
+            CoroutineScope(Dispatchers.IO).launch {
+                try {
+                    val androidSettings = androidAppSettingsRepository.getSettings().first()
+                    val modeToUse = androidSettings.autoControlMode
+
+                    if (!dndAction.isNullOrEmpty()) {
+                        when (dndAction) {
+                            DND_ACTION_START -> toggleMode(ctx, true, modeToUse)
+                            DND_ACTION_END -> {
+                                toggleMode(ctx, false, modeToUse)
+                                DndSchedulerWorker.enqueueWork(ctx)
+                            }
+                        }
+                    } else {
+                        val courseName = intent?.getStringExtra(EXTRA_COURSE_NAME).takeUnless { it.isNullOrEmpty() }
+                            ?: ctx.getString(R.string.notification_unknown_course)
+
+                        val position = intent?.getStringExtra(EXTRA_COURSE_POSITION).takeUnless { it.isNullOrEmpty() }
+                            ?: ctx.getString(R.string.notification_unknown_position)
+                        val teacher = intent?.getStringExtra(EXTRA_COURSE_TEACHER) ?: ""
+                        val startTime = intent?.getStringExtra(EXTRA_COURSE_START_TIME).orEmpty()
+                        val courseIdString = intent?.getStringExtra(EXTRA_COURSE_ID)
+
+                        if (!courseIdString.isNullOrEmpty() &&
+                            androidSettings.includesReminderFor(courseName) &&
+                            appSettingsRepository.getAppSettings().first().reminderEnabled
+                        ) {
+                            showNotification(ctx, courseIdString, courseName, position, teacher, startTime)
+                            // 顶部灵动岛：有悬浮窗权限才弹，没授权就只留普通通知
+                            runCatching {
+                                ClassIslandService.start(
+                                    ctx,
+                                    title = courseName,
+                                    subtitle = listOf(startTime, position)
+                                        .filter { it.isNotBlank() }
+                                        .joinToString(" · ") + " · 即将上课",
+                                )
+                            }
+                            removeAlarmIdFromPrefs(ctx, courseIdString)
+                            updateAllWidgets(ctx)
+                        }
+                    }
+                } catch (e: Exception) {
+                    Log.e(TAG, "onReceive 异常", e)
+                } finally {
+                    pendingResult.finish()
+                }
+            }
+        }
+    }
+
+    private fun showNotification(
+        context: Context,
+        occurrenceId: String,
+        name: String,
+        position: String,
+        teacher: String,
+        startTime: String
+    ) {
+        val nm = context.getSystemService<NotificationManager>() ?: return
+
+        val alertTitle = context.getString(R.string.notification_title_course_alert)
+        val confirmationText = context.getString(R.string.action_acknowledge_course_reminder)
+        val formattedPosition = context.getString(R.string.course_position_prefix, position)
+        val summary = listOf(startTime, formattedPosition).filter(String::isNotBlank).joinToString(" · ")
+        val formattedTeacher = if (teacher.isNotBlank()) {
+            context.getString(R.string.course_teacher_prefix, teacher)
+        } else null
+
+        val bigTextContent = if (formattedTeacher != null) {
+            "$summary\n$formattedTeacher"
+        } else {
+            summary
+        }
+
+        if (nm.getNotificationChannel(NOTIFICATION_CHANNEL_ID) == null) {
+            val channel = NotificationChannel(
+                NOTIFICATION_CHANNEL_ID,
+                context.getString(R.string.item_course_reminder),
+                NotificationManager.IMPORTANCE_LOW
+            ).apply {
+                lockscreenVisibility = Notification.VISIBILITY_PUBLIC
+                setSound(null, null)
+                enableVibration(false)
+            }
+            nm.createNotificationChannel(channel)
+        }
+
+        val dismissIntent = Intent(context, CourseAlarmReceiver::class.java).apply {
+            action = ACTION_DISMISS_NOTIFICATION
+            data = Uri.Builder().scheme("brave").authority("course-reminder").appendPath(occurrenceId).build()
+        }
+        val dismissPI = PendingIntent.getBroadcast(
+            context, 0, dismissIntent,
+            PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE
+        )
+
+        val bigTextStyle = NotificationCompat.BigTextStyle()
+            .setBigContentTitle(name)
+            .bigText(bigTextContent)
+
+        val builder = NotificationCompat.Builder(context, NOTIFICATION_CHANNEL_ID)
+            .setSmallIcon(R.drawable.ic_notification)
+            .setLargeIcon(BitmapFactory.decodeResource(context.resources, R.mipmap.ic_launcher))
+            .setContentTitle(name)
+            .setContentText(summary)
+            .setSubText(alertTitle)
+            .setStyle(bigTextStyle)
+
+            .setOngoing(true)
+            .setAutoCancel(false)
+            .setVisibility(NotificationCompat.VISIBILITY_PUBLIC)
+            .setOnlyAlertOnce(true)
+            .setSilent(true)
+
+            .setCategory(NotificationCompat.CATEGORY_EVENT)
+            .setPriority(NotificationCompat.PRIORITY_LOW)
+            .setShowWhen(true)
+            .addAction(0, confirmationText, dismissPI)
+            .setContentIntent(
+                PendingIntent.getActivity(
+                    context, 0, Intent(context, MainActivity::class.java),
+                    PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE
+                )
+            )
+
+        nm.notify("course-reminder:$occurrenceId", REMINDER_NOTIFICATION_ID, builder.build())
+    }
+
+    private fun removeAlarmIdFromPrefs(context: Context, courseId: String) {
+        val sp = context.getSharedPreferences(ALARM_IDS_PREFS, Context.MODE_PRIVATE)
+        val currentIds = sp.getStringSet(KEY_ACTIVE_ALARM_IDS, null)?.toMutableSet()
+        if (currentIds != null) {
+            currentIds.remove(courseId)
+            sp.edit { putStringSet(KEY_ACTIVE_ALARM_IDS, currentIds) }
+        }
+    }
+}

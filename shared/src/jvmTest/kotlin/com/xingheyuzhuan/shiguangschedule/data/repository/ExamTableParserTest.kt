@@ -1,1 +1,82 @@
-Ly8g5LqM5qyh5byA5Y+R5paw5aKe77ya5rWZ5aSn5Z+O5biC5a2m6Zmi44CM5Z+O6Zmi6K++6KGo44CN5a6a5Yi277yM6K+m6KeB6aG555uu5qC555uu5b2VIE5PVElDRS5tZOOAgg0KLy8g5Z+65LqOIGNyaDIwMDc1MzAvYnJhdmUtdGltZXRhYmxlLXVuaXZlcnNhbO+8iEFwYWNoZS0yLjDvvIxDb3B5cmlnaHQgMjAyNSBYaW5nSGVZdVpodWFu77yJ44CCDQpwYWNrYWdlIGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUuZGF0YS5yZXBvc2l0b3J5DQoNCmltcG9ydCBrb3RsaW4udGVzdC5UZXN0DQppbXBvcnQga290bGluLnRlc3QuYXNzZXJ0RXF1YWxzDQppbXBvcnQga290bGluLnRlc3QuYXNzZXJ0VHJ1ZQ0KDQpjbGFzcyBFeGFtVGFibGVQYXJzZXJUZXN0IHsNCiAgICBwcml2YXRlIHZhbCBoZWFkZXJzID0gbGlzdE9mKA0KICAgICAgICAi5a2m5bm0IiwgIuWtpuacnyIsICLor77nqIvlkI3np7AiLCAi6ICD6K+V5pe26Ze0IiwgIuiAg+ivleWcsOeCuSIsICLogIPor5XmoKHljLoiLCAi6K++56iL5Luj56CBIiwgIumHjeS/ruagh+iusCIsDQogICAgICAgICLogIPor5XlkI3np7AiLCAi5aSH5rOoIiwgIuaVmeWtpuePreWQjeensCIsICLlvIDor77lrabpmaIiLCAi5pWZ5a2m54+t57uE5oiQIiwgIuagoeWMuiIsICLogIPor5XmlrnlvI8iLCAi5Zy65Zyw566A56ewIiwgIuiAg+ivleW6p+WPtyIsDQogICAgKQ0KDQogICAgcHJpdmF0ZSBmdW4gcm93KA0KICAgICAgICBjb3Vyc2U6IFN0cmluZywgZGF0ZVRpbWU6IFN0cmluZywgcm9vbTogU3RyaW5nLCBzZWF0OiBTdHJpbmcsDQogICAgICAgIGNvZGU6IFN0cmluZywgdGVhY2hpbmdDbGFzczogU3RyaW5nLCBjb2xsZWdlOiBTdHJpbmcsIG1lbWJlcnM6IFN0cmluZyA9ICLnlLXkv6EyNjAzO+eUteS/oTI2MDQiLA0KICAgICAgICBleGFtTmFtZTogU3RyaW5nID0gIjIwMjYtMjAyN+WtpuW5tOesrDHlrabmnJ/mnJ/mnKvogIPor5UiLA0KICAgICkgPSBsaXN0T2YoDQogICAgICAgICIyMDI2LTIwMjciLCAiMSIsIGNvdXJzZSwgZGF0ZVRpbWUsIHJvb20sICLmtZnlpKfln47luILlrabpmaIiLCBjb2RlLCAi5ZCmIiwNCiAgICAgICAgZXhhbU5hbWUsICIiLCB0ZWFjaGluZ0NsYXNzLCBjb2xsZWdlLCBtZW1iZXJzLCAi5rWZ5aSn5Z+O5biC5a2m6ZmiIiwgIiIsICLml6DnroDnp7AiLCBzZWF0LA0KICAgICkNCg0KICAgIEBUZXN0DQogICAgZnVuIHBhcnNlc1pmU29mdEV4cG9ydGVkRXhhbVRhYmxlKCkgew0KICAgICAgICB2YWwgcm93cyA9IGxpc3RPZigNCiAgICAgICAgICAgIGhlYWRlcnMsDQogICAgICAgICAgICByb3coIue6v+aAp+S7o+aVsCIsICIyMDI3LTAxLTE3KDA4OjEwLTEwOjEwKSIsICLmlZnkupQzMDUiLCAiMzUiLCAiMTAxMTc3IiwgIigyMDI2LTIwMjctMSktMTAxMTc3LUMyNjAyMi0yIiwgIueQhuWtpuWfuuehgOaVmeiCsuS4reW/gyIpLA0KICAgICAgICAgICAgcm93KCLlvq7np6/liIbihaAiLCAiMjAyNy0wMS0xNigwODoxMC0xMDoxMCkiLCAi5pWZ5LqUNjA2IiwgIjMyIiwgIkEwMTAwMSIsICIoMjAyNi0yMDI3LTEpLUEwMTAwMS1DMjUwNzYtMiIsICLnkIblrabln7rnoYDmlZnogrLkuK3lv4MiKSwNCiAgICAgICAgICAgIHJvdygi6K6h566X5oCd57u05LiO5Lq65bel5pm66IO9IiwgIjIwMjctMDEtMTUoMTA6NDAtMTI6NDApIiwgIueQhjQtMjIwIiwgIjU0IiwgIkEwMTAzNSIsICIoMjAyNi0yMDI3LTEpLUEwMTAzNS1DMTI1NTYtMiIsICLorqHnrpfmnLrkuI7orqHnrpfnp5HlrablrabpmaIiKSwNCiAgICAgICAgICAgIHJvdygi5aSn5a2m6Iux6K+tM+e6pyIsICIyMDI3LTAxLTE0KDEwOjQwLTEyOjQwKSIsICLmlZnkuIk1MDUiLCAiNyIsICJBMDgwODEiLCAiKDIwMjYtMjAyNy0xKS1BMDgwODEtSjA5MDIzLTEiLCAi5aSW5Zu96K+t5a2m6ZmiIiwgbWVtYmVycyA9ICIyMDI2IiksDQogICAgICAgICAgICByb3coIuaAneaDs+mBk+W+t+S4juazleayuyIsICIyMDI3LTAxLTEyKDE1OjQwLTE3OjEwKSIsICLnkIY0LTQyMCIsICI2NSIsICJBNDEwMDEiLCAiKDIwMjYtMjAyNy0xKS1BNDEwMDEtQzIxMTI4LTMiLCAi6ams5YWL5oCd5Li75LmJ5a2m6ZmiIiksDQogICAgICAgICkNCiAgICAgICAgdmFsIGV4YW1zID0gcGFyc2VTY2hvb2xFeGFtc0Zyb21Sb3dzKHJvd3MpDQogICAgICAgIGFzc2VydEVxdWFscyg1LCBleGFtcy5zaXplKQ0KICAgICAgICBleGFtcy5mb3JFYWNoIHsNCiAgICAgICAgICAgIGFzc2VydFRydWUoaXQuZGF0ZS5zdGFydHNXaXRoKCIyMDI3LTAxLSIpLCAiJHtpdC5jb3Vyc2V9IOaXpeacnyIpDQogICAgICAgICAgICBhc3NlcnRUcnVlKCI6IiBpbiBpdC50aW1lLCAiJHtpdC5jb3Vyc2V9IOaXtumXtCIpDQogICAgICAgICAgICBhc3NlcnRUcnVlKGl0LnJvb20uaXNOb3RCbGFuaygpLCAiJHtpdC5jb3Vyc2V9IOWcsOeCuSIpDQogICAgICAgICAgICBhc3NlcnRUcnVlKGl0LnNlYXQuaXNOb3RCbGFuaygpLCAiJHtpdC5jb3Vyc2V9IOW6p+WPtyIpDQogICAgICAgICAgICBhc3NlcnRUcnVlKGl0LmRldGFpbHMuaXNOb3RFbXB0eSgpLCAiJHtpdC5jb3Vyc2V9IOasoeimgeS/oeaBryIpDQogICAgICAgIH0NCiAgICAgICAgdmFsIGZpcnN0ID0gZXhhbXMuZmlyc3QoKQ0KICAgICAgICBhc3NlcnRFcXVhbHMoIue6v+aAp+S7o+aVsCIsIGZpcnN0LmNvdXJzZSkNCiAgICAgICAgYXNzZXJ0RXF1YWxzKCIyMDI3LTAxLTE3IiwgZmlyc3QuZGF0ZSkNCiAgICAgICAgYXNzZXJ0RXF1YWxzKCIwODoxMC0xMDoxMCIsIGZpcnN0LnRpbWUpDQogICAgICAgIGFzc2VydEVxdWFscygi5pWZ5LqUMzA1IiwgZmlyc3Qucm9vbSkNCiAgICAgICAgYXNzZXJ0RXF1YWxzKCIzNSIsIGZpcnN0LnNlYXQpDQogICAgICAgIC8vIOasoeimgeWIl+i/m+WFpSBkZXRhaWxz77yM5qC45b+D5YiX5LiN6YeN5aSN6L+b5YWlDQogICAgICAgIGFzc2VydFRydWUoZmlyc3QuZGV0YWlscy5hbnkgeyBpdC5sYWJlbCA9PSAi5byA6K++5a2m6ZmiIiAmJiBpdC52YWx1ZSA9PSAi55CG5a2m5Z+656GA5pWZ6IKy5Lit5b+DIiB9KQ0KICAgICAgICBhc3NlcnRUcnVlKGZpcnN0LmRldGFpbHMuYW55IHsgaXQubGFiZWwgPT0gIuivvueoi+S7o+eggSIgJiYgaXQudmFsdWUgPT0gIjEwMTE3NyIgfSkNCiAgICAgICAgYXNzZXJ0VHJ1ZShmaXJzdC5kZXRhaWxzLm5vbmUgeyBpdC5sYWJlbCA9PSAi6K++56iL5ZCN56ewIiB8fCBpdC5sYWJlbCA9PSAi6ICD6K+V5bqn5Y+3IiB9KQ0KICAgIH0NCg0KICAgIEBUZXN0DQogICAgZnVuIGtlZXBzTWlkdGVybVJvd3NNYXJrZWROb3RQdWJsaXNoZWQoKSB7DQogICAgICAgIHZhbCByb3dzID0gbGlzdE9mKA0KICAgICAgICAgICAgaGVhZGVycywNCiAgICAgICAgICAgIHJvdygi6K6h566X5oCd57u05LiO5Lq65bel5pm66IO9IiwgIuacquaUvuW8gOS4jeWPr+afpSIsICLmnKrmlL7lvIDkuI3lj6/mn6UiLCAi5pyq5pS+5byA5LiN5Y+v5p+lIiwgIkEwMTAzNSIsDQogICAgICAgICAgICAgICAgIigyMDI2LTIwMjctMSktQTAxMDM1LUMxMjU1Ni0yIiwgIuiuoeeul+acuuS4juiuoeeul+enkeWtpuWtpumZoiIsDQogICAgICAgICAgICAgICAgZXhhbU5hbWUgPSAiMjAyNi0yMDI35a2m5bm056ysMeWtpuacn+acn+S4reiAg+ivlSIpLA0KICAgICAgICApDQogICAgICAgIHZhbCBleGFtID0gcGFyc2VTY2hvb2xFeGFtc0Zyb21Sb3dzKHJvd3MpLnNpbmdsZSgpDQogICAgICAgIGFzc2VydEVxdWFscygi6K6h566X5oCd57u05LiO5Lq65bel5pm66IO9IiwgZXhhbS5jb3Vyc2UpDQogICAgICAgIGFzc2VydEVxdWFscygiIiwgZXhhbS5kYXRlKQ0KICAgICAgICBhc3NlcnRFcXVhbHMoIiIsIGV4YW0udGltZSkNCiAgICAgICAgYXNzZXJ0RXF1YWxzKCIiLCBleGFtLnJvb20pDQogICAgICAgIGFzc2VydEVxdWFscygiIiwgZXhhbS5zZWF0KQ0KICAgICAgICBhc3NlcnRUcnVlKGV4YW0uZGV0YWlscy5hbnkgeyBpdC5sYWJlbCA9PSAi6ICD6K+V5ZCN56ewIiAmJiBpdC52YWx1ZS5jb250YWlucygi5pyf5Lit6ICD6K+VIikgfSkNCiAgICB9DQoNCiAgICBAVGVzdA0KICAgIGZ1biBwYXJzZXNDc3ZXaXRoUXVvdGVzKCkgew0KICAgICAgICB2YWwgY3N2ID0gIuivvueoi+WQjeensCzogIPor5Xml7bpl7Qs6ICD6K+V5Zyw54K5LOiAg+ivleW6p+WPt1xuIiArDQogICAgICAgICAgICAiXCLlvq7np6/liIbihaBcIiwyMDI3LTAxLTE2KDA4OjEwLTEwOjEwKSzmlZnkupQ2MDYsMzJcbiINCiAgICAgICAgdmFsIHJvd3MgPSBwYXJzZUNzdlJvd3MoY3N2KQ0KICAgICAgICB2YWwgZXhhbSA9IHBhcnNlU2Nob29sRXhhbXNGcm9tUm93cyhyb3dzKS5zaW5nbGUoKQ0KICAgICAgICBhc3NlcnRFcXVhbHMoIuW+ruenr+WIhuKFoCIsIGV4YW0uY291cnNlKQ0KICAgICAgICBhc3NlcnRFcXVhbHMoIuaVmeS6lDYwNiIsIGV4YW0ucm9vbSkNCiAgICAgICAgYXNzZXJ0RXF1YWxzKCIzMiIsIGV4YW0uc2VhdCkNCiAgICB9DQp9DQo=
+// 二次开发新增：浙大城市学院「城院课表」定制，详见项目根目录 NOTICE.md。
+// 基于 crh2007530/brave-timetable-universal（Apache-2.0，Copyright 2025 XingHeYuZhuan）。
+package com.xingheyuzhuan.shiguangschedule.data.repository
+
+import kotlin.test.Test
+import kotlin.test.assertEquals
+import kotlin.test.assertTrue
+
+class ExamTableParserTest {
+    private val headers = listOf(
+        "学年", "学期", "课程名称", "考试时间", "考试地点", "考试校区", "课程代码", "重修标记",
+        "考试名称", "备注", "教学班名称", "开课学院", "教学班组成", "校区", "考试方式", "场地简称", "考试座号",
+    )
+
+    private fun row(
+        course: String, dateTime: String, room: String, seat: String,
+        code: String, teachingClass: String, college: String, members: String = "电信2603;电信2604",
+        examName: String = "2026-2027学年第1学期期末考试",
+    ) = listOf(
+        "2026-2027", "1", course, dateTime, room, "浙大城市学院", code, "否",
+        examName, "", teachingClass, college, members, "浙大城市学院", "", "无简称", seat,
+    )
+
+    @Test
+    fun parsesZfSoftExportedExamTable() {
+        val rows = listOf(
+            headers,
+            row("线性代数", "2027-01-17(08:10-10:10)", "教五305", "35", "101177", "(2026-2027-1)-101177-C26022-2", "理学基础教育中心"),
+            row("微积分Ⅰ", "2027-01-16(08:10-10:10)", "教五606", "32", "A01001", "(2026-2027-1)-A01001-C25076-2", "理学基础教育中心"),
+            row("计算思维与人工智能", "2027-01-15(10:40-12:40)", "理4-220", "54", "A01035", "(2026-2027-1)-A01035-C12556-2", "计算机与计算科学学院"),
+            row("大学英语3级", "2027-01-14(10:40-12:40)", "教三505", "7", "A08081", "(2026-2027-1)-A08081-J09023-1", "外国语学院", members = "2026"),
+            row("思想道德与法治", "2027-01-12(15:40-17:10)", "理4-420", "65", "A41001", "(2026-2027-1)-A41001-C21128-3", "马克思主义学院"),
+        )
+        val exams = parseSchoolExamsFromRows(rows)
+        assertEquals(5, exams.size)
+        exams.forEach {
+            assertTrue(it.date.startsWith("2027-01-"), "${it.course} 日期")
+            assertTrue(":" in it.time, "${it.course} 时间")
+            assertTrue(it.room.isNotBlank(), "${it.course} 地点")
+            assertTrue(it.seat.isNotBlank(), "${it.course} 座号")
+            assertTrue(it.details.isNotEmpty(), "${it.course} 次要信息")
+        }
+        val first = exams.first()
+        assertEquals("线性代数", first.course)
+        assertEquals("2027-01-17", first.date)
+        assertEquals("08:10-10:10", first.time)
+        assertEquals("教五305", first.room)
+        assertEquals("35", first.seat)
+        // 次要列进入 details，核心列不重复进入
+        assertTrue(first.details.any { it.label == "开课学院" && it.value == "理学基础教育中心" })
+        assertTrue(first.details.any { it.label == "课程代码" && it.value == "101177" })
+        assertTrue(first.details.none { it.label == "课程名称" || it.label == "考试座号" })
+    }
+
+    @Test
+    fun keepsMidtermRowsMarkedNotPublished() {
+        val rows = listOf(
+            headers,
+            row("计算思维与人工智能", "未放开不可查", "未放开不可查", "未放开不可查", "A01035",
+                "(2026-2027-1)-A01035-C12556-2", "计算机与计算科学学院",
+                examName = "2026-2027学年第1学期期中考试"),
+        )
+        val exam = parseSchoolExamsFromRows(rows).single()
+        assertEquals("计算思维与人工智能", exam.course)
+        assertEquals("", exam.date)
+        assertEquals("", exam.time)
+        assertEquals("", exam.room)
+        assertEquals("", exam.seat)
+        assertTrue(exam.details.any { it.label == "考试名称" && it.value.contains("期中考试") })
+    }
+
+    @Test
+    fun parsesCsvWithQuotes() {
+        val csv = "课程名称,考试时间,考试地点,考试座号\n" +
+            "\"微积分Ⅰ\",2027-01-16(08:10-10:10),教五606,32\n"
+        val rows = parseCsvRows(csv)
+        val exam = parseSchoolExamsFromRows(rows).single()
+        assertEquals("微积分Ⅰ", exam.course)
+        assertEquals("教五606", exam.room)
+        assertEquals("32", exam.seat)
+    }
+}

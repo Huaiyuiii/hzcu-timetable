@@ -1,1 +1,23 @@
-IyBUaGlyZC1QYXJ0eSBPcGVuIFNvdXJjZSBOb3RpY2VzDQoNClRoaXMgYXBwbGljYXRpb24gaXMgYSBkZXJpdmF0aXZlIHdvcmsgYmFzZWQgb24gKipTaGlndWFuZ1NjaGVkdWxlKiogKENvcHlyaWdodCAyMDI1IFhpbmdIZVl1Wmh1YW4pLCBsaWNlbnNlZCB1bmRlciB0aGUgQXBhY2hlIExpY2Vuc2UsIFZlcnNpb24gMi4wIChzZWUgYExJQ0VOU0VgIGluIHRoaXMgcmVwb3NpdG9yeSkuDQoNCiMjIEtleSBPcGVuIFNvdXJjZSBEZXBlbmRlbmNpZXMNCg0KfCBMaWJyYXJ5IC8gUHJvamVjdCB8IExpY2Vuc2UgfA0KfCAtLS0gfCAtLS0gfA0KfCBLb3RsaW4gJiBLb3RsaW4gTXVsdGlwbGF0Zm9ybSAoSmV0QnJhaW5zKSB8IEFwYWNoZS0yLjAgfA0KfCBDb21wb3NlIE11bHRpcGxhdGZvcm0gJiBBbmRyb2lkWCBKZXRwYWNrIChKZXRCcmFpbnMgLyBHb29nbGUpIHwgQXBhY2hlLTIuMCB8DQp8IEt0b3IgQ2xpZW50ICYgU2VyaWFsaXphdGlvbiAoSmV0QnJhaW5zKSB8IEFwYWNoZS0yLjAgfA0KfCBrb3RsaW54LnNlcmlhbGl6YXRpb24gLyBrb3RsaW54LmNvcm91dGluZXMgLyBrb3RsaW54LmRhdGV0aW1lIHwgQXBhY2hlLTIuMCB8DQp8IEtvaW4gKEluc2VydEtvaW5JTykgfCBBcGFjaGUtMi4wIHwNCnwgQ29pbCAzIChDb2lsIENvbnRyaWJ1dG9ycykgfCBBcGFjaGUtMi4wIHwNCnwgT2tpbyAvIFdpcmUgKFNxdWFyZSkgfCBBcGFjaGUtMi4wIHwNCnwgQWJvdXRMaWJyYXJpZXMgKE1pa2UgUGVueikgfCBBcGFjaGUtMi4wIHwNCnwgWlhpbmcgQ29yZSAoWlhpbmcgQXV0aG9ycykgfCBBcGFjaGUtMi4wIHwNCnwgR29vZ2xlIE1MIEtpdCBUZXh0IFJlY29nbml0aW9uIC8gQmFyY29kZSBTY2FubmluZyB8IEFuZHJvaWQgU29mdHdhcmUgRGV2ZWxvcG1lbnQgS2l0IExpY2Vuc2UgLyBBcGFjaGUtMi4wIHwNCnwgU2hpZ3VhbmdTY2hlZHVsZSAoWGluZ0hlWXVaaHVhbikgfCBBcGFjaGUtMi4wIHwNCnwgc2hpZ3Vhbmdfd2FyZWhvdXNlIChTaGlHdWFuZ1NjaGVkdWxlKSB8IE1JVCB8DQp8IFNjaGVkUiAoQWxhbnNtYW9sdCkgfCBNSVQgfA0KDQpGdWxsIGRlcGVuZGVuY3kgbGljZW5zZSBtZXRhZGF0YSBpcyBhbHNvIGJ1bmRsZWQgaW5zaWRlIHRoZSBhcHBsaWNhdGlvbiB2aWEgQWJvdXRMaWJyYXJpZXMgKGBhYm91dGxpYnJhcmllcy5qc29uYCkgYW5kIHZpZXdhYmxlIGluLWFwcC4NCg==
+# Third-Party Open Source Notices
+
+This application is a derivative work based on **ShiguangSchedule** (Copyright 2025 XingHeYuZhuan), licensed under the Apache License, Version 2.0 (see `LICENSE` in this repository).
+
+## Key Open Source Dependencies
+
+| Library / Project | License |
+| --- | --- |
+| Kotlin & Kotlin Multiplatform (JetBrains) | Apache-2.0 |
+| Compose Multiplatform & AndroidX Jetpack (JetBrains / Google) | Apache-2.0 |
+| Ktor Client & Serialization (JetBrains) | Apache-2.0 |
+| kotlinx.serialization / kotlinx.coroutines / kotlinx.datetime | Apache-2.0 |
+| Koin (InsertKoinIO) | Apache-2.0 |
+| Coil 3 (Coil Contributors) | Apache-2.0 |
+| Okio / Wire (Square) | Apache-2.0 |
+| AboutLibraries (Mike Penz) | Apache-2.0 |
+| ZXing Core (ZXing Authors) | Apache-2.0 |
+| Google ML Kit Text Recognition / Barcode Scanning | Android Software Development Kit License / Apache-2.0 |
+| ShiguangSchedule (XingHeYuZhuan) | Apache-2.0 |
+| shiguang_warehouse (ShiGuangSchedule) | MIT |
+| SchedR (Alansmaolt) | MIT |
+
+Full dependency license metadata is also bundled inside the application via AboutLibraries (`aboutlibraries.json`) and viewable in-app.

@@ -1,1 +1,121 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLmNhbXB1cy5mcmVlcm9vbQ0KDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmJhY2tncm91bmQNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkFycmFuZ2VtZW50DQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Db2x1bW4NCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LlJvdw0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuU3BhY2VyDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5maWxsTWF4V2lkdGgNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LmhlaWdodA0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuaGVpZ2h0SW4NCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LnBhZGRpbmcNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24uc2hhcGUuUm91bmRlZENvcm5lclNoYXBlDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuTWF0ZXJpYWxUaGVtZQ0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlN1cmZhY2UNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5UZXh0DQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuVGV4dEJ1dHRvbg0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5Db21wb3NhYmxlDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5BbGlnbm1lbnQNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLk1vZGlmaWVyDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS50ZXh0LmZvbnQuRm9udFdlaWdodA0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5kcA0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5zcA0KaW1wb3J0IGtvdGxpbnguZGF0ZXRpbWUuVGltZVpvbmUNCmltcG9ydCBrb3RsaW54LmRhdGV0aW1lLnRvTG9jYWxEYXRlVGltZQ0KaW1wb3J0IGtvdGxpbi50aW1lLkNsb2NrDQoNCi8qKg0KICog44CM5LuK5aSp5Y675ZOq5aSN5Lmg44CN5YWl5Y+j5Y2h54mH44CCDQogKg0KICog5pyf5pyr5ZGo55So5b6X5aSa77ya5LiA55y855yL5Yiw546w5Zyo5Yeg54K544CB5aSn5qaC56ys5Yeg6IqC77yM54K55LiA5LiL55u05aWU56m65pWZ5a6k5p+l6K+i44CCDQogKi8NCkBDb21wb3NhYmxlDQppbnRlcm5hbCBmdW4gU3R1ZHlOb3dDYXJkKA0KICAgIG9uT3BlbkZyZWVSb29tOiAoKSAtPiBVbml0LA0KICAgIG1vZGlmaWVyOiBNb2RpZmllciA9IE1vZGlmaWVyLA0KKSB7DQogICAgdmFsIG5vdyA9IGtvdGxpbi50aW1lLkNsb2NrLlN5c3RlbS5ub3coKS50b0xvY2FsRGF0ZVRpbWUoVGltZVpvbmUuY3VycmVudFN5c3RlbURlZmF1bHQoKSkNCiAgICB2YWwgaG91ciA9IG5vdy5ob3VyDQogICAgdmFsIG1pbnV0ZSA9IG5vdy5taW51dGUNCiAgICB2YWwgY2xvY2sgPSAiJTAyZDolMDJkIi5mb3JtYXQoaG91ciwgbWludXRlKQ0KDQogICAgLy8g5oyJ5a2m5qCh5L2c5oGv57KX566X5b2T5YmN6IqC5qyh77yIMDg6MjAg6LW377yM5q+P6IqCIDQ1IOWIhumSn++8jOivvumXtCAxMCDliIbpkp/vvIkNCiAgICB2YWwgcGVyaW9kID0gd2hlbiB7DQogICAgICAgIGhvdXIgPCA4IC0+IG51bGwNCiAgICAgICAgaG91ciA9PSA4ICYmIG1pbnV0ZSA8IDIwIC0+IG51bGwNCiAgICAgICAgaG91ciA8IDEwIC0+ICLnrKwgMeKAkzIg6IqCIg0KICAgICAgICBob3VyIDwgMTIgLT4gIuesrCAz4oCTNCDoioIiDQogICAgICAgIGhvdXIgPCAxNCAtPiAi5Y2I5LyRIg0KICAgICAgICBob3VyIDwgMTYgLT4gIuesrCA14oCTNiDoioIiDQogICAgICAgIGhvdXIgPCAxOCAtPiAi56ysIDfigJM4IOiKgiINCiAgICAgICAgaG91ciA8IDIwIC0+ICLnrKwgOeKAkzEwIOiKgiINCiAgICAgICAgZWxzZSAtPiBudWxsDQogICAgfQ0KDQogICAgdmFsIHN1Z2dlc3Rpb24gPSB3aGVuIChwZXJpb2QpIHsNCiAgICAgICAgbnVsbCAtPiAi546w5Zyo5rKh5pyJ6K++77yM6YCC5ZCI5Y676Ieq5LmgIg0KICAgICAgICAi5Y2I5LyRIiAtPiAi5Y2I5LyR5pe26Ze077yM5pWZ5a6k5Z+65pys6YO956m6Ig0KICAgICAgICBlbHNlIC0+ICLnjrDlnKggJHBlcmlvZO+8jOafpeS4gOS4i+WTqumXtOepuuedgCINCiAgICB9DQoNCiAgICBTdXJmYWNlKA0KICAgICAgICBtb2RpZmllciA9IG1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpLA0KICAgICAgICBzaGFwZSA9IFJvdW5kZWRDb3JuZXJTaGFwZSgxNi5kcCksDQogICAgICAgIGNvbG9yID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5zdXJmYWNlLA0KICAgICAgICBzaGFkb3dFbGV2YXRpb24gPSAxLmRwDQogICAgKSB7DQogICAgICAgIENvbHVtbihtb2RpZmllciA9IE1vZGlmaWVyLnBhZGRpbmcoMTYuZHApKSB7DQogICAgICAgICAgICBSb3codmVydGljYWxBbGlnbm1lbnQgPSBBbGlnbm1lbnQuQ2VudGVyVmVydGljYWxseSkgew0KICAgICAgICAgICAgICAgIFRleHQoIvCfk5oiLCBmb250U2l6ZSA9IDIyLnNwKQ0KICAgICAgICAgICAgICAgIFNwYWNlcihNb2RpZmllci5oZWlnaHQoMC5kcCkpDQogICAgICAgICAgICAgICAgQ29sdW1uKA0KICAgICAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyDQogICAgICAgICAgICAgICAgICAgICAgICAud2VpZ2h0KDFmKQ0KICAgICAgICAgICAgICAgICAgICAgICAgLnBhZGRpbmcoc3RhcnQgPSAxMi5kcCkNCiAgICAgICAgICAgICAgICApIHsNCiAgICAgICAgICAgICAgICAgICAgVGV4dCgNCiAgICAgICAgICAgICAgICAgICAgICAgICLku4rlpKnljrvlk6rlpI3kuaAiLA0KICAgICAgICAgICAgICAgICAgICAgICAgZm9udFNpemUgPSAyMi5zcCwNCiAgICAgICAgICAgICAgICAgICAgICAgIGZvbnRXZWlnaHQgPSBGb250V2VpZ2h0LlNlbWlCb2xkLA0KICAgICAgICAgICAgICAgICAgICAgICAgY29sb3IgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLm9uU3VyZmFjZQ0KICAgICAgICAgICAgICAgICAgICApDQogICAgICAgICAgICAgICAgICAgIFRleHQoDQogICAgICAgICAgICAgICAgICAgICAgICAiJGNsb2NrIMK3ICRzdWdnZXN0aW9uIiwNCiAgICAgICAgICAgICAgICAgICAgICAgIGZvbnRTaXplID0gMTMuc3AsDQogICAgICAgICAgICAgICAgICAgICAgICBjb2xvciA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUub25TdXJmYWNlVmFyaWFudA0KICAgICAgICAgICAgICAgICAgICApDQogICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgfQ0KDQogICAgICAgICAgICBTcGFjZXIoTW9kaWZpZXIuaGVpZ2h0KDEyLmRwKSkNCg0KICAgICAgICAgICAgUm93KGhvcml6b250YWxBcnJhbmdlbWVudCA9IEFycmFuZ2VtZW50LnNwYWNlZEJ5KDguZHApKSB7DQogICAgICAgICAgICAgICAgVGV4dEJ1dHRvbigNCiAgICAgICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllcg0KICAgICAgICAgICAgICAgICAgICAgICAgLmhlaWdodEluKG1pbiA9IDQ0LmRwKQ0KICAgICAgICAgICAgICAgICAgICAgICAgLmJhY2tncm91bmQoDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5wcmltYXJ5LmNvcHkoYWxwaGEgPSAwLjEyZiksDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgUm91bmRlZENvcm5lclNoYXBlKDEwLmRwKQ0KICAgICAgICAgICAgICAgICAgICAgICAgKQ0KICAgICAgICAgICAgICAgICAgICAgICAgLnBhZGRpbmcoaG9yaXpvbnRhbCA9IDEyLmRwKSwNCiAgICAgICAgICAgICAgICAgICAgb25DbGljayA9IG9uT3BlbkZyZWVSb29tDQogICAgICAgICAgICAgICAgKSB7DQogICAgICAgICAgICAgICAgICAgIFRleHQoDQogICAgICAgICAgICAgICAgICAgICAgICAi5p+l56m65pWZ5a6kIiwNCiAgICAgICAgICAgICAgICAgICAgICAgIGZvbnRTaXplID0gMTUuc3AsDQogICAgICAgICAgICAgICAgICAgICAgICBmb250V2VpZ2h0ID0gRm9udFdlaWdodC5TZW1pQm9sZCwNCiAgICAgICAgICAgICAgICAgICAgICAgIGNvbG9yID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5wcmltYXJ5DQogICAgICAgICAgICAgICAgICAgICkNCiAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgVGV4dCgNCiAgICAgICAgICAgICAgICAgICAgIuacn+acq+WRqOW7uuiuru+8muS4iuWNiCA4OjAwIOWJjeWIsOaVmeWupO+8jOS4i+WNiCAxNDowMCDlkI7kurrlpJoiLA0KICAgICAgICAgICAgICAgICAgICBmb250U2l6ZSA9IDEzLnNwLA0KICAgICAgICAgICAgICAgICAgICBjb2xvciA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUub25TdXJmYWNlVmFyaWFudCwNCiAgICAgICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllcg0KICAgICAgICAgICAgICAgICAgICAgICAgLndlaWdodCgxZikNCiAgICAgICAgICAgICAgICAgICAgICAgIC5wYWRkaW5nKHRvcCA9IDEyLmRwKQ0KICAgICAgICAgICAgICAgICkNCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KICAgIH0NCn0NCg==
+package com.xingheyuzhuan.shiguangschedule.ui.campus.freeroom
+
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Surface
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import kotlinx.datetime.TimeZone
+import kotlinx.datetime.toLocalDateTime
+import kotlin.time.Clock
+
+/**
+ * 「今天去哪复习」入口卡片。
+ *
+ * 期末周用得多：一眼看到现在几点、大概第几节，点一下直奔空教室查询。
+ */
+@Composable
+internal fun StudyNowCard(
+    onOpenFreeRoom: () -> Unit,
+    modifier: Modifier = Modifier,
+) {
+    val now = kotlin.time.Clock.System.now().toLocalDateTime(TimeZone.currentSystemDefault())
+    val hour = now.hour
+    val minute = now.minute
+    val clock = "%02d:%02d".format(hour, minute)
+
+    // 按学校作息粗算当前节次（08:20 起，每节 45 分钟，课间 10 分钟）
+    val period = when {
+        hour < 8 -> null
+        hour == 8 && minute < 20 -> null
+        hour < 10 -> "第 1–2 节"
+        hour < 12 -> "第 3–4 节"
+        hour < 14 -> "午休"
+        hour < 16 -> "第 5–6 节"
+        hour < 18 -> "第 7–8 节"
+        hour < 20 -> "第 9–10 节"
+        else -> null
+    }
+
+    val suggestion = when (period) {
+        null -> "现在没有课，适合去自习"
+        "午休" -> "午休时间，教室基本都空"
+        else -> "现在 $period，查一下哪间空着"
+    }
+
+    Surface(
+        modifier = modifier.fillMaxWidth(),
+        shape = RoundedCornerShape(16.dp),
+        color = MaterialTheme.colorScheme.surface,
+        shadowElevation = 1.dp
+    ) {
+        Column(modifier = Modifier.padding(16.dp)) {
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Text("📚", fontSize = 22.sp)
+                Spacer(Modifier.height(0.dp))
+                Column(
+                    modifier = Modifier
+                        .weight(1f)
+                        .padding(start = 12.dp)
+                ) {
+                    Text(
+                        "今天去哪复习",
+                        fontSize = 22.sp,
+                        fontWeight = FontWeight.SemiBold,
+                        color = MaterialTheme.colorScheme.onSurface
+                    )
+                    Text(
+                        "$clock · $suggestion",
+                        fontSize = 13.sp,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant
+                    )
+                }
+            }
+
+            Spacer(Modifier.height(12.dp))
+
+            Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                TextButton(
+                    modifier = Modifier
+                        .heightIn(min = 44.dp)
+                        .background(
+                            MaterialTheme.colorScheme.primary.copy(alpha = 0.12f),
+                            RoundedCornerShape(10.dp)
+                        )
+                        .padding(horizontal = 12.dp),
+                    onClick = onOpenFreeRoom
+                ) {
+                    Text(
+                        "查空教室",
+                        fontSize = 15.sp,
+                        fontWeight = FontWeight.SemiBold,
+                        color = MaterialTheme.colorScheme.primary
+                    )
+                }
+                Text(
+                    "期末周建议：上午 8:00 前到教室，下午 14:00 后人多",
+                    fontSize = 13.sp,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    modifier = Modifier
+                        .weight(1f)
+                        .padding(top = 12.dp)
+                )
+            }
+        }
+    }
+}

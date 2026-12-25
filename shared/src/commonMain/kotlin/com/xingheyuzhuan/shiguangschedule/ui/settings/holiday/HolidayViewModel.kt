@@ -1,1 +1,117 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLnNldHRpbmdzLmhvbGlkYXkNCg0KaW1wb3J0IGFuZHJvaWR4LmxpZmVjeWNsZS5WaWV3TW9kZWwNCmltcG9ydCBhbmRyb2lkeC5saWZlY3ljbGUudmlld01vZGVsU2NvcGUNCmltcG9ydCBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEuYXBpLmRhdGUuQXBpRGF0ZUltcG9ydGVyDQppbXBvcnQgY29tLnhpbmdoZXl1emh1YW4uc2hpZ3VhbmdzY2hlZHVsZS5kYXRhLm1vZGVsLkhvbGlkYXkNCmltcG9ydCBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEucmVwb3NpdG9yeS5BcHBTZXR0aW5nc1JlcG9zaXRvcnkNCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5NdXRhYmxlU3RhdGVGbG93DQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuU3RhdGVGbG93DQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuYXNTdGF0ZUZsb3cNCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy51cGRhdGUNCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMubGF1bmNoDQppbXBvcnQga290bGlueC5kYXRldGltZS5Mb2NhbERhdGUNCmltcG9ydCBvcmcua29pbi5jb3JlLmFubm90YXRpb24uS29pblZpZXdNb2RlbA0KDQpkYXRhIGNsYXNzIEhvbGlkYXlVaVN0YXRlKA0KICAgIHZhbCBob2xpZGF5czogTGlzdDxIb2xpZGF5PiA9IGVtcHR5TGlzdCgpLA0KICAgIHZhbCBpc0xvYWRpbmc6IEJvb2xlYW4gPSBmYWxzZSwNCiAgICB2YWwgbWVzc2FnZTogU3RyaW5nPyA9IG51bGwNCikNCg0KQEtvaW5WaWV3TW9kZWwNCmNsYXNzIEhvbGlkYXlWaWV3TW9kZWwoDQogICAgcHJpdmF0ZSB2YWwgYXBwU2V0dGluZ3NSZXBvc2l0b3J5OiBBcHBTZXR0aW5nc1JlcG9zaXRvcnkNCikgOiBWaWV3TW9kZWwoKSB7DQoNCiAgICBwcml2YXRlIHZhbCBfdWlTdGF0ZSA9IE11dGFibGVTdGF0ZUZsb3coSG9saWRheVVpU3RhdGUoKSkNCiAgICB2YWwgdWlTdGF0ZTogU3RhdGVGbG93PEhvbGlkYXlVaVN0YXRlPiA9IF91aVN0YXRlLmFzU3RhdGVGbG93KCkNCg0KICAgIGluaXQgew0KICAgICAgICBsb2FkSG9saWRheXMoKQ0KICAgIH0NCg0KICAgIHByaXZhdGUgZnVuIGxvYWRIb2xpZGF5cygpIHsNCiAgICAgICAgdmlld01vZGVsU2NvcGUubGF1bmNoIHsNCiAgICAgICAgICAgIGFwcFNldHRpbmdzUmVwb3NpdG9yeS5nZXRBcHBTZXR0aW5ncygpLmNvbGxlY3QgeyBzZXR0aW5ncyAtPg0KICAgICAgICAgICAgICAgIF91aVN0YXRlLnVwZGF0ZSB7IGl0LmNvcHkoaG9saWRheXMgPSBzZXR0aW5ncy5ob2xpZGF5cykgfQ0KICAgICAgICAgICAgfQ0KICAgICAgICB9DQogICAgfQ0KDQogICAgLyoqDQogICAgICog6Kem5Y+R5Zyo57q/572R57uc5ZCM5q2lDQogICAgICovDQogICAgZnVuIHN5bmNGcm9tQXBpKCkgew0KICAgICAgICB2aWV3TW9kZWxTY29wZS5sYXVuY2ggew0KICAgICAgICAgICAgX3VpU3RhdGUudXBkYXRlIHsgaXQuY29weShpc0xvYWRpbmcgPSB0cnVlLCBtZXNzYWdlID0gbnVsbCkgfQ0KICAgICAgICAgICAgdHJ5IHsNCiAgICAgICAgICAgICAgICBBcGlEYXRlSW1wb3J0ZXIuaW1wb3J0QW5kU2F2ZVNraXBwZWREYXRlcyhhcHBTZXR0aW5nc1JlcG9zaXRvcnkpDQogICAgICAgICAgICAgICAgX3VpU3RhdGUudXBkYXRlIHsgaXQuY29weShpc0xvYWRpbmcgPSBmYWxzZSwgbWVzc2FnZSA9ICLlkIzmraXmiJDlip8iKSB9DQogICAgICAgICAgICB9IGNhdGNoIChlOiBFeGNlcHRpb24pIHsNCiAgICAgICAgICAgICAgICBfdWlTdGF0ZS51cGRhdGUgeyBpdC5jb3B5KGlzTG9hZGluZyA9IGZhbHNlLCBtZXNzYWdlID0gIuWQjOatpeWksei0pTogJHtlLm1lc3NhZ2UgPzogIuacquefpemUmeivryJ9IikgfQ0KICAgICAgICAgICAgfQ0KICAgICAgICB9DQogICAgfQ0KDQogICAgLyoqDQogICAgICog5L+d5a2Y5oiW5L+u5pS55YGH5pyfL+iwg+S8kemhuQ0KICAgICAqDQogICAgICogQHBhcmFtIG5hbWUg5ZCN56ewDQogICAgICogQHBhcmFtIGlzSG9saWRheSDmmK/lkKbmmK/lgYfmnJ8gKHRydWU6IOWBh+acny/mlL7lgYc7IGZhbHNlOiDosIPkvJEv6KGl54+tKQ0KICAgICAqIEBwYXJhbSBkYXRlcyDmiYDlsZ7ml6XmnJ/pm4blkIgNCiAgICAgKiBAcGFyYW0gb2xkSG9saWRheSDlpoLmnpzmmK/kv67mlLnmk43kvZzvvIzkvKDlhaXkv67mlLnliY3nmoTlr7nosaHvvJvoi6XkuLrmlrDlop7liJnkvKAgbnVsbA0KICAgICAqLw0KICAgIGZ1biBzYXZlSG9saWRheSgNCiAgICAgICAgbmFtZTogU3RyaW5nLA0KICAgICAgICBpc0hvbGlkYXk6IEJvb2xlYW4sDQogICAgICAgIGRhdGVzOiBTZXQ8TG9jYWxEYXRlPiwNCiAgICAgICAgb2xkSG9saWRheTogSG9saWRheT8gPSBudWxsDQogICAgKSB7DQogICAgICAgIHZpZXdNb2RlbFNjb3BlLmxhdW5jaCB7DQogICAgICAgICAgICB2YWwgY3VycmVudFNldHRpbmdzID0gYXBwU2V0dGluZ3NSZXBvc2l0b3J5LmdldEFwcFNldHRpbmdzT25jZSgpDQogICAgICAgICAgICB2YWwgZXhpc3RpbmcgPSBjdXJyZW50U2V0dGluZ3MuaG9saWRheXMudG9NdXRhYmxlTGlzdCgpDQoNCiAgICAgICAgICAgIHZhbCB1cGRhdGVkSG9saWRheSA9IEhvbGlkYXkobmFtZSA9IG5hbWUsIGlzSG9saWRheSA9IGlzSG9saWRheSwgZGF0ZXMgPSBkYXRlcykNCg0KICAgICAgICAgICAgaWYgKG9sZEhvbGlkYXkgIT0gbnVsbCkgew0KICAgICAgICAgICAgICAgIC8vIOe8lui+keaooeW8j++8muaMieWOn+Wni+WvueixoeafpeaJvuW5tuabv+aNog0KICAgICAgICAgICAgICAgIHZhbCBvbGRJbmRleCA9IGV4aXN0aW5nLmluZGV4T2ZGaXJzdCB7IGl0ID09IG9sZEhvbGlkYXkgfQ0KICAgICAgICAgICAgICAgIGlmIChvbGRJbmRleCA+PSAwKSB7DQogICAgICAgICAgICAgICAgICAgIGV4aXN0aW5nW29sZEluZGV4XSA9IHVwZGF0ZWRIb2xpZGF5DQogICAgICAgICAgICAgICAgfSBlbHNlIHsNCiAgICAgICAgICAgICAgICAgICAgZXhpc3RpbmcuYWRkKHVwZGF0ZWRIb2xpZGF5KQ0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgIH0gZWxzZSB7DQogICAgICAgICAgICAgICAgLy8g5paw5aKe5qih5byP77ya6Iul5a2Y5Zyo5ZCM5ZCN5ZCM57G75Z6L55qE6aG55YiZ5pu/5o2i77yM5ZCm5YiZ55u05o6l6L+95YqgDQogICAgICAgICAgICAgICAgdmFsIGluZGV4ID0gZXhpc3RpbmcuaW5kZXhPZkZpcnN0IHsgaXQubmFtZSA9PSBuYW1lICYmIGl0LmlzSG9saWRheSA9PSBpc0hvbGlkYXkgfQ0KICAgICAgICAgICAgICAgIGlmIChpbmRleCA+PSAwKSB7DQogICAgICAgICAgICAgICAgICAgIGV4aXN0aW5nW2luZGV4XSA9IHVwZGF0ZWRIb2xpZGF5DQogICAgICAgICAgICAgICAgfSBlbHNlIHsNCiAgICAgICAgICAgICAgICAgICAgZXhpc3RpbmcuYWRkKHVwZGF0ZWRIb2xpZGF5KQ0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgIH0NCg0KICAgICAgICAgICAgYXBwU2V0dGluZ3NSZXBvc2l0b3J5Lmluc2VydE9yVXBkYXRlQXBwU2V0dGluZ3MoDQogICAgICAgICAgICAgICAgY3VycmVudFNldHRpbmdzLmNvcHkoaG9saWRheXMgPSBleGlzdGluZykNCiAgICAgICAgICAgICkNCiAgICAgICAgfQ0KICAgIH0NCg0KICAgIC8qKg0KICAgICAqIOaJuemHj+WIoOmZpOmAieS4reeahOWBh+acny/osIPkvJHpobkNCiAgICAgKi8NCiAgICBmdW4gZGVsZXRlSG9saWRheXMoaG9saWRheXNUb0RlbGV0ZTogTGlzdDxIb2xpZGF5Pikgew0KICAgICAgICB2aWV3TW9kZWxTY29wZS5sYXVuY2ggew0KICAgICAgICAgICAgdmFsIGN1cnJlbnRTZXR0aW5ncyA9IGFwcFNldHRpbmdzUmVwb3NpdG9yeS5nZXRBcHBTZXR0aW5nc09uY2UoKQ0KICAgICAgICAgICAgdmFsIHVwZGF0ZWRMaXN0ID0gY3VycmVudFNldHRpbmdzLmhvbGlkYXlzLmZpbHRlck5vdCB7IGl0IGluIGhvbGlkYXlzVG9EZWxldGUgfQ0KICAgICAgICAgICAgYXBwU2V0dGluZ3NSZXBvc2l0b3J5Lmluc2VydE9yVXBkYXRlQXBwU2V0dGluZ3MoDQogICAgICAgICAgICAgICAgY3VycmVudFNldHRpbmdzLmNvcHkoaG9saWRheXMgPSB1cGRhdGVkTGlzdCkNCiAgICAgICAgICAgICkNCiAgICAgICAgfQ0KICAgIH0NCg0KICAgIGZ1biBjbGVhck1lc3NhZ2UoKSB7DQogICAgICAgIF91aVN0YXRlLnVwZGF0ZSB7IGl0LmNvcHkobWVzc2FnZSA9IG51bGwpIH0NCiAgICB9DQp9
+package com.xingheyuzhuan.shiguangschedule.ui.settings.holiday
+
+import androidx.lifecycle.ViewModel
+import androidx.lifecycle.viewModelScope
+import com.xingheyuzhuan.shiguangschedule.data.api.date.ApiDateImporter
+import com.xingheyuzhuan.shiguangschedule.data.model.Holiday
+import com.xingheyuzhuan.shiguangschedule.data.repository.AppSettingsRepository
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.flow.update
+import kotlinx.coroutines.launch
+import kotlinx.datetime.LocalDate
+import org.koin.core.annotation.KoinViewModel
+
+data class HolidayUiState(
+    val holidays: List<Holiday> = emptyList(),
+    val isLoading: Boolean = false,
+    val message: String? = null
+)
+
+@KoinViewModel
+class HolidayViewModel(
+    private val appSettingsRepository: AppSettingsRepository
+) : ViewModel() {
+
+    private val _uiState = MutableStateFlow(HolidayUiState())
+    val uiState: StateFlow<HolidayUiState> = _uiState.asStateFlow()
+
+    init {
+        loadHolidays()
+    }
+
+    private fun loadHolidays() {
+        viewModelScope.launch {
+            appSettingsRepository.getAppSettings().collect { settings ->
+                _uiState.update { it.copy(holidays = settings.holidays) }
+            }
+        }
+    }
+
+    /**
+     * 触发在线网络同步
+     */
+    fun syncFromApi() {
+        viewModelScope.launch {
+            _uiState.update { it.copy(isLoading = true, message = null) }
+            try {
+                ApiDateImporter.importAndSaveSkippedDates(appSettingsRepository)
+                _uiState.update { it.copy(isLoading = false, message = "同步成功") }
+            } catch (e: Exception) {
+                _uiState.update { it.copy(isLoading = false, message = "同步失败: ${e.message ?: "未知错误"}") }
+            }
+        }
+    }
+
+    /**
+     * 保存或修改假期/调休项
+     *
+     * @param name 名称
+     * @param isHoliday 是否是假期 (true: 假期/放假; false: 调休/补班)
+     * @param dates 所属日期集合
+     * @param oldHoliday 如果是修改操作，传入修改前的对象；若为新增则传 null
+     */
+    fun saveHoliday(
+        name: String,
+        isHoliday: Boolean,
+        dates: Set<LocalDate>,
+        oldHoliday: Holiday? = null
+    ) {
+        viewModelScope.launch {
+            val currentSettings = appSettingsRepository.getAppSettingsOnce()
+            val existing = currentSettings.holidays.toMutableList()
+
+            val updatedHoliday = Holiday(name = name, isHoliday = isHoliday, dates = dates)
+
+            if (oldHoliday != null) {
+                // 编辑模式：按原始对象查找并替换
+                val oldIndex = existing.indexOfFirst { it == oldHoliday }
+                if (oldIndex >= 0) {
+                    existing[oldIndex] = updatedHoliday
+                } else {
+                    existing.add(updatedHoliday)
+                }
+            } else {
+                // 新增模式：若存在同名同类型的项则替换，否则直接追加
+                val index = existing.indexOfFirst { it.name == name && it.isHoliday == isHoliday }
+                if (index >= 0) {
+                    existing[index] = updatedHoliday
+                } else {
+                    existing.add(updatedHoliday)
+                }
+            }
+
+            appSettingsRepository.insertOrUpdateAppSettings(
+                currentSettings.copy(holidays = existing)
+            )
+        }
+    }
+
+    /**
+     * 批量删除选中的假期/调休项
+     */
+    fun deleteHolidays(holidaysToDelete: List<Holiday>) {
+        viewModelScope.launch {
+            val currentSettings = appSettingsRepository.getAppSettingsOnce()
+            val updatedList = currentSettings.holidays.filterNot { it in holidaysToDelete }
+            appSettingsRepository.insertOrUpdateAppSettings(
+                currentSettings.copy(holidays = updatedList)
+            )
+        }
+    }
+
+    fun clearMessage() {
+        _uiState.update { it.copy(message = null) }
+    }
+}

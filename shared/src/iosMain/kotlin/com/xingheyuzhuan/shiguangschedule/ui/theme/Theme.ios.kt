@@ -1,1 +1,57 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLnRoZW1lDQoNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24uaXNTeXN0ZW1JbkRhcmtUaGVtZQ0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLkNvbG9yU2NoZW1lDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuU2lkZUVmZmVjdA0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ3JhcGhpY3MuQ29sb3INCmltcG9ydCBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEubW9kZWwuQXBwVGhlbWVNb2RlDQppbXBvcnQgcGxhdGZvcm0uVUlLaXQuVUlBcHBsaWNhdGlvbg0KaW1wb3J0IHBsYXRmb3JtLlVJS2l0LlVJVXNlckludGVyZmFjZVN0eWxlDQppbXBvcnQgcGxhdGZvcm0uVUlLaXQuVUlXaW5kb3cNCmltcG9ydCBwbGF0Zm9ybS5VSUtpdC5VSVdpbmRvd1NjZW5lDQoNCkBDb21wb3NhYmxlDQphY3R1YWwgZnVuIHJlbWVtYmVyU3lzdGVtRGFyaygpOiBCb29sZWFuIHsNCiAgICByZXR1cm4gaXNTeXN0ZW1JbkRhcmtUaGVtZSgpDQp9DQoNCkBDb21wb3NhYmxlDQphY3R1YWwgZnVuIHJlbWVtYmVyQ29sb3JTY2hlbWUoDQogICAgZGFya1RoZW1lOiBCb29sZWFuLA0KICAgIGR5bmFtaWNDb2xvcjogQm9vbGVhbiwNCiAgICBjdXN0b21MaWdodFByaW1hcnk6IENvbG9yLA0KICAgIGN1c3RvbURhcmtQcmltYXJ5OiBDb2xvcg0KKTogQ29sb3JTY2hlbWUgew0KICAgIHZhbCBzZWVkQ29sb3IgPSBpZiAoZGFya1RoZW1lKSBjdXN0b21EYXJrUHJpbWFyeSBlbHNlIGN1c3RvbUxpZ2h0UHJpbWFyeQ0KICAgIHJldHVybiByZW1lbWJlck1hdGVyaWFsS29sb3JTY2hlbWUoDQogICAgICAgIGRhcmtUaGVtZSA9IGRhcmtUaGVtZSwNCiAgICAgICAgc2VlZENvbG9yID0gc2VlZENvbG9yDQogICAgKQ0KfQ0KDQpAQ29tcG9zYWJsZQ0KYWN0dWFsIGZ1biBTZXR1cFBsYXRmb3JtVGhlbWVFZmZlY3RzKA0KICAgIGNvbG9yU2NoZW1lOiBDb2xvclNjaGVtZSwNCiAgICBkYXJrVGhlbWU6IEJvb2xlYW4sDQogICAgdGhlbWVNb2RlOiBBcHBUaGVtZU1vZGUNCikgew0KICAgIFNpZGVFZmZlY3Qgew0KICAgICAgICB2YWwgdWlTdHlsZSA9IHdoZW4gKHRoZW1lTW9kZSkgew0KICAgICAgICAgICAgQXBwVGhlbWVNb2RlLkZPTExPV19TWVNURU0gLT4gVUlVc2VySW50ZXJmYWNlU3R5bGUuVUlVc2VySW50ZXJmYWNlU3R5bGVVbnNwZWNpZmllZA0KICAgICAgICAgICAgQXBwVGhlbWVNb2RlLkxJR0hUIC0+IFVJVXNlckludGVyZmFjZVN0eWxlLlVJVXNlckludGVyZmFjZVN0eWxlTGlnaHQNCiAgICAgICAgICAgIEFwcFRoZW1lTW9kZS5EQVJLIC0+IFVJVXNlckludGVyZmFjZVN0eWxlLlVJVXNlckludGVyZmFjZVN0eWxlRGFyaw0KICAgICAgICB9DQoNCiAgICAgICAgVUlBcHBsaWNhdGlvbi5zaGFyZWRBcHBsaWNhdGlvbi5jb25uZWN0ZWRTY2VuZXMuZm9yRWFjaCB7IHNjZW5lIC0+DQogICAgICAgICAgICAoc2NlbmUgYXM/IFVJV2luZG93U2NlbmUpPy53aW5kb3dzPy5mb3JFYWNoIHsgd2luZG93IC0+DQogICAgICAgICAgICAgICAgKHdpbmRvdyBhcz8gVUlXaW5kb3cpPy5sZXQgeyB3aW4gLT4NCiAgICAgICAgICAgICAgICAgICAgd2luLm92ZXJyaWRlVXNlckludGVyZmFjZVN0eWxlID0gdWlTdHlsZQ0KICAgICAgICAgICAgICAgICAgICB3aW4ucm9vdFZpZXdDb250cm9sbGVyPy5zZXROZWVkc1N0YXR1c0JhckFwcGVhcmFuY2VVcGRhdGUoKQ0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KICAgIH0NCn0NCg0KYWN0dWFsIHZhbCBzdXBwb3J0c0R5bmFtaWNDb2xvcjogQm9vbGVhbiA9IGZhbHNl
+package com.xingheyuzhuan.shiguangschedule.ui.theme
+
+import androidx.compose.foundation.isSystemInDarkTheme
+import androidx.compose.material3.ColorScheme
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.SideEffect
+import androidx.compose.ui.graphics.Color
+import com.xingheyuzhuan.shiguangschedule.data.model.AppThemeMode
+import platform.UIKit.UIApplication
+import platform.UIKit.UIUserInterfaceStyle
+import platform.UIKit.UIWindow
+import platform.UIKit.UIWindowScene
+
+@Composable
+actual fun rememberSystemDark(): Boolean {
+    return isSystemInDarkTheme()
+}
+
+@Composable
+actual fun rememberColorScheme(
+    darkTheme: Boolean,
+    dynamicColor: Boolean,
+    customLightPrimary: Color,
+    customDarkPrimary: Color
+): ColorScheme {
+    val seedColor = if (darkTheme) customDarkPrimary else customLightPrimary
+    return rememberMaterialKolorScheme(
+        darkTheme = darkTheme,
+        seedColor = seedColor
+    )
+}
+
+@Composable
+actual fun SetupPlatformThemeEffects(
+    colorScheme: ColorScheme,
+    darkTheme: Boolean,
+    themeMode: AppThemeMode
+) {
+    SideEffect {
+        val uiStyle = when (themeMode) {
+            AppThemeMode.FOLLOW_SYSTEM -> UIUserInterfaceStyle.UIUserInterfaceStyleUnspecified
+            AppThemeMode.LIGHT -> UIUserInterfaceStyle.UIUserInterfaceStyleLight
+            AppThemeMode.DARK -> UIUserInterfaceStyle.UIUserInterfaceStyleDark
+        }
+
+        UIApplication.sharedApplication.connectedScenes.forEach { scene ->
+            (scene as? UIWindowScene)?.windows?.forEach { window ->
+                (window as? UIWindow)?.let { win ->
+                    win.overrideUserInterfaceStyle = uiStyle
+                    win.rootViewController?.setNeedsStatusBarAppearanceUpdate()
+                }
+            }
+        }
+    }
+}
+
+actual val supportsDynamicColor: Boolean = false

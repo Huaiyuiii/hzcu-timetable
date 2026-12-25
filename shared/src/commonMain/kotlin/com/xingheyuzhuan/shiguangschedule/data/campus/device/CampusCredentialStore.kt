@@ -1,1 +1,28 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEuY2FtcHVzLmRldmljZQ0KDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUNCg0KLyoqDQogKiDmoKHlm63orr7lpIfnmoTlh63or4HlrZjlgqjjgIINCiAqDQogKiDlrZjnmoTmmK/mnI3liqHllYYgdG9rZW7jgIHkuIrmrKHmn6Xor6LliLDnmoTorr7lpIflkozov5vooYzkuK3nmoTorqLljZXjgIINCiAqIFXlh4Ag55qE6K6i5Y2V5Y+35b+F6aG76Leo6L+b56iL5a2Y5rS777ya6K6i5Y2V5Lii5LqG77yM6JOd54mZ5ZCv5Yqo5pe25pyN5Yqh56uv5LiN562+5Y+R5oyH5Luk77yMDQogKiDnlKjmiLfkvJrnnIvliLDjgIzngrnkuoblkK/liqjkvYbmnLrlmajmsqHlj43lupTjgI3jgIINCiAqDQogKiDlrp7njrDmjInlubPlj7DotbDns7vnu5/oh6rluKbnmoTplK7lgLzlrZjlgqjvvIhTaGFyZWRQcmVmZXJlbmNlcyAvIFByZWZlcmVuY2VzIC8gTlNVc2VyRGVmYXVsdHPvvInvvIwNCiAqIOmDveaYr+aYjuaWh++8m3Rva2VuIOacrOi6q+aXtuaViOaciemZkO+8jOmjjumZqeS4juWumOaWuSBBcHAg55qEIHN0b3JhZ2Ug5ZCM57qn44CCDQogKi8NCmludGVybmFsIGludGVyZmFjZSBDYW1wdXNDcmVkZW50aWFsU3RvcmUgew0KDQogICAgLyoqIOivu+WPluafkOS4quacjeWKoeWVhueahOWFqOmDqOmUruWAvOOAgiAqLw0KICAgIGZ1biByZWFkKHByb3ZpZGVyOiBTdHJpbmcpOiBNYXA8U3RyaW5nLCBTdHJpbmc+DQoNCiAgICAvKiog5ZCI5bm25YaZ5YWl77yI5LiN5riF6Zmk5pyq5YiX5Ye655qE6ZSu77yJ44CCICovDQogICAgZnVuIHdyaXRlKHByb3ZpZGVyOiBTdHJpbmcsIHZhbHVlczogTWFwPFN0cmluZywgU3RyaW5nPikNCg0KICAgIC8qKiDmuIXnqbrmn5DkuKrmnI3liqHllYbjgIIgKi8NCiAgICBmdW4gY2xlYXIocHJvdmlkZXI6IFN0cmluZykNCn0NCg0KQENvbXBvc2FibGUNCmludGVybmFsIGV4cGVjdCBmdW4gcmVtZW1iZXJDYW1wdXNDcmVkZW50aWFsU3RvcmUoKTogQ2FtcHVzQ3JlZGVudGlhbFN0b3JlDQo=
+package com.xingheyuzhuan.shiguangschedule.data.campus.device
+
+import androidx.compose.runtime.Composable
+
+/**
+ * 校园设备的凭证存储。
+ *
+ * 存的是服务商 token、上次查询到的设备和进行中的订单。
+ * U净 的订单号必须跨进程存活：订单丢了，蓝牙启动时服务端不签发指令，
+ * 用户会看到「点了启动但机器没反应」。
+ *
+ * 实现按平台走系统自带的键值存储（SharedPreferences / Preferences / NSUserDefaults），
+ * 都是明文；token 本身时效有限，风险与官方 App 的 storage 同级。
+ */
+internal interface CampusCredentialStore {
+
+    /** 读取某个服务商的全部键值。 */
+    fun read(provider: String): Map<String, String>
+
+    /** 合并写入（不清除未列出的键）。 */
+    fun write(provider: String, values: Map<String, String>)
+
+    /** 清空某个服务商。 */
+    fun clear(provider: String)
+}
+
+@Composable
+internal expect fun rememberCampusCredentialStore(): CampusCredentialStore

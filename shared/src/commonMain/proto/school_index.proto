@@ -1,1 +1,75 @@
-c3ludGF4ID0gInByb3RvMyI7DQoNCm9wdGlvbiBqYXZhX211bHRpcGxlX2ZpbGVzID0gdHJ1ZTsNCg0Kb3B0aW9uIGphdmFfcGFja2FnZSA9ICJzY2hvb2xfaW5kZXgiOw0KDQovLyDlrprkuYnljIXlkI3vvIzlvbHlk43nlJ/miJDnmoQgUHl0aG9uL0tvdGxpbi9Td2lmdCDmqKHlnZflkI0NCnBhY2thZ2Ugc2Nob29sX2luZGV4Ow0KDQovLyAtLS0gMS4g6YCC6YWN5Zmo57G75Yir5p6a5Li+IC0tLQ0KLy8g5L2/55So5p6a5Li+5L+d6K+B57G75Z6L5a6J5YWo5ZKM57yW6K+R5pyf5qOA5p+lDQplbnVtIEFkYXB0ZXJDYXRlZ29yeSB7DQogICAgLy8g5b+F6aG75LuOIDAg5byA5aeLDQogICAgQURBUFRFUl9DQVRFR09SWV9VTktOT1dOID0gMDsgDQogICAgDQogICAgLy8g5piO56Gu5a6a5LmJ5omA5pyJ57G75Yir77yM57yW5Y+35LiN5Y+v5pu05pS577yBDQogICAgR0VORVJBTF9UT09MID0gMTsgICAgICAgICAgICAgICAvLyDpgJrnlKjlt6XlhbcNCiAgICBCQUNIRUxPUl9BTkRfQVNTT0NJQVRFID0gMjsgICAgIC8vIOacrOenkS/kuJPnp5HmlZnliqHns7vnu58NCiAgICBQT1NUR1JBRFVBVEUgPSAzOyAgICAgICAgICAgICAgIC8vIOeglOeptueUn+aVmeWKoeezu+e7nw0KDQp9DQoNCg0KLy8gLS0tIDIuIOmhtuWxgua2iOaBr++8muaVtOS4que0ouW8leaWh+S7tiAtLS0NCm1lc3NhZ2UgU2Nob29sSW5kZXggew0KICAvLyDlrZfmrrXnvJblj7cgMe+8muaYvuW8j+WNj+iurueJiOacrOWPt++8jOeUqOS6juWuouaIt+err+WPkeeOsOS4jeWFvOWuueeahOWkp+aUueWKqA0KICBpbnQzMiBwcm90b2NvbF92ZXJzaW9uID0gMTsNCg0KICAvLyDlrZfmrrXnvJblj7cgMu+8muaVsOaNruaWh+S7tueahOeJiOacrElEIChDSS9DROiHquWKqOeUn+aIkOeahOaXtumXtOaIsykNCiAgc3RyaW5nIHZlcnNpb25faWQgPSAyOyANCg0KICAvLyDlrZfmrrXnvJblj7cgM++8muaJgOacieWtpuagoeWSjOmAmueUqOW3peWFt+eahOWIl+ihqA0KICByZXBlYXRlZCBTY2hvb2wgc2Nob29scyA9IDM7DQp9DQoNCg0KLy8gLS0tIDMuIOa2iOaBr++8muWNleS4quWtpuagoeaIlumAmueUqOW3peWFt+mbhiAtLS0NCm1lc3NhZ2UgU2Nob29sIHsNCiAgICAvLyDlrZfmrrXnvJblj7cgMe+8muS4u+mUriAo5L6L5aaCIENVU1QsIFlOVUZFLCBHTE9CQUxfVE9PTFMpDQogICAgc3RyaW5nIGlkID0gMTsNCiAgICAvLyDlrZfmrrXnvJblj7cgMu+8mueUqOS6juaYvuekuueahOWQjeensA0KICAgIHN0cmluZyBuYW1lID0gMjsNCiAgICAvLyDlrZfmrrXnvJblj7cgM++8muaLvOmfs+mmluWtl+avje+8jOeUqOS6juaQnOe0ouWSjOaOkuW6jw0KICAgIHN0cmluZyBpbml0aWFsID0gMzsgDQogICAgLy8g5a2X5q6157yW5Y+3IDTvvJrotYTmupDmlofku7blpLnlkI3np7AgKOS4jiBpZCDnm7jlkIzvvIzkvYbkv53mjIHni6znq4vlrZfmrrXku6Xlop7liqDngbXmtLvmgKcpDQogICAgc3RyaW5nIHJlc291cmNlX2ZvbGRlciA9IDQ7IA0KICAgIA0KICAgIC8vIOWtl+autee8luWPtyA177ya6K+l5a2m5qCh5LiL55qE5omA5pyJ6YCC6YWN5Zmo5YiX6KGoDQogICAgcmVwZWF0ZWQgQWRhcHRlciBhZGFwdGVycyA9IDU7DQp9DQoNCg0KLy8gLS0tIDQuIOa2iOaBr++8muWNleS4qumAgumFjeWZqOeahOe7k+aehCAtLS0NCm1lc3NhZ2UgQWRhcHRlciB7DQogICAgLy8g5a2X5q6157yW5Y+3IDHvvJrpgILphY3lmajllK/kuIAgSUQgKOS+i+WmgiBDVVNUXzAxLCBTSFpRXzAxKQ0KICAgIHN0cmluZyBhZGFwdGVyX2lkID0gMTsgDQoNCiAgICAvLyDlrZfmrrXnvJblj7cgMu+8mumAgumFjeWZqOWQjeensA0KICAgIHN0cmluZyBhZGFwdGVyX25hbWUgPSAyOw0KDQogICAgLy8g5a2X5q6157yW5Y+3IDPvvJrpgILphY3lmajnsbvliKvvvIzkvb/nlKjlvLrnsbvlnovmnprkuL4NCiAgICBBZGFwdGVyQ2F0ZWdvcnkgY2F0ZWdvcnkgPSAzOyANCg0KICAgIC8vIOWtl+autee8luWPtyA077yaSlMg5paH5Lu255qE55u45a+56Lev5b6EICjkvovlpoIgY3VzdC5qcykNCiAgICBzdHJpbmcgYXNzZXRfanNfcGF0aCA9IDQ7DQoNCiAgICAvLyDlrZfmrrXnvJblj7cgNe+8muWPr+mAieeahOWklumDqOWvvOWFpSBVUkwNCiAgICBvcHRpb25hbCBzdHJpbmcgaW1wb3J0X3VybCA9IDU7IA0KICAgIA0KICAgIC8vIOWtl+autee8luWPtyA277ya6YCC6YWN5Zmo55qE6K+m57uG5o+P6L+w77yI5paw5aKe77yJDQogICAgc3RyaW5nIGRlc2NyaXB0aW9uID0gNjsgDQogICAgDQogICAgLy8g5a2X5q6157yW5Y+3IDfvvJrnu7TmiqTogIXkv6Hmga/vvIjmlrDlop7vvIkNCiAgICBzdHJpbmcgbWFpbnRhaW5lciA9IDc7DQp9
+syntax = "proto3";
+
+option java_multiple_files = true;
+
+option java_package = "school_index";
+
+// 定义包名，影响生成的 Python/Kotlin/Swift 模块名
+package school_index;
+
+// --- 1. 适配器类别枚举 ---
+// 使用枚举保证类型安全和编译期检查
+enum AdapterCategory {
+    // 必须从 0 开始
+    ADAPTER_CATEGORY_UNKNOWN = 0; 
+    
+    // 明确定义所有类别，编号不可更改！
+    GENERAL_TOOL = 1;               // 通用工具
+    BACHELOR_AND_ASSOCIATE = 2;     // 本科/专科教务系统
+    POSTGRADUATE = 3;               // 研究生教务系统
+
+}
+
+
+// --- 2. 顶层消息：整个索引文件 ---
+message SchoolIndex {
+  // 字段编号 1：显式协议版本号，用于客户端发现不兼容的大改动
+  int32 protocol_version = 1;
+
+  // 字段编号 2：数据文件的版本ID (CI/CD自动生成的时间戳)
+  string version_id = 2; 
+
+  // 字段编号 3：所有学校和通用工具的列表
+  repeated School schools = 3;
+}
+
+
+// --- 3. 消息：单个学校或通用工具集 ---
+message School {
+    // 字段编号 1：主键 (例如 CUST, YNUFE, GLOBAL_TOOLS)
+    string id = 1;
+    // 字段编号 2：用于显示的名称
+    string name = 2;
+    // 字段编号 3：拼音首字母，用于搜索和排序
+    string initial = 3; 
+    // 字段编号 4：资源文件夹名称 (与 id 相同，但保持独立字段以增加灵活性)
+    string resource_folder = 4; 
+    
+    // 字段编号 5：该学校下的所有适配器列表
+    repeated Adapter adapters = 5;
+}
+
+
+// --- 4. 消息：单个适配器的结构 ---
+message Adapter {
+    // 字段编号 1：适配器唯一 ID (例如 CUST_01, SHZQ_01)
+    string adapter_id = 1; 
+
+    // 字段编号 2：适配器名称
+    string adapter_name = 2;
+
+    // 字段编号 3：适配器类别，使用强类型枚举
+    AdapterCategory category = 3; 
+
+    // 字段编号 4：JS 文件的相对路径 (例如 cust.js)
+    string asset_js_path = 4;
+
+    // 字段编号 5：可选的外部导入 URL
+    optional string import_url = 5; 
+    
+    // 字段编号 6：适配器的详细描述（新增）
+    string description = 6; 
+    
+    // 字段编号 7：维护者信息（新增）
+    string maintainer = 7;
+}

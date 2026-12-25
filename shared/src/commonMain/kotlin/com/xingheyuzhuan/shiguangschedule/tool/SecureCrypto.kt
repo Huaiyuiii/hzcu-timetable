@@ -1,1 +1,11 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnRvb2wNCg0KZGF0YSBjbGFzcyBDcnlwdG9SZXN1bHQoDQogICAgdmFsIGVuY3J5cHRlZERhdGE6IFN0cmluZywNCiAgICB2YWwgaXY6IFN0cmluZw0KKQ0KDQpleHBlY3QgY2xhc3MgU2VjdXJlQ3J5cHRvKCkgew0KICAgIGZ1biBlbmNyeXB0KGRhdGE6IFN0cmluZyk6IENyeXB0b1Jlc3VsdD8NCiAgICBmdW4gZGVjcnlwdChlbmNyeXB0ZWREYXRhOiBTdHJpbmcsIGl2U3RyaW5nOiBTdHJpbmcpOiBTdHJpbmc/DQp9
+package com.xingheyuzhuan.shiguangschedule.tool
+
+data class CryptoResult(
+    val encryptedData: String,
+    val iv: String
+)
+
+expect class SecureCrypto() {
+    fun encrypt(data: String): CryptoResult?
+    fun decrypt(encryptedData: String, ivString: String): String?
+}

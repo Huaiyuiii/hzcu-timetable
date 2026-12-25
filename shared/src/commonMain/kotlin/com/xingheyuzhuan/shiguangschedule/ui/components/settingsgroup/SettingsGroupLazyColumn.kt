@@ -1,1 +1,148 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLmNvbXBvbmVudHMuc2V0dGluZ3Nncm91cA0KDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5BcnJhbmdlbWVudA0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuZmlsbE1heFdpZHRoDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5wYWRkaW5nDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxhenkuTGF6eUNvbHVtbg0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXp5Lml0ZW1zDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLnNoYXBlLlJvdW5kZWRDb3JuZXJTaGFwZQ0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLk1hdGVyaWFsVGhlbWUNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5UZXh0DQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLk1vZGlmaWVyDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS50ZXh0LmZvbnQuRm9udFdlaWdodA0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5kcA0KDQovKioNCiAqIOmAmueUqOWIhue7hOaVsOaNruaooeWei++8iOeUqOS6jumVv+WIl+ihqO+8jOWmguivreiogOmAieaLqeOAgeWfjuW4gumAieaLqeetie+8ieOAgg0KICoNCiAqIEBwYXJhbSB0aXRsZSDliIbnu4TmoIfpopjvvIjlj6/nqbrvvIzoi6XkuLogbnVsbCDliJnor6XliIbnu4TkuI3mmL7npLrlpLTpg6ggSGVhZGVy77yJDQogKiBAcGFyYW0gaXRlbXMg6K+l57uE5LiL55qE5a2Q6aG55pWw5o2u5YiX6KGoDQogKi8NCmRhdGEgY2xhc3MgU2V0dGluZ3NHcm91cDxUPigNCiAgICB2YWwgdGl0bGU6IFN0cmluZz8gPSBudWxsLA0KICAgIHZhbCBpdGVtczogTGlzdDxUPg0KKQ0KDQpwcml2YXRlIHNlYWxlZCBpbnRlcmZhY2UgRmxhdFVpSXRlbTxUPiB7DQogICAgZGF0YSBjbGFzcyBIZWFkZXI8VD4oDQogICAgICAgIHZhbCBncm91cEluZGV4OiBJbnQsDQogICAgICAgIHZhbCB0aXRsZTogU3RyaW5nDQogICAgKSA6IEZsYXRVaUl0ZW08VD4NCg0KICAgIGRhdGEgY2xhc3MgUm93SXRlbTxUPigNCiAgICAgICAgdmFsIGdyb3VwSW5kZXg6IEludCwNCiAgICAgICAgdmFsIGl0ZW1JbmRleDogSW50LA0KICAgICAgICB2YWwgZGF0YTogVCwNCiAgICAgICAgdmFsIGlzRmlyc3RJbkdyb3VwOiBCb29sZWFuLA0KICAgICAgICB2YWwgaXNMYXN0SW5Hcm91cDogQm9vbGVhbg0KICAgICkgOiBGbGF0VWlJdGVtPFQ+DQp9DQoNCi8qKg0KICog6auY5oCn6IO96ZW/5YiX6KGo5YiG57uE5a655Zmo77yI5bqV5bGC5L2/55So5Y2V5qC5IExhenlDb2x1bW7vvInjgIINCiAqIOiHquWKqOWkhOeQhuaVsOaNruaJgeW5s+WMluOAgeWtl+avjeWIhue7hOWktOOAgeS7peWPiue7hOWGhemmluWwvumdnuWvueensOWchuinkuOAgg0KICog5YaF6YOo5Z+65LqO6aG65bqP57Si5byV566h55CGIEl0ZW0gS2V577yM5a6M5YWo5LiN5Y+X5Lia5Yqh5pWw5o2u6YeN5aSN5oiW5ZCM5ZCN5qCH6aKY5b2x5ZON44CCDQogKg0KICogQHBhcmFtIGdyb3VwcyDliIbnu4TmlbDmja7liJfooagNCiAqIEBwYXJhbSB0aXRsZSDmlbTkuKrplb/liJfooajnmoTpobblsYLlj6/pgInlpKfmoIfpopjvvIjlj6/nqbrvvIkNCiAqIEBwYXJhbSBoZWFkZXJDb250ZW50IOiHquWumuS5ieWIhue7hOagh+mimOa4suafkw0KICovDQpAQ29tcG9zYWJsZQ0KZnVuIDxUPiBTZXR0aW5nc0dyb3VwTGF6eUNvbHVtbigNCiAgICBncm91cHM6IExpc3Q8U2V0dGluZ3NHcm91cDxUPj4sDQogICAgbW9kaWZpZXI6IE1vZGlmaWVyID0gTW9kaWZpZXIsDQogICAgdGl0bGU6IFN0cmluZz8gPSBudWxsLA0KICAgIGhlYWRlckNvbnRlbnQ6IEBDb21wb3NhYmxlICh0aXRsZTogU3RyaW5nKSAtPiBVbml0ID0geyB0aXRsZVRleHQgLT4NCiAgICAgICAgVGV4dCgNCiAgICAgICAgICAgIHRleHQgPSB0aXRsZVRleHQsDQogICAgICAgICAgICBzdHlsZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS50aXRsZU1lZGl1bSwNCiAgICAgICAgICAgIGZvbnRXZWlnaHQgPSBGb250V2VpZ2h0LkJvbGQsDQogICAgICAgICAgICBjb2xvciA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUucHJpbWFyeSwNCiAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIucGFkZGluZyh0b3AgPSAxNi5kcCwgYm90dG9tID0gOC5kcCwgc3RhcnQgPSA0LmRwKQ0KICAgICAgICApDQogICAgfSwNCiAgICBjb250ZW50OiBAQ29tcG9zYWJsZSAoaXRlbTogVCwgc2hhcGU6IFJvdW5kZWRDb3JuZXJTaGFwZSkgLT4gVW5pdA0KKSB7DQogICAgdmFsIGZsYXRJdGVtcyA9IHJlbWVtYmVyRmxhdHRlbmVkSXRlbXMoZ3JvdXBzKQ0KDQogICAgTGF6eUNvbHVtbigNCiAgICAgICAgbW9kaWZpZXIgPSBtb2RpZmllci5maWxsTWF4V2lkdGgoKSwNCiAgICAgICAgdmVydGljYWxBcnJhbmdlbWVudCA9IEFycmFuZ2VtZW50LnNwYWNlZEJ5KFNldHRpbmdzRGVmYXVsdHMuQ2FyZFNwYWNpbmcpDQogICAgKSB7DQogICAgICAgIGlmICghdGl0bGUuaXNOdWxsT3JCbGFuaygpKSB7DQogICAgICAgICAgICBpdGVtKGtleSA9IFRyaXBsZSgtMSwgLTEsIC0xKSkgew0KICAgICAgICAgICAgICAgIGhlYWRlckNvbnRlbnQodGl0bGUpDQogICAgICAgICAgICB9DQogICAgICAgIH0NCg0KICAgICAgICBpdGVtcygNCiAgICAgICAgICAgIGl0ZW1zID0gZmxhdEl0ZW1zLA0KICAgICAgICAgICAga2V5ID0geyBmbGF0SXRlbSAtPg0KICAgICAgICAgICAgICAgIC8vIOe6r+WGhemDqOmhuuW6j+e0ouW8leS9nOS4uuWUr+S4gOmUru+8mijnsbvlnovmoIforrAsIOWIhue7hOW6j+WPtywg57uE5YaF5bqP5Y+3KQ0KICAgICAgICAgICAgICAgIHdoZW4gKGZsYXRJdGVtKSB7DQogICAgICAgICAgICAgICAgICAgIGlzIEZsYXRVaUl0ZW0uSGVhZGVyIC0+IFRyaXBsZSgwLCBmbGF0SXRlbS5ncm91cEluZGV4LCAtMSkNCiAgICAgICAgICAgICAgICAgICAgaXMgRmxhdFVpSXRlbS5Sb3dJdGVtIC0+IFRyaXBsZSgxLCBmbGF0SXRlbS5ncm91cEluZGV4LCBmbGF0SXRlbS5pdGVtSW5kZXgpDQogICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgfQ0KICAgICAgICApIHsgZmxhdEl0ZW0gLT4NCiAgICAgICAgICAgIHdoZW4gKGZsYXRJdGVtKSB7DQogICAgICAgICAgICAgICAgaXMgRmxhdFVpSXRlbS5IZWFkZXIgLT4gew0KICAgICAgICAgICAgICAgICAgICBoZWFkZXJDb250ZW50KGZsYXRJdGVtLnRpdGxlKQ0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICBpcyBGbGF0VWlJdGVtLlJvd0l0ZW0gLT4gew0KICAgICAgICAgICAgICAgICAgICB2YWwgc2hhcGUgPSB3aGVuIHsNCiAgICAgICAgICAgICAgICAgICAgICAgIGZsYXRJdGVtLmlzRmlyc3RJbkdyb3VwICYmIGZsYXRJdGVtLmlzTGFzdEluR3JvdXAgLT4gew0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIFJvdW5kZWRDb3JuZXJTaGFwZShTZXR0aW5nc0RlZmF1bHRzLk91dGVyQ29ybmVyUmFkaXVzKQ0KICAgICAgICAgICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgICAgICAgICAgICAgZmxhdEl0ZW0uaXNGaXJzdEluR3JvdXAgLT4gew0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIFJvdW5kZWRDb3JuZXJTaGFwZSgNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdG9wU3RhcnQgPSBTZXR0aW5nc0RlZmF1bHRzLk91dGVyQ29ybmVyUmFkaXVzLA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB0b3BFbmQgPSBTZXR0aW5nc0RlZmF1bHRzLk91dGVyQ29ybmVyUmFkaXVzLA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBib3R0b21TdGFydCA9IFNldHRpbmdzRGVmYXVsdHMuSW5uZXJDb3JuZXJSYWRpdXMsDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGJvdHRvbUVuZCA9IFNldHRpbmdzRGVmYXVsdHMuSW5uZXJDb3JuZXJSYWRpdXMNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICApDQogICAgICAgICAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgICAgICAgICBmbGF0SXRlbS5pc0xhc3RJbkdyb3VwIC0+IHsNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBSb3VuZGVkQ29ybmVyU2hhcGUoDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHRvcFN0YXJ0ID0gU2V0dGluZ3NEZWZhdWx0cy5Jbm5lckNvcm5lclJhZGl1cywNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdG9wRW5kID0gU2V0dGluZ3NEZWZhdWx0cy5Jbm5lckNvcm5lclJhZGl1cywNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgYm90dG9tU3RhcnQgPSBTZXR0aW5nc0RlZmF1bHRzLk91dGVyQ29ybmVyUmFkaXVzLA0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBib3R0b21FbmQgPSBTZXR0aW5nc0RlZmF1bHRzLk91dGVyQ29ybmVyUmFkaXVzDQogICAgICAgICAgICAgICAgICAgICAgICAgICAgKQ0KICAgICAgICAgICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgICAgICAgICAgICAgZWxzZSAtPiB7DQogICAgICAgICAgICAgICAgICAgICAgICAgICAgUm91bmRlZENvcm5lclNoYXBlKFNldHRpbmdzRGVmYXVsdHMuSW5uZXJDb3JuZXJSYWRpdXMpDQogICAgICAgICAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgICAgIH0NCg0KICAgICAgICAgICAgICAgICAgICBjb250ZW50KGZsYXRJdGVtLmRhdGEsIHNoYXBlKQ0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KICAgIH0NCn0NCg0KQENvbXBvc2FibGUNCnByaXZhdGUgZnVuIDxUPiByZW1lbWJlckZsYXR0ZW5lZEl0ZW1zKGdyb3VwczogTGlzdDxTZXR0aW5nc0dyb3VwPFQ+Pik6IExpc3Q8RmxhdFVpSXRlbTxUPj4gew0KICAgIHZhbCByZXN1bHQgPSBtdXRhYmxlTGlzdE9mPEZsYXRVaUl0ZW08VD4+KCkNCiAgICBncm91cHMuZm9yRWFjaEluZGV4ZWQgeyBncm91cEluZGV4LCBncm91cCAtPg0KICAgICAgICBpZiAoZ3JvdXAuaXRlbXMuaXNFbXB0eSgpKSByZXR1cm5AZm9yRWFjaEluZGV4ZWQNCiAgICAgICAgaWYgKCFncm91cC50aXRsZS5pc051bGxPckJsYW5rKCkpIHsNCiAgICAgICAgICAgIHJlc3VsdC5hZGQoRmxhdFVpSXRlbS5IZWFkZXIoZ3JvdXBJbmRleCA9IGdyb3VwSW5kZXgsIHRpdGxlID0gZ3JvdXAudGl0bGUpKQ0KICAgICAgICB9DQogICAgICAgIHZhbCBzaXplID0gZ3JvdXAuaXRlbXMuc2l6ZQ0KICAgICAgICBncm91cC5pdGVtcy5mb3JFYWNoSW5kZXhlZCB7IGl0ZW1JbmRleCwgaXRlbSAtPg0KICAgICAgICAgICAgcmVzdWx0LmFkZCgNCiAgICAgICAgICAgICAgICBGbGF0VWlJdGVtLlJvd0l0ZW0oDQogICAgICAgICAgICAgICAgICAgIGdyb3VwSW5kZXggPSBncm91cEluZGV4LA0KICAgICAgICAgICAgICAgICAgICBpdGVtSW5kZXggPSBpdGVtSW5kZXgsDQogICAgICAgICAgICAgICAgICAgIGRhdGEgPSBpdGVtLA0KICAgICAgICAgICAgICAgICAgICBpc0ZpcnN0SW5Hcm91cCA9IChpdGVtSW5kZXggPT0gMCksDQogICAgICAgICAgICAgICAgICAgIGlzTGFzdEluR3JvdXAgPSAoaXRlbUluZGV4ID09IHNpemUgLSAxKQ0KICAgICAgICAgICAgICAgICkNCiAgICAgICAgICAgICkNCiAgICAgICAgfQ0KICAgIH0NCiAgICByZXR1cm4gcmVzdWx0DQp9
+package com.xingheyuzhuan.shiguangschedule.ui.components.settingsgroup
+
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.dp
+
+/**
+ * 通用分组数据模型（用于长列表，如语言选择、城市选择等）。
+ *
+ * @param title 分组标题（可空，若为 null 则该分组不显示头部 Header）
+ * @param items 该组下的子项数据列表
+ */
+data class SettingsGroup<T>(
+    val title: String? = null,
+    val items: List<T>
+)
+
+private sealed interface FlatUiItem<T> {
+    data class Header<T>(
+        val groupIndex: Int,
+        val title: String
+    ) : FlatUiItem<T>
+
+    data class RowItem<T>(
+        val groupIndex: Int,
+        val itemIndex: Int,
+        val data: T,
+        val isFirstInGroup: Boolean,
+        val isLastInGroup: Boolean
+    ) : FlatUiItem<T>
+}
+
+/**
+ * 高性能长列表分组容器（底层使用单根 LazyColumn）。
+ * 自动处理数据扁平化、字母分组头、以及组内首尾非对称圆角。
+ * 内部基于顺序索引管理 Item Key，完全不受业务数据重复或同名标题影响。
+ *
+ * @param groups 分组数据列表
+ * @param title 整个长列表的顶层可选大标题（可空）
+ * @param headerContent 自定义分组标题渲染
+ */
+@Composable
+fun <T> SettingsGroupLazyColumn(
+    groups: List<SettingsGroup<T>>,
+    modifier: Modifier = Modifier,
+    title: String? = null,
+    headerContent: @Composable (title: String) -> Unit = { titleText ->
+        Text(
+            text = titleText,
+            style = MaterialTheme.typography.titleMedium,
+            fontWeight = FontWeight.Bold,
+            color = MaterialTheme.colorScheme.primary,
+            modifier = Modifier.padding(top = 16.dp, bottom = 8.dp, start = 4.dp)
+        )
+    },
+    content: @Composable (item: T, shape: RoundedCornerShape) -> Unit
+) {
+    val flatItems = rememberFlattenedItems(groups)
+
+    LazyColumn(
+        modifier = modifier.fillMaxWidth(),
+        verticalArrangement = Arrangement.spacedBy(SettingsDefaults.CardSpacing)
+    ) {
+        if (!title.isNullOrBlank()) {
+            item(key = Triple(-1, -1, -1)) {
+                headerContent(title)
+            }
+        }
+
+        items(
+            items = flatItems,
+            key = { flatItem ->
+                // 纯内部顺序索引作为唯一键：(类型标记, 分组序号, 组内序号)
+                when (flatItem) {
+                    is FlatUiItem.Header -> Triple(0, flatItem.groupIndex, -1)
+                    is FlatUiItem.RowItem -> Triple(1, flatItem.groupIndex, flatItem.itemIndex)
+                }
+            }
+        ) { flatItem ->
+            when (flatItem) {
+                is FlatUiItem.Header -> {
+                    headerContent(flatItem.title)
+                }
+                is FlatUiItem.RowItem -> {
+                    val shape = when {
+                        flatItem.isFirstInGroup && flatItem.isLastInGroup -> {
+                            RoundedCornerShape(SettingsDefaults.OuterCornerRadius)
+                        }
+                        flatItem.isFirstInGroup -> {
+                            RoundedCornerShape(
+                                topStart = SettingsDefaults.OuterCornerRadius,
+                                topEnd = SettingsDefaults.OuterCornerRadius,
+                                bottomStart = SettingsDefaults.InnerCornerRadius,
+                                bottomEnd = SettingsDefaults.InnerCornerRadius
+                            )
+                        }
+                        flatItem.isLastInGroup -> {
+                            RoundedCornerShape(
+                                topStart = SettingsDefaults.InnerCornerRadius,
+                                topEnd = SettingsDefaults.InnerCornerRadius,
+                                bottomStart = SettingsDefaults.OuterCornerRadius,
+                                bottomEnd = SettingsDefaults.OuterCornerRadius
+                            )
+                        }
+                        else -> {
+                            RoundedCornerShape(SettingsDefaults.InnerCornerRadius)
+                        }
+                    }
+
+                    content(flatItem.data, shape)
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun <T> rememberFlattenedItems(groups: List<SettingsGroup<T>>): List<FlatUiItem<T>> {
+    val result = mutableListOf<FlatUiItem<T>>()
+    groups.forEachIndexed { groupIndex, group ->
+        if (group.items.isEmpty()) return@forEachIndexed
+        if (!group.title.isNullOrBlank()) {
+            result.add(FlatUiItem.Header(groupIndex = groupIndex, title = group.title))
+        }
+        val size = group.items.size
+        group.items.forEachIndexed { itemIndex, item ->
+            result.add(
+                FlatUiItem.RowItem(
+                    groupIndex = groupIndex,
+                    itemIndex = itemIndex,
+                    data = item,
+                    isFirstInGroup = (itemIndex == 0),
+                    isLastInGroup = (itemIndex == size - 1)
+                )
+            )
+        }
+    }
+    return result
+}

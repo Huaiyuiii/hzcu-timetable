@@ -1,1 +1,128 @@
-Ly8g5LqM5qyh5byA5Y+R5paw5aKe77ya5rWZ5aSn5Z+O5biC5a2m6Zmi44CM5Z+O6Zmi6K++6KGo44CN5a6a5Yi277yM6K+m6KeB6aG555uu5qC555uu5b2VIE5PVElDRS5tZOOAgg0KLy8g5Z+65LqOIGNyaDIwMDc1MzAvYnJhdmUtdGltZXRhYmxlLXVuaXZlcnNhbO+8iEFwYWNoZS0yLjDvvIxDb3B5cmlnaHQgMjAyNSBYaW5nSGVZdVpodWFu77yJ44CCDQpwYWNrYWdlIGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUuZGF0YS5yZXBvc2l0b3J5DQoNCi8qKg0KICog5LuO5pWZ5Yqh5a+85Ye655qE6ICD6K+V5a6J5o6S6KGo5qC877yIRXhjZWwvQ1NWIOi9rOaIkOeahOOAjOihjCDDlyDljZXlhYPmoLzjgI3mlofmnKznn6npmLXvvInop6PmnpDogIPor5Xkv6Hmga/jgIINCiAqDQogKiDpgILnlKjjgIzlr7zlh7rjgI3lip/og73lr7zlh7rnmoTlrr3ooajvvIzkvovlpoLmtZnlpKfln47luILlrabpmaLmraPmlrnmlZnliqHnmoQgMTcg5YiX77yaDQogKiDlrablubQgfCDlrabmnJ8gfCDor77nqIvlkI3np7AgfCDogIPor5Xml7bpl7QgfCDogIPor5XlnLDngrkgfCDogIPor5XmoKHljLogfCDor77nqIvku6PnoIEgfCDph43kv67moIforrAgfCDogIPor5XlkI3np7AgfCDlpIfms6ggfA0KICog5pWZ5a2m54+t5ZCN56ewIHwg5byA6K++5a2m6ZmiIHwg5pWZ5a2m54+t57uE5oiQIHwg5qCh5Yy6IHwg6ICD6K+V5pa55byPIHwg5Zy65Zyw566A56ewIHwg6ICD6K+V5bqn5Y+3DQogKg0KICog5LiN5L6d6LWW5YiX6aG65bqP77yM5Y+q5oyJ6KGo5aS06K+t5LmJ5Y+W44CM6K++56iL5ZCN56ewIC8g6ICD6K+V5pe26Ze0IC8g6ICD6K+V5Zyw54K5IC8g6ICD6K+V5bqn5Y+344CN5L2c5Li65Li76aG15bGV56S65a2X5q6177yMDQogKiDlhbbkvZnliJflhajpg6jov5vlhaUgZGV0YWlscyDkvpvlsZXlvIDmn6XnnIvjgIINCiAqLw0KaW50ZXJuYWwgZnVuIHBhcnNlU2Nob29sRXhhbXNGcm9tUm93cyhyb3dzOiBMaXN0PExpc3Q8U3RyaW5nPj4pOiBMaXN0PFNjaG9vbEV4YW0+IHsNCiAgICBpZiAocm93cy5pc0VtcHR5KCkpIHJldHVybiBlbXB0eUxpc3QoKQ0KICAgIC8vIOihqOWktOihjO+8muWJjSAxNSDooYzph4zmib7lkKvjgIzor77nqIvlkI3np7Av6K++56iL5ZCNL+iAg+ivleenkeebruOAjeeahOihjA0KICAgIHZhbCBoZWFkZXJJbmRleCA9IHJvd3MudGFrZSgxNSkuaW5kZXhPZkZpcnN0IHsgcm93IC0+IHJvdy5hbnkgeyBpc0NvdXJzZUhlYWRlcihpdCkgfSB9DQogICAgaWYgKGhlYWRlckluZGV4IDwgMCkgcmV0dXJuIGVtcHR5TGlzdCgpDQogICAgdmFsIGhlYWRlcnMgPSByb3dzW2hlYWRlckluZGV4XS5tYXAgeyBpdC50cmltKCkgfQ0KDQogICAgdmFsIGNvdXJzZUNvbCA9IGhlYWRlcnMuaW5kZXhPZkZpcnN0IHsgaXNDb3Vyc2VIZWFkZXIoaXQpIH0NCiAgICB2YWwgZGF0ZVRpbWVDb2wgPSBoZWFkZXJzLmluZGV4T2ZGaXJzdCB7IGl0LmNvbnRhaW5zKCLogIPor5Xml6XmnJ/ml7bpl7QiKSB8fCBpdC5jb250YWlucygi6ICD6K+V5pe26Ze0IikgfHwgaXQuY29udGFpbnMoIuiAg+ivleWuieaOkiIpIHx8IGl0LmNvbnRhaW5zKCLml7bpl7QiKSB9DQogICAgdmFsIGRhdGVDb2wgPSBoZWFkZXJzLmluZGV4T2ZGaXJzdCB7IGl0LmNvbnRhaW5zKCLml6XmnJ8iKSAmJiBpdC5jb250YWlucygi6ICD6K+VIikgfQ0KICAgIHZhbCByb29tQ29sID0gaGVhZGVycy5pbmRleE9mRmlyc3Qgew0KICAgICAgICBpdC5jb250YWlucygi6ICD6K+V5Zyw54K5IikgfHwgaXQuY29udGFpbnMoIuiAg+WcuiIpIHx8IGl0LmNvbnRhaW5zKCLogIPor5XmlZnlrqQiKSB8fCBpdC5jb250YWlucygi6ICD6K+V5Zy65ZywIikgfHwgaXQgPT0gIuWcsOeCuSINCiAgICB9DQogICAgdmFsIHNlYXRDb2wgPSBoZWFkZXJzLmluZGV4T2ZGaXJzdCB7IGl0LmNvbnRhaW5zKCLluqflj7ciKSB8fCBpdC5jb250YWlucygi5bqn5L2NIikgfQ0KDQogICAgdmFsIGNvcmVDb2xzID0gc2V0T2YoY291cnNlQ29sLCBkYXRlVGltZUNvbCwgZGF0ZUNvbCwgcm9vbUNvbCwgc2VhdENvbCkuZmlsdGVyIHsgaXQgPj0gMCB9LnRvU2V0KCkNCg0KICAgIHZhbCByZXN1bHQgPSBtdXRhYmxlTGlzdE9mPFNjaG9vbEV4YW0+KCkNCiAgICBmb3IgKHJvdyBpbiByb3dzLmRyb3AoaGVhZGVySW5kZXggKyAxKSkgew0KICAgICAgICB2YWwgY291cnNlID0gcm93LmdldE9yRWxzZShjb3Vyc2VDb2wpIHsgIiIgfS50cmltKCkNCiAgICAgICAgaWYgKGNvdXJzZS5pc0JsYW5rKCkpIGNvbnRpbnVlDQogICAgICAgIC8vIOi3s+i/h+aYjuaYvuihqOWktC/msYfmgLvooYwNCiAgICAgICAgaWYgKGlzQ291cnNlSGVhZGVyKGNvdXJzZSkgfHwgY291cnNlLm1hdGNoZXMoUmVnZXgoIiIiXijlkIjorqF85oC76K6hfOWFsVxkKy4qfOW6j+WPtykkIiIiKSkpIGNvbnRpbnVlDQoNCiAgICAgICAgdmFyIGRhdGUgPSAiIg0KICAgICAgICB2YXIgdGltZSA9ICIiDQogICAgICAgIHZhbCByYXdEYXRlVGltZSA9IHJvdy5nZXRPckVsc2UoZGF0ZVRpbWVDb2wpIHsgIiIgfS50cmltKCkudGFrZUlmTm90VW5rbm93bigpLm9yRW1wdHkoKQ0KICAgICAgICBpZiAocmF3RGF0ZVRpbWUuaXNOb3RCbGFuaygpKSB7DQogICAgICAgICAgICAvLyDlvaLlpoIgMjAyNy0wMS0xNygwODoxMC0xMDoxMCkgLyAyMDI3LTAxLTE3IDA4OjEwLTEwOjEwIC8gMjAyNy0wMS0xNyjnrKwx5Zy6KQ0KICAgICAgICAgICAgdmFsIGRhdGVNYXRjaCA9IFJlZ2V4KCIiIjIwXGR7Mn1bLS8u5bm0XVxkezEsMn1bLS8u5pyIXVxkezEsMn3ml6U/IiIiKS5maW5kKHJhd0RhdGVUaW1lKQ0KICAgICAgICAgICAgdmFsIHRpbWVNYXRjaCA9IFJlZ2V4KCIiIlxkezEsMn06XGR7Mn1ccypbLeKAk+KAlH7vvZ7oh7PliLBdXHMqXGR7MSwyfTpcZHsyfSIiIikuZmluZChyYXdEYXRlVGltZSkNCiAgICAgICAgICAgIGRhdGUgPSBkYXRlTWF0Y2g/LnZhbHVlLm9yRW1wdHkoKS5yZXBsYWNlKCcvJywgJy0nKS5yZXBsYWNlKCcuJywgJy0nKQ0KICAgICAgICAgICAgdGltZSA9IHRpbWVNYXRjaD8udmFsdWUub3JFbXB0eSgpLnRyaW0oKQ0KICAgICAgICB9DQogICAgICAgIGlmIChkYXRlLmlzQmxhbmsoKSkgew0KICAgICAgICAgICAgdmFsIHJhd0RhdGUgPSByb3cuZ2V0T3JFbHNlKGRhdGVDb2wpIHsgIiIgfS50cmltKCkudGFrZUlmTm90VW5rbm93bigpLm9yRW1wdHkoKQ0KICAgICAgICAgICAgUmVnZXgoIiIiMjBcZHsyfVstLy7lubRdXGR7MSwyfVstLy7mnIhdXGR7MSwyfeaXpT8iIiIpLmZpbmQocmF3RGF0ZSk/LmxldCB7DQogICAgICAgICAgICAgICAgZGF0ZSA9IGl0LnZhbHVlLnJlcGxhY2UoJy8nLCAnLScpLnJlcGxhY2UoJy4nLCAnLScpDQogICAgICAgICAgICB9DQogICAgICAgIH0NCg0KICAgICAgICB2YWwgcm9vbSA9IHJvdy5nZXRPckVsc2Uocm9vbUNvbCkgeyAiIiB9LnRyaW0oKS50YWtlSWZOb3RVbmtub3duKCkub3JFbXB0eSgpDQogICAgICAgIHZhbCBzZWF0ID0gcm93LmdldE9yRWxzZShzZWF0Q29sKSB7ICIiIH0udHJpbSgpLnRha2VJZk5vdFVua25vd24oKS5vckVtcHR5KCkNCg0KICAgICAgICAvLyDlhbbkvZnliJfmlLbov5sgZGV0YWlsc++8iOWQq+OAjOacquaUvuW8gOS4jeWPr+afpeOAjeWOn+WAvO+8jOiuqeeUqOaIt+efpemBk+Wtpuagoei/mOayoeWFrOW4g++8iQ0KICAgICAgICB2YWwgZGV0YWlscyA9IGJ1aWxkTGlzdCB7DQogICAgICAgICAgICBmb3IgKGkgaW4gaGVhZGVycy5pbmRpY2VzKSB7DQogICAgICAgICAgICAgICAgaWYgKGkgaW4gY29yZUNvbHMpIGNvbnRpbnVlDQogICAgICAgICAgICAgICAgdmFsIGxhYmVsID0gaGVhZGVyc1tpXQ0KICAgICAgICAgICAgICAgIHZhbCB2YWx1ZSA9IHJvdy5nZXRPckVsc2UoaSkgeyAiIiB9LnRyaW0oKQ0KICAgICAgICAgICAgICAgIGlmIChsYWJlbC5pc0JsYW5rKCkgfHwgdmFsdWUuaXNCbGFuaygpKSBjb250aW51ZQ0KICAgICAgICAgICAgICAgIGlmIChSZWdleCgiIiJeKOW6j+WPt3zmk43kvZx86YCJ5oupfOWLvumAiSkkIiIiKS5tYXRjaGVzKGxhYmVsKSkgY29udGludWUNCiAgICAgICAgICAgICAgICBhZGQoRXhhbURldGFpbChsYWJlbCwgdmFsdWUudGFrZSgzMDApKSkNCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KDQogICAgICAgIGlmIChkYXRlLmlzQmxhbmsoKSAmJiB0aW1lLmlzQmxhbmsoKSAmJiByb29tLmlzQmxhbmsoKSAmJiBzZWF0LmlzQmxhbmsoKSAmJiBkZXRhaWxzLmlzRW1wdHkoKSkgY29udGludWUNCg0KICAgICAgICByZXN1bHQgKz0gU2Nob29sRXhhbSgNCiAgICAgICAgICAgIGNvdXJzZSA9IGNvdXJzZS50YWtlKDIwMCksDQogICAgICAgICAgICBkYXRlID0gZGF0ZSwNCiAgICAgICAgICAgIHRpbWUgPSB0aW1lLA0KICAgICAgICAgICAgcm9vbSA9IHJvb20sDQogICAgICAgICAgICBzZWF0ID0gc2VhdCwNCiAgICAgICAgICAgIGRldGFpbHMgPSBkZXRhaWxzLA0KICAgICAgICApDQogICAgfQ0KICAgIC8vIOWQiOW5tumHjeWkje+8iOWQjOS4gOivvueoi+WQjOS4gOWkqeWQjOS4gOaXtuaute+8iQ0KICAgIHJldHVybiByZXN1bHQuZGlzdGluY3RCeSB7IGxpc3RPZihpdC5jb3Vyc2UsIGl0LmRhdGUsIGl0LnRpbWUsIGl0LnJvb20sIGl0LnNlYXQpLmpvaW5Ub1N0cmluZygifCIpIH0NCn0NCg0KLyoqIOaVmeWKoeeUqOOAjOacquaUvuW8gOS4jeWPr+afpSAvIOaXoOeugOensCAvIOacquWFrOW4g+OAjeetieWNoOS9jeaWh+Wtl+ihqOekuuaaguaXoOaVsOaNruOAgiAqLw0KcHJpdmF0ZSBmdW4gU3RyaW5nLnRha2VJZk5vdFVua25vd24oKTogU3RyaW5nPyA9DQogICAgdGFrZUlmIHsgaXQuaXNOb3RCbGFuaygpICYmICFSZWdleCgiIiJeKOacquaUvuW8gOS4jeWPr+afpXzmnKrlvIDmlL585LiN5Y+v5p+lfOaaguaXoHzml6DnroDnp7B8LXzigJQpJCIiIikubWF0Y2hlcyhpdCkgfQ0KDQpwcml2YXRlIGZ1biBpc0NvdXJzZUhlYWRlcih0ZXh0OiBTdHJpbmcpOiBCb29sZWFuIHsNCiAgICB2YWwgdCA9IHRleHQucmVwbGFjZShSZWdleCgiIiJbXHMq77yKOu+8migp77yI77yJXSIiIiksICIiKQ0KICAgIHJldHVybiB0ID09ICLor77nqIvlkI3np7AiIHx8IHQgPT0gIuivvueoi+WQjSIgfHwgdCA9PSAi6ICD6K+V56eR55uuIiB8fCB0ID09ICLogIPor5Xor77nqIsiIHx8IHQgPT0gIuenkeebruWQjeensCIgfHwgdCA9PSAi56eR55uuIg0KfQ0KDQovKioNCiAqIOino+aekCBDU1Yg5paH5pys5Li65LqM57u055+p6Zi177yI5pSv5oyB5byV5Y+35YyF6KO544CB6YCX5Y+3L1RhYiDliIbpmpTvvInjgIINCiAqLw0KaW50ZXJuYWwgZnVuIHBhcnNlQ3N2Um93cyh0ZXh0OiBTdHJpbmcsIGRlbGltaXRlcjogQ2hhcj8gPSBudWxsKTogTGlzdDxMaXN0PFN0cmluZz4+IHsNCiAgICB2YWwgcmF3ID0gdGV4dC50cmltU3RhcnQoJ1x1RkVGRicpDQogICAgaWYgKHJhdy5pc0JsYW5rKCkpIHJldHVybiBlbXB0eUxpc3QoKQ0KICAgIHZhbCBzZXAgPSBkZWxpbWl0ZXIgPzogaWYgKHJhdy5saW5lU2VxdWVuY2UoKS50YWtlKDEpLmZpcnN0T3JOdWxsKCk/LmNvbnRhaW5zKCdcdCcpID09IHRydWUpICdcdCcgZWxzZSAnLCcNCiAgICB2YWwgcm93cyA9IG11dGFibGVMaXN0T2Y8TGlzdDxTdHJpbmc+PigpDQogICAgdmFsIHJvdyA9IG11dGFibGVMaXN0T2Y8U3RyaW5nPigpDQogICAgdmFsIGNlbGwgPSBTdHJpbmdCdWlsZGVyKCkNCiAgICB2YXIgaW5RdW90ZXMgPSBmYWxzZQ0KICAgIHZhciBpID0gMA0KICAgIHdoaWxlIChpIDwgcmF3Lmxlbmd0aCkgew0KICAgICAgICB2YWwgYyA9IHJhd1tpXQ0KICAgICAgICB3aGVuIHsNCiAgICAgICAgICAgIGluUXVvdGVzICYmIGMgPT0gJyInICYmIGkgKyAxIDwgcmF3Lmxlbmd0aCAmJiByYXdbaSArIDFdID09ICciJyAtPiB7IGNlbGwuYXBwZW5kKCciJyk7IGkrKyB9DQogICAgICAgICAgICBjID09ICciJyAtPiBpblF1b3RlcyA9ICFpblF1b3Rlcw0KICAgICAgICAgICAgIWluUXVvdGVzICYmIGMgPT0gc2VwIC0+IHsgcm93LmFkZChjZWxsLnRvU3RyaW5nKCkudHJpbSgpKTsgY2VsbC5jbGVhcigpIH0NCiAgICAgICAgICAgICFpblF1b3RlcyAmJiAoYyA9PSAnXG4nIHx8IGMgPT0gJ1xyJykgLT4gew0KICAgICAgICAgICAgICAgIGlmIChjID09ICdccicgJiYgaSArIDEgPCByYXcubGVuZ3RoICYmIHJhd1tpICsgMV0gPT0gJ1xuJykgaSsrDQogICAgICAgICAgICAgICAgcm93LmFkZChjZWxsLnRvU3RyaW5nKCkudHJpbSgpKTsgY2VsbC5jbGVhcigpDQogICAgICAgICAgICAgICAgaWYgKHJvdy5hbnkgeyBpdC5pc05vdEJsYW5rKCkgfSkgcm93cy5hZGQocm93LnRvTGlzdCgpKQ0KICAgICAgICAgICAgICAgIHJvdy5jbGVhcigpDQogICAgICAgICAgICB9DQogICAgICAgICAgICBlbHNlIC0+IGNlbGwuYXBwZW5kKGMpDQogICAgICAgIH0NCiAgICAgICAgaSsrDQogICAgfQ0KICAgIGlmIChjZWxsLmlzTm90RW1wdHkoKSB8fCByb3cuaXNOb3RFbXB0eSgpKSB7DQogICAgICAgIHJvdy5hZGQoY2VsbC50b1N0cmluZygpLnRyaW0oKSkNCiAgICAgICAgaWYgKHJvdy5hbnkgeyBpdC5pc05vdEJsYW5rKCkgfSkgcm93cy5hZGQocm93LnRvTGlzdCgpKQ0KICAgIH0NCiAgICByZXR1cm4gcm93cw0KfQ0K
+// 二次开发新增：浙大城市学院「城院课表」定制，详见项目根目录 NOTICE.md。
+// 基于 crh2007530/brave-timetable-universal（Apache-2.0，Copyright 2025 XingHeYuZhuan）。
+package com.xingheyuzhuan.shiguangschedule.data.repository
+
+/**
+ * 从教务导出的考试安排表格（Excel/CSV 转成的「行 × 单元格」文本矩阵）解析考试信息。
+ *
+ * 适用「导出」功能导出的宽表，例如浙大城市学院正方教务的 17 列：
+ * 学年 | 学期 | 课程名称 | 考试时间 | 考试地点 | 考试校区 | 课程代码 | 重修标记 | 考试名称 | 备注 |
+ * 教学班名称 | 开课学院 | 教学班组成 | 校区 | 考试方式 | 场地简称 | 考试座号
+ *
+ * 不依赖列顺序，只按表头语义取「课程名称 / 考试时间 / 考试地点 / 考试座号」作为主页展示字段，
+ * 其余列全部进入 details 供展开查看。
+ */
+internal fun parseSchoolExamsFromRows(rows: List<List<String>>): List<SchoolExam> {
+    if (rows.isEmpty()) return emptyList()
+    // 表头行：前 15 行里找含「课程名称/课程名/考试科目」的行
+    val headerIndex = rows.take(15).indexOfFirst { row -> row.any { isCourseHeader(it) } }
+    if (headerIndex < 0) return emptyList()
+    val headers = rows[headerIndex].map { it.trim() }
+
+    val courseCol = headers.indexOfFirst { isCourseHeader(it) }
+    val dateTimeCol = headers.indexOfFirst { it.contains("考试日期时间") || it.contains("考试时间") || it.contains("考试安排") || it.contains("时间") }
+    val dateCol = headers.indexOfFirst { it.contains("日期") && it.contains("考试") }
+    val roomCol = headers.indexOfFirst {
+        it.contains("考试地点") || it.contains("考场") || it.contains("考试教室") || it.contains("考试场地") || it == "地点"
+    }
+    val seatCol = headers.indexOfFirst { it.contains("座号") || it.contains("座位") }
+
+    val coreCols = setOf(courseCol, dateTimeCol, dateCol, roomCol, seatCol).filter { it >= 0 }.toSet()
+
+    val result = mutableListOf<SchoolExam>()
+    for (row in rows.drop(headerIndex + 1)) {
+        val course = row.getOrElse(courseCol) { "" }.trim()
+        if (course.isBlank()) continue
+        // 跳过明显表头/汇总行
+        if (isCourseHeader(course) || course.matches(Regex("""^(合计|总计|共\d+.*|序号)$"""))) continue
+
+        var date = ""
+        var time = ""
+        val rawDateTime = row.getOrElse(dateTimeCol) { "" }.trim().takeIfNotUnknown().orEmpty()
+        if (rawDateTime.isNotBlank()) {
+            // 形如 2027-01-17(08:10-10:10) / 2027-01-17 08:10-10:10 / 2027-01-17(第1场)
+            val dateMatch = Regex("""20\d{2}[-/.年]\d{1,2}[-/.月]\d{1,2}日?""").find(rawDateTime)
+            val timeMatch = Regex("""\d{1,2}:\d{2}\s*[-–—~～至到]\s*\d{1,2}:\d{2}""").find(rawDateTime)
+            date = dateMatch?.value.orEmpty().replace('/', '-').replace('.', '-')
+            time = timeMatch?.value.orEmpty().trim()
+        }
+        if (date.isBlank()) {
+            val rawDate = row.getOrElse(dateCol) { "" }.trim().takeIfNotUnknown().orEmpty()
+            Regex("""20\d{2}[-/.年]\d{1,2}[-/.月]\d{1,2}日?""").find(rawDate)?.let {
+                date = it.value.replace('/', '-').replace('.', '-')
+            }
+        }
+
+        val room = row.getOrElse(roomCol) { "" }.trim().takeIfNotUnknown().orEmpty()
+        val seat = row.getOrElse(seatCol) { "" }.trim().takeIfNotUnknown().orEmpty()
+
+        // 其余列收进 details（含「未放开不可查」原值，让用户知道学校还没公布）
+        val details = buildList {
+            for (i in headers.indices) {
+                if (i in coreCols) continue
+                val label = headers[i]
+                val value = row.getOrElse(i) { "" }.trim()
+                if (label.isBlank() || value.isBlank()) continue
+                if (Regex("""^(序号|操作|选择|勾选)$""").matches(label)) continue
+                add(ExamDetail(label, value.take(300)))
+            }
+        }
+
+        if (date.isBlank() && time.isBlank() && room.isBlank() && seat.isBlank() && details.isEmpty()) continue
+
+        result += SchoolExam(
+            course = course.take(200),
+            date = date,
+            time = time,
+            room = room,
+            seat = seat,
+            details = details,
+        )
+    }
+    // 合并重复（同一课程同一天同一时段）
+    return result.distinctBy { listOf(it.course, it.date, it.time, it.room, it.seat).joinToString("|") }
+}
+
+/** 教务用「未放开不可查 / 无简称 / 未公布」等占位文字表示暂无数据。 */
+private fun String.takeIfNotUnknown(): String? =
+    takeIf { it.isNotBlank() && !Regex("""^(未放开不可查|未开放|不可查|暂无|无简称|-|—)$""").matches(it) }
+
+private fun isCourseHeader(text: String): Boolean {
+    val t = text.replace(Regex("""[\s*＊:：()（）]"""), "")
+    return t == "课程名称" || t == "课程名" || t == "考试科目" || t == "考试课程" || t == "科目名称" || t == "科目"
+}
+
+/**
+ * 解析 CSV 文本为二维矩阵（支持引号包裹、逗号/Tab 分隔）。
+ */
+internal fun parseCsvRows(text: String, delimiter: Char? = null): List<List<String>> {
+    val raw = text.trimStart('\uFEFF')
+    if (raw.isBlank()) return emptyList()
+    val sep = delimiter ?: if (raw.lineSequence().take(1).firstOrNull()?.contains('\t') == true) '\t' else ','
+    val rows = mutableListOf<List<String>>()
+    val row = mutableListOf<String>()
+    val cell = StringBuilder()
+    var inQuotes = false
+    var i = 0
+    while (i < raw.length) {
+        val c = raw[i]
+        when {
+            inQuotes && c == '"' && i + 1 < raw.length && raw[i + 1] == '"' -> { cell.append('"'); i++ }
+            c == '"' -> inQuotes = !inQuotes
+            !inQuotes && c == sep -> { row.add(cell.toString().trim()); cell.clear() }
+            !inQuotes && (c == '\n' || c == '\r') -> {
+                if (c == '\r' && i + 1 < raw.length && raw[i + 1] == '\n') i++
+                row.add(cell.toString().trim()); cell.clear()
+                if (row.any { it.isNotBlank() }) rows.add(row.toList())
+                row.clear()
+            }
+            else -> cell.append(c)
+        }
+        i++
+    }
+    if (cell.isNotEmpty() || row.isNotEmpty()) {
+        row.add(cell.toString().trim())
+        if (row.any { it.isNotBlank() }) rows.add(row.toList())
+    }
+    return rows
+}

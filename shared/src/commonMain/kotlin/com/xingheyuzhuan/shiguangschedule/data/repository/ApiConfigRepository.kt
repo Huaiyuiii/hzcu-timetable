@@ -1,1 +1,108 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEucmVwb3NpdG9yeQ0KDQppbXBvcnQgYW5kcm9pZHguZGF0YXN0b3JlLmNvcmUuRGF0YVN0b3JlDQppbXBvcnQgYW5kcm9pZHguZGF0YXN0b3JlLnByZWZlcmVuY2VzLmNvcmUuUHJlZmVyZW5jZXMNCmltcG9ydCBhbmRyb2lkeC5kYXRhc3RvcmUucHJlZmVyZW5jZXMuY29yZS5lZGl0DQppbXBvcnQgYW5kcm9pZHguZGF0YXN0b3JlLnByZWZlcmVuY2VzLmNvcmUuc3RyaW5nUHJlZmVyZW5jZXNLZXkNCmltcG9ydCBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEuYXBpLndlYmRhdi5XZWJEYXZDbGllbnQNCmltcG9ydCBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEuYXBpLndlYmRhdi5XZWJEYXZDb25maWcNCmltcG9ydCBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnRvb2wuU2VjdXJlQ3J5cHRvDQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuRmxvdw0KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LmZpcnN0T3JOdWxsDQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cubWFwDQppbXBvcnQgb3JnLmtvaW4uY29yZS5hbm5vdGF0aW9uLk5hbWVkDQppbXBvcnQgb3JnLmtvaW4uY29yZS5hbm5vdGF0aW9uLlNpbmdsZQ0KDQovKioNCiAqIOWFqOWxgCBBUEkg6YWN572u5oyB5LmF5YyW5Lit5b+D5LuT5bqT77yIS01QIOWFseS6q+Wxgu+8iQ0KICovDQpAU2luZ2xlDQpjbGFzcyBBcGlDb25maWdSZXBvc2l0b3J5KA0KICAgIEBOYW1lZCgiQXBpQ29uZmlnIikgcHJpdmF0ZSB2YWwgZGF0YVN0b3JlOiBEYXRhU3RvcmU8UHJlZmVyZW5jZXM+LA0KICAgIHByaXZhdGUgdmFsIHNlY3VyZUNyeXB0bzogU2VjdXJlQ3J5cHRvDQopIHsNCg0KICAgIC8qKg0KICAgICAqIOaJgOacieeahCBBUEkg5a2Y5YKoIEtleSDliJLliIbkuKXmoLznmoTovrnnlYznur8NCiAgICAgKi8NCiAgICBvYmplY3QgQXBpS2V5cyB7DQoNCiAgICAgICAgLyoqIFdlYkRBViDlpIfku70gYnVzaW5lc3MgbGluZSDlkb3lkI3nqbrpl7QgKi8NCiAgICAgICAgb2JqZWN0IFdlYkRhdiB7DQogICAgICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBQUkVGSVggPSAid2ViZGF2XyINCiAgICAgICAgICAgIHZhbCBCQVNFX1VSTCA9IHN0cmluZ1ByZWZlcmVuY2VzS2V5KCIke1BSRUZJWH1iYXNlX3VybCIpDQogICAgICAgICAgICB2YWwgVVNFUk5BTUUgPSBzdHJpbmdQcmVmZXJlbmNlc0tleSgiJHtQUkVGSVh9dXNlcm5hbWUiKQ0KICAgICAgICAgICAgdmFsIFJPT1RfUEFUSCA9IHN0cmluZ1ByZWZlcmVuY2VzS2V5KCIke1BSRUZJWH1yb290X3BhdGgiKQ0KICAgICAgICAgICAgdmFsIEVOQ1JZUFRFRF9QQVNTV09SRCA9IHN0cmluZ1ByZWZlcmVuY2VzS2V5KCIke1BSRUZJWH1lbmNyeXB0ZWRfcHdkIikNCiAgICAgICAgICAgIHZhbCBDUllQVE9fSVYgPSBzdHJpbmdQcmVmZXJlbmNlc0tleSgiJHtQUkVGSVh9Y3J5cHRvX2l2IikNCiAgICAgICAgfQ0KICAgIH0NCg0KICAgIC8qKg0KICAgICAqIOWTjeW6lOW8j+a1ge+8muWunuaXtuinguWvnyBXZWJEQVYg55qE5a6M5pW06YWN572u54q25oCBDQogICAgICovDQogICAgdmFsIHdlYkRhdkNvbmZpZ0Zsb3c6IEZsb3c8V2ViRGF2Q29uZmlnPz4gPSBkYXRhU3RvcmUuZGF0YS5tYXAgeyBwcmVmZXJlbmNlcyAtPg0KICAgICAgICB2YWwgYmFzZVVybCA9IHByZWZlcmVuY2VzW0FwaUtleXMuV2ViRGF2LkJBU0VfVVJMXQ0KICAgICAgICB2YWwgdXNlcm5hbWUgPSBwcmVmZXJlbmNlc1tBcGlLZXlzLldlYkRhdi5VU0VSTkFNRV0NCiAgICAgICAgdmFsIHJvb3RQYXRoID0gcHJlZmVyZW5jZXNbQXBpS2V5cy5XZWJEYXYuUk9PVF9QQVRIXSA/OiAiU2hpZ3VhbmdTY2hlZHVsZSINCiAgICAgICAgdmFsIGVuY3J5cHRlZFBhc3N3b3JkID0gcHJlZmVyZW5jZXNbQXBpS2V5cy5XZWJEYXYuRU5DUllQVEVEX1BBU1NXT1JEXQ0KICAgICAgICB2YWwgaXZTdHJpbmcgPSBwcmVmZXJlbmNlc1tBcGlLZXlzLldlYkRhdi5DUllQVE9fSVZdDQoNCiAgICAgICAgaWYgKCFiYXNlVXJsLmlzTnVsbE9yQmxhbmsoKSAmJiAhdXNlcm5hbWUuaXNOdWxsT3JCbGFuaygpICYmDQogICAgICAgICAgICAhZW5jcnlwdGVkUGFzc3dvcmQuaXNOdWxsT3JCbGFuaygpICYmICFpdlN0cmluZy5pc051bGxPckJsYW5rKCkNCiAgICAgICAgKSB7DQogICAgICAgICAgICB2YWwgZGVjcnlwdGVkUGFzc3dvcmQgPSBzZWN1cmVDcnlwdG8uZGVjcnlwdChlbmNyeXB0ZWRQYXNzd29yZCwgaXZTdHJpbmcpDQoNCiAgICAgICAgICAgIGlmIChkZWNyeXB0ZWRQYXNzd29yZCAhPSBudWxsKSB7DQogICAgICAgICAgICAgICAgV2ViRGF2Q29uZmlnKA0KICAgICAgICAgICAgICAgICAgICBiYXNlVXJsID0gYmFzZVVybCwNCiAgICAgICAgICAgICAgICAgICAgdXNlcm5hbWUgPSB1c2VybmFtZSwNCiAgICAgICAgICAgICAgICAgICAgcGFzc3dvcmQgPSBkZWNyeXB0ZWRQYXNzd29yZCwNCiAgICAgICAgICAgICAgICAgICAgcm9vdFBhdGggPSByb290UGF0aA0KICAgICAgICAgICAgICAgICkNCiAgICAgICAgICAgIH0gZWxzZSB7DQogICAgICAgICAgICAgICAgbnVsbA0KICAgICAgICAgICAgfQ0KICAgICAgICB9IGVsc2Ugew0KICAgICAgICAgICAgbnVsbA0KICAgICAgICB9DQogICAgfQ0KDQogICAgLyoqDQogICAgICog5L+d5a2Y5oiW5pu05pawIFdlYkRBViDphY3nva4NCiAgICAgKi8NCiAgICBzdXNwZW5kIGZ1biBzYXZlV2ViRGF2Q29uZmlnKGNvbmZpZzogV2ViRGF2Q29uZmlnKSB7DQogICAgICAgIHZhbCBjcnlwdG9SZXN1bHQgPSBzZWN1cmVDcnlwdG8uZW5jcnlwdChjb25maWcucGFzc3dvcmQpID86IHJldHVybg0KDQogICAgICAgIGRhdGFTdG9yZS5lZGl0IHsgcHJlZmVyZW5jZXMgLT4NCiAgICAgICAgICAgIHByZWZlcmVuY2VzW0FwaUtleXMuV2ViRGF2LkJBU0VfVVJMXSA9IGNvbmZpZy5iYXNlVXJsLnRyaW0oKQ0KICAgICAgICAgICAgcHJlZmVyZW5jZXNbQXBpS2V5cy5XZWJEYXYuVVNFUk5BTUVdID0gY29uZmlnLnVzZXJuYW1lLnRyaW0oKQ0KICAgICAgICAgICAgcHJlZmVyZW5jZXNbQXBpS2V5cy5XZWJEYXYuUk9PVF9QQVRIXSA9IGNvbmZpZy5yb290UGF0aC50cmltKCkNCiAgICAgICAgICAgIHByZWZlcmVuY2VzW0FwaUtleXMuV2ViRGF2LkVOQ1JZUFRFRF9QQVNTV09SRF0gPSBjcnlwdG9SZXN1bHQuZW5jcnlwdGVkRGF0YQ0KICAgICAgICAgICAgcHJlZmVyZW5jZXNbQXBpS2V5cy5XZWJEYXYuQ1JZUFRPX0lWXSA9IGNyeXB0b1Jlc3VsdC5pdg0KICAgICAgICB9DQogICAgfQ0KDQogICAgLyoqDQogICAgICog5riF6ZmkIFdlYkRBViDphY3nva4NCiAgICAgKi8NCiAgICBzdXNwZW5kIGZ1biBjbGVhcldlYkRhdkNvbmZpZygpIHsNCiAgICAgICAgZGF0YVN0b3JlLmVkaXQgeyBwcmVmZXJlbmNlcyAtPg0KICAgICAgICAgICAgcHJlZmVyZW5jZXMucmVtb3ZlKEFwaUtleXMuV2ViRGF2LkJBU0VfVVJMKQ0KICAgICAgICAgICAgcHJlZmVyZW5jZXMucmVtb3ZlKEFwaUtleXMuV2ViRGF2LlVTRVJOQU1FKQ0KICAgICAgICAgICAgcHJlZmVyZW5jZXMucmVtb3ZlKEFwaUtleXMuV2ViRGF2LlJPT1RfUEFUSCkNCiAgICAgICAgICAgIHByZWZlcmVuY2VzLnJlbW92ZShBcGlLZXlzLldlYkRhdi5FTkNSWVBURURfUEFTU1dPUkQpDQogICAgICAgICAgICBwcmVmZXJlbmNlcy5yZW1vdmUoQXBpS2V5cy5XZWJEYXYuQ1JZUFRPX0lWKQ0KICAgICAgICB9DQogICAgfQ0KDQogICAgLyoqDQogICAgICog5Lyg6L6T5byV5pOO5bel5Y6C77ya5Yqo5oCB5Yib5bu65LiA5aWX5Y+v55So55qEIFdlYkRhdkNsaWVudA0KICAgICAqLw0KICAgIHN1c3BlbmQgZnVuIGNyZWF0ZVdlYkRhdkNsaWVudChleHBsaWNpdENvbmZpZzogV2ViRGF2Q29uZmlnPyA9IG51bGwpOiBXZWJEYXZDbGllbnQ/IHsNCiAgICAgICAgdmFsIGZpbmFsQ29uZmlnID0gZXhwbGljaXRDb25maWcgPzogd2ViRGF2Q29uZmlnRmxvdy5maXJzdE9yTnVsbCgpDQogICAgICAgIHJldHVybiBmaW5hbENvbmZpZz8ubGV0IHsNCiAgICAgICAgICAgIFdlYkRhdkNsaWVudChjb25maWcgPSBpdCkNCiAgICAgICAgfQ0KICAgIH0NCn0=
+package com.xingheyuzhuan.shiguangschedule.data.repository
+
+import androidx.datastore.core.DataStore
+import androidx.datastore.preferences.core.Preferences
+import androidx.datastore.preferences.core.edit
+import androidx.datastore.preferences.core.stringPreferencesKey
+import com.xingheyuzhuan.shiguangschedule.data.api.webdav.WebDavClient
+import com.xingheyuzhuan.shiguangschedule.data.api.webdav.WebDavConfig
+import com.xingheyuzhuan.shiguangschedule.tool.SecureCrypto
+import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.firstOrNull
+import kotlinx.coroutines.flow.map
+import org.koin.core.annotation.Named
+import org.koin.core.annotation.Single
+
+/**
+ * 全局 API 配置持久化中心仓库（KMP 共享层）
+ */
+@Single
+class ApiConfigRepository(
+    @Named("ApiConfig") private val dataStore: DataStore<Preferences>,
+    private val secureCrypto: SecureCrypto
+) {
+
+    /**
+     * 所有的 API 存储 Key 划分严格的边界线
+     */
+    object ApiKeys {
+
+        /** WebDAV 备份 business line 命名空间 */
+        object WebDav {
+            private const val PREFIX = "webdav_"
+            val BASE_URL = stringPreferencesKey("${PREFIX}base_url")
+            val USERNAME = stringPreferencesKey("${PREFIX}username")
+            val ROOT_PATH = stringPreferencesKey("${PREFIX}root_path")
+            val ENCRYPTED_PASSWORD = stringPreferencesKey("${PREFIX}encrypted_pwd")
+            val CRYPTO_IV = stringPreferencesKey("${PREFIX}crypto_iv")
+        }
+    }
+
+    /**
+     * 响应式流：实时观察 WebDAV 的完整配置状态
+     */
+    val webDavConfigFlow: Flow<WebDavConfig?> = dataStore.data.map { preferences ->
+        val baseUrl = preferences[ApiKeys.WebDav.BASE_URL]
+        val username = preferences[ApiKeys.WebDav.USERNAME]
+        val rootPath = preferences[ApiKeys.WebDav.ROOT_PATH] ?: "ShiguangSchedule"
+        val encryptedPassword = preferences[ApiKeys.WebDav.ENCRYPTED_PASSWORD]
+        val ivString = preferences[ApiKeys.WebDav.CRYPTO_IV]
+
+        if (!baseUrl.isNullOrBlank() && !username.isNullOrBlank() &&
+            !encryptedPassword.isNullOrBlank() && !ivString.isNullOrBlank()
+        ) {
+            val decryptedPassword = secureCrypto.decrypt(encryptedPassword, ivString)
+
+            if (decryptedPassword != null) {
+                WebDavConfig(
+                    baseUrl = baseUrl,
+                    username = username,
+                    password = decryptedPassword,
+                    rootPath = rootPath
+                )
+            } else {
+                null
+            }
+        } else {
+            null
+        }
+    }
+
+    /**
+     * 保存或更新 WebDAV 配置
+     */
+    suspend fun saveWebDavConfig(config: WebDavConfig) {
+        val cryptoResult = secureCrypto.encrypt(config.password) ?: return
+
+        dataStore.edit { preferences ->
+            preferences[ApiKeys.WebDav.BASE_URL] = config.baseUrl.trim()
+            preferences[ApiKeys.WebDav.USERNAME] = config.username.trim()
+            preferences[ApiKeys.WebDav.ROOT_PATH] = config.rootPath.trim()
+            preferences[ApiKeys.WebDav.ENCRYPTED_PASSWORD] = cryptoResult.encryptedData
+            preferences[ApiKeys.WebDav.CRYPTO_IV] = cryptoResult.iv
+        }
+    }
+
+    /**
+     * 清除 WebDAV 配置
+     */
+    suspend fun clearWebDavConfig() {
+        dataStore.edit { preferences ->
+            preferences.remove(ApiKeys.WebDav.BASE_URL)
+            preferences.remove(ApiKeys.WebDav.USERNAME)
+            preferences.remove(ApiKeys.WebDav.ROOT_PATH)
+            preferences.remove(ApiKeys.WebDav.ENCRYPTED_PASSWORD)
+            preferences.remove(ApiKeys.WebDav.CRYPTO_IV)
+        }
+    }
+
+    /**
+     * 传输引擎工厂：动态创建一套可用的 WebDavClient
+     */
+    suspend fun createWebDavClient(explicitConfig: WebDavConfig? = null): WebDavClient? {
+        val finalConfig = explicitConfig ?: webDavConfigFlow.firstOrNull()
+        return finalConfig?.let {
+            WebDavClient(config = it)
+        }
+    }
+}

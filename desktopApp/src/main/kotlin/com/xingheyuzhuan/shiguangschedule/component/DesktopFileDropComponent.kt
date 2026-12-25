@@ -1,1 +1,74 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmNvbXBvbmVudA0KDQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuZ2V0VmFsdWUNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUubXV0YWJsZVN0YXRlT2YNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUucmVtZW1iZXINCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuc2V0VmFsdWUNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLkV4cGVyaW1lbnRhbENvbXBvc2VVaUFwaQ0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZHJhZ2FuZGRyb3AuRHJhZ0FuZERyb3BFdmVudA0KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZHJhZ2FuZGRyb3AuRHJhZ0FuZERyb3BUYXJnZXQNCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmRyYWdhbmRkcm9wLmF3dFRyYW5zZmVyYWJsZQ0KaW1wb3J0IGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUudG9vbC5FeHRlcm5hbEZpbGVNYW5hZ2VyDQppbXBvcnQgZGV2Lm51Y2xldXNmcmFtZXdvcmsud2luZG93LnRhby5UYW9EcmFnQW5kRHJvcFBheWxvYWQNCmltcG9ydCBqYXZhLmF3dC5kYXRhdHJhbnNmZXIuRGF0YUZsYXZvcg0KaW1wb3J0IGphdmEuaW8uRmlsZQ0KDQpAT3B0SW4oRXhwZXJpbWVudGFsQ29tcG9zZVVpQXBpOjpjbGFzcykNCmNsYXNzIERlc2t0b3BGaWxlRHJvcFN0YXRlIHsNCiAgICAvLyDmgqzlgZznirbmgIHvvJrlvZPmlofku7booqvmi5bliLDnqpflj6PkuIrmlrnml7bkuLogdHJ1Ze+8jOWPr+eUqOS6juWQjue7reaJqeWxleWvvOWFpeeKtuaAgSBVSQ0KICAgIHZhciBpc0RyYWdnaW5nT3ZlciBieSBtdXRhYmxlU3RhdGVPZihmYWxzZSkNCiAgICAgICAgaW50ZXJuYWwgc2V0DQoNCiAgICB2YWwgdGFyZ2V0OiBEcmFnQW5kRHJvcFRhcmdldCA9IG9iamVjdCA6IERyYWdBbmREcm9wVGFyZ2V0IHsNCiAgICAgICAgb3ZlcnJpZGUgZnVuIG9uRW50ZXJlZChldmVudDogRHJhZ0FuZERyb3BFdmVudCkgew0KICAgICAgICAgICAgaXNEcmFnZ2luZ092ZXIgPSB0cnVlDQogICAgICAgICAgICBzdXBlci5vbkVudGVyZWQoZXZlbnQpDQogICAgICAgIH0NCg0KICAgICAgICBvdmVycmlkZSBmdW4gb25FeGl0ZWQoZXZlbnQ6IERyYWdBbmREcm9wRXZlbnQpIHsNCiAgICAgICAgICAgIGlzRHJhZ2dpbmdPdmVyID0gZmFsc2UNCiAgICAgICAgICAgIHN1cGVyLm9uRXhpdGVkKGV2ZW50KQ0KICAgICAgICB9DQoNCiAgICAgICAgb3ZlcnJpZGUgZnVuIG9uRHJvcChldmVudDogRHJhZ0FuZERyb3BFdmVudCk6IEJvb2xlYW4gew0KICAgICAgICAgICAgaXNEcmFnZ2luZ092ZXIgPSBmYWxzZQ0KDQogICAgICAgICAgICB2YWwgZmlsZXM6IExpc3Q8RmlsZT4gPSB3aGVuIHsNCiAgICAgICAgICAgICAgICAvLyDot6/lvoTkuIDvvJpUYW8g5Y6f55Sf6L296I23DQogICAgICAgICAgICAgICAgZXZlbnQubmF0aXZlRXZlbnQgaXMgVGFvRHJhZ0FuZERyb3BQYXlsb2FkIC0+IHsNCiAgICAgICAgICAgICAgICAgICAgdmFsIHBheWxvYWQgPSBldmVudC5uYXRpdmVFdmVudCBhcyBUYW9EcmFnQW5kRHJvcFBheWxvYWQNCiAgICAgICAgICAgICAgICAgICAgcGF5bG9hZC5maWxlcy5tYXAgeyBGaWxlKGl0KSB9DQogICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgICAgIC8vIOi3r+W+hOS6jO+8mkFXVCDlhbzlrrnovb3ojbcNCiAgICAgICAgICAgICAgICBlbHNlIC0+IHsNCiAgICAgICAgICAgICAgICAgICAgdmFsIHRyYW5zZmVyYWJsZSA9IGV2ZW50LmF3dFRyYW5zZmVyYWJsZQ0KICAgICAgICAgICAgICAgICAgICBpZiAodHJhbnNmZXJhYmxlLmlzRGF0YUZsYXZvclN1cHBvcnRlZChEYXRhRmxhdm9yLmphdmFGaWxlTGlzdEZsYXZvcikpIHsNCiAgICAgICAgICAgICAgICAgICAgICAgIEBTdXBwcmVzcygiVU5DSEVDS0VEX0NBU1QiKQ0KICAgICAgICAgICAgICAgICAgICAgICAgdHJhbnNmZXJhYmxlLmdldFRyYW5zZmVyRGF0YShEYXRhRmxhdm9yLmphdmFGaWxlTGlzdEZsYXZvcikgYXM/IExpc3Q8RmlsZT4gPzogZW1wdHlMaXN0KCkNCiAgICAgICAgICAgICAgICAgICAgfSBlbHNlIHsNCiAgICAgICAgICAgICAgICAgICAgICAgIGVtcHR5TGlzdCgpDQogICAgICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICB9DQoNCiAgICAgICAgICAgIHZhciBjb25zdW1lZCA9IGZhbHNlDQogICAgICAgICAgICBmaWxlcy5mb3JFYWNoIHsgZmlsZSAtPg0KICAgICAgICAgICAgICAgIGlmIChmaWxlLm5hbWUuZW5kc1dpdGgoIi5qc29uIiwgaWdub3JlQ2FzZSA9IHRydWUpKSB7DQogICAgICAgICAgICAgICAgICAgIHRyeSB7DQogICAgICAgICAgICAgICAgICAgICAgICBFeHRlcm5hbEZpbGVNYW5hZ2VyLm9uRmlsZVJlY2VpdmVkKGZpbGUubmFtZSwgZmlsZS5yZWFkQnl0ZXMoKSkNCiAgICAgICAgICAgICAgICAgICAgICAgIGNvbnN1bWVkID0gdHJ1ZQ0KICAgICAgICAgICAgICAgICAgICB9IGNhdGNoIChlOiBFeGNlcHRpb24pIHsNCiAgICAgICAgICAgICAgICAgICAgICAgIGUucHJpbnRTdGFja1RyYWNlKCkNCiAgICAgICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgIH0NCiAgICAgICAgICAgIHJldHVybiBjb25zdW1lZA0KICAgICAgICB9DQogICAgfQ0KfQ0KDQpAQ29tcG9zYWJsZQ0KZnVuIHJlbWVtYmVyRGVza3RvcEZpbGVEcm9wU3RhdGUoKTogRGVza3RvcEZpbGVEcm9wU3RhdGUgew0KICAgIHJldHVybiByZW1lbWJlciB7IERlc2t0b3BGaWxlRHJvcFN0YXRlKCkgfQ0KfQ==
+package com.xingheyuzhuan.shiguangschedule.component
+
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.ExperimentalComposeUiApi
+import androidx.compose.ui.draganddrop.DragAndDropEvent
+import androidx.compose.ui.draganddrop.DragAndDropTarget
+import androidx.compose.ui.draganddrop.awtTransferable
+import com.xingheyuzhuan.shiguangschedule.tool.ExternalFileManager
+import dev.nucleusframework.window.tao.TaoDragAndDropPayload
+import java.awt.datatransfer.DataFlavor
+import java.io.File
+
+@OptIn(ExperimentalComposeUiApi::class)
+class DesktopFileDropState {
+    // 悬停状态：当文件被拖到窗口上方时为 true，可用于后续扩展导入状态 UI
+    var isDraggingOver by mutableStateOf(false)
+        internal set
+
+    val target: DragAndDropTarget = object : DragAndDropTarget {
+        override fun onEntered(event: DragAndDropEvent) {
+            isDraggingOver = true
+            super.onEntered(event)
+        }
+
+        override fun onExited(event: DragAndDropEvent) {
+            isDraggingOver = false
+            super.onExited(event)
+        }
+
+        override fun onDrop(event: DragAndDropEvent): Boolean {
+            isDraggingOver = false
+
+            val files: List<File> = when {
+                // 路径一：Tao 原生载荷
+                event.nativeEvent is TaoDragAndDropPayload -> {
+                    val payload = event.nativeEvent as TaoDragAndDropPayload
+                    payload.files.map { File(it) }
+                }
+                // 路径二：AWT 兼容载荷
+                else -> {
+                    val transferable = event.awtTransferable
+                    if (transferable.isDataFlavorSupported(DataFlavor.javaFileListFlavor)) {
+                        @Suppress("UNCHECKED_CAST")
+                        transferable.getTransferData(DataFlavor.javaFileListFlavor) as? List<File> ?: emptyList()
+                    } else {
+                        emptyList()
+                    }
+                }
+            }
+
+            var consumed = false
+            files.forEach { file ->
+                if (file.name.endsWith(".json", ignoreCase = true)) {
+                    try {
+                        ExternalFileManager.onFileReceived(file.name, file.readBytes())
+                        consumed = true
+                    } catch (e: Exception) {
+                        e.printStackTrace()
+                    }
+                }
+            }
+            return consumed
+        }
+    }
+}
+
+@Composable
+fun rememberDesktopFileDropState(): DesktopFileDropState {
+    return remember { DesktopFileDropState() }
+}

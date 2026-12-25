@@ -1,1 +1,9 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4NCjxkYXRhLWV4dHJhY3Rpb24tcnVsZXM+DQogICAgPGNsb3VkLWJhY2t1cD4NCiAgICAgICAgPGV4Y2x1ZGUgZG9tYWluPSJmaWxlIiBwYXRoPSJkYXRhc3RvcmUvYnJhdmVfZ3JhZGVzLnByZWZlcmVuY2VzX3BiIi8+DQogICAgPC9jbG91ZC1iYWNrdXA+DQogICAgPGRldmljZS10cmFuc2Zlcj4NCiAgICAgICAgPGV4Y2x1ZGUgZG9tYWluPSJmaWxlIiBwYXRoPSJkYXRhc3RvcmUvYnJhdmVfZ3JhZGVzLnByZWZlcmVuY2VzX3BiIi8+DQogICAgPC9kZXZpY2UtdHJhbnNmZXI+DQo8L2RhdGEtZXh0cmFjdGlvbi1ydWxlcz4NCg==
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="file" path="datastore/brave_grades.preferences_pb"/>
+    </cloud-backup>
+    <device-transfer>
+        <exclude domain="file" path="datastore/brave_grades.preferences_pb"/>
+    </device-transfer>
+</data-extraction-rules>

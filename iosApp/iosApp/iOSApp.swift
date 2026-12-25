@@ -1,1 +1,10 @@
-aW1wb3J0IFN3aWZ0VUkNCg0KQG1haW4NCnN0cnVjdCBpT1NBcHA6IEFwcCB7DQogICAgdmFyIGJvZHk6IHNvbWUgU2NlbmUgew0KICAgICAgICBXaW5kb3dHcm91cCB7DQogICAgICAgICAgICBDb250ZW50VmlldygpDQogICAgICAgIH0NCiAgICB9DQp9
+import SwiftUI
+
+@main
+struct iOSApp: App {
+    var body: some Scene {
+        WindowGroup {
+            ContentView()
+        }
+    }
+}

@@ -1,1 +1,21 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLmRhdGEuZGIubWFpbg0KDQppbXBvcnQgYW5kcm9pZHgucm9vbTMuRW50aXR5DQppbXBvcnQgYW5kcm9pZHgucm9vbTMuUHJpbWFyeUtleQ0KaW1wb3J0IGtvdGxpbnguc2VyaWFsaXphdGlvbi5TZXJpYWxpemFibGUNCg0KLyoqDQogKiDml7bpl7Tooajlrp7kvZMNCiAqIC0g5LiT5bGe6KGo77yaaWQgPT0gY291cnNlVGFibGVJZCDkuJQgbmFtZSA9PSBudWxsDQogKiAtIOWFrOWFseihqO+8mmlkIOS4uueLrOeriyBVVUlEIOS4lCBuYW1lICE9IG51bGwNCiAqLw0KQFNlcmlhbGl6YWJsZQ0KQEVudGl0eSh0YWJsZU5hbWUgPSAidGltZV90YWJsZXMiKQ0KZGF0YSBjbGFzcyBUaW1lVGFibGUoDQogICAgQFByaW1hcnlLZXkNCiAgICB2YWwgaWQ6IFN0cmluZywgICAgICAgICAgLy8g5LiT5bGe6KGo5ZCMIGNvdXJzZVRhYmxlSWTvvJvlhazlhbHooajkuLrlhazlhbEgVVVJRA0KICAgIHZhbCBuYW1lOiBTdHJpbmc/ID0gbnVsbCwgLy8g5LiT5bGe6KGo5a2YIG51bGzvvJvlhazlhbHooajlrZjoh6rlrprkuYnlkI3np7ANCiAgICB2YWwgY3JlYXRlZEF0OiBMb25nLCAgICAgIC8vIOWIm+W7uuaXtumXtOaIs++8jOacieWKqeS6juaOkuW6jw0KICAgIHZhbCBkZWZhdWx0Q2xhc3NEdXJhdGlvbjogSW50ID0gNDUsIC8vIOm7mOiupOS4iuivvuaXtumVv++8jOWNleS9je+8muWIhumSnw0KICAgIHZhbCBkZWZhdWx0QnJlYWtEdXJhdGlvbjogSW50ID0gMTAgIC8vIOm7mOiupOS4i+ivvuS8keaBr+aXtumVv++8jOWNleS9je+8muWIhumSnw0KKQ==
+package com.xingheyuzhuan.shiguangschedule.data.db.main
+
+import androidx.room3.Entity
+import androidx.room3.PrimaryKey
+import kotlinx.serialization.Serializable
+
+/**
+ * 时间表实体
+ * - 专属表：id == courseTableId 且 name == null
+ * - 公共表：id 为独立 UUID 且 name != null
+ */
+@Serializable
+@Entity(tableName = "time_tables")
+data class TimeTable(
+    @PrimaryKey
+    val id: String,          // 专属表同 courseTableId；公共表为公共 UUID
+    val name: String? = null, // 专属表存 null；公共表存自定义名称
+    val createdAt: Long,      // 创建时间戳，有助于排序
+    val defaultClassDuration: Int = 45, // 默认上课时长，单位：分钟
+    val defaultBreakDuration: Int = 10  // 默认下课休息时长，单位：分钟
+)

@@ -1,1 +1,10 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4NCjxyZXNvdXJjZXM+DQogICAgPGNvbG9yIG5hbWU9ImxvYWRpbmdfdGV4dF9jb2xvciI+I0ZGRkZGRkZGPC9jb2xvcj4NCiAgICA8Y29sb3IgbmFtZT0id2lkZ2V0X2JnIj4jMTQxMjE4PC9jb2xvcj4gIyDmt7HoibLog4zmma/vvJrkvb/nlKjmt7HngbDoibLvvIzpgb/lhY3nuq/pu5Hmi5blvbENCiAgICA8Y29sb3IgbmFtZT0id2lkZ2V0X3RleHRfcHJpbWFyeSI+I0YyRjJGNzwvY29sb3I+ICMg5Li75paH5a2X77ya5Zyo5rex6Imy6IOM5pmv5LiL5pS55Li65o6l6L+R57qv55m955qE5Lqu54Gw6ImyDQogICAgPGNvbG9yIG5hbWU9IndpZGdldF90ZXh0X3NlY29uZGFyeSI+I0FFQTlBRjwvY29sb3I+ICMg5qyh6KaB5paH5a2X77ya5Lit54Gw6Imy77yM5L+d5oyB6KeG6KeJ5bGC57qnDQogICAgPGNvbG9yIG5hbWU9IndpZGdldF90ZXh0X2hpbnQiPiM4RThFOTM8L2NvbG9yPiAjIOaPkOekuuaWh+Wtl++8mua3seeBsOiJsu+8jOi1t+WIsOW8seWMluS9nOeUqA0KICAgIDxjb2xvciBuYW1lPSJ3aWRnZXRfZGl2aWRlciI+IzJDMkMyRTwvY29sb3I+ICMg5rex6Imy5YiG5Ymy57q/77ya5q+U6IOM5pmv55Wl5Lqu55qE54Gw6ImyDQogICAgPGNvbG9yIG5hbWU9IndpZGdldF9jb3Vyc2VfZmFsbGJhY2siPiMzQTNBM0M8L2NvbG9yPiAjIOa3seiJsuaooeW8j+S4i+eahOivvueoi+aMh+ekuuadoeWFnOW6leiJsg0KPC9yZXNvdXJjZXM+
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="loading_text_color">#FFFFFFFF</color>
+    <color name="widget_bg">#141218</color> # 深色背景：使用深灰色，避免纯黑拖影
+    <color name="widget_text_primary">#F2F2F7</color> # 主文字：在深色背景下改为接近纯白的亮灰色
+    <color name="widget_text_secondary">#AEA9AF</color> # 次要文字：中灰色，保持视觉层级
+    <color name="widget_text_hint">#8E8E93</color> # 提示文字：深灰色，起到弱化作用
+    <color name="widget_divider">#2C2C2E</color> # 深色分割线：比背景略亮的灰色
+    <color name="widget_course_fallback">#3A3A3C</color> # 深色模式下的课程指示条兜底色
+</resources>

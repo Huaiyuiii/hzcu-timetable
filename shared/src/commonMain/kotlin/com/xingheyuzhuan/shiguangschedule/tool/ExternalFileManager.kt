@@ -1,1 +1,65 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnRvb2wNCg0KaW1wb3J0IGNvbS54aW5naGV5dXpodWFuLnNoaWd1YW5nc2NoZWR1bGUuRGVzdGluYXRpb24NCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5NdXRhYmxlU3RhdGVGbG93DQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuYXNTdGF0ZUZsb3cNCg0KLyoqDQogKiDmjqXmlLbliLDnmoTlpJbpg6jmlofku7blsIHoo4XmlbDmja7mqKHlnosNCiAqLw0KZGF0YSBjbGFzcyBFeHRlcm5hbEZpbGUoDQogICAgdmFsIGZpbGVOYW1lOiBTdHJpbmcsDQogICAgdmFsIGJ5dGVzOiBCeXRlQXJyYXksDQogICAgdmFsIHRhcmdldERlc3RpbmF0aW9uOiBEZXN0aW5hdGlvbj8NCikgew0KICAgIG92ZXJyaWRlIGZ1biBlcXVhbHMob3RoZXI6IEFueT8pOiBCb29sZWFuIHsNCiAgICAgICAgaWYgKHRoaXMgPT09IG90aGVyKSByZXR1cm4gdHJ1ZQ0KICAgICAgICBpZiAob3RoZXIgIWlzIEV4dGVybmFsRmlsZSkgcmV0dXJuIGZhbHNlDQogICAgICAgIHJldHVybiBmaWxlTmFtZSA9PSBvdGhlci5maWxlTmFtZSAmJg0KICAgICAgICAgICAgICAgIGJ5dGVzLmNvbnRlbnRFcXVhbHMob3RoZXIuYnl0ZXMpICYmDQogICAgICAgICAgICAgICAgdGFyZ2V0RGVzdGluYXRpb24gPT0gb3RoZXIudGFyZ2V0RGVzdGluYXRpb24NCiAgICB9DQoNCiAgICBvdmVycmlkZSBmdW4gaGFzaENvZGUoKTogSW50IHsNCiAgICAgICAgdmFyIHJlc3VsdCA9IGZpbGVOYW1lLmhhc2hDb2RlKCkNCiAgICAgICAgcmVzdWx0ID0gMzEgKiByZXN1bHQgKyBieXRlcy5jb250ZW50SGFzaENvZGUoKQ0KICAgICAgICByZXN1bHQgPSAzMSAqIHJlc3VsdCArICh0YXJnZXREZXN0aW5hdGlvbj8uaGFzaENvZGUoKSA/OiAwKQ0KICAgICAgICByZXR1cm4gcmVzdWx0DQogICAgfQ0KfQ0KDQovKioNCiAqIOWklumDqOaWh+S7tuaOpeaUtuS4jui3r+eUseiwg+W6pueuoeeQhuWZqA0KICovDQpvYmplY3QgRXh0ZXJuYWxGaWxlTWFuYWdlciB7DQogICAgcHJpdmF0ZSB2YWwgX3BlbmRpbmdGaWxlID0gTXV0YWJsZVN0YXRlRmxvdzxFeHRlcm5hbEZpbGU/PihudWxsKQ0KICAgIHZhbCBwZW5kaW5nRmlsZSA9IF9wZW5kaW5nRmlsZS5hc1N0YXRlRmxvdygpDQoNCiAgICAvKioNCiAgICAgKiDku7vmhI/ljp/nlJ/lubPlj7DvvIhBbmRyb2lkIC8gaU9TIC8gRGVza3RvcO+8ieaNleiOt+WIsOWklumDqOaWh+S7tuWQjuiwg+eUqOatpOaWueazleaKlemAkg0KICAgICAqLw0KICAgIGZ1biBvbkZpbGVSZWNlaXZlZChmaWxlTmFtZTogU3RyaW5nLCBieXRlczogQnl0ZUFycmF5KSB7DQogICAgICAgIHZhbCBkZXN0aW5hdGlvbiA9IHJlc29sdmVEZXN0aW5hdGlvbihmaWxlTmFtZSkNCiAgICAgICAgX3BlbmRpbmdGaWxlLnZhbHVlID0gRXh0ZXJuYWxGaWxlKGZpbGVOYW1lLCBieXRlcywgZGVzdGluYXRpb24pDQogICAgfQ0KDQogICAgLyoqDQogICAgICog5raI6LS55bm25riF6Zmk5pqC5a2Y55qE5paH5Lu25pWw5o2u77yM6Ziy5q2i6YeN5aSN6Kem5Y+RDQogICAgICovDQogICAgZnVuIGNvbnN1bWVGaWxlKCk6IEV4dGVybmFsRmlsZT8gew0KICAgICAgICB2YWwgZmlsZSA9IF9wZW5kaW5nRmlsZS52YWx1ZQ0KICAgICAgICBfcGVuZGluZ0ZpbGUudmFsdWUgPSBudWxsDQogICAgICAgIHJldHVybiBmaWxlDQogICAgfQ0KDQogICAgLyoqDQogICAgICog5qC55o2u5paH5Lu25ZCNL+WQjue8gOWMuemFjeebruaghyBEZXN0aW5hdGlvbu+8iOebruWJjeS7heWkhOeQhiAuanNvbu+8iQ0KICAgICAqLw0KICAgIHByaXZhdGUgZnVuIHJlc29sdmVEZXN0aW5hdGlvbihmaWxlTmFtZTogU3RyaW5nKTogRGVzdGluYXRpb24/IHsNCiAgICAgICAgcmV0dXJuIGlmIChmaWxlTmFtZS5lbmRzV2l0aCgiLmpzb24iLCBpZ25vcmVDYXNlID0gdHJ1ZSkpIHsNCiAgICAgICAgICAgIERlc3RpbmF0aW9uLkNvdXJzZVRhYmxlQ29udmVyc2lvbg0KICAgICAgICB9IGVsc2Ugew0KICAgICAgICAgICAgbnVsbA0KICAgICAgICB9DQogICAgfQ0KfQ==
+package com.xingheyuzhuan.shiguangschedule.tool
+
+import com.xingheyuzhuan.shiguangschedule.Destination
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.asStateFlow
+
+/**
+ * 接收到的外部文件封装数据模型
+ */
+data class ExternalFile(
+    val fileName: String,
+    val bytes: ByteArray,
+    val targetDestination: Destination?
+) {
+    override fun equals(other: Any?): Boolean {
+        if (this === other) return true
+        if (other !is ExternalFile) return false
+        return fileName == other.fileName &&
+                bytes.contentEquals(other.bytes) &&
+                targetDestination == other.targetDestination
+    }
+
+    override fun hashCode(): Int {
+        var result = fileName.hashCode()
+        result = 31 * result + bytes.contentHashCode()
+        result = 31 * result + (targetDestination?.hashCode() ?: 0)
+        return result
+    }
+}
+
+/**
+ * 外部文件接收与路由调度管理器
+ */
+object ExternalFileManager {
+    private val _pendingFile = MutableStateFlow<ExternalFile?>(null)
+    val pendingFile = _pendingFile.asStateFlow()
+
+    /**
+     * 任意原生平台（Android / iOS / Desktop）捕获到外部文件后调用此方法投递
+     */
+    fun onFileReceived(fileName: String, bytes: ByteArray) {
+        val destination = resolveDestination(fileName)
+        _pendingFile.value = ExternalFile(fileName, bytes, destination)
+    }
+
+    /**
+     * 消费并清除暂存的文件数据，防止重复触发
+     */
+    fun consumeFile(): ExternalFile? {
+        val file = _pendingFile.value
+        _pendingFile.value = null
+        return file
+    }
+
+    /**
+     * 根据文件名/后缀匹配目标 Destination（目前仅处理 .json）
+     */
+    private fun resolveDestination(fileName: String): Destination? {
+        return if (fileName.endsWith(".json", ignoreCase = true)) {
+            Destination.CourseTableConversion
+        } else {
+            null
+        }
+    }
+}

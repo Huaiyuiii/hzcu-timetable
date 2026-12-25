@@ -1,1 +1,23 @@
-cGFja2FnZSBjb20ueGluZ2hleXV6aHVhbi5zaGlndWFuZ3NjaGVkdWxlLnVpLmNvbXBvbmVudHMNCg0KaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0DQppbXBvcnQgYW5kcm9pZC5vcy5IYW5kbGVyDQppbXBvcnQgYW5kcm9pZC5vcy5Mb29wZXINCmltcG9ydCBhbmRyb2lkLndpZGdldC5Ub2FzdA0KaW1wb3J0IG9yZy5rb2luLmNvcmUuY29tcG9uZW50LktvaW5Db21wb25lbnQNCmltcG9ydCBvcmcua29pbi5jb3JlLmNvbXBvbmVudC5pbmplY3QNCg0KcHJpdmF0ZSBvYmplY3QgQW5kcm9pZFRvYXN0SGVscGVyIDogS29pbkNvbXBvbmVudCB7DQogICAgdmFsIGNvbnRleHQ6IENvbnRleHQgYnkgaW5qZWN0KCkNCiAgICB2YWwgbWFpbkhhbmRsZXIgPSBIYW5kbGVyKExvb3Blci5nZXRNYWluTG9vcGVyKCkpDQp9DQoNCmFjdHVhbCBmdW4gc2hvd1BsYXRmb3JtVG9hc3QobWVzc2FnZTogU3RyaW5nKSB7DQogICAgaWYgKExvb3Blci5teUxvb3BlcigpID09IExvb3Blci5nZXRNYWluTG9vcGVyKCkpIHsNCiAgICAgICAgVG9hc3QubWFrZVRleHQoQW5kcm9pZFRvYXN0SGVscGVyLmNvbnRleHQsIG1lc3NhZ2UsIFRvYXN0LkxFTkdUSF9TSE9SVCkuc2hvdygpDQogICAgfSBlbHNlIHsNCiAgICAgICAgQW5kcm9pZFRvYXN0SGVscGVyLm1haW5IYW5kbGVyLnBvc3Qgew0KICAgICAgICAgICAgVG9hc3QubWFrZVRleHQoQW5kcm9pZFRvYXN0SGVscGVyLmNvbnRleHQsIG1lc3NhZ2UsIFRvYXN0LkxFTkdUSF9TSE9SVCkuc2hvdygpDQogICAgICAgIH0NCiAgICB9DQp9
+package com.xingheyuzhuan.shiguangschedule.ui.components
+
+import android.content.Context
+import android.os.Handler
+import android.os.Looper
+import android.widget.Toast
+import org.koin.core.component.KoinComponent
+import org.koin.core.component.inject
+
+private object AndroidToastHelper : KoinComponent {
+    val context: Context by inject()
+    val mainHandler = Handler(Looper.getMainLooper())
+}
+
+actual fun showPlatformToast(message: String) {
+    if (Looper.myLooper() == Looper.getMainLooper()) {
+        Toast.makeText(AndroidToastHelper.context, message, Toast.LENGTH_SHORT).show()
+    } else {
+        AndroidToastHelper.mainHandler.post {
+            Toast.makeText(AndroidToastHelper.context, message, Toast.LENGTH_SHORT).show()
+        }
+    }
+}

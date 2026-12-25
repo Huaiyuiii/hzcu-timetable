@@ -1,1 +1,17 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4NCjxyZXNvdXJjZXM+DQogICAgPGNvbG9yIG5hbWU9InB1cnBsZV8yMDAiPiNGRkJCODZGQzwvY29sb3I+DQogICAgPGNvbG9yIG5hbWU9InB1cnBsZV81MDAiPiNGRjYyMDBFRTwvY29sb3I+DQogICAgPGNvbG9yIG5hbWU9InB1cnBsZV83MDAiPiNGRjM3MDBCMzwvY29sb3I+DQogICAgPGNvbG9yIG5hbWU9InRlYWxfMjAwIj4jRkYwM0RBQzU8L2NvbG9yPg0KICAgIDxjb2xvciBuYW1lPSJ0ZWFsXzcwMCI+I0ZGMDE4Nzg2PC9jb2xvcj4NCiAgICA8Y29sb3IgbmFtZT0iYmxhY2siPiNGRjAwMDAwMDwvY29sb3I+DQogICAgPGNvbG9yIG5hbWU9IndoaXRlIj4jRkZGRkZGRkY8L2NvbG9yPg0KICAgIDxjb2xvciBuYW1lPSJsb2FkaW5nX3RleHRfY29sb3IiPiNGRjAwMDAwMDwvY29sb3I+DQogICAgPGNvbG9yIG5hbWU9IndpZGdldF9iZyI+I0ZFRjdGRjwvY29sb3I+ICMg5bCP57uE5Lu25pyA5bqV5bGC55qE5ZyG6KeS5Y2h54mH6IOM5pmv6ImyDQogICAgPGNvbG9yIG5hbWU9IndpZGdldF90ZXh0X3ByaW1hcnkiPiMyQzNFNTA8L2NvbG9yPiAjIOS4u+aWh+Wtl+minOiJsu+8mueUqOS6juivvueoi+WQjeOAgeaXpeacn+agh+mimOOAgeWBh+acn+Wkp+agh+mimA0KICAgIDxjb2xvciBuYW1lPSJ3aWRnZXRfdGV4dF9zZWNvbmRhcnkiPiM1RDZEN0U8L2NvbG9yPiAjIOasoeimgeaWh+Wtl+minOiJsu+8mueUqOS6juWRqOasoeOAgeaVmeW4iOWQjeOAgeS4iuivvuWcsOeCuQ0KICAgIDxjb2xvciBuYW1lPSJ3aWRnZXRfdGV4dF9oaW50Ij4jODA4Qjk2PC9jb2xvcj4gIyDmj5DnpLrmloflrZfpopzoibLvvJrnlKjkuo7ml6Dor77mj5DnpLrjgIHlupXpg6jnmoTnu5/orqHpobXohJoNCiAgICA8Y29sb3IgbmFtZT0id2lkZ2V0X2RpdmlkZXIiPiNFQUVDRUU8L2NvbG9yPiAjIOWIhuWJsue6v+minOiJsu+8mueUqOS6juWeguebtOWIhuWJsue6v+WSjOivvueoi+mXtOeahOawtOW5s+e6vw0KICAgIDxjb2xvciBuYW1lPSJ3aWRnZXRfY291cnNlX2ZhbGxiYWNrIj4jRjJGNEY0PC9jb2xvcj4gIyDor77nqIvmjIfnpLrmnaHlhZzlupXoibLvvJrmlbDmja7lvILluLjml7bnmoTpu5jorqTngbDoibINCjwvcmVzb3VyY2VzPg==
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="loading_text_color">#FF000000</color>
+    <color name="widget_bg">#FEF7FF</color> # 小组件最底层的圆角卡片背景色
+    <color name="widget_text_primary">#2C3E50</color> # 主文字颜色：用于课程名、日期标题、假期大标题
+    <color name="widget_text_secondary">#5D6D7E</color> # 次要文字颜色：用于周次、教师名、上课地点
+    <color name="widget_text_hint">#808B96</color> # 提示文字颜色：用于无课提示、底部的统计页脚
+    <color name="widget_divider">#EAECEE</color> # 分割线颜色：用于垂直分割线和课程间的水平线
+    <color name="widget_course_fallback">#F2F4F4</color> # 课程指示条兜底色：数据异常时的默认灰色
+</resources>
